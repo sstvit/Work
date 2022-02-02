@@ -1,0 +1,12 @@
+[submodule "ThirdParty"]
+	path = ThirdParty
+	url = git@git-data.ru:stash/ThirdParty.git
+	branch = master
+[submodule "Adv"]
+	path = Adv
+	url = git@git-data.ru:Stash/Adv.git
+	branch = Alexandria
+[submodule "Retail"]
+	path = Retail
+	url = git@git-data.ru:Stash/Projects/Retail.git
+	branch = Alexandria
