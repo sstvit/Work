@@ -1,0 +1,60 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{9E3D65A5-82B9-4519-865F-35BA6228AA3A}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Adv\Packages\rtl.Adv.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Adv\Packages\dcl.Adv.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Retail\Projects\Shop.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="rtl_Adv">
+        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj"/>
+    </Target>
+    <Target Name="rtl_Adv:Clean">
+        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Adv:Make">
+        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="dcl_Adv">
+        <MSBuild Projects="Adv\Packages\dcl.Adv.dproj"/>
+    </Target>
+    <Target Name="dcl_Adv:Clean">
+        <MSBuild Projects="Adv\Packages\dcl.Adv.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="dcl_Adv:Make">
+        <MSBuild Projects="Adv\Packages\dcl.Adv.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Shop">
+        <MSBuild Projects="Retail\Projects\Shop.dproj"/>
+    </Target>
+    <Target Name="Shop:Clean">
+        <MSBuild Projects="Retail\Projects\Shop.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Shop:Make">
+        <MSBuild Projects="Retail\Projects\Shop.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="rtl_Adv;dcl_Adv;Shop"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="rtl_Adv:Clean;dcl_Adv:Clean;Shop:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="rtl_Adv:Make;dcl_Adv:Make;Shop:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>
