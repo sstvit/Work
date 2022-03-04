@@ -10,3 +10,11 @@
 	path = Retail
 	url = git@git-data.ru:Stash/Projects/Retail.git
 	branch = Alexandria
+[submodule "Masterpiece"]
+	path = Masterpiece
+	url = git@git-data.ru:Stash/Masterpiece.git
+	branch = git-data-master
+[submodule "Domain"]
+	path = Domain
+	url = git@git-data.ru:Stash/Domain.git
+	branch = master
