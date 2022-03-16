@@ -22,3 +22,6 @@
 	path = Services
 	url = git@git-data.ru:Services/Services.git
 	branch = SMSAER-10_Append_MVCFramevork
+[submodule "Tools"]
+	path = Tools
+	url = git@git-data.ru:tools/Tools.git
