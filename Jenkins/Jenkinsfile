@@ -1,0 +1,396 @@
+#!/usr/bin/env groovy
+
+TitleOfMR = env.gitlabMergeRequestTitle
+Str = TitleOfMR.split(" ")
+JiraID = Str[0]
+
+// Сейчас описание не верно
+
+def FailedStage
+
+def credentialsId = scm.userRemoteConfigs[0].credentialsId
+
+def DeployLocation = "S:\\Retail\\Test"
+
+def cleanShopexe = "cd/d ${DeployLocation}" + "\n" + "del Shop.exe"
+
+def checkoutMergeParams = [$class: 'GitSCM',
+	branches: [
+		[name: env.gitlabSourceBranch]
+	],
+	extensions: [
+		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules: false], 
+		[$class: 'PruneStaleBranch'],
+		[$class: 'CleanCheckout'],
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: env.gitlabTargetBranch]]
+	],
+	submoduleCfg: [], 
+	userRemoteConfigs: [
+		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
+	]
+]
+
+	// В этом checkout следует указывать ветку репозитория DevOps, с которой следует работать. В данном случае это Shop
+	// Так же указать репозиторий, чья ветка будет использоваться в качестве сборки
+
+def checkoutDevOpsRepo = [$class: 'GitSCM',
+	branches: [
+		[name: "Develop"]
+	],
+	extensions: [
+		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules:false],
+		[$class: 'PruneStaleBranch'],
+		[$class: 'CleanCheckout'],
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Develop"]]
+	],
+	submoduleCfg: [],
+	userRemoteConfigs: [
+		[credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
+	]
+]
+
+def checkoutDevOpsRepoRelease = [$class: 'GitSCM',
+	branches: [
+		[name: "Release"]
+	],
+	extensions: [
+		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules:false],
+		[$class: 'PruneStaleBranch'],
+		[$class: 'CleanCheckout'],
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Release"]]
+	],
+	submoduleCfg: [],
+	userRemoteConfigs: [
+		[credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
+	]
+]
+
+def checkoutPushParams = [$class: 'GitSCM',	
+	branches: scm.branches,
+	extensions: [
+		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules: false], 
+		[$class: 'PruneStaleBranch'],
+		[$class: 'CleanCheckout']
+	],
+	userRemoteConfigs: scm.userRemoteConfigs
+]
+
+pipeline {
+	agent any
+	environment {
+		GITLAB_SERVER_URL = 'https://gitlab.mega-pol.ru'	
+	}
+	
+	// Checkout RootRepo BuildBranch and then ----------------> checkout Source branch From target repository
+		
+    stages {
+		stage('Checkout branch') {
+			steps { 
+				script {
+					FailedStage = env.STAGE_NAME
+					if (env.gitlabMergeRequestId) {
+						echo 'Merge request detected. Merging...'
+	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
+						if (env.gitlabTargetBranch != "Release") {
+							if ( env.gitlabTargetRepoName == "Work" ) {
+								node("winnode"){
+									checkout(checkoutDevOpsRepo)
+									dir("${env.gitlabTargetRepoName}") {
+										checkout (checkoutMergeParams)
+									}
+								}
+							} 
+							else {
+								node("winnode"){
+									checkout(checkoutDevOpsRepo)
+									dir("${env.gitlabTargetRepoName}") {
+										checkout (checkoutMergeParams)
+									}
+								}
+							}							
+					} 
+					else {
+							echo " ------------------------------------------------------------------------------------------------------------------------------------" 
+							echo " -------------------------------------------- Start checkout Release for: "
+							echo " -------------------------------------------- GitLab Target Repo = " + env.gitlabTargetRepoSshURL
+							echo " -------------------------------------------- GitLab Target Branch = " + env.gitlabTargetBranch
+							echo " ------------------------------------------------------------------------------------------------------------------------------------"
+							node("winnode"){
+								checkout(checkoutDevOpsRepoRelease)
+								dir("${env.gitlabTargetRepoName}") {
+									checkout (checkoutMergeParams)
+								}
+							}
+						}
+					}
+					else {
+						echo 'No merge request detected. Checking out current branch'
+						node("winnode"){
+							checkout (checkoutPushParams)
+						}
+					}
+				}
+			}
+		}
+	// Clean all стоит временно. Пока не решиться вопрос с конфликтом Masterpiece и Work 
+		stage('Clean all') {
+			steps {
+				WriteParametrs()
+				bat "Jenkins\\Tools\\BDSTaskKill.bat"
+//				script { node("winnode" ) { bat 'taskkill /IM bds.exe /F' } }
+				script{FailedStage = env.STAGE_NAME}
+				echo 'Start stage Clean all...'
+				build job: 'CleaningJob'
+				echo 'All is clean'
+            }
+        }
+		stage('Build DevExpressRTL') {
+            steps {
+				echo 'Start stage Building DevExpressRTL...'
+				script{FailedStage = env.STAGE_NAME}				
+				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
+            }
+        }
+		stage('Build DevExpressDCL') {
+            steps {
+				echo 'Start stage Building DevExpressDCL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
+            }
+        }
+		stage('Build ThirdPartyRTL') {
+            steps {
+				echo 'Start stage Building ThirdPartyRTL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty", "RTL.groupproj")
+            }
+        }
+		stage('Build ThirdPartyDCL') {
+            steps {
+				echo 'Start stage Building ThirdPartyDCL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty", "DCL.groupproj")
+            }
+        }
+		stage('Build Shop') {
+            steps {
+				echo 'Start stage Building Shop...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "Retail\\..", "WORK.groupproj")
+				echo 'Now it does not working'
+            }
+        }
+	    stage('Deploy') {
+			steps {
+				script{FailedStage = env.STAGE_NAME}
+				echo "Start Deploy stage"
+				script {
+	// Указываем при какой ветке и при каком Репо запускать сам Deploy
+	// Важно что Deploy нужен только при конечной сборке
+					if ( (env.gitlabTargetRepoName == "Retail") | (env.gitlabTargetRepoName == "RootRepo") ) {
+						if ( (env.gitlabTargetBranch == "Release") & (env.gitlabMergeRequestState == "merged") ){
+	// Удаление вероятного Shop.exe
+							bat "${cleanShopexe}"
+							echo 'Copying exe file from default folder to other location'
+							node ("winnode") {
+	// На данный момент место для экзешника прибито на диск D (сейчас ${DeployLocation} = "S:\\Retail\\Test")
+	// Пути в директорию для сохранения файла прописанны тут (копирование сбилженного экзешника в нужную папку)
+	// В процедуре удаления старого одноименного файла Shop.exe (описание в вверху)
+	// И в файле Deployer.ini 
+								bat "chcp 65001" + "\n" + "copy ${env.WORKSPACE}\\Retail\\Projects\\Win32\\Debug\\Shop.exe ${DeployLocation}"
+	// Вызов проги по получению версии для экзешника (Deployer.exe)
+	// Она получает версию файла, прописанного в Deployer.ini, Переименновывает скопированный файл в номер версии и изменяет файл Shop.ini (прописывает имя получившегося файла)
+								bat "chcp 65001" + "\n" + "${env.WORKSPACE}\\Jenkins\\Tools\\Deployer.exe"
+							}
+						}
+					}
+					else {
+						echo "Deploy not initialized"
+					}
+				}
+			}
+		}
+	// TEST ------> Сам по себе тест хранится в файлах TestComplete
+        stage('Test') {
+			steps {
+				script{FailedStage = env.STAGE_NAME}
+				echo 'Testing by TestComplete..'
+//				TestCompleteRunnerAtNode()
+				echo 'Now TestComplete disconnected'
+            }
+        }
+    }
+	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
+	post{
+		success {	     
+			script {
+				if (env.gitlabMergeRequestState == "opened") {
+					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
+					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
+					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
+//					acceptGitLabMR()
+				jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+				jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
+				}
+			}
+			script {
+				if (env.gitlabMergeRequestState == "merged") {
+					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
+				}
+			}
+		}
+		failure {	      
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
+			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
+			script{
+				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+				if (FailedStage == 'Test') {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
+					ReadLogFile("FAILURE")
+				}
+				else {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
+				}
+			}
+		}
+		unstable {	      
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed' 
+			echo "The Jenkins Pipeline UNSTABLE in Job: ${JOB_NAME} in stage: ${FailedStage}"
+			script{
+				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+				if (FailedStage == 'Test') {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
+					ReadLogFile("UNSTABLE")
+				}
+				else {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
+				}
+			}
+		}
+		always {
+			WriteParametrs()
+		}
+ 	}
+}
+
+def TestCompleteRunnerAtNode(){
+	node("winnode"){
+		try {
+			echo "Start TestCompleteRunner.............................................................................."
+			StartBatchTestComplete()
+			bat "hostname"
+		} 
+		finally {	
+			bat "echo ITs FINALY"
+			bat "hostname"
+		}
+	}
+} 
+
+def StartBatchTestComplete(){
+	echo 'TestCompleteRunner started..'
+    def rsvsrbat = "Jenkins\\Tools\\DoubleInstall.bat"
+	bat "${rsvsrbat}"
+	echo 'TestCompleteRunner successfuly ended !'
+}
+
+def BuildProject(platform, pathtoproject, project){
+	node("winnode"){
+		echo "Start build Project ${project}.............................................................................."
+		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /v:m > Log.${project}.txt"
+//		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /p:DCC_DcpOutput=..\\Dcp /p:DCC_DcuOutput=..\\Dcu /p:DCC_BplOutput=..\\Bpl /v:m > Log.${project}.txt"
+		bat "${rsvsrbat}"
+		echo "Build Project ${project}________________________________________________________________________________SUCCESS"
+	}
+}
+
+def ReadLogFile(PostStatus){
+	node("winnode"){
+			echo "Start ReadLogFile......................................."
+			FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+			echo FailureLog 
+	}
+
+}
+
+def WriteParametrs() {
+	echo "************************* ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *************************"
+	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
+	echo "Значение JiraID		---------------------------------------------	${JiraID}"
+	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
+	echo "Пользователь		---------------------------------------------	" + env.gitlabUserName 
+	echo "Из какой ветки		---------------------------------------------	" + env.gitlabSourceBranch
+	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
+	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
+	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
+	echo "******************************************************************************"
+}
+//
+//
+//
+//
+//
+//
+//
+
+// Вероятно, что при изменении настроек или содержимого Jobа в Jenkins, меняется директория для checkout репозитория. При измененном Jobе, необходимо вычислить в какой директории происходит последний checkout, и, дописать к <"cd/d ${JOB_NAME}"> через "@" номер новой папки, например <"cd/d ${JOB_NAME}">---> <"cd/d ${JOB_NAME}@2">
+//Так же обращаю внимание на rsvars.bat, точнее на его директорию. Версия Delphi должна поддерживать msbuild
+
+def OldBuildProject(platform, project){
+	echo "Start build Project ${project}..............................."
+	def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ..\\" + "\n" + "cd/d ${JOB_NAME}@2" + "\n" + "msbuild Projects\\${project}.groupproj /v:m > Log.${project}.txt"
+	bat "${rsvsrbat}"
+	echo "Build Project ${project}________________________________________SUCCESS"
+}
+
+def PrintEnvironment() {
+	for (LItem in scm) {
+		println "_______________________________"
+		println LItem
+		println LItem.getClass()
+		println LItem.getClass().isArray()
+		println "_______________________________"
+	}
+
+	for (LItem1 in env) {
+		println "_______________________________"
+		println LItem1
+		println LItem1.getClass()
+		println LItem1.getClass().isArray()
+		println "_______________________________"
+	}
+//	env.gitlabSourceNamespace = 'origin'
+//	env.gitlabTargetNamespace = 'origin'
+	echo 'gitlabBranch ==' + env.gitlabBranch
+	echo 'gitlabSourceBranch ==' + env.gitlabSourceBranch
+	echo 'gitlabActionType ==' + env.gitlabActionType
+	echo 'gitlabUserName ==' + env.gitlabUserName
+	echo 'gitlabUserUsername ==' + env.gitlabUserUsername
+//	echo 'gitlabUserEmail ==' + env.gitlabUserEmail
+	echo 'gitlabSourceRepoHomepage ==' + env.gitlabSourceRepoHomepage
+	echo 'gitlabSourceRepoName ==' + env.gitlabSourceRepoName
+	echo 'gitlabSourceNamespace==' + env.gitlabSourceNamespace
+	echo 'gitlabSourceRepoURL ==' + env.gitlabSourceRepoURL
+	echo 'gitlabSourceRepoSshUrl ==' + env.gitlabSourceRepoSshUrl
+	echo 'gitlabSourceRepoHttpUrl ==' + env.gitlabSourceRepoHttpUrl
+	echo 'gitlabMergeRequestTitle ==' + env.gitlabMergeRequestTitle
+	echo 'gitlabMergeRequestDescription ==' + env.gitlabMergeRequestDescription
+	echo 'gitlabMergeRequestId ==' + env.gitlabMergeRequestId
+	echo 'gitlabMergeRequestIid ==' + env.gitlabMergeRequestIid
+	echo 'gitlabMergeRequestState ==' + env.gitlabMergeRequestState
+	echo 'gitlabMergedByUser ==' + env.gitlabMergedByUser
+	echo 'gitlabMergeRequestAssignee ==' + env.gitlabMergeRequestAssignee
+	echo 'gitlabMergeRequestLastCommit ==' + env.gitlabMergeRequestLastCommit
+	echo 'gitlabMergeRequestTargetProjectId ==' + env.gitlabMergeRequestTargetProjectId
+	echo 'gitlabTargetBranch ==' + env.gitlabTargetBranch
+	echo 'gitlabTargetRepoName ==' + env.gitlabTargetRepoName
+	echo 'gitlabTargetNamespace ==' + env.gitlabTargetNamespace
+	echo 'gitlabTargetRepoSshUrl ==' + env.gitlabTargetRepoSshUrl
+	echo 'gitlabTargetRepoHttpUrl ==' + env.gitlabTargetRepoHttpUrl
+	echo 'gitlabBefore ==' + env.gitlabBefore
+//	echo 'gitlabAfter ==' env.gitlabAfter
+	echo 'gitlabTriggerPhrase ==' + env.gitlabTriggerPhrase
+	echo '{env.gitlabSourceRepoSshURL} = ' + env.gitlabSourceRepoSshURL 
+//	echo '{env.PATH} = ' + env.PATH
+}
