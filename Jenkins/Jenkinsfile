@@ -6,6 +6,7 @@ if (TitleOfMR != null)
 {
 	Str = TitleOfMR.split(" ")
 	JiraID = Str[0]
+	env.SOMETHING = JiraID;
 }
 else{
 	JiraID = 'BadJiraID'
@@ -85,8 +86,8 @@ pipeline {
 	agent any
 	environment {
 		GITLAB_SERVER_URL = 'https://gitlab.mega-pol.ru'	
+		
 	}
-	
 	// Checkout RootRepo BuildBranch and then ----------------> checkout Source branch From target repository
 		
     stages {
@@ -322,6 +323,7 @@ def ReadLogFile(PostStatus){
 
 def WriteParametrs() {
 	echo "************************* ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *************************"
+	echo "SOMETHING = ${env.SOMETHING}"
 	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
 	echo "Значение JiraID		---------------------------------------------	${JiraID}"
 	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
