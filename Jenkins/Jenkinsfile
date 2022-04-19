@@ -1,9 +1,15 @@
 #!/usr/bin/env groovy
 
-TitleOfMR = env.gitlabMergeRequestTitle
-Str = TitleOfMR.split(" ")
-JiraID = Str[0]
 
+TitleOfMR = env.gitlabMergeRequestTitle
+if (TitleOfMR != null)
+{
+	Str = TitleOfMR.split(" ")
+	JiraID = Str[0]
+}
+else{
+	JiraID = 'BadJiraID'
+}
 // Сейчас описание не верно
 
 def FailedStage
