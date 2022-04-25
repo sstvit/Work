@@ -347,7 +347,7 @@ def WriteParametrs() {
 	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
 	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
 	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
-	echo "Последний коммит"	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
+	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
 	echo "******************************************************************************"
 }
 //
