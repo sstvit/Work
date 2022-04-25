@@ -320,7 +320,7 @@ pipeline {
 
 def GitCommandLine() {
 	node('winnode') {
-		bat "cd ${gitlabTargetRepoName}"
+		bat "cd ${gitlabSourceRepoName}"
 		bat "git pull origin ${gitlabSourceBranch}"
 //		bat "git commit -a -m 'commit_in_submodule' " 
 //		bat "git push"
