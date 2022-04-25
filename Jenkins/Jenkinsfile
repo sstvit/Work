@@ -167,9 +167,39 @@ pipeline {
         }
 		stage('Try change hash in ROOTRepo') {
             steps {
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
 				echo 'Try change hash in ROOTRepo'
 				script{FailedStage = env.STAGE_NAME}
-//				GitCommandLine()
+				GitCommandLine()
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				echo "MOVE HASH"
+				
             }
         }
 		stage('Build ThirdPartyRTL') {
@@ -291,9 +321,9 @@ pipeline {
 def GitCommandLine() {
 //	git commit -a -m "commit in submodule"
 //	git push
-//	cd ..
-//	git add your_submodule
-//	git commit -m "Updated submodule"
+	cd ..
+	git commit -a -m "Move hash"
+	git push
 }
 
 def TestCompleteRunnerAtNode(){
