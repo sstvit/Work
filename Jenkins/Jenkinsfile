@@ -320,10 +320,10 @@ pipeline {
 
 def GitCommandLine() {
 	node('winnode') {
-//		bat "git commit 'commit in submodule' " 
+//		bat "git commit 'commit_in_submodule' " 
 //		bat "git push"
 //		bat "cd .."
-		bat "git commit 'Move hash AUTOMATIC' "
+		bat "git commit 'Move_hash_AUTOMATIC' "
 		bat "git push"
 	}
 }
