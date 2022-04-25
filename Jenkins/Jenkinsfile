@@ -11,7 +11,7 @@ if (TitleOfMR != null)
 else{
 	JiraID = 'BadJiraID'
 }
-// Сейчас описание не верно
+
 
 def FailedStage
 
