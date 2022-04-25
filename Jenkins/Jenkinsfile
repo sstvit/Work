@@ -319,11 +319,13 @@ pipeline {
 }
 
 def GitCommandLine() {
-//	git commit -a -m "commit in submodule"
-//	git push
-	cd ..
-	git commit -a -m "Move hash"
-	git push
+	node('winnode') {
+//		bat "git commit -a -m 'commit in submodule' " 
+//		bat "git push"
+//		bat "cd .."
+		bat "git commit -a -m 'Move hash AUTOMATIC' ""
+		bat "git push"
+	}
 }
 
 def TestCompleteRunnerAtNode(){
