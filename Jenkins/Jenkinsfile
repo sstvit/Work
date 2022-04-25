@@ -323,7 +323,7 @@ def GitCommandLine() {
 //		bat "git commit -a -m 'commit in submodule' " 
 //		bat "git push"
 //		bat "cd .."
-		bat "git commit -a -m 'Move hash AUTOMATIC' ""
+		bat "git commit -a -m 'Move hash AUTOMATIC' "
 		bat "git push"
 	}
 }
