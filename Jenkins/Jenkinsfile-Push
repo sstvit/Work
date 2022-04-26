@@ -244,8 +244,8 @@ def StartBatchTestComplete(){
 def BuildProject(platform, pathtoproject, project){
 	node("winnode"){
 		echo "Start build Project ${project}.............................................................................."
-		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /v:m > Log.${project}.txt"
-//		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /p:DCC_DcpOutput=..\\Dcp /p:DCC_DcuOutput=..\\Dcu /p:DCC_BplOutput=..\\Bpl /v:m > Log.${project}.txt"
+//		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /v:m > Log.${project}.txt"
+		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /p:DCC_DcpOutput=Dcp /p:DCC_DcuOutput=Dcu /p:DCC_BplOutput=Bpl /v:m > Log.${project}.txt"
 		bat "${rsvsrbat}"
 		echo "Build Project ${project}________________________________________________________________________________SUCCESS"
 	}
