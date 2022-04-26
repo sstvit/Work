@@ -215,6 +215,8 @@ pipeline {
 						echo "Deploy not initialized"
 					}
 				}
+				echo "End Deploy stage"
+				echo "Deploy success"
 			}
 		}
 	// TEST ------> Сам по себе тест хранится в файлах TestComplete
@@ -226,18 +228,6 @@ pipeline {
 				echo 'Now TestComplete disconnected'
             }
         }
-		stage('Move Hash if Merged') {
-            steps {
-					echo 'Start stage Move Hash...'
-					script{FailedStage = env.STAGE_NAME}
-				script {
-					if (env.gitlabMergeRequestState == "merged") {
-						GitCommandLine()
-					}
-				}
-			}
-		}
-
     }
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
@@ -256,8 +246,13 @@ pipeline {
 				if (env.gitlabMergeRequestState == "merged") {
 					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
 					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
+					GitCommandLine()
 				}
 			}
+		}
+	}
+}
+
 		}
 		failure {	      
 			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
@@ -294,13 +289,19 @@ pipeline {
 }
 
 def GitCommandLine() {
+	echo 'Start Move Hash...'
+	echo 'Start Move Hash......'
+	echo 'Start Move Hash.........'
 	script {
-		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") ){
+		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") ) {
 			node('winnode') {
 				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m 'move_hash_autimatic' " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 			}
 		}	
 	}
+	echo "Hash has been moved!!!!!!!!!"
+	echo "Hash has been moved!!!!!!"
+	echo "Hash has been moved!!!"
 }
 
 def TestCompleteRunnerAtNode(){
