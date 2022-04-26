@@ -244,6 +244,9 @@ pipeline {
 			}
 			script {
 				if (env.gitlabMergeRequestState == "merged") {
+					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
+					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
+					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
 					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
 					GitCommandLine()
