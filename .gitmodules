@@ -26,7 +26,3 @@
 	path = Tools
 	url = git@git-data.ru:tools/Tools.git
 	branch = master
-[submodule "RootRepo"]
-	path = RootRepo
-	url = git@git-data.ru:semenov/RootRepo.git
-	branch = Release
