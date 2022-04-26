@@ -12,6 +12,7 @@ else{
 	JiraID = 'BadJiraID'
 }
 
+
 def FailedStage
 
 def credentialsId = scm.userRemoteConfigs[0].credentialsId
@@ -230,7 +231,7 @@ pipeline {
 				echo 'Start stage Move Hash...'
 				script{FailedStage = env.STAGE_NAME}
 				script {
-					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 						echo "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 						GitCommandLine()
 						echo "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
@@ -301,7 +302,7 @@ def GitCommandLine() {
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'
 	script {
-		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") ) {
+		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
 				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m Move-hash-avtomaticaly " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
