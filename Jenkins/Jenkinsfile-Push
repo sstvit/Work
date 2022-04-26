@@ -12,14 +12,13 @@ else{
 	JiraID = 'BadJiraID'
 }
 
-
 def FailedStage
 
 def credentialsId = scm.userRemoteConfigs[0].credentialsId
 
 def DeployLocation = "S:\\Retail\\Test"
 
-def cleanShopexe = "cd/d ${DeployLocation}" + "\n" + "del Shop.exe"
+def cleanShopexe = "chcp 65001" + "\n" + "cd/d ${DeployLocation}" + "\n" + "del Shop.exe"
 
 def checkoutMergeParams = [$class: 'GitSCM',
 	branches: [
@@ -153,117 +152,93 @@ pipeline {
         }
 		stage('Build DevExpressRTL') {
             steps {
-				echo 'Start stage Building DevExpressRTL...'
 				script{FailedStage = env.STAGE_NAME}				
-//				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
+				echo 'Start stage Building DevExpressRTL...'
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
+					}
+				}
             }
         }
 		stage('Build DevExpressDCL') {
             steps {
+				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building DevExpressDCL...'
-				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
-            }
-        }
-		stage('Try change hash in ROOTRepo') {
-            steps {
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo 'Try change hash in ROOTRepo'
-				script{FailedStage = env.STAGE_NAME}
-				GitCommandLine()
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				echo "MOVE HASH"
-				
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
+					}
+				}
             }
         }
 		stage('Build ThirdPartyRTL') {
             steps {
-				echo 'Start stage Building ThirdPartyRTL...'
 				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty", "RTL.groupproj")
+				echo 'Start stage Building ThirdPartyRTL...'
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+						BuildProject("Win32", "ThirdParty", "RTL.groupproj")
+					}
+				}
             }
         }
 		stage('Build ThirdPartyDCL') {
             steps {
-				echo 'Start stage Building ThirdPartyDCL...'
 				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty", "DCL.groupproj")
+				echo 'Start stage Building ThirdPartyDCL...'
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+						BuildProject("Win32", "ThirdParty", "DCL.groupproj")
+					}
+				}
             }
         }
 		stage('Build Shop') {
             steps {
 				echo 'Start stage Building Shop...'
 				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "Retail\\..", "WORK.groupproj")
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+//						BuildProject("Win32", "Retail\\..", "WORK.groupproj")
+					}
+				}
 				echo 'Now it does not working'
             }
         }
-	    stage('Deploy') {
-			steps {
-				script{FailedStage = env.STAGE_NAME}
-				echo "Start Deploy stage"
-				script {
-	// Указываем при какой ветке и при каком Репо запускать сам Deploy
-	// Важно что Deploy нужен только при конечной сборке
-					if ( (env.gitlabTargetRepoName == "Retail") | (env.gitlabTargetRepoName == "RootRepo") ) {
-						if ( (env.gitlabTargetBranch == "Release") & (env.gitlabMergeRequestState == "merged") ){
-	// Удаление вероятного Shop.exe
-							bat "${cleanShopexe}"
-							echo 'Copying exe file from default folder to other location'
-							node ("winnode") {
-	// На данный момент место для экзешника прибито на диск D (сейчас ${DeployLocation} = "S:\\Retail\\Test")
-	// Пути в директорию для сохранения файла прописанны тут (копирование сбилженного экзешника в нужную папку)
-	// В процедуре удаления старого одноименного файла Shop.exe (описание в вверху)
-	// И в файле Deployer.ini 
-								bat "chcp 65001" + "\n" + "copy ${env.WORKSPACE}\\Retail\\Projects\\Win32\\Debug\\Shop.exe ${DeployLocation}"
-	// Вызов проги по получению версии для экзешника (Deployer.exe)
-	// Она получает версию файла, прописанного в Deployer.ini, Переименновывает скопированный файл в номер версии и изменяет файл Shop.ini (прописывает имя получившегося файла)
-								bat "chcp 65001" + "\n" + "${env.WORKSPACE}\\Jenkins\\Tools\\Deployer.exe"
-							}
-						}
-					}
-					else {
-						echo "Deploy not initialized"
-					}
-				}
-			}
-		}
 	// TEST ------> Сам по себе тест хранится в файлах TestComplete
         stage('Test') {
 			steps {
 				script{FailedStage = env.STAGE_NAME}
 				echo 'Testing by TestComplete..'
-//				TestCompleteRunnerAtNode()
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+//					TestCompleteRunnerAtNode()
+					}
+				}
 				echo 'Now TestComplete disconnected'
             }
-        }
-    }
+		}
+	stage('Move Hash if Merged') {
+            steps {
+				echo 'Start stage Move Hash...'
+				script{FailedStage = env.STAGE_NAME}
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+						GitCommandLine()
+						echo "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+					}
+				}
+			}
+		}
+	}
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {	     
@@ -273,18 +248,21 @@ pipeline {
 					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 //					acceptGitLabMR()
-				jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
-				jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
+					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
 				}
 			}
 			script {
 				if (env.gitlabMergeRequestState == "merged") {
+					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
+					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
+					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
 					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
 				}
 			}
 		}
-		failure {	      
+		failure {
 			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 			script{
@@ -319,11 +297,18 @@ pipeline {
 }
 
 def GitCommandLine() {
-	node('winnode') {
-		bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabSourceBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m 'move_hash_autimatic' " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
-//		bat "git commit -a -m 'commit_in_submodule' " 
-//		bat "git push"
-//		bat "cd .."
+	echo 'Start Move Hash...........................'
+	echo 'Start Move Hash......................................................'
+	echo 'Start Move Hash.................................................................................'
+	script {
+		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") ) {
+			node('winnode') {
+				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m Move-hash-avtomaticaly " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+			}
+		}	
 	}
 }
 

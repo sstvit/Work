@@ -228,17 +228,6 @@ pipeline {
 				echo 'Now TestComplete disconnected'
             }
 		}
-	stage('Move Hash if Merged') {
-            steps {
-					echo 'Start stage Move Hash...'
-					script{FailedStage = env.STAGE_NAME}
-				script {
-					if (env.gitlabMergeRequestState == "merged") {
-						GitCommandLine()
-					}
-				}
-			}
-		}
 	}
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
@@ -297,22 +286,6 @@ pipeline {
  	}
 }
 
-def GitCommandLine() {
-	echo 'Start Move Hash...........................'
-	echo 'Start Move Hash......................................................'
-	echo 'Start Move Hash.................................................................................'
-	script {
-		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") ) {
-			node('winnode') {
-				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m Move-hash-avtomaticaly " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
-			}
-		}	
-	}
-	echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-	echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-	echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-}
-
 def TestCompleteRunnerAtNode(){
 	node("winnode"){
 		try {
@@ -367,6 +340,23 @@ def WriteParametrs() {
 	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
 	echo "******************************************************************************"
 }
+
+def GitCommandLine() {
+	echo 'Start Move Hash...........................'
+	echo 'Start Move Hash......................................................'
+	echo 'Start Move Hash.................................................................................'
+	script {
+		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") ) {
+			node('winnode') {
+				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m Move-hash-avtomaticaly " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+			}
+		}	
+	}
+}
+
 //
 //
 //
