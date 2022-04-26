@@ -206,11 +206,12 @@ pipeline {
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 		}
 		unstable {	      
+			WriteParametrs()
 		}
 		always {
 			WriteParametrs()
 		}
- 	}
+	}
 }
 
 def GitCommandLine() {
