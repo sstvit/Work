@@ -294,12 +294,12 @@ pipeline {
 }
 
 def GitCommandLine() {
-	node('winnode') {
-		bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabSourceBranch}" + "\n" + "git commit -a -m 'move_hash_autimatic' " + "\n" + "git push"
-//		bat "git commit -a -m 'commit_in_submodule' " 
-//		bat "git push"
-//		bat "cd .."
-		
+	script {
+		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") ){
+			node('winnode') {
+				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m 'move_hash_autimatic' " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+			}
+		}	
 	}
 }
 
