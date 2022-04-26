@@ -264,6 +264,17 @@ pipeline {
             }
         }
     }
+		stage('Move Hash if Merged') {
+            steps {
+				echo 'Start stage Move Hash...'
+				script{FailedStage = env.STAGE_NAME}
+			script {
+				if (env.gitlabMergeRequestState == "merged") {
+					GitCommandLine()
+				}
+            }
+        }
+	
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {	     
