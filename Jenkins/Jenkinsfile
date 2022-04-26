@@ -263,7 +263,6 @@ pipeline {
 				echo 'Now TestComplete disconnected'
             }
         }
-    }
 		stage('Move Hash if Merged') {
             steps {
 					echo 'Start stage Move Hash...'
@@ -275,6 +274,7 @@ pipeline {
 				}
 			}
 		}
+    }
 	
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
