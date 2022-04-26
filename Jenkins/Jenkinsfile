@@ -19,7 +19,7 @@ def credentialsId = scm.userRemoteConfigs[0].credentialsId
 
 def DeployLocation = "S:\\Retail\\Test"
 
-def cleanShopexe = "cd/d ${DeployLocation}" + "\n" + "del Shop.exe"
+def cleanShopexe = "chcp 65001" + "\n" + "cd/d ${DeployLocation}" + "\n" + "del Shop.exe"
 
 def checkoutMergeParams = [$class: 'GitSCM',
 	branches: [
@@ -229,6 +229,18 @@ pipeline {
             }
         }
     }
+	stage('Move Hash if Merged') {
+            steps {
+					echo 'Start stage Move Hash...'
+					script{FailedStage = env.STAGE_NAME}
+				script {
+					if (env.gitlabMergeRequestState == "merged") {
+						GitCommandLine()
+					}
+				}
+			}
+		}
+
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {	     
@@ -238,8 +250,8 @@ pipeline {
 					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 //					acceptGitLabMR()
-				jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
-				jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
+					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
 				}
 			}
 			script {
@@ -249,7 +261,6 @@ pipeline {
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
 					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
-					GitCommandLine()
 				}
 			}
 		}
@@ -288,9 +299,9 @@ pipeline {
 }
 
 def GitCommandLine() {
-	echo 'Start Move Hash...'
-	echo 'Start Move Hash......'
-	echo 'Start Move Hash.........'
+	echo 'Start Move Hash...........................'
+	echo 'Start Move Hash......................................................'
+	echo 'Start Move Hash.................................................................................'
 	script {
 		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") ) {
 			node('winnode') {
@@ -298,9 +309,9 @@ def GitCommandLine() {
 			}
 		}	
 	}
-	echo "Hash has been moved!!!!!!!!!"
-	echo "Hash has been moved!!!!!!"
-	echo "Hash has been moved!!!"
+	echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+	echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+	echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 }
 
 def TestCompleteRunnerAtNode(){
