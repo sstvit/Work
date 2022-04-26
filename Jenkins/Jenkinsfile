@@ -240,7 +240,7 @@ pipeline {
 			}
 		}
 	}
-/ POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
+	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {	     
 			script {
