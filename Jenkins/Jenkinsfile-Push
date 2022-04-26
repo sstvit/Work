@@ -206,7 +206,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-//						BuildProject("Win32", "Retail\\..", "WORK.groupproj")
+						BuildProject("Win32", "Retail\\..", "WORK.groupproj")
 					}
 				}
 				echo 'Now it does not working'
@@ -245,21 +245,13 @@ pipeline {
 		success {	     
 			script {
 				if (env.gitlabMergeRequestState == "opened") {
-					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
-					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 //					acceptGitLabMR()
-					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
-					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
 				}
 			}
 			script {
 				if (env.gitlabMergeRequestState == "merged") {
-					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
-					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
-					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
-					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
 				}
 			}
 		}
