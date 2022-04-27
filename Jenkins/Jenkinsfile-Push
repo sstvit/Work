@@ -314,7 +314,7 @@ def GitCommandLine() {
 	script {
 		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
-				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m /x22 Move hash avtomatical ${Str} /x22 " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m '"' Move hash avtomatical ${Str} '"' " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
