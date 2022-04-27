@@ -294,7 +294,10 @@ def ReadLastCommitMessage() {
     MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
     MyFile = MyFile.split("\n")
 	Str = MyFile[4]
+	echo "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+	echo Str
 	Str.replace(' ', '-')
+	echo Str
 	LastCommitMessage = "Move-hash-avtomaticaly-${Str}"
 //	LastCommitMessage = Str.Split(" ")
 //	CommitMessege = Move-hash-avtomaticaly + LastCommitMessage[0..LastCommitMessage.length]
