@@ -158,7 +158,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
+//						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
 					}
 				}
             }
@@ -170,7 +170,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
+//						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
 					}
 				}
             }
@@ -182,7 +182,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty", "RTL.groupproj")
+//						BuildProject("Win32", "ThirdParty", "RTL.groupproj")
 					}
 				}
             }
@@ -194,7 +194,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty", "DCL.groupproj")
+//						BuildProject("Win32", "ThirdParty", "DCL.groupproj")
 					}
 				}
             }
@@ -206,7 +206,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "Retail\\..", "WORK.groupproj")
+//						BuildProject("Win32", "Retail\\..", "WORK.groupproj")
 					}
 				}
 				echo 'Now it does not working'
@@ -306,10 +306,10 @@ def GitCommandLine() {
 			node('winnode') {
 				if ( (env.gitlabSourceRepoName == "RootRepo") & (env.gitlabSourceBranch == "Release") ) { 
 					ReadLastCommitMessage()
-					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m AVTO Move hash: ${LastCommitMessage}" + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m AVTO-Move-hash:-${LastCommitMessage}" + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 				}
 				else {
-					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m AVTO Move hash " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m AVTO-Move-hash " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
