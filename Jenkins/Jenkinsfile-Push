@@ -308,10 +308,13 @@ def GitCommandLine() {
 			node('winnode') {
 				if ( (env.gitlabSourceRepoName == "RootRepo") & (env.gitlabSourceBranch == "Release") ) { 
 					ReadLastCommitMessage()
-					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m AVTO-Move-hash:-${LastCommitMessage}" + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + 'git commit -a -m "MoveHash-${LastCommitMessage}" ' + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				}
 				else {
-					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m AVTO-Move-hash " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + 'git commit -a -m "Move Hash " ' + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
