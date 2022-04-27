@@ -292,18 +292,13 @@ pipeline {
 def ReadLastCommitMessage() {
     script {
 		node('winnode') { 
-			bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git log -1"
+//			bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git log -1"
 			bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git log -1>LastCommitMessage.txt"
 			MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
 		}
 	}
     MyFile = MyFile.split("\n")
 	Str = MyFile[4]
-	echo MyFile[0]
-	echo MyFile[1]
-	echo MyFile[2]
-	echo MyFile[3]
-	echo Str
 }
 
 
@@ -313,12 +308,20 @@ def GitCommandLine() {
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'
 	script {
-		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
+		if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
-				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AVTO-Hash ${Str}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
-				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+				if ( (env.gitlabSourceBranch == "Release") & (env.gitlabSourceRepoName == "RootRepo") ) {
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AVTO-Hash ${Str}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+				}
+				else {
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AVTO-Hash"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+				}
 			}
 		}	
 	}
