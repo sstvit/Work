@@ -307,7 +307,7 @@ def GitCommandLine() {
 	script {
 		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
-				bat GitMoveHash
+				bat "${GitMoveHash}"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
