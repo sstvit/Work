@@ -304,7 +304,7 @@ def GitCommandLine() {
 	script {
 		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
-				if ( (env.gitlabSourceRepoName == "Retail") & (env.gitlabSourceBranch == "Release") ) { 
+				if ( (env.gitlabSourceRepoName == "RootRepo") & (env.gitlabSourceBranch == "Release") ) { 
 					ReadLastCommitMessage()
 					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m AVTO Move hash: ${LastCommitMessage}" + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 				}
