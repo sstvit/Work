@@ -294,6 +294,11 @@ def ReadLastCommitMessage() {
     MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
     MyFile = MyFile.split("\n")
 	Str = MyFile[4]
+	echo MyFile[0]
+	echo MyFile[1]
+	echo MyFile[2]
+	echo MyFile[3]
+	echo Str
 }
 
 
