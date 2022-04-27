@@ -290,10 +290,10 @@ pipeline {
 }
 
 def ReadLastCommitMessage() {
-	bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git log -1 --pretty=%B>LastCommitMessage.txt"
+	bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git log -1 >LastCommitMessage.txt"
     MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
     MyFile = MyFile.split("\n")
-	Str = MyFile[0]
+	Str = MyFile[5]
 	LastCommitMessage = Str
 }
 
