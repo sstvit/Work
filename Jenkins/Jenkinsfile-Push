@@ -290,10 +290,10 @@ pipeline {
 }
 
 def ReadLastCommitMessage() {
-	bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git log -1 >LastCommitMessage.txt"
     script {
-			node('winnode') { MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt" }
+			node('winnode') { bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git log -1 >LastCommitMessage.txt" }
 	}
+	MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
     MyFile = MyFile.split("\n")
 	Str = MyFile[4]
 	echo MyFile[0]
