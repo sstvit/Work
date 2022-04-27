@@ -295,6 +295,8 @@ def ReadLastCommitMessage() {
     MyFile = MyFile.split("\n")
 	Str = MyFile[4]
 	echo "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+	echo MyFile
+	echo MyFile[4]
 	echo Str
 	Str.replace(' ', '-')
 	echo Str
