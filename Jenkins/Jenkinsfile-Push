@@ -294,27 +294,20 @@ def ReadLastCommitMessage() {
     MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
     MyFile = MyFile.split("\n")
 	Str = MyFile[4]
-//	echo "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
-//	echo "@{MyFile}"
-//	echo "@{MyFile[4]}"
-//	echo "@{Str}"
-//	Str.replace(' ', '-')
-//	echo "@{Str}"
-//	LastCommitMessage = "Move-hash-avtomaticaly-${Str}"
-//	LastCommitMessage = Str.Split(" ")
-//	CommitMessege = Move-hash-avtomaticaly + LastCommitMessage[0..LastCommitMessage.length]
-	
 }
 
+def GitMoveHash = "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "1st words + ${Str}" / + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+
 def GitCommandLine() {
-	ReadLastCommitMessage()
+//	ReadLastCommitMessage()
 	echo 'Start Move Hash...........................'
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'
+	Str = "Hash has been moved in string"
 	script {
 		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
-				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m '"' Move hash avtomatical ${Str} '"' " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+				bat GitMoveHash
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
