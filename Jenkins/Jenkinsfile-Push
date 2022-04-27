@@ -296,10 +296,10 @@ def ReadLastCommitMessage() {
 	Str = MyFile[4]
 }
 
-def GitMoveHash = "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "1st words + ${Str}" / + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 
 def GitCommandLine() {
 //	ReadLastCommitMessage()
+	GitMoveHash = "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "1st words + ${Str}" / + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 	echo 'Start Move Hash...........................'
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'
