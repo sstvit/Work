@@ -289,6 +289,14 @@ pipeline {
  	}
 }
 
+def ReadLastCommitMessage() {
+	bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git log -1 --pretty=%B>LastCommitMessage.txt"
+    MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
+    MyFile = MyFile.split("\n")
+	Str = MyFile[0]
+	LastCommitMessage = Str
+}
+
 def GitCommandLine() {
 	echo 'Start Move Hash...........................'
 	echo 'Start Move Hash......................................................'
@@ -296,10 +304,16 @@ def GitCommandLine() {
 	script {
 		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
-				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m Move-hash-avtomaticaly " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
-				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+				if ( (env.gitlabSourceRepoName == "Retail") & (env.gitlabSourceBranch == "Release") ) { 
+					ReadLastCommitMessage()
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m AVTO Move hash: ${LastCommitMessage}" + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+				}
+				else {
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m AVTO Move hash " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+				}
 			}
 		}	
 	}
@@ -352,11 +366,12 @@ def WriteParametrs() {
 	echo "Значение JiraID		---------------------------------------------	${JiraID}"
 	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
 	echo "Пользователь		---------------------------------------------	" + env.gitlabUserName 
+	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
 	echo "Из какой ветки		---------------------------------------------	" + env.gitlabSourceBranch
-	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
-	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
-	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
 	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
+	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
+	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
+	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
 	echo "******************************************************************************"
 }
 //
