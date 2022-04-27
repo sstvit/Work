@@ -310,7 +310,7 @@ def GitCommandLine() {
 	script {
 		if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
-				if ( (env.gitlabSourceBranch == "Release") & (env.gitlabSourceRepoName == "RootRepo") ) {
+				if ( (env.gitlabSourceBranch == "Release") & (env.gitlabSourceRepoName == "Retail") ) {
 					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AVTO-Hash ${Str}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
