@@ -33,7 +33,7 @@ def checkoutMergeParams = [$class: 'GitSCM',
 	],
 	submoduleCfg: [], 
 	userRemoteConfigs: [
-		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
+		[credentialsId: credentialsId, url: env.gitlabSourceRepoSshURL]
 	]
 ]
 
@@ -110,7 +110,7 @@ pipeline {
 							else {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
-									dir("${env.gitlabTargetRepoName}") {
+									dir("${env.gitlabSourceRepoName}") {
 										checkout (checkoutMergeParams)
 									}
 								}
@@ -119,6 +119,8 @@ pipeline {
 						else {
 							echo " ------------------------------------------------------------------------------------------------------------------------------------" 
 							echo " -------------------------------------------- Start checkout Release for: "
+							echo " -------------------------------------------- GitLab Source Repo = " + env.gitlabSourceRepoSshURL
+							echo " -------------------------------------------- GitLab Source Branch = " + env.gitlabSourceBranch
 							echo " -------------------------------------------- GitLab Target Repo = " + env.gitlabTargetRepoSshURL
 							echo " -------------------------------------------- GitLab Target Branch = " + env.gitlabTargetBranch
 							echo " ------------------------------------------------------------------------------------------------------------------------------------"
