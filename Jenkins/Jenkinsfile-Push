@@ -292,6 +292,7 @@ pipeline {
 def ReadLastCommitMessage() {
     script {
 		node('winnode') { 
+			bat "git pull origin ${gitlabTargetBranch}"
 			bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git log -1"
 			bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git log -1 >LastCommitMessage.txt" 
 			MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
