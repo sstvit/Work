@@ -294,17 +294,22 @@ def ReadLastCommitMessage() {
     MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
     MyFile = MyFile.split("\n")
 	Str = MyFile[4]
-	LastCommitMessage = Str
+	Str.replace(' ', '-')
+	LastCommitMessage = "Move-hash-avtomaticaly-${Str}"
+//	LastCommitMessage = Str.Split(" ")
+//	CommitMessege = Move-hash-avtomaticaly + LastCommitMessage[0..LastCommitMessage.length]
+	
 }
 
 def GitCommandLine() {
+	ReadLastCommitMessage()
 	echo 'Start Move Hash...........................'
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'
 	script {
 		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
-				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m Move-hash-avtomaticaly " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m ${LastCommitMessage}" + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
@@ -360,13 +365,15 @@ def WriteParametrs() {
 	echo "Значение JiraID		---------------------------------------------	${JiraID}"
 	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
 	echo "Пользователь		---------------------------------------------	" + env.gitlabUserName 
+	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
 	echo "Из какой ветки		---------------------------------------------	" + env.gitlabSourceBranch
-	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
-	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
-	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
 	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
+	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
+	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
+	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
 	echo "******************************************************************************"
 }
+
 //
 //
 //
