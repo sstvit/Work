@@ -126,7 +126,7 @@ pipeline {
 							echo " ------------------------------------------------------------------------------------------------------------------------------------"
 							node("winnode"){
 								checkout(checkoutDevOpsRepoRelease)
-								dir("${env.gitlabTargetRepoName}") {
+								dir("${env.gitlabSourceRepoName}") {
 									checkout (checkoutMergeParams)
 								}
 							}
