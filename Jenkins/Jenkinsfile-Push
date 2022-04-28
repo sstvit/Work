@@ -73,13 +73,13 @@ def checkoutDevOpsRepoRelease = [$class: 'GitSCM',
 ]
 
 def checkoutPushParams = [$class: 'GitSCM',	
-	branches: scm.branches,
+	branches: env.gitlabSourceBranch,
 	extensions: [
 		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules: false], 
 		[$class: 'PruneStaleBranch'],
 		[$class: 'CleanCheckout']
 	],
-	userRemoteConfigs: scm.userRemoteConfigs
+	userRemoteConfigs: env.gitlabSourceBranch
 ]
 
 pipeline {
@@ -95,14 +95,14 @@ pipeline {
 			steps { 
 				script {
 					FailedStage = env.STAGE_NAME
-//					if (env.gitlabMergeRequestId) {
-//						echo 'Merge request detected. Merging...'
-//	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
+					if (env.gitlabMergeRequestId) {
+						echo 'Merge request detected. Merging...'
+	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
 						if (env.gitlabTargetBranch != "Release") {
-							if ( env.gitlabSourceRepoName == "Work" ) {
+							if ( env.gitlabTargetRepoName == "Work" ) {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
-									dir("${env.gitlabSourceRepoName}") {
+									dir("${env.gitlabTargetRepoName}") {
 										checkout (checkoutMergeParams)
 									}
 								}
@@ -110,7 +110,7 @@ pipeline {
 							else {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
-									dir("${env.gitlabSourceRepoName}") {
+									dir("${env.gitlabTargetRepoName}") {
 										checkout (checkoutMergeParams)
 									}
 								}
@@ -119,23 +119,24 @@ pipeline {
 						else {
 							echo " ------------------------------------------------------------------------------------------------------------------------------------" 
 							echo " -------------------------------------------- Start checkout Release for: "
-							echo " -------------------------------------------- GitLab Source Repo = " + env.gitlabSourceRepoSshURL
-							echo " -------------------------------------------- GitLab Source Branch = " + env.gitlabSourceBranch
+							echo " -------------------------------------------- GitLab Target Repo = " + env.gitlabTargetRepoSshURL
+							echo " -------------------------------------------- GitLab Target Branch = " + env.gitlabTargetBranch
 							echo " ------------------------------------------------------------------------------------------------------------------------------------"
 							node("winnode"){
 								checkout(checkoutDevOpsRepoRelease)
-								dir("${env.gitlabSourceRepoName}") {
+								dir("${env.gitlabTargetRepoName}") {
 									checkout (checkoutMergeParams)
 								}
 							}
 						}
-//					}
-//					else {
-//						echo 'No merge request detected. Checking out current branch'
-//						node("winnode"){
-//							checkout (checkoutPushParams)
-//						}
-//					}
+					}
+					else {
+						echo 'No merge request detected. Checking out current branch'
+						node("winnode"){
+							checkout (checkoutPushParams)
+							if (env.gitlabTargetBranch == "Release") { bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git log -1" }
+						}
+					}
 				}
 			}
 		}
