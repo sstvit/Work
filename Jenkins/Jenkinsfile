@@ -155,35 +155,35 @@ pipeline {
             steps {
 				echo 'Start stage Building DevExpressRTL...'
 				script{FailedStage = env.STAGE_NAME}				
-//				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
+				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
             }
         }
 		stage('Build DevExpressDCL') {
             steps {
 				echo 'Start stage Building DevExpressDCL...'
 				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
+				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
             }
         }
 		stage('Build ThirdPartyRTL') {
             steps {
 				echo 'Start stage Building ThirdPartyRTL...'
 				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty", "RTL.groupproj")
+				BuildProject("Win32", "ThirdParty", "RTL.groupproj")
             }
         }
 		stage('Build ThirdPartyDCL') {
             steps {
 				echo 'Start stage Building ThirdPartyDCL...'
 				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty", "DCL.groupproj")
+				BuildProject("Win32", "ThirdParty", "DCL.groupproj")
             }
         }
 		stage('Build Shop') {
             steps {
 				echo 'Start stage Building Shop...'
 				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "Retail\\..", "WORK.groupproj")
+				BuildProject("Win32", "Retail\\..", "WORK.groupproj")
 				echo 'Now it does not working'
             }
         }
