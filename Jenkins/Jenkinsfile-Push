@@ -95,9 +95,9 @@ pipeline {
 			steps { 
 				script {
 					FailedStage = env.STAGE_NAME
-//					if (env.gitlabMergeRequestId) {
-//						echo 'Merge request detected. Merging...'
-//	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
+					if (env.gitlabMergeRequestId) {
+						echo 'Merge request detected. Merging...'
+	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
 						if (env.gitlabTargetBranch != "Release") {
 							if ( env.gitlabTargetRepoName == "Work" ) {
 								node("winnode"){
@@ -129,13 +129,13 @@ pipeline {
 								}
 							}
 						}
-//					}
-//					else {
-//						echo 'No merge request detected. Checking out current branch'
-//						node("winnode"){
-//							checkout (checkoutPushParams)
-//						}
-//					}
+					}
+					else {
+						echo 'No merge request detected. Checking out current branch'
+						node("winnode"){
+							checkout (checkoutPushParams)
+						}
+					}
 				}
 			}
 		}
