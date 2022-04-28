@@ -73,13 +73,13 @@ def checkoutDevOpsRepoRelease = [$class: 'GitSCM',
 ]
 
 def checkoutPushParams = [$class: 'GitSCM',	
-	branches: env.gitlabSourceBranch,
+	branches: [name: env.gitlabSourceBranch],
 	extensions: [
 		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules: false], 
 		[$class: 'PruneStaleBranch'],
 		[$class: 'CleanCheckout']
 	],
-	userRemoteConfigs: env.gitlabSourceBranch
+	userRemoteConfigs: [credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
 ]
 
 pipeline {
