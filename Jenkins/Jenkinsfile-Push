@@ -134,6 +134,7 @@ pipeline {
 						echo 'No merge request detected. Checking out current branch'
 						node("winnode"){
 							checkout (checkoutPushParams)
+							if ( env.gitlabTargetBranch == "Release") { bat "git pull origin ${gitlabTargetBranch}" }
 						}
 					}
 				}
