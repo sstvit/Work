@@ -79,7 +79,7 @@ def checkoutPushParams = [$class: 'GitSCM',
 		[$class: 'PruneStaleBranch'],
 		[$class: 'CleanCheckout']
 	],
-	userRemoteConfigs: [credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
+	userRemoteConfigs: env.gitlabSourceBranch
 ]
 
 pipeline {
