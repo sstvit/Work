@@ -73,13 +73,13 @@ def checkoutDevOpsRepoRelease = [$class: 'GitSCM',
 ]
 
 def checkoutPushParams = [$class: 'GitSCM',	
-	branches: env.gitlabSourceBranch,
+	branches: scm.branches,
 	extensions: [
 		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules: false], 
 		[$class: 'PruneStaleBranch'],
 		[$class: 'CleanCheckout']
 	],
-	userRemoteConfigs: env.gitlabSourceBranch
+	userRemoteConfigs: scm.userRemoteConfigs
 ]
 
 pipeline {
@@ -134,7 +134,6 @@ pipeline {
 						echo 'No merge request detected. Checking out current branch'
 						node("winnode"){
 							checkout (checkoutPushParams)
-							if (env.gitlabTargetBranch == "Release") { bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git log -1" }
 						}
 					}
 				}
