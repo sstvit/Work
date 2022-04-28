@@ -129,7 +129,7 @@ pipeline {
 								}
 							}
 						}
-					}
+//					}
 //					else {
 //						echo 'No merge request detected. Checking out current branch'
 //						node("winnode"){
