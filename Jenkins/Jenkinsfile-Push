@@ -99,10 +99,10 @@ pipeline {
 //						echo 'Merge request detected. Merging...'
 //	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
 						if (env.gitlabTargetBranch != "Release") {
-							if ( env.gitlabTargetRepoName == "Work" ) {
+							if ( env.gitlabSourceRepoName == "Work" ) {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
-									dir("${env.gitlabTargetRepoName}") {
+									dir("${env.gitlabSourceRepoName}") {
 										checkout (checkoutMergeParams)
 									}
 								}
@@ -110,7 +110,7 @@ pipeline {
 							else {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
-									dir("${env.gitlabTargetRepoName}") {
+									dir("${env.gitlabSourceRepoName}") {
 										checkout (checkoutMergeParams)
 									}
 								}
@@ -124,7 +124,7 @@ pipeline {
 							echo " ------------------------------------------------------------------------------------------------------------------------------------"
 							node("winnode"){
 								checkout(checkoutDevOpsRepoRelease)
-								dir("${env.gitlabTargetRepoName}") {
+								dir("${env.gitlabSourceRepoName}") {
 									checkout (checkoutMergeParams)
 								}
 							}
