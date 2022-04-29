@@ -311,8 +311,8 @@ def StartBatchTestComplete(){
 def BuildProject(platform, pathtoproject, project){
 	node("winnode"){
 		echo "Start build Project ${project}.............................................................................."
-		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /v:m > Log.${project}.txt"
-//		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /p:DCC_DcpOutput=..\\Dcp /p:DCC_DcuOutput=..\\Dcu /p:DCC_BplOutput=..\\Bpl /v:m > Log.${project}.txt"
+//		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /v:m > Log.${project}.txt"
+		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /p:DCC_DcpOutput=..\\Dcp /p:DCC_DcuOutput=..\\Dcu /p:DCC_BplOutput=..\\Bpl /v:m > Log.${project}.txt"
 		bat "${rsvsrbat}"
 		echo "Build Project ${project}________________________________________________________________________________SUCCESS"
 	}
@@ -329,16 +329,16 @@ def ReadLogFile(PostStatus){
 
 def WriteParametrs() {
 	echo "************************* ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *************************"
-	echo "SOMETHING = ${env.SOMETHING}"
 	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
 	echo "Значение JiraID		---------------------------------------------	${JiraID}"
 	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
 	echo "Пользователь		---------------------------------------------	" + env.gitlabUserName 
 	echo "Из какой ветки		---------------------------------------------	" + env.gitlabSourceBranch
 	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
+	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
+	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
 	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
 	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
-	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
 	echo "******************************************************************************"
 }
 
