@@ -264,8 +264,6 @@ pipeline {
 			}
 		}
 		always {
-			addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
 			WriteParametrs()
 		}
  	}
