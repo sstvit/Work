@@ -261,7 +261,6 @@ pipeline {
 			}
 		}
 		failure {
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 			script{
 				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
@@ -275,7 +274,6 @@ pipeline {
 			}
 		}
 		unstable {	      
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed' 
 			echo "The Jenkins Pipeline UNSTABLE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 			script{
 				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
