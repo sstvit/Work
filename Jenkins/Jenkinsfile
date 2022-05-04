@@ -263,21 +263,9 @@ pipeline {
 				}
 			}
 		}
-		unstable {	      
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed' 
-			echo "The Jenkins Pipeline UNSTABLE in Job: ${JOB_NAME} in stage: ${FailedStage}"
-			script{
-				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
-				if (FailedStage == 'Test') {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
-					ReadLogFile("UNSTABLE")
-				}
-				else {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
-				}
-			}
-		}
 		always {
+			addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
 			WriteParametrs()
 		}
  	}
