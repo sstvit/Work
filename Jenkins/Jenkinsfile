@@ -226,13 +226,13 @@ pipeline {
 				echo 'Testing by TestComplete..'
 //				TestCompleteRunnerAtNode()
 				echo 'Now TestComplete disconnected'
-				updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
             }
 		}
 	}
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {	     
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
 			script {
 				if (env.gitlabMergeRequestState == "opened") {
 					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
