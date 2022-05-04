@@ -232,12 +232,11 @@ pipeline {
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {	     
+			addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
+			echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 			script {
 				if (env.gitlabMergeRequestState == "opened") {
-					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
-					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
-					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 //					acceptGitLabMR()
 					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
 					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
@@ -245,9 +244,6 @@ pipeline {
 			}
 			script {
 				if (env.gitlabMergeRequestState == "merged") {
-					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
-					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
-					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
 					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
 				}
