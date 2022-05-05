@@ -135,8 +135,10 @@ pipeline {
 						node("winnode"){
 							try {
 								checkout (checkoutPushParams)
-								bat "chcp 65001" + "\n" + "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
-							} 
+								if ((env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop")) {
+									bat "chcp 65001" + "\n" + "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
+								}
+							}
 							finally {	
 								bat "echo ITs FINALY"
 							}
@@ -314,13 +316,13 @@ def GitCommandLine() {
 		if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
 				if ( (env.gitlabSourceBranch == "Release") & (env.gitlabSourceRepoName == "Retail") ) {
-					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash ${Str}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash ${Str} - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				}
 				else {
-					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
