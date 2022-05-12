@@ -124,8 +124,10 @@ pipeline {
 							echo " ------------------------------------------------------------------------------------------------------------------------------------"
 							node("winnode"){
 								checkout(checkoutDevOpsRepoRelease)
-								dir("${env.gitlabTargetRepoName}") {
-									checkout (checkoutMergeParams)
+								if ( env.gitlabTargetRepoName != "Work" ) {
+									dir("${env.gitlabTargetRepoName}") {
+										checkout (checkoutMergeParams)
+									}
 								}
 							}
 						}
