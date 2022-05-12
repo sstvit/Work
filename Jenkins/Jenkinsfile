@@ -58,13 +58,13 @@ def checkoutDevOpsRepo = [$class: 'GitSCM',
 
 def checkoutDevOpsRepoRelease = [$class: 'GitSCM',
 	branches: [
-		[name: "Release"]
+		[name: "Shop_Release"]
 	],
 	extensions: [
 		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules:false],
 		[$class: 'PruneStaleBranch'],
 		[$class: 'CleanCheckout'],
-		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Release"]]
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Shop_Release"]]
 	],
 	submoduleCfg: [],
 	userRemoteConfigs: [
@@ -98,7 +98,7 @@ pipeline {
 					if (env.gitlabMergeRequestId) {
 						echo 'Merge request detected. Merging...'
 	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
-						if (env.gitlabTargetBranch != "Release") {
+						if (env.gitlabTargetBranch != "Shop_Release") {
 							if ( env.gitlabTargetRepoName == "Work" ) {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
@@ -115,8 +115,8 @@ pipeline {
 									}
 								}
 							}							
-					} 
-					else {
+						} 
+						else {
 							echo " ------------------------------------------------------------------------------------------------------------------------------------" 
 							echo " -------------------------------------------- Start checkout Release for: "
 							echo " -------------------------------------------- GitLab Target Repo = " + env.gitlabTargetRepoSshURL
@@ -194,8 +194,8 @@ pipeline {
 				script {
 	// Указываем при какой ветке и при каком Репо запускать сам Deploy
 	// Важно что Deploy нужен только при конечной сборке
-					if ( (env.gitlabTargetRepoName == "Retail") | (env.gitlabTargetRepoName == "RootRepo") ) {
-						if ( (env.gitlabTargetBranch == "Release") & (env.gitlabMergeRequestState == "merged") ){
+					if ( (env.gitlabTargetRepoName == "Work") | (env.gitlabTargetRepoName == "RootRepo") ) {
+						if ( (env.gitlabTargetBranch == "Shop_Release") & (env.gitlabMergeRequestState == "merged") ){
 	// Удаление вероятного Shop.exe
 							bat "${cleanShopexe}"
 							echo 'Copying exe file from default folder to other location'
