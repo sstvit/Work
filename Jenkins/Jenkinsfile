@@ -242,7 +242,7 @@ pipeline {
 			}
 			script {
 				if (env.gitlabMergeRequestState == "merged") {
-					if ( (env.gitlabTargetRepoName == "Work") {
+					if (env.gitlabTargetRepoName == "Work") {
 						addGitLabMRComment(comment: "Deploy SUCCSESSFULY ended")
 						echo "Deploy SUCCSESSFULY ended"
 					}
