@@ -251,7 +251,6 @@ pipeline {
 					}
 				}
 			}
-		}
 		failure {
 			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
