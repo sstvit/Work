@@ -1,15 +1,14 @@
 #!/usr/bin/env groovy
 
-
 TitleOfMR = env.gitlabMergeRequestTitle
-if (TitleOfMR != null)
-{
+
+if (TitleOfMR != null) {
 	Str = TitleOfMR.split(" ")
 	JiraID = Str[0]
 	env.SOMETHING = JiraID;
 }
-else{
-	JiraID = 'BadJiraID'
+else {
+	JiraID = 'TD-1'
 }
 
 
@@ -36,9 +35,6 @@ def checkoutMergeParams = [$class: 'GitSCM',
 		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
 	]
 ]
-
-	// В этом checkout следует указывать ветку репозитория DevOps, с которой следует работать. В данном случае это Shop
-	// Так же указать репозиторий, чья ветка будет использоваться в качестве сборки
 
 def checkoutDevOpsRepo = [$class: 'GitSCM',
 	branches: [
@@ -141,15 +137,15 @@ pipeline {
 				}
 			}
 		}
+
 	// Clean all стоит временно. Пока не решиться вопрос с конфликтом Masterpiece и Work 
 		stage('Clean all') {
 			steps {
 				WriteParametrs()
 				bat "Jenkins\\Tools\\BDSTaskKill.bat"
-//				script { node("winnode" ) { bat 'taskkill /IM bds.exe /F' } }
 				script{FailedStage = env.STAGE_NAME}
-				echo 'Start stage Clean all...'
-				build job: 'CleaningJob'
+//				echo 'Start stage Clean all...'
+//				build job: 'CleaningJob'
 				echo 'All is clean'
             }
         }
@@ -186,7 +182,6 @@ pipeline {
 				echo 'Start stage Building Shop...'
 				script{FailedStage = env.STAGE_NAME}
 				BuildProject("Win32", "Retail\\..", "WORK.groupproj")
-				echo 'Now it does not working'
             }
         }
 	    stage('Deploy') {
@@ -218,9 +213,9 @@ pipeline {
 					}
 				}
 				echo "End Deploy stage"
-				echo "Deploy success"
 			}
 		}
+
 	// TEST ------> Сам по себе тест хранится в файлах TestComplete
         stage('Test') {
 			steps {
@@ -231,32 +226,28 @@ pipeline {
             }
 		}
 	}
+
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {	     
 			addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
-			echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 			script {
 				if (env.gitlabMergeRequestState == "opened") {
+					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 //					acceptGitLabMR()
-					try {
-						jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
-						jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
-					} 
-					finally {	
-						bat "echo ITs FINALY"
-					}
+					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
 				}
 			}
 			script {
 				if (env.gitlabMergeRequestState == "merged") {
-					try {
-						jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
-						jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
-					} 
-					finally {	
-						bat "echo ITs FINALY"
+					if ( (env.gitlabTargetRepoName == "Work") {
+						addGitLabMRComment(comment: "Deploy SUCCSESSFULY ended")
+						echo "Deploy SUCCSESSFULY ended"
+					}
+					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
 					}
 				}
 			}
@@ -318,11 +309,10 @@ def ReadLogFile(PostStatus){
 			FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
 			echo FailureLog 
 	}
-
 }
 
 def WriteParametrs() {
-	echo "************************* ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *************************"
+	echo "***************************************** ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *****************************************"
 	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
 	echo "Значение JiraID		---------------------------------------------	${JiraID}"
 	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
@@ -333,23 +323,7 @@ def WriteParametrs() {
 	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
 	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
 	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
-	echo "******************************************************************************"
-}
-
-def GitCommandLine() {
-	echo 'Start Move Hash...........................'
-	echo 'Start Move Hash......................................................'
-	echo 'Start Move Hash.................................................................................'
-	script {
-		if ( (env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop") ) {
-			node('winnode') {
-				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + "git commit -a -m Move-hash-avtomaticaly " + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
-				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-			}
-		}	
-	}
+	echo "**************************************************************************************************************"
 }
 
 //
@@ -359,16 +333,6 @@ def GitCommandLine() {
 //
 //
 //
-
-// Вероятно, что при изменении настроек или содержимого Jobа в Jenkins, меняется директория для checkout репозитория. При измененном Jobе, необходимо вычислить в какой директории происходит последний checkout, и, дописать к <"cd/d ${JOB_NAME}"> через "@" номер новой папки, например <"cd/d ${JOB_NAME}">---> <"cd/d ${JOB_NAME}@2">
-//Так же обращаю внимание на rsvars.bat, точнее на его директорию. Версия Delphi должна поддерживать msbuild
-
-def OldBuildProject(platform, project){
-	echo "Start build Project ${project}..............................."
-	def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ..\\" + "\n" + "cd/d ${JOB_NAME}@2" + "\n" + "msbuild Projects\\${project}.groupproj /v:m > Log.${project}.txt"
-	bat "${rsvsrbat}"
-	echo "Build Project ${project}________________________________________SUCCESS"
-}
 
 def PrintEnvironment() {
 	for (LItem in scm) {
@@ -386,8 +350,6 @@ def PrintEnvironment() {
 		println LItem1.getClass().isArray()
 		println "_______________________________"
 	}
-//	env.gitlabSourceNamespace = 'origin'
-//	env.gitlabTargetNamespace = 'origin'
 	echo 'gitlabBranch ==' + env.gitlabBranch
 	echo 'gitlabSourceBranch ==' + env.gitlabSourceBranch
 	echo 'gitlabActionType ==' + env.gitlabActionType
@@ -417,6 +379,6 @@ def PrintEnvironment() {
 	echo 'gitlabBefore ==' + env.gitlabBefore
 //	echo 'gitlabAfter ==' env.gitlabAfter
 	echo 'gitlabTriggerPhrase ==' + env.gitlabTriggerPhrase
-	echo '{env.gitlabSourceRepoSshURL} = ' + env.gitlabSourceRepoSshURL 
-//	echo '{env.PATH} = ' + env.PATH
+	echo '{env.gitlabSourceRepoSshURL} == ' + env.gitlabSourceRepoSshURL 
+//	echo '{env.PATH} == ' + env.PATH
 }
