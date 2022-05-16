@@ -1,17 +1,16 @@
 #!/usr/bin/env groovy
 
-
 TitleOfMR = env.gitlabMergeRequestTitle
-if (TitleOfMR != null)
-{
+
+if (TitleOfMR != null) {
 	Str = TitleOfMR.split(" ")
 	JiraID = Str[0]
 	env.SOMETHING = JiraID;
 }
 else{
-	JiraID = 'BadJiraID'
+	JiraID = 'TD-1'
 }
-// Сейчас описание не верно
+
 
 def FailedStage
 
@@ -19,7 +18,7 @@ def credentialsId = scm.userRemoteConfigs[0].credentialsId
 
 def DeployLocation = "S:\\Retail\\Test"
 
-def cleanShopexe = "cd/d ${DeployLocation}" + "\n" + "del Shop.exe"
+def cleanShopexe = "chcp 65001" + "\n" + "cd/d ${DeployLocation}" + "\n" + "del Shop.exe"
 
 def checkoutMergeParams = [$class: 'GitSCM',
 	branches: [
@@ -36,9 +35,6 @@ def checkoutMergeParams = [$class: 'GitSCM',
 		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
 	]
 ]
-
-	// В этом checkout следует указывать ветку репозитория DevOps, с которой следует работать. В данном случае это Shop
-	// Так же указать репозиторий, чья ветка будет использоваться в качестве сборки
 
 def checkoutDevOpsRepo = [$class: 'GitSCM',
 	branches: [
@@ -139,14 +135,15 @@ pipeline {
 				}
 			}
 		}
+
 	// Clean all стоит временно. Пока не решиться вопрос с конфликтом Masterpiece и Work 
 		stage('Clean all') {
 			steps {
 				WriteParametrs()
 				bat "Jenkins\\Tools\\BDSTaskKill.bat"
 				script{FailedStage = env.STAGE_NAME}
-				echo 'Start stage Clean all...'
-				build job: 'CleaningJob'
+//				echo 'Start stage Clean all...'
+//				build job: 'CleaningJob'
 				echo 'All is clean'
             }
         }
@@ -199,6 +196,7 @@ pipeline {
 				BuildProject("Win32", "Adv\\Packages", "dcl.Adv.dproj")
             }
         }
+
 	// TEST ------> Сам по себе тест хранится в файлах TestComplete
         stage('Test') {
 			steps {
@@ -209,13 +207,14 @@ pipeline {
             }
         }
     }
+
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {	     
+			addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
 			script {
 				if (env.gitlabMergeRequestState == "opened") {
-					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
-					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 //					acceptGitLabMR()
 				jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
@@ -237,20 +236,6 @@ pipeline {
 				if (FailedStage == 'Test') {
 					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
 					ReadLogFile("FAILURE")
-				}
-				else {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
-				}
-			}
-		}
-		unstable {	      
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed' 
-			echo "The Jenkins Pipeline UNSTABLE in Job: ${JOB_NAME} in stage: ${FailedStage}"
-			script{
-				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
-				if (FailedStage == 'Test') {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
-					ReadLogFile("UNSTABLE")
 				}
 				else {
 					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
@@ -300,39 +285,30 @@ def ReadLogFile(PostStatus){
 			FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
 			echo FailureLog 
 	}
-
 }
 
 def WriteParametrs() {
-	echo "************************* ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *************************"
-	echo "SOMETHING = ${env.SOMETHING}"
+	echo "***************************************** ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *****************************************"
 	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
 	echo "Значение JiraID		---------------------------------------------	${JiraID}"
 	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
 	echo "Пользователь		---------------------------------------------	" + env.gitlabUserName 
 	echo "Из какой ветки		---------------------------------------------	" + env.gitlabSourceBranch
 	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
+	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
+	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
 	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
 	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
-	echo "******************************************************************************"
+	echo "**************************************************************************************************************"
 }
-//
-//
-//
-//
-//
-//
-//
 
-// Вероятно, что при изменении настроек или содержимого Jobа в Jenkins, меняется директория для checkout репозитория. При измененном Jobе, необходимо вычислить в какой директории происходит последний checkout, и, дописать к <"cd/d ${JOB_NAME}"> через "@" номер новой папки, например <"cd/d ${JOB_NAME}">---> <"cd/d ${JOB_NAME}@2">
-//Так же обращаю внимание на rsvars.bat, точнее на его директорию. Версия Delphi должна поддерживать msbuild
-
-def OldBuildProject(platform, project){
-	echo "Start build Project ${project}..............................."
-	def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ..\\" + "\n" + "cd/d ${JOB_NAME}@2" + "\n" + "msbuild Projects\\${project}.groupproj /v:m > Log.${project}.txt"
-	bat "${rsvsrbat}"
-	echo "Build Project ${project}________________________________________SUCCESS"
-}
+//
+//
+//
+//
+//
+//
+//
 
 def PrintEnvironment() {
 	for (LItem in scm) {
@@ -350,8 +326,6 @@ def PrintEnvironment() {
 		println LItem1.getClass().isArray()
 		println "_______________________________"
 	}
-//	env.gitlabSourceNamespace = 'origin'
-//	env.gitlabTargetNamespace = 'origin'
 	echo 'gitlabBranch ==' + env.gitlabBranch
 	echo 'gitlabSourceBranch ==' + env.gitlabSourceBranch
 	echo 'gitlabActionType ==' + env.gitlabActionType
@@ -381,6 +355,6 @@ def PrintEnvironment() {
 	echo 'gitlabBefore ==' + env.gitlabBefore
 //	echo 'gitlabAfter ==' env.gitlabAfter
 	echo 'gitlabTriggerPhrase ==' + env.gitlabTriggerPhrase
-	echo '{env.gitlabSourceRepoSshURL} = ' + env.gitlabSourceRepoSshURL 
-//	echo '{env.PATH} = ' + env.PATH
+	echo '{env.gitlabSourceRepoSshURL} == ' + env.gitlabSourceRepoSshURL 
+//	echo '{env.PATH} == ' + env.PATH
 }

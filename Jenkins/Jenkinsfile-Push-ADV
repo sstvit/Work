@@ -9,7 +9,7 @@ if (TitleOfMR != null)
 	env.SOMETHING = JiraID;
 }
 else{
-	JiraID = 'BadJiraID'
+	JiraID = 'TD-1'
 }
 
 
@@ -208,7 +208,7 @@ pipeline {
         }
 		stage('Build AdvRTL') {
             steps {
-				echo 'Start stage Building Shop...'
+				echo 'Start stage Building AdvRTL...'
 				script{FailedStage = env.STAGE_NAME}
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
@@ -221,7 +221,7 @@ pipeline {
         }
 		stage('Build AdvDCL') {
             steps {
-				echo 'Start stage Building Shop...'
+				echo 'Start stage Building AdvDCL...'
 				script{FailedStage = env.STAGE_NAME}
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
@@ -232,6 +232,7 @@ pipeline {
 				echo 'Now it does not working'
             }
         }
+
 	// TEST ------> Сам по себе тест хранится в файлах TestComplete
         stage('Test') {
 			steps {
