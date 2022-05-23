@@ -98,7 +98,7 @@ pipeline {
 					echo 'No merge request detected. Checking out current branch'
 					node("winnode"){
 						checkout (checkoutDevOpsRepo)
-						if ((env.gitlabTargetBranch == "master") | (env.gitlabTargetBranch == "Develop")) {
+						if ((env.gitlabTargetBranch == "master")) {
 							bat "chcp 65001" + "\n" + "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
 						}
 					}
@@ -121,7 +121,7 @@ pipeline {
 				script{FailedStage = env.STAGE_NAME}				
 				echo 'Start stage Building DevExpressRTL...'
 				script {
-					if ( (env.gitlabSourceBranch == "master") | (env.gitlabSourceBranch == "Release") ) {
+					if ( (env.gitlabSourceBranch == "master") ) {
 						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
 					}
 				}
@@ -132,7 +132,7 @@ pipeline {
 				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building DevExpressDCL...'
 				script {
-					if ( (env.gitlabSourceBranch == "master") | (env.gitlabSourceBranch == "Release") ) {
+					if ( (env.gitlabSourceBranch == "master") ) {
 						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
 					}
 				}
@@ -143,7 +143,7 @@ pipeline {
 				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building ThirdPartyRTL...'
 				script {
-					if ( (env.gitlabSourceBranch == "master") | (env.gitlabSourceBranch == "Release") ) {
+					if ( (env.gitlabSourceBranch == "master") ) {
 						BuildProject("Win32", "ThirdParty", "RTL.groupproj")
 					}
 				}
@@ -154,7 +154,7 @@ pipeline {
 				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building ThirdPartyDCL... '
 				script {
-					if ( (env.gitlabSourceBranch == "master") | (env.gitlabSourceBranch == "Release") ) {
+					if ( (env.gitlabSourceBranch == "master") ) {
 						BuildProject("Win32", "ThirdParty", "DCL.groupproj")
 					}
 				}
@@ -165,7 +165,7 @@ pipeline {
 				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building Masterpiece...'
 				script {
-					if ( (env.gitlabSourceBranch == "master") | (env.gitlabSourceBranch == "Release") ) {
+					if ( (env.gitlabSourceBranch == "master") ) {
 						BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj")
 					}
 				}
@@ -184,7 +184,7 @@ pipeline {
 				echo 'Start stage Move Hash...'
 				script{FailedStage = env.STAGE_NAME}
 				script {
-					if ( (env.gitlabSourceBranch == "master") | (env.gitlabSourceBranch == "Release") ) {
+					if ( (env.gitlabSourceBranch == "master") ) {
 						echo "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 						GitCommandLine()
 						echo "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
@@ -229,7 +229,7 @@ def GitCommandLine() {
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'
 	script {
-		if ( (env.gitlabSourceBranch == "master") | (env.gitlabSourceBranch == "Release") ) {
+		if ( (env.gitlabSourceBranch == "master") ) {
 			node('winnode') {
 				bat "cd/d ThirdParty\\${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
