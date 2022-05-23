@@ -140,7 +140,7 @@ pipeline {
 		stage('Clean all') {
 			steps {
 				WriteParametrs()
-				bat "Jenkins\\Tools\\BDSTaskKill.bat"
+//				bat "Jenkins\\Tools\\BDSTaskKill.bat"
 				script{FailedStage = env.STAGE_NAME}
 //				echo 'Start stage Clean all...'
 //				build job: 'CleaningJob'
