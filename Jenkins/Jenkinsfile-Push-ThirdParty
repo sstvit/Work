@@ -42,13 +42,13 @@ def checkoutMergeParams = [$class: 'GitSCM',
 
 def checkoutDevOpsRepo = [$class: 'GitSCM',
 	branches: [
-		[name: "Develop"]
+		[name: "master"]
 	],
 	extensions: [
 		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules:false],
 		[$class: 'PruneStaleBranch'],
 		[$class: 'CleanCheckout'],
-		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Develop"]]
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "master"]]
 	],
 	submoduleCfg: [],
 	userRemoteConfigs: [
@@ -98,7 +98,7 @@ pipeline {
 					echo 'No merge request detected. Checking out current branch'
 					node("winnode"){
 						checkout (checkoutDevOpsRepo)
-						if ((env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop")) {
+						if ((env.gitlabTargetBranch == "master") | (env.gitlabTargetBranch == "Develop")) {
 							bat "chcp 65001" + "\n" + "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
 						}
 					}
