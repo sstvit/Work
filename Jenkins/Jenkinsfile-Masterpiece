@@ -8,8 +8,9 @@ if (TitleOfMR != null) {
 	env.SOMETHING = JiraID;
 }
 else {
-	JiraID = "TD-1"
+	JiraID = 'TD-1'
 }
+
 
 def FailedStage
 
@@ -81,9 +82,9 @@ pipeline {
 	agent any
 	environment {
 		GITLAB_SERVER_URL = 'https://gitlab.mega-pol.ru'	
+		
 	}
-	
-		// Checkout RootRepo BuildBranch and then ----------------> checkout Source branch From target repository
+	// Checkout RootRepo BuildBranch and then ----------------> checkout Source branch From target repository
 		
     stages {
 		stage('Checkout branch') {
@@ -92,7 +93,9 @@ pipeline {
 					FailedStage = env.STAGE_NAME
 					if (env.gitlabMergeRequestId) {
 						echo 'Merge request detected. Merging...'
-							if ( env.gitlabTargetRepoName == "Masterpiece" ) {
+	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
+						if (env.gitlabTargetBranch != "Shop_Release") {
+							if ( env.gitlabTargetRepoName == "Work" ) {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
 									dir("${env.gitlabTargetRepoName}") {
@@ -103,12 +106,28 @@ pipeline {
 							else {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
-									dir("ThirdParty\\${env.gitlabTargetRepoName}") {
+									dir("${env.gitlabTargetRepoName}") {
 										checkout (checkoutMergeParams)
 									}
 								}
 							}							
-					} 
+						} 
+						else {
+							echo " ------------------------------------------------------------------------------------------------------------------------------------" 
+							echo " -------------------------------------------- Start checkout Release for: "
+							echo " -------------------------------------------- GitLab Target Repo = " + env.gitlabTargetRepoSshURL
+							echo " -------------------------------------------- GitLab Target Branch = " + env.gitlabTargetBranch
+							echo " ------------------------------------------------------------------------------------------------------------------------------------"
+							node("winnode"){
+								checkout(checkoutDevOpsRepoRelease)
+								if ( env.gitlabTargetRepoName != "Work" ) {
+									dir("${env.gitlabTargetRepoName}") {
+										checkout (checkoutMergeParams)
+									}
+								}
+							}
+						}
+					}
 					else {
 						echo 'No merge request detected. Checking out current branch'
 						node("winnode"){
