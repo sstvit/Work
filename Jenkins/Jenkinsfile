@@ -230,7 +230,7 @@ pipeline {
 
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
-		success {	     
+		success {
 			addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
 			script {
@@ -251,7 +251,13 @@ pipeline {
 					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
 					}
 				}
+			script{
+				node("winnode"){
+					ErrorLogPathForRead = readFile "${ErrorLogPath}"
+					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "\n" + "${ErrorLogPathForRead}")
+				}
 			}
+		}
 		failure {
 			ReadLoggerFile("BuildLog.txt")
 			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
@@ -331,7 +337,7 @@ def ReadLoggerFile(PathToFile){
 		script {
 		for(int i = 0; i < Str.length-1; i++) {
 			LogLine = Str[i]
-			if (LogLine.contains("error")) {
+			if (LogLine.contains("Symbol")) {
 				echo LogLine
 				ExistTextInLog = readFile ErrorLogPath
 				writeFile file: ErrorLogPath, text: ExistTextInLog + "\n" + "${LogLine}"
