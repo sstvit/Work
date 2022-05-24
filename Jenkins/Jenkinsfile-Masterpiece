@@ -201,6 +201,7 @@ pipeline {
 			jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
 		}
 		failure {	      
+			ReadLoggerFile("BuildLog.txt")
 			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 			script{
@@ -212,21 +213,11 @@ pipeline {
 				else {
 					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
 				}
-			}
-		}
-		unstable {	      
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed' 
-			echo "The Jenkins Pipeline UNSTABLE in Job: ${JOB_NAME} in stage: ${FailedStage}"
-			script{
-				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
-				if (FailedStage == 'Test') {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
-					ReadLogFile("UNSTABLE")
+				node("winnode"){
+					ErrorLogPathForRead = readFile "${ErrorLogPath}"
+					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
 				}
-				else {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
-				}
-			}
+			}			
 		}
 		always {
 			WriteParametrs()
@@ -271,6 +262,27 @@ def ReadLogFile(PostStatus){
 			echo "Start ReadLogFile......................................."
 			FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
 			echo FailureLog 
+	}
+}
+
+	// Отправка ошибок в GitLab MR
+def ReadLoggerFile(PathToFile){
+	node("winnode"){
+		def FailureLog = readFile "${PathToFile}"
+		Str = FailureLog.split("\n")
+		writeFile file: ErrorLogPath, text: "There are ERRORS during the build:"
+		script {
+		for(int i = 0; i < Str.length-1; i++) {
+			LogLine = Str[i]
+			if (LogLine.contains("error")) {
+				echo LogLine
+				ExistTextInLog = readFile ErrorLogPath
+				writeFile file: ErrorLogPath, text: ExistTextInLog + "\n" + "${LogLine}"
+			}
+		}
+		}
+		def ErrorLogPathForRead = readFile "${ErrorLogPath}"
+		echo ErrorLogPathForRead
 	}
 }
 

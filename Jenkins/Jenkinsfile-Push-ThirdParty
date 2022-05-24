@@ -199,7 +199,12 @@ pipeline {
 			echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 		}
 		failure {
+			ReadLoggerFile("BuildLog.txt")
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
+			node("winnode"){
+				ErrorLogPathForRead = readFile "${ErrorLogPath}"
+				addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
+			}
 		}
 		unstable {	      
 			echo "The Jenkins Pipeline UNSTABLE in Job: ${JOB_NAME} in stage: ${FailedStage}"
@@ -278,6 +283,27 @@ def ReadLogFile(PostStatus){
 			echo FailureLog 
 	}
 
+}
+
+	// Отправка ошибок в GitLab MR
+def ReadLoggerFile(PathToFile){
+	node("winnode"){
+		def FailureLog = readFile "${PathToFile}"
+		Str = FailureLog.split("\n")
+		writeFile file: ErrorLogPath, text: "There are ERRORS during the build:"
+		script {
+		for(int i = 0; i < Str.length-1; i++) {
+			LogLine = Str[i]
+			if (LogLine.contains("error")) {
+				echo LogLine
+				ExistTextInLog = readFile ErrorLogPath
+				writeFile file: ErrorLogPath, text: ExistTextInLog + "\n" + "${LogLine}"
+			}
+		}
+		}
+		def ErrorLogPathForRead = readFile "${ErrorLogPath}"
+		echo ErrorLogPathForRead
+	}
 }
 
 def WriteParametrs() {

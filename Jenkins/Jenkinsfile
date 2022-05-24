@@ -255,7 +255,7 @@ pipeline {
 //			script{
 //				node("winnode"){
 //					ErrorLogPathForRead = readFile "${ErrorLogPath}"
-//					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "\n" + "${ErrorLogPathForRead}")
+//					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
 //				}
 //			}
 		}
@@ -274,7 +274,7 @@ pipeline {
 				}
 				node("winnode"){
 					ErrorLogPathForRead = readFile "${ErrorLogPath}"
-					addGitLabMRComment(comment: "${ErrorLogPathForRead}")
+					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
 				}
 			}
 		}
