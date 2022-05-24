@@ -303,7 +303,6 @@ def ReadLoggerFile(PathToFile){
 		for(int i = 0; i < Str.length-1; i++) {
 			LogLine = Str[i]
 			if (LogLine.contains("error")) {
-				echo LogLine
 				ExistTextInLog = readFile ErrorLogPath
 				writeFile file: ErrorLogPath, text: ExistTextInLog + "\n" + "${LogLine}"
 			}
