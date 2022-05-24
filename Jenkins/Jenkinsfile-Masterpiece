@@ -11,6 +11,7 @@ else {
 	JiraID = 'TD-1'
 }
 
+ErrorLogPath = "ErrorLog.txt"
 
 def FailedStage
 
@@ -139,37 +140,37 @@ pipeline {
 		}
 		stage('Build DevExpressRTL') {
 			steps {
-				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building DevExpressRTL...'
-				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
             }
         }
 		stage('Build DevExpressDCL') {
 			steps {
-				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building DevExpressDCL...'
-				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
             }
         }
 		stage('Build ThirdPartyRTL') {
 			steps {
-				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building ThirdPartyRTL...'
-				BuildProject("Win32", "ThirdParty", "RTL.groupproj")
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
             }
         }
 		stage('Build ThirdPartyDCL') {
 			steps {
-				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building ThirdPartyDCL...'
-				BuildProject("Win32", "ThirdParty", "DCL.groupproj")
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
             }
         }
 		stage('Build Masterpiece') {
 			steps {
-				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Building Masterpiece...'
-				BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj")
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj", "..\\")
             }
         }
 		// TEST ------> Сам по себе тест хранится в файлах TestComplete
@@ -222,14 +223,13 @@ pipeline {
 		always {
 			WriteParametrs()
 		}
-
  	}
 }
 
 def TestCompleteRunnerAtNode(){
 	node("winnode"){
 		try {
-			echo "Start TestCompleteRunner......................................."
+			echo "Start TestCompleteRunner.............................................................................."
 			StartBatchTestComplete()
 			bat "hostname"
 		} 
@@ -247,13 +247,12 @@ def StartBatchTestComplete(){
 	echo 'TestCompleteRunner successfuly ended !'
 }
 
-def BuildProject(platform, pathtoproject, project){
+def BuildProject(Platform, PathToProject, Project, PathToRoot){
 	node("winnode"){
-		echo "Start build Project ${project}......................................."
-		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /p:DCC_DcpOutput=..\\Dcp /p:DCC_DcuOutput=..\\Dcu /p:DCC_BplOutput=..\\Bpl /v:m > Log.${project}.txt"
-//		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /v:m > Log.${project}.txt"
+		echo "Start build Project ${Project}.............................................................................."
+def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=${PathToRoot}Dcp /p:DCC_DcuOutput=${PathToRoot}Dcu /p:DCC_BplOutput=${PathToRoot}Bpl /v:m > ${PathToRoot}BuildLog.txt"
 		bat "${rsvsrbat}"
-		echo "Build Project ${project}________________________________________SUCCESS"
+		echo "Build project ${Project}________________________________________________________________________________SUCCESS"
 	}
 }
 
@@ -285,6 +284,8 @@ def ReadLoggerFile(PathToFile){
 	}
 }
 
+
+
 def WriteParametrs() {
 	echo "***************************************** ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *****************************************"
 	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
@@ -308,16 +309,6 @@ def WriteParametrs() {
 //
 //
 
-// Вероятно, что при изменении настроек или содержимого Jobа в Jenkins, меняется директория для checkout репозитория. При измененном Jobе, необходимо вычислить в какой директории происходит последний checkout, и, дописать к <"cd/d ${JOB_NAME}"> через "@" номер новой папки, например <"cd/d ${JOB_NAME}">---> <"cd/d ${JOB_NAME}@2">
-//Так же обращаю внимание на rsvars.bat, точнее на его директорию. Версия Delphi должна поддерживать msbuild
-
-def OldBuildProject(platform, project){
-	echo "Start build Project ${project}..............................."
-	def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ..\\" + "\n" + "cd/d ${JOB_NAME}@2" + "\n" + "msbuild Projects\\${project}.groupproj /v:m > Log.${project}.txt"
-	bat "${rsvsrbat}"
-	echo "Build Project ${project}________________________________________SUCCESS"
-}
-
 def PrintEnvironment() {
 	for (LItem in scm) {
 		println "_______________________________"
@@ -334,8 +325,6 @@ def PrintEnvironment() {
 		println LItem1.getClass().isArray()
 		println "_______________________________"
 	}
-//	env.gitlabSourceNamespace = 'origin'
-//	env.gitlabTargetNamespace = 'origin'
 	echo 'gitlabBranch ==' + env.gitlabBranch
 	echo 'gitlabSourceBranch ==' + env.gitlabSourceBranch
 	echo 'gitlabActionType ==' + env.gitlabActionType
@@ -365,6 +354,6 @@ def PrintEnvironment() {
 	echo 'gitlabBefore ==' + env.gitlabBefore
 //	echo 'gitlabAfter ==' env.gitlabAfter
 	echo 'gitlabTriggerPhrase ==' + env.gitlabTriggerPhrase
-	echo '{env.gitlabSourceRepoSshURL} = ' + env.gitlabSourceRepoSshURL 
-//	echo '{env.PATH} = ' + env.PATH
+	echo '{env.gitlabSourceRepoSshURL} == ' + env.gitlabSourceRepoSshURL 
+//	echo '{env.PATH} == ' + env.PATH
 }

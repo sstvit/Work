@@ -1,9 +1,8 @@
 #!/usr/bin/env groovy
 
-
 TitleOfMR = env.gitlabMergeRequestTitle
-if (TitleOfMR != null)
-{
+
+if (TitleOfMR != null) {
 	Str = TitleOfMR.split(" ")
 	JiraID = Str[0]
 	env.SOMETHING = JiraID;
@@ -12,6 +11,7 @@ else{
 	JiraID = 'TD-1'
 }
 
+ErrorLogPath = "ErrorLog.txt"
 
 def FailedStage
 
@@ -36,9 +36,6 @@ def checkoutMergeParams = [$class: 'GitSCM',
 		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
 	]
 ]
-
-	// В этом checkout следует указывать ветку репозитория DevOps, с которой следует работать. В данном случае это Shop
-	// Так же указать репозиторий, чья ветка будет использоваться в качестве сборки
 
 def checkoutDevOpsRepo = [$class: 'GitSCM',
 	branches: [
@@ -153,8 +150,8 @@ pipeline {
 				WriteParametrs()
 //				bat "Jenkins\\Tools\\BDSTaskKill.bat"
 				script{FailedStage = env.STAGE_NAME}
-				echo 'Start stage Clean all...'
-				build job: 'CleaningJob'
+//				echo 'Start stage Clean all...'
+//				build job: 'CleaningJob'
 				echo 'All is clean'
             }
         }
@@ -165,7 +162,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
+				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
 					}
 				}
             }
@@ -177,7 +174,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
+						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
 					}
 				}
             }
@@ -189,7 +186,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty", "RTL.groupproj")
+						BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
 					}
 				}
             }
@@ -201,7 +198,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty", "DCL.groupproj")
+						BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
 					}
 				}
             }
@@ -213,7 +210,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "Retail\\..", "WORK.groupproj")
+						BuildProject("Win32", "Retail\\..\\", "WORK.groupproj", "Retail\\..\\")
 					}
 				}
 				echo 'Now it does not working'
@@ -270,19 +267,6 @@ pipeline {
 				if (FailedStage == 'Test') {
 					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
 					ReadLogFile("FAILURE")
-				}
-				else {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
-				}
-			}
-		}
-		unstable {	      
-			echo "The Jenkins Pipeline UNSTABLE in Job: ${JOB_NAME} in stage: ${FailedStage}"
-			script{
-				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
-				if (FailedStage == 'Test') {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
-					ReadLogFile("UNSTABLE")
 				}
 				else {
 					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
@@ -358,13 +342,12 @@ def StartBatchTestComplete(){
 	echo 'TestCompleteRunner successfuly ended !'
 }
 
-def BuildProject(platform, pathtoproject, project){
+def BuildProject(Platform, PathToProject, Project, PathToRoot){
 	node("winnode"){
-		echo "Start build Project ${project}.............................................................................."
-//		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /v:m > Log.${project}.txt"
-		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /p:DCC_DcpOutput=..\\Dcp /p:DCC_DcuOutput=..\\Dcu /p:DCC_BplOutput=..\\Bpl /v:m > Log.${project}.txt"
+		echo "Start build Project ${Project}.............................................................................."
+def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=${PathToRoot}Dcp /p:DCC_DcuOutput=${PathToRoot}Dcu /p:DCC_BplOutput=${PathToRoot}Bpl /v:m > ${PathToRoot}BuildLog.txt"
 		bat "${rsvsrbat}"
-		echo "Build Project ${project}________________________________________________________________________________SUCCESS"
+		echo "Build project ${Project}________________________________________________________________________________SUCCESS"
 	}
 }
 
@@ -374,7 +357,6 @@ def ReadLogFile(PostStatus){
 			FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
 			echo FailureLog 
 	}
-
 }
 
 	// Отправка ошибок в GitLab MR
@@ -398,20 +380,20 @@ def ReadLoggerFile(PathToFile){
 }
 
 
+
 def WriteParametrs() {
-	echo "************************* ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *************************"
-	echo "SOMETHING = ${env.SOMETHING}"
+	echo "***************************************** ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *****************************************"
 	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
 	echo "Значение JiraID		---------------------------------------------	${JiraID}"
 	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
 	echo "Пользователь		---------------------------------------------	" + env.gitlabUserName 
-	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
 	echo "Из какой ветки		---------------------------------------------	" + env.gitlabSourceBranch
-	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
-	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
 	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
+	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
+	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
+	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
 	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
-	echo "******************************************************************************"
+	echo "**************************************************************************************************************"
 }
 
 //
@@ -421,16 +403,6 @@ def WriteParametrs() {
 //
 //
 //
-
-// Вероятно, что при изменении настроек или содержимого Jobа в Jenkins, меняется директория для checkout репозитория. При измененном Jobе, необходимо вычислить в какой директории происходит последний checkout, и, дописать к <"cd/d ${JOB_NAME}"> через "@" номер новой папки, например <"cd/d ${JOB_NAME}">---> <"cd/d ${JOB_NAME}@2">
-//Так же обращаю внимание на rsvars.bat, точнее на его директорию. Версия Delphi должна поддерживать msbuild
-
-def OldBuildProject(platform, project){
-	echo "Start build Project ${project}..............................."
-	def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ..\\" + "\n" + "cd/d ${JOB_NAME}@2" + "\n" + "msbuild Projects\\${project}.groupproj /v:m > Log.${project}.txt"
-	bat "${rsvsrbat}"
-	echo "Build Project ${project}________________________________________SUCCESS"
-}
 
 def PrintEnvironment() {
 	for (LItem in scm) {
@@ -448,8 +420,6 @@ def PrintEnvironment() {
 		println LItem1.getClass().isArray()
 		println "_______________________________"
 	}
-//	env.gitlabSourceNamespace = 'origin'
-//	env.gitlabTargetNamespace = 'origin'
 	echo 'gitlabBranch ==' + env.gitlabBranch
 	echo 'gitlabSourceBranch ==' + env.gitlabSourceBranch
 	echo 'gitlabActionType ==' + env.gitlabActionType
@@ -479,6 +449,6 @@ def PrintEnvironment() {
 	echo 'gitlabBefore ==' + env.gitlabBefore
 //	echo 'gitlabAfter ==' env.gitlabAfter
 	echo 'gitlabTriggerPhrase ==' + env.gitlabTriggerPhrase
-	echo '{env.gitlabSourceRepoSshURL} = ' + env.gitlabSourceRepoSshURL 
-//	echo '{env.PATH} = ' + env.PATH
+	echo '{env.gitlabSourceRepoSshURL} == ' + env.gitlabSourceRepoSshURL 
+//	echo '{env.PATH} == ' + env.PATH
 }
