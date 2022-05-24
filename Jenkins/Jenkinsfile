@@ -231,7 +231,6 @@ pipeline {
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {
-			ReadLoggerFile("BuildLog.txt")
 			addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
 			script {
@@ -252,12 +251,13 @@ pipeline {
 					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
 					}
 				}
-			script{
-				node("winnode"){
-					ErrorLogPathForRead = readFile "${ErrorLogPath}"
-					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "\n" + "${ErrorLogPathForRead}")
-				}
-			}
+//			ReadLoggerFile("BuildLog.txt")
+//			script{
+//				node("winnode"){
+//					ErrorLogPathForRead = readFile "${ErrorLogPath}"
+//					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "\n" + "${ErrorLogPathForRead}")
+//				}
+//			}
 		}
 		failure {
 			ReadLoggerFile("BuildLog.txt")
@@ -322,6 +322,7 @@ def ReadLogFile(PostStatus){
 	}
 }
 
+	// Отправка ошибок в GitLab MR
 def ReadLoggerFile(PathToFile){
 	node("winnode"){
 		def FailureLog = readFile "${PathToFile}"
@@ -330,7 +331,7 @@ def ReadLoggerFile(PathToFile){
 		script {
 		for(int i = 0; i < Str.length-1; i++) {
 			LogLine = Str[i]
-			if (LogLine.contains("Symbol")) {
+			if (LogLine.contains("error")) {
 				echo LogLine
 				ExistTextInLog = readFile ErrorLogPath
 				writeFile file: ErrorLogPath, text: ExistTextInLog + "\n" + "${LogLine}"
