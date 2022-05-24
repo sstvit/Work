@@ -151,7 +151,7 @@ pipeline {
 		stage('Clean all') {
 			steps {
 				WriteParametrs()
-				bat "Jenkins\\Tools\\BDSTaskKill.bat"
+//				bat "Jenkins\\Tools\\BDSTaskKill.bat"
 				script{FailedStage = env.STAGE_NAME}
 				echo 'Start stage Clean all...'
 				build job: 'CleaningJob'
@@ -263,6 +263,7 @@ pipeline {
 			}
 		}
 		failure {
+			ReadLoggerFile("BuildLog.txt")
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 			script{
 				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
@@ -285,6 +286,10 @@ pipeline {
 				}
 				else {
 					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
+				}
+				node("winnode"){
+					ErrorLogPathForRead = readFile "${ErrorLogPath}"
+					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
 				}
 			}
 		}
@@ -371,6 +376,27 @@ def ReadLogFile(PostStatus){
 	}
 
 }
+
+	// Отправка ошибок в GitLab MR
+def ReadLoggerFile(PathToFile){
+	node("winnode"){
+		def FailureLog = readFile "${PathToFile}"
+		Str = FailureLog.split("\n")
+		writeFile file: ErrorLogPath, text: "There are ERRORS during the build:"
+		script {
+		for(int i = 0; i < Str.length-1; i++) {
+			LogLine = Str[i]
+			if (LogLine.contains("error")) {
+				ExistTextInLog = readFile ErrorLogPath
+				writeFile file: ErrorLogPath, text: ExistTextInLog + "\n" + "${LogLine}"
+			}
+		}
+		}
+		def ErrorLogPathForRead = readFile "${ErrorLogPath}"
+		echo ErrorLogPathForRead
+	}
+}
+
 
 def WriteParametrs() {
 	echo "************************* ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *************************"
