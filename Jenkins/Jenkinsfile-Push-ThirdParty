@@ -122,7 +122,7 @@ pipeline {
 				echo 'Start stage Building DevExpressRTL...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
+						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
 					}
 				}
             }
@@ -133,7 +133,7 @@ pipeline {
 				echo 'Start stage Building DevExpressDCL...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
+						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
 					}
 				}
             }
@@ -144,7 +144,7 @@ pipeline {
 				echo 'Start stage Building ThirdPartyRTL...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty", "RTL.groupproj")
+						BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
 					}
 				}
             }
@@ -155,7 +155,7 @@ pipeline {
 				echo 'Start stage Building ThirdPartyDCL... '
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty", "DCL.groupproj")
+						BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
 					}
 				}
             }
@@ -166,7 +166,7 @@ pipeline {
 				echo 'Start stage Building Masterpiece...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj")
+						BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj", "..\\")
 					}
 				}
             }
@@ -262,13 +262,12 @@ def StartBatchTestComplete(){
 	echo 'TestCompleteRunner successfuly ended !'
 }
 
-def BuildProject(platform, pathtoproject, project){
+def BuildProject(Platform, PathToProject, Project, PathToRoot){
 	node("winnode"){
-		echo "Start build Project ${project}.............................................................................."
-//		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /v:m > Log.${project}.txt"
-		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ${pathtoproject}" + "\n" +  "msbuild ${project} /p:DCC_DcpOutput=..\\Dcp /p:DCC_DcuOutput=..\\Dcu /p:DCC_BplOutput=..\\Bpl /v:m > Log.${project}.txt"
+		echo "Start build Project ${Project}.............................................................................."
+		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=..\\Dcp /p:DCC_DcuOutput=..\\Dcu /p:DCC_BplOutput=..\\Bpl /v:m > @{PathToRoot}BuildLog.txt"
 		bat "${rsvsrbat}"
-		echo "Build Project ${project}________________________________________________________________________________SUCCESS"
+		echo "Build project ${Project}________________________________________________________________________________SUCCESS"
 	}
 }
 
