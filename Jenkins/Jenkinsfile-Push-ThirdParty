@@ -192,19 +192,27 @@ pipeline {
 	}
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
-		success {	     
-			echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
+		success {
+		echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 		}
 		failure {
 			ReadLoggerFile("BuildLog.txt")
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
-			node("winnode"){
-				ErrorLogPathForRead = readFile "${ErrorLogPath}"
-				addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
+			script{
+				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+				if (FailedStage == 'Test') {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
+					ReadLogFile("FAILURE")
+				}
+				else {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
+				}
+				node("winnode"){
+					ErrorLogPathForRead = readFile "${ErrorLogPath}"
+					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
+				}
 			}
-		}
-		unstable {	      
-			echo "The Jenkins Pipeline UNSTABLE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 		}
 		always {
 			WriteParametrs()

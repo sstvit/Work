@@ -231,26 +231,27 @@ pipeline {
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {
-			addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
 			script {
 				if (env.gitlabMergeRequestState == "opened") {
+					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
-//					acceptGitLabMR()
 					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
 					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
 				}
 			}
 			script {
 				if (env.gitlabMergeRequestState == "merged") {
-					if (env.gitlabTargetRepoName == "Work") {
-						addGitLabMRComment(comment: "Deploy SUCCSESSFULY ended")
-						echo "Deploy SUCCSESSFULY ended"
-					}
-					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
-					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
+						if (env.gitlabTargetRepoName == "Work") {
+							addGitLabMRComment(comment: "Deploy SUCCSESSFULY ended")
+							echo "Deploy SUCCSESSFULY ended"
+						}
+						jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+						jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
+						
 					}
 				}
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
+//			acceptGitLabMR()
 //			ReadLoggerFile("BuildLog.txt")
 //			script{
 //				node("winnode"){
