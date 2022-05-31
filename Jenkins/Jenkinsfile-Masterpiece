@@ -271,7 +271,7 @@ def ReadLoggerFile(PathToFile){
 		Str = FailureLog.split("\n")
 		writeFile file: ErrorLogPath, text: "There are ERRORS during the build:"
 		script {
-		for(int i = 0; i < Str.length-1; i++) {
+		for(int i = 0; i < Str.length; i++) {
 			LogLine = Str[i]
 			if (LogLine.contains("error")) {
 				ExistTextInLog = readFile ErrorLogPath
