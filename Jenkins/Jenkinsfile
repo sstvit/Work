@@ -192,8 +192,8 @@ pipeline {
 				script {
 	// Указываем при какой ветке и при каком Репо запускать сам Deploy
 	// Важно что Deploy нужен только при конечной сборке
-					if ( (env.gitlabTargetRepoName == "Work") | (env.gitlabTargetRepoName == "RootRepo") ) {
-						if ( (env.gitlabTargetBranch == "Shop_Release") & (env.gitlabMergeRequestState == "merged") ){
+					if ( (env.gitlabTargetRepoName == "Retail") | (env.gitlabTargetRepoName == "RootRepo") ) {
+						if ( (env.gitlabTargetBranch == "Release") & (env.gitlabMergeRequestState == "merged") ){
 	// Удаление вероятного Shop.exe
 							bat "${cleanShopexe}"
 							echo 'Copying exe file from default folder to other location'
