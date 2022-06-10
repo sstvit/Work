@@ -164,20 +164,6 @@ pipeline {
 				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
             }
         }
-		stage('Build FastReportRTL') {
-            steps {
-				echo 'Start stage Building FastReportRTL...'
-				script{FailedStage = env.STAGE_NAME}				
-				BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
-            }
-        }
-		stage('Build FastReportDCL') {
-            steps {
-				echo 'Start stage Building FastReportDCL...'
-				script{FailedStage = env.STAGE_NAME}
-				BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
-            }
-        }
 		stage('Build ThirdPartyRTL') {
             steps {
 				echo 'Start stage Building ThirdPartyRTL...'

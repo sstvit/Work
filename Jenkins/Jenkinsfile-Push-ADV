@@ -179,30 +179,6 @@ pipeline {
 				}
             }
         }
-		stage('Build FastReportRTL') {
-            steps {
-				echo 'Start stage Building FastReportRTL...'
-				script{FailedStage = env.STAGE_NAME}				
-				script {
-					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
-						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
-					}
-				}
-            }
-        }
-		stage('Build FastReportDCL') {
-            steps {
-				echo 'Start stage Building FastReportDCL...'
-				script{FailedStage = env.STAGE_NAME}
-				script {
-					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
-						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
-					}
-				}
-            }
-        }
 		stage('Build ThirdPartyRTL') {
             steps {
 				script{FailedStage = env.STAGE_NAME}
