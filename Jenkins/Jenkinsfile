@@ -154,35 +154,35 @@ pipeline {
             steps {
 				echo 'Start stage Building DevExpressRTL...'
 				script{FailedStage = env.STAGE_NAME}				
-				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
+				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
             }
         }
 		stage('Build DevExpressDCL') {
             steps {
 				echo 'Start stage Building DevExpressDCL...'
 				script{FailedStage = env.STAGE_NAME}
-				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
+				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
             }
         }
 		stage('Build ThirdPartyRTL') {
             steps {
 				echo 'Start stage Building ThirdPartyRTL...'
 				script{FailedStage = env.STAGE_NAME}
-				BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
+				BuildProject("Win32", "ThirdParty", "RTL.groupproj")
             }
         }
 		stage('Build ThirdPartyDCL') {
             steps {
 				echo 'Start stage Building ThirdPartyDCL...'
 				script{FailedStage = env.STAGE_NAME}
-				BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
+				BuildProject("Win32", "ThirdParty", "DCL.groupproj")
             }
         }
 		stage('Build Shop') {
             steps {
 				echo 'Start stage Building Shop...'
 				script{FailedStage = env.STAGE_NAME}
-				BuildProject("Win32", "Retail\\..\\", "WORK.groupproj", "Retail\\..\\")
+				BuildProject("Win32", "Retail\\..\\", "WORK.groupproj")
             }
         }
 	    stage('Deploy') {
@@ -306,11 +306,9 @@ def StartBatchTestComplete(){
 	echo 'TestCompleteRunner successfuly ended !'
 }
 
-def BuildProject(Platform, PathToProject, Project, PathToRoot){
+def BuildProject(Platform, PathToProject, Project){
 	node("winnode"){
 		echo "Start build Project ${Project}.............................................................................."
-//def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=${PathToRoot}Dcp /p:DCC_DcuOutput=${PathToRoot}Dcu /p:DCC_BplOutput=${PathToRoot}Bpl /v:m > ${PathToRoot}BuildLog.txt"
-// D:\\MainNode\\workspace\\${{JOB_NAME}\\
 def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcp /p:DCC_DcuOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcu /p:DCC_BplOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Bpl /v:m > ${PathToRoot}BuildLog.txt"
 		bat "${rsvsrbat}"
 		echo "Build project ${Project}________________________________________________________________________________SUCCESS"

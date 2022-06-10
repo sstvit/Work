@@ -162,7 +162,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
+				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj")
 					}
 				}
             }
@@ -174,7 +174,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
+						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj")
 					}
 				}
             }
@@ -186,7 +186,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
+						BuildProject("Win32", "ThirdParty", "RTL.groupproj")
 					}
 				}
             }
@@ -198,7 +198,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
+						BuildProject("Win32", "ThirdParty", "DCL.groupproj")
 					}
 				}
             }
@@ -210,7 +210,7 @@ pipeline {
 				script {
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 						echo 'Its JUST PUSH! Start Building'
-						BuildProject("Win32", "Retail\\..\\", "WORK.groupproj", "Retail\\..\\")
+						BuildProject("Win32", "Retail\\..\\", "WORK.groupproj")
 					}
 				}
 				echo 'Now it does not working'
@@ -342,10 +342,10 @@ def StartBatchTestComplete(){
 	echo 'TestCompleteRunner successfuly ended !'
 }
 
-def BuildProject(Platform, PathToProject, Project, PathToRoot){
+def BuildProject(Platform, PathToProject, Project){
 	node("winnode"){
 		echo "Start build Project ${Project}.............................................................................."
-def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=${PathToRoot}Dcp /p:DCC_DcuOutput=${PathToRoot}Dcu /p:DCC_BplOutput=${PathToRoot}Bpl /v:m > ${PathToRoot}BuildLog.txt"
+def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcp /p:DCC_DcuOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcu /p:DCC_BplOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Bpl /v:m > ${PathToRoot}BuildLog.txt"
 		bat "${rsvsrbat}"
 		echo "Build project ${Project}________________________________________________________________________________SUCCESS"
 	}
