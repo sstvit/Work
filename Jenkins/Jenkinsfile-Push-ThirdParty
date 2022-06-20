@@ -119,7 +119,7 @@ pipeline {
 				echo 'Start stage Building DevExpressRTL...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
+						BuildProject("Win32", "DevExpress", "rtlRS26.groupproj", "..\\")
 					}
 				}
             }
@@ -130,7 +130,7 @@ pipeline {
 				echo 'Start stage Building DevExpressDCL...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
+						BuildProject("Win32", "DevExpress", "dclRS26.groupproj", "..\\")
 					}
 				}
             }
@@ -139,14 +139,14 @@ pipeline {
             steps {
 				echo 'Start stage Building FastReport FRRTL...'
 				script{FailedStage = env.STAGE_NAME}				
-				BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
+				BuildProject("Win32", "FastReport", "FRRTL.groupproj", "..\\")
             }
         }
 		stage('Build FastReport FRDCL') {
             steps {
 				echo 'Start stage Building FastReport FRDCL...'
 				script{FailedStage = env.STAGE_NAME}
-				BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
+				BuildProject("Win32", "FastReport", "FRDCL.groupproj", "..\\")
             }
         }
 		stage('Build ThirdPartyRTL') {
@@ -155,7 +155,7 @@ pipeline {
 				echo 'Start stage Building ThirdPartyRTL...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
+						BuildProject("Win32", "FastReport\\..\\", "RTL.groupproj", "FastReport\\..\\")
 					}
 				}
             }
@@ -166,22 +166,22 @@ pipeline {
 				echo 'Start stage Building ThirdPartyDCL... '
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
+						BuildProject("Win32", "FastReport\\..\\", "DCL.groupproj", "FastReport\\..\\")
 					}
 				}
             }
         }
-		stage('Build Masterpiece') {
-            steps {
-				script{FailedStage = env.STAGE_NAME}
-				echo 'Start stage Building Masterpiece...'
-				script {
-					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj", "..\\")
-					}
-				}
-            }
-        }
+//		stage('Build Masterpiece') {
+//			steps {
+//				script{FailedStage = env.STAGE_NAME}
+//				echo 'Start stage Building Masterpiece...'
+//				script {
+//					if ( (env.gitlabSourceBranch == "master") ) {
+//						BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj", "..\\")
+//					}
+//				}
+//			}
+//		}
 	// TEST ------> Сам по себе тест хранится в файлах TestComplete
         stage('Test') {
 			steps {
