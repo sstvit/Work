@@ -249,7 +249,7 @@ pipeline {
 				if (env.gitlabMergeRequestState == "opened") {
 					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
-					if ( (JiraHost[0] == 'SHP') | (JiraHost[0] == 'MP') | (JiraHost[0] == 'ADV') or (JiraHost[0] == 'TD') ) {
+					if ( (JiraHost[0] == 'SHP') | (JiraHost[0] == 'MP') | (JiraHost[0] == 'ADV') | (JiraHost[0] == 'TD') ) {
 						jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
 						jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
 					}
