@@ -55,13 +55,13 @@ def checkoutDevOpsRepo = [$class: 'GitSCM',
 
 def checkoutDevOpsRepoRelease = [$class: 'GitSCM',
 	branches: [
-		[name: "Shop_Release"]
+		[name: "Release"]
 	],
 	extensions: [
 		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules:false],
 		[$class: 'PruneStaleBranch'],
 		[$class: 'CleanCheckout'],
-		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Shop_Release"]]
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Release"]]
 	],
 	submoduleCfg: [],
 	userRemoteConfigs: [
@@ -95,7 +95,7 @@ pipeline {
 					if (env.gitlabMergeRequestId) {
 						echo 'Merge request detected. Merging...'
 	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
-						if (env.gitlabTargetBranch != "Shop_Release") {
+						if (env.gitlabTargetBranch != "Release") {
 							if ( env.gitlabTargetRepoName == "Work" ) {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
