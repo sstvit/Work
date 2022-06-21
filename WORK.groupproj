@@ -27,9 +27,6 @@
         <Projects Include="Masterpiece\Packages\rtl.Controls.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Domain\Packages\rtl.Retail.dproj">
-            <Dependencies/>
-        </Projects>
         <Projects Include="Masterpiece\Packages\rtl.DataLayer.dproj">
             <Dependencies/>
         </Projects>
@@ -231,13 +228,13 @@
         <MSBuild Projects="Retail\Projects\Sklad.dproj" Targets="Make"/>
     </Target>
     <Target Name="Build">
-        <CallTarget Targets="Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Core;rtl_Leaf;rtl_Controls;rtl_Retail;rtl_DataLayer;rtl_Domain;rtl_Adv;dcl_Design;dcl_Adv;dcl_Demon;dcl_Masterpiece;queue;Shop;Sklad"/>
+        <CallTarget Targets="Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Core;rtl_Leaf;rtl_Controls;rtl_DataLayer;rtl_Domain;rtl_Adv;dcl_Design;dcl_Adv;dcl_Demon;dcl_Masterpiece;queue;Shop;Sklad"/>
     </Target>
     <Target Name="Clean">
-        <CallTarget Targets="Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_Controls:Clean;rtl_Retail:Clean;rtl_DataLayer:Clean;rtl_Domain:Clean;rtl_Adv:Clean;dcl_Design:Clean;dcl_Adv:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;queue:Clean;Shop:Clean;Sklad:Clean"/>
+        <CallTarget Targets="Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_Controls:Clean;rtl_DataLayer:Clean;rtl_Domain:Clean;rtl_Adv:Clean;dcl_Design:Clean;dcl_Adv:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;queue:Clean;Shop:Clean;Sklad:Clean"/>
     </Target>
     <Target Name="Make">
-        <CallTarget Targets="Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_Controls:Make;rtl_Retail:Make;rtl_DataLayer:Make;rtl_Domain:Make;rtl_Adv:Make;dcl_Design:Make;dcl_Adv:Make;dcl_Demon:Make;dcl_Masterpiece:Make;queue:Make;Shop:Make;Sklad:Make"/>
+        <CallTarget Targets="Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_Controls:Make;rtl_DataLayer:Make;rtl_Domain:Make;rtl_Adv:Make;dcl_Design:Make;dcl_Adv:Make;dcl_Demon:Make;dcl_Masterpiece:Make;queue:Make;Shop:Make;Sklad:Make"/>
     </Target>
     <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
 </Project>
