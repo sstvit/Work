@@ -5,9 +5,9 @@ TitleOfMR = env.gitlabMergeRequestTitle
 if (TitleOfMR != null) {
 	Str = TitleOfMR.split(" ")
 	JiraID = Str[0]
-	env.SOMETHING = JiraID;
+	JiraHost = JiraID.split("-")
 }
-else{
+else {
 	JiraID = 'TD-1'
 }
 
@@ -112,8 +112,8 @@ pipeline {
 									}
 								}
 							}							
-					} 
-					else {
+						} 
+						else {
 							echo " ------------------------------------------------------------------------------------------------------------------------------------" 
 							echo " -------------------------------------------- Start checkout Release for: "
 							echo " -------------------------------------------- GitLab Target Repo = " + env.gitlabTargetRepoSshURL
@@ -121,8 +121,10 @@ pipeline {
 							echo " ------------------------------------------------------------------------------------------------------------------------------------"
 							node("winnode"){
 								checkout(checkoutDevOpsRepoRelease)
-								dir("${env.gitlabTargetRepoName}") {
-									checkout (checkoutMergeParams)
+								if ( env.gitlabTargetRepoName != "Work" ) {
+									dir("${env.gitlabTargetRepoName}") {
+										checkout (checkoutMergeParams)
+									}
 								}
 							}
 						}
