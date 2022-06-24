@@ -95,7 +95,7 @@ pipeline {
 					if (env.gitlabMergeRequestId) {
 						echo 'Merge request detected. Merging...'
 	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
-						if (env.gitlabTargetBranch != "Shop_Release") {
+						if (env.gitlabTargetBranch != "Release") {
 							if ( env.gitlabTargetRepoName == "Work" ) {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
@@ -138,6 +138,7 @@ pipeline {
 				}
 			}
 		}
+
 		stage('Build DevExpressRTL') {
 			steps {
 				echo 'Start stage Building DevExpressRTL...'
