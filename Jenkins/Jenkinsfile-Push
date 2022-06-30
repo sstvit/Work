@@ -315,6 +315,7 @@ def GitCommandLine() {
 	echo 'Start Move Hash...........................'
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'
+	checkout(checkoutPushParams)
 	script {
 		if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
