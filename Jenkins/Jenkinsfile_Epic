@@ -40,7 +40,7 @@ def checkoutMergeParams = [$class: 'GitSCM',
 
 
 def PullIfBranchExists(RepoName) {
-	bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull --progress origin"
+	bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull --progress origin Develop"
 	bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git branch -a>branches.txt"
 	def RepoBranches = readFile "${RepoName}\\branches.txt"
 	if (RepoBranches.contains("${gitlabSourceBranch}") ) {
