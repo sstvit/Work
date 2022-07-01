@@ -183,16 +183,26 @@ pipeline {
         }
 		stage('Build FastReport FRRTL') {
             steps {
-				echo 'Start stage Building FastReport FRRTL...'
-				script{FailedStage = env.STAGE_NAME}				
-				BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
+				script{FailedStage = env.STAGE_NAME}
+				echo 'Start stage Building DevExpressDCL...'
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+						BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
+					}
+				}
             }
         }
 		stage('Build FastReport FRDCL') {
             steps {
-				echo 'Start stage Building FastReport FRDCL...'
 				script{FailedStage = env.STAGE_NAME}
-				BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
+				echo 'Start stage Building DevExpressDCL...'
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+						BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
+					}
+				}
             }
         }
 		stage('Build ThirdPartyRTL') {
