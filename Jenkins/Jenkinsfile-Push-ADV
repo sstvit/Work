@@ -130,15 +130,17 @@ pipeline {
 					else {
 						echo 'No merge request detected. Checking out current branch'
 						node("winnode"){
-							try {
-								checkout (checkoutPushParams)
+//							try {
+//								checkout (checkoutPushParams)
+								if (env.gitlabTargetBranch == "Release") {checkout(checkoutDevOpsRepoRelease)}
+								if (env.gitlabTargetBranch == "Develop") {checkout(checkoutDevOpsRepo)}
 								if ((env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop")) {
 									bat "chcp 65001" + "\n" + "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
 								}
-							}
-							finally {	
-								bat "echo ITs FINALY"
-							}
+//							}
+//							finally {	
+//								bat "echo ITs FINALY"
+//							}
 						}
 					}
 				}
@@ -150,8 +152,8 @@ pipeline {
 				WriteParametrs()
 //				bat "Jenkins\\Tools\\BDSTaskKill.bat"
 				script{FailedStage = env.STAGE_NAME}
-				echo 'Start stage Clean all...'
-				build job: 'CleaningJob'
+//				echo 'Start stage Clean all...'
+//				build job: 'CleaningJob'
 				echo 'All is clean'
             }
         }
