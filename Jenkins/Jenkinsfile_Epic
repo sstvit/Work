@@ -43,7 +43,9 @@ def PullIfBranchExists(RepoName) {
 	bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git branch -a>branches.txt"
 	def RepoBranches = readFile "${RepoName}\\branches.txt"
 	if (RepoBranches.contains("${gitlabSourceBranch}") ) {
+		echo "RepoBranches.contains(${gitlabSourceBranch})  --- gitlabSourceBranch"
 		if ( RepoBranches.contains("${gitlabTargetBranch}") ) {
+			echo "RepoBranches.contains(${gitlabTargetBranch})  --- gitlabTargetBranch"
 //			dir("${RepoName}") {
 //				checkout (checkoutMergeParams)
 //			}
@@ -51,6 +53,7 @@ def PullIfBranchExists(RepoName) {
 			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabSourceBranch}"
 		}
 	}
+	else {echo "RepoBranches. not contains(${gitlabSourceBranch})  --- gitlabSourceBranch"}
 }
 
 pipeline {
