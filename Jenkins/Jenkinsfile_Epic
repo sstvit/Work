@@ -121,9 +121,9 @@ pipeline {
 								for (int i = 0; i < All_submodules.length; i++) {
 									if (All_submodules[i].contains("'")) {
 										LineOfSubmodule = All_submodules[i].split("'")
+										echo "-------------------------------- Start Checkout ${LineOfSubmodule[1]} --------------------------------"
 										PullIfBranchExists(LineOfSubmodule[1])
 										echo "--------------------------------------------------------------------------------------------------------------------------------"
-										echo "-------------------------------- Start Checkout ${LineOfSubmodule[1]} --------------------------------"
 									}
 								}
 							}
@@ -146,96 +146,96 @@ pipeline {
 				echo 'All is clean'
 			}
 		}
-//		stage('Build DevExpressRTL') {
-//			steps {
-//				echo 'Start stage Building DevExpressRTL...'
-//				script{FailedStage = env.STAGE_NAME}				
-//				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
-//			}
-//		}
-//		stage('Build DevExpressDCL') {
-//			steps {
-//				echo 'Start stage Building DevExpressDCL...'
-//				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
-//			}
-//		}
-//		stage('Build FastReport FRRTL') {
-//			steps {
-//				echo 'Start stage Building FastReport FRRTL...'
-//				script{FailedStage = env.STAGE_NAME}				
-//				BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
-//			}
-//		}
-//		stage('Build FastReport FRDCL') {
-//			steps {
-//				echo 'Start stage Building FastReport FRDCL...'
-//				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
-//			}
-//		}
-//		stage('Build ThirdPartyRTL') {
-//			steps {
-//				echo 'Start stage Building ThirdPartyRTL...'
-//				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
-//			}
-//		}
-//		stage('Build ThirdPartyDCL') {
-//			steps {
-//				echo 'Start stage Building ThirdPartyDCL...'
-//				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
-//			}
-//		}
-//		stage('Build Shop') {
-//			steps {
-//				echo 'Start stage Building Shop...'
-//				script{FailedStage = env.STAGE_NAME}
-//				BuildProject("Win32", "Retail\\..\\", "WORK.groupproj", "Retail\\..\\")
-//			}
-//		}
-//		stage('Deploy') {
-//			steps {
-//				script{FailedStage = env.STAGE_NAME}
-//				echo "Start Deploy stage"
-//				script {
-//	// Указываем при какой ветке и при каком Репо запускать сам Deploy
-//	// Важно что Deploy нужен только при конечной сборке
-//					if ( (env.gitlabTargetRepoName == "Work") | (env.gitlabTargetRepoName == "RootRepo") ) {
-//						if ( (env.gitlabTargetBranch == "Release") & (env.gitlabMergeRequestState == "merged") ){
-//	// Удаление вероятного Shop.exe
-//							bat "${cleanShopexe}"
-//							echo 'Copying exe file from default folder to other location'
-//							node ("winnode") {
-//	// На данный момент место для экзешника прибито на диск D (сейчас ${DeployLocation} = "S:\\Retail\\Test")
-//	// Пути в директорию для сохранения файла прописанны тут (копирование сбилженного экзешника в нужную папку)
-//	// В процедуре удаления старого одноименного файла Shop.exe (описание в вверху)
-//	// И в файле Deployer.ini 
-//								bat "chcp 65001" + "\n" + "copy ${env.WORKSPACE}\\Retail\\Projects\\Win32\\Debug\\Shop.exe ${DeployLocation}"
-//	// Вызов проги по получению версии для экзешника (Deployer.exe)
-//	// Она получает версию файла, прописанного в Deployer.ini, Переименновывает скопированный файл в номер версии и изменяет файл Shop.ini (прописывает имя получившегося файла)
-//								bat "chcp 65001" + "\n" + "${env.WORKSPACE}\\Jenkins\\Tools\\Deployer.exe"
-//							}
-//						}
-//					}
-//					else {
-//						echo "Deploy not initialized"
-//					}
-//				}
-//				echo "End Deploy stage"
-//			}
-//		}
-//
-//	// TEST ------> Сам по себе тест хранится в файлах TestComplete
-//		stage('Test') {
-//			steps {
-//				script{FailedStage = env.STAGE_NAME}
-//				echo 'Testing by TestComplete..'
-////				TestCompleteRunnerAtNode()
-//				echo 'Now TestComplete disconnected'
-//			}
-//		}
+		stage('Build DevExpressRTL') {
+			steps {
+				echo 'Start stage Building DevExpressRTL...'
+				script{FailedStage = env.STAGE_NAME}				
+				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
+			}
+		}
+		stage('Build DevExpressDCL') {
+			steps {
+				echo 'Start stage Building DevExpressDCL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
+			}
+		}
+		stage('Build FastReport FRRTL') {
+			steps {
+				echo 'Start stage Building FastReport FRRTL...'
+				script{FailedStage = env.STAGE_NAME}				
+				BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
+			}
+		}
+		stage('Build FastReport FRDCL') {
+			steps {
+				echo 'Start stage Building FastReport FRDCL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
+			}
+		}
+		stage('Build ThirdPartyRTL') {
+			steps {
+				echo 'Start stage Building ThirdPartyRTL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
+			}
+		}
+		stage('Build ThirdPartyDCL') {
+			steps {
+				echo 'Start stage Building ThirdPartyDCL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
+			}
+		}
+		stage('Build Shop') {
+			steps {
+				echo 'Start stage Building Shop...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "Retail\\..\\", "WORK.groupproj", "Retail\\..\\")
+			}
+		}
+		stage('Deploy') {
+			steps {
+				script{FailedStage = env.STAGE_NAME}
+				echo "Start Deploy stage"
+				script {
+	// Указываем при какой ветке и при каком Репо запускать сам Deploy
+	// Важно что Deploy нужен только при конечной сборке
+					if ( (env.gitlabTargetRepoName == "Work") | (env.gitlabTargetRepoName == "RootRepo") ) {
+						if ( (env.gitlabTargetBranch == "Release") & (env.gitlabMergeRequestState == "merged") ){
+	// Удаление вероятного Shop.exe
+							bat "${cleanShopexe}"
+							echo 'Copying exe file from default folder to other location'
+							node ("winnode") {
+	// На данный момент место для экзешника прибито на диск D (сейчас ${DeployLocation} = "S:\\Retail\\Test")
+	// Пути в директорию для сохранения файла прописанны тут (копирование сбилженного экзешника в нужную папку)
+	// В процедуре удаления старого одноименного файла Shop.exe (описание в вверху)
+	// И в файле Deployer.ini 
+								bat "chcp 65001" + "\n" + "copy ${env.WORKSPACE}\\Retail\\Projects\\Win32\\Debug\\Shop.exe ${DeployLocation}"
+	// Вызов проги по получению версии для экзешника (Deployer.exe)
+	// Она получает версию файла, прописанного в Deployer.ini, Переименновывает скопированный файл в номер версии и изменяет файл Shop.ini (прописывает имя получившегося файла)
+								bat "chcp 65001" + "\n" + "${env.WORKSPACE}\\Jenkins\\Tools\\Deployer.exe"
+							}
+						}
+					}
+					else {
+						echo "Deploy not initialized"
+					}
+				}
+				echo "End Deploy stage"
+			}
+		}
+
+	// TEST ------> Сам по себе тест хранится в файлах TestComplete
+		stage('Test') {
+			steps {
+				script{FailedStage = env.STAGE_NAME}
+				echo 'Testing by TestComplete..'
+//				TestCompleteRunnerAtNode()
+				echo 'Now TestComplete disconnected'
+			}
+		}
 	}
 
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
