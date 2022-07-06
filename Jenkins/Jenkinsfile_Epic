@@ -85,7 +85,7 @@ pipeline {
 									]
 								]
 							checkout(checkoutEpicRepo)
-							bat "chcp 65001" + "\n" + "cd/d ..\\" + "\n" + "cd/d ${JOB_NAME}" + "\n" + "git branch -a>branches.txt"
+							bat "chcp 65001" + "\n" + "git branch -a>branches.txt"
 							def RepoBranches = readFile "branches.txt"
 							if ( RepoBranches.contains("${gitlabTargetBranch}") ) {
 								BranchName = gitlabTargetBranch
