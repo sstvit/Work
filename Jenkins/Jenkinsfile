@@ -5,7 +5,7 @@ TitleOfMR = env.gitlabMergeRequestTitle
 if (TitleOfMR != null) {
 	Str = TitleOfMR.split(" ")
 	JiraID = Str[0]
-	env.SOMETHING = JiraID;
+	JiraHost = JiraID.split("-")
 }
 else {
 	JiraID = 'TD-1'
@@ -55,13 +55,13 @@ def checkoutDevOpsRepo = [$class: 'GitSCM',
 
 def checkoutDevOpsRepoRelease = [$class: 'GitSCM',
 	branches: [
-		[name: "Shop_Release"]
+		[name: "Release"]
 	],
 	extensions: [
 		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules:false],
 		[$class: 'PruneStaleBranch'],
 		[$class: 'CleanCheckout'],
-		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Shop_Release"]]
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Release"]]
 	],
 	submoduleCfg: [],
 	userRemoteConfigs: [
@@ -95,7 +95,7 @@ pipeline {
 					if (env.gitlabMergeRequestId) {
 						echo 'Merge request detected. Merging...'
 	// Здесь Work указан как пример (на случай если сабмодули должны укладываться в особую директорию по типу ThirdParty)
-						if (env.gitlabTargetBranch != "Shop_Release") {
+						if (env.gitlabTargetBranch != "Release") {
 							if ( env.gitlabTargetRepoName == "Work" ) {
 								node("winnode"){
 									checkout(checkoutDevOpsRepo)
@@ -164,6 +164,20 @@ pipeline {
 				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
             }
         }
+		stage('Build FastReport FRRTL') {
+            steps {
+				echo 'Start stage Building FastReport FRRTL...'
+				script{FailedStage = env.STAGE_NAME}				
+				BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
+            }
+        }
+		stage('Build FastReport FRDCL') {
+            steps {
+				echo 'Start stage Building FastReport FRDCL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
+            }
+        }
 		stage('Build ThirdPartyRTL') {
             steps {
 				echo 'Start stage Building ThirdPartyRTL...'
@@ -193,7 +207,7 @@ pipeline {
 	// Указываем при какой ветке и при каком Репо запускать сам Deploy
 	// Важно что Deploy нужен только при конечной сборке
 					if ( (env.gitlabTargetRepoName == "Work") | (env.gitlabTargetRepoName == "RootRepo") ) {
-						if ( (env.gitlabTargetBranch == "Shop_Release") & (env.gitlabMergeRequestState == "merged") ){
+						if ( (env.gitlabTargetBranch == "Release") & (env.gitlabMergeRequestState == "merged") ){
 	// Удаление вероятного Shop.exe
 							bat "${cleanShopexe}"
 							echo 'Copying exe file from default folder to other location'
@@ -231,26 +245,30 @@ pipeline {
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
 		success {
-			addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
 			script {
 				if (env.gitlabMergeRequestState == "opened") {
+					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
-//					acceptGitLabMR()
-					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
-					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
+					if ( (JiraHost[0] == 'SHP') | (JiraHost[0] == 'MP') | (JiraHost[0] == 'ADV') | (JiraHost[0] == 'TD') ) {
+						jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+						jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
+					}
 				}
 			}
 			script {
 				if (env.gitlabMergeRequestState == "merged") {
-					if (env.gitlabTargetRepoName == "Work") {
-						addGitLabMRComment(comment: "Deploy SUCCSESSFULY ended")
-						echo "Deploy SUCCSESSFULY ended"
-					}
-					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
-					jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
+						if (env.gitlabTargetRepoName == "Work") {
+							addGitLabMRComment(comment: "Deploy SUCCSESSFULY ended")
+							echo "Deploy SUCCSESSFULY ended"
+						}
+						if ( (JiraHost[0] == 'SHP') | (JiraHost[0] == 'MP') | (JiraHost[0] == 'ADV') | (JiraHost[0] == 'TD') ) {
+							jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+							jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
+						}
 					}
 				}
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
+//			acceptGitLabMR()
 //			ReadLoggerFile("BuildLog.txt")
 //			script{
 //				node("winnode"){
@@ -308,7 +326,7 @@ def StartBatchTestComplete(){
 def BuildProject(Platform, PathToProject, Project, PathToRoot){
 	node("winnode"){
 		echo "Start build Project ${Project}.............................................................................."
-def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=${PathToRoot}Dcp /p:DCC_DcuOutput=${PathToRoot}Dcu /p:DCC_BplOutput=${PathToRoot}Bpl /v:m > ${PathToRoot}BuildLog.txt"
+def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcp /p:DCC_DcuOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcu /p:DCC_BplOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Bpl /v:m > ${PathToRoot}BuildLog.txt"
 		bat "${rsvsrbat}"
 		echo "Build project ${Project}________________________________________________________________________________SUCCESS"
 	}
@@ -329,7 +347,7 @@ def ReadLoggerFile(PathToFile){
 		Str = FailureLog.split("\n")
 		writeFile file: ErrorLogPath, text: "There are ERRORS during the build:"
 		script {
-		for(int i = 0; i < Str.length-1; i++) {
+		for(int i = 0; i < Str.length; i++) {
 			LogLine = Str[i]
 			if (LogLine.contains("error")) {
 				ExistTextInLog = readFile ErrorLogPath

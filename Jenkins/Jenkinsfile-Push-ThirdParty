@@ -1,9 +1,8 @@
 #!/usr/bin/env groovy
 
-
 TitleOfMR = env.gitlabMergeRequestTitle
-if (TitleOfMR != null)
-{
+
+if (TitleOfMR != null) {
 	Str = TitleOfMR.split(" ")
 	JiraID = Str[0]
 	env.SOMETHING = JiraID;
@@ -12,6 +11,7 @@ else{
 	JiraID = 'TD-1'
 }
 
+ErrorLogPath = "ErrorLog.txt"
 
 def FailedStage
 
@@ -36,9 +36,6 @@ def checkoutMergeParams = [$class: 'GitSCM',
 		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
 	]
 ]
-
-	// В этом checkout следует указывать ветку репозитория DevOps, с которой следует работать. В данном случае это Shop
-	// Так же указать репозиторий, чья ветка будет использоваться в качестве сборки
 
 def checkoutDevOpsRepo = [$class: 'GitSCM',
 	branches: [
@@ -122,7 +119,7 @@ pipeline {
 				echo 'Start stage Building DevExpressRTL...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
+						BuildProject("Win32", "DevExpress", "rtlRS26.groupproj", "..\\")
 					}
 				}
             }
@@ -133,7 +130,31 @@ pipeline {
 				echo 'Start stage Building DevExpressDCL...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
+						BuildProject("Win32", "DevExpress", "dclRS26.groupproj", "..\\")
+					}
+				}
+            }
+        }
+		stage('Build FastReport FRRTL') {
+            steps {
+				script{FailedStage = env.STAGE_NAME}
+				echo 'Start stage Building DevExpressDCL...'
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+						BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
+					}
+				}
+            }
+        }
+		stage('Build FastReport FRDCL') {
+            steps {
+				script{FailedStage = env.STAGE_NAME}
+				echo 'Start stage Building DevExpressDCL...'
+				script {
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						echo 'Its JUST PUSH! Start Building'
+						BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
 					}
 				}
             }
@@ -144,7 +165,7 @@ pipeline {
 				echo 'Start stage Building ThirdPartyRTL...'
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
+						BuildProject("Win32", "FastReport\\..\\", "RTL.groupproj", "FastReport\\..\\")
 					}
 				}
             }
@@ -155,22 +176,22 @@ pipeline {
 				echo 'Start stage Building ThirdPartyDCL... '
 				script {
 					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
+						BuildProject("Win32", "FastReport\\..\\", "DCL.groupproj", "FastReport\\..\\")
 					}
 				}
             }
         }
-		stage('Build Masterpiece') {
-            steps {
-				script{FailedStage = env.STAGE_NAME}
-				echo 'Start stage Building Masterpiece...'
-				script {
-					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj", "..\\")
-					}
-				}
-            }
-        }
+//		stage('Build Masterpiece') {
+//			steps {
+//				script{FailedStage = env.STAGE_NAME}
+//				echo 'Start stage Building Masterpiece...'
+//				script {
+//					if ( (env.gitlabSourceBranch == "master") ) {
+//						BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj", "..\\")
+//					}
+//				}
+//			}
+//		}
 	// TEST ------> Сам по себе тест хранится в файлах TestComplete
         stage('Test') {
 			steps {
@@ -195,19 +216,27 @@ pipeline {
 	}
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
-		success {	     
-			echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
+		success {
+		echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
 		}
 		failure {
 			ReadLoggerFile("BuildLog.txt")
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
-			node("winnode"){
-				ErrorLogPathForRead = readFile "${ErrorLogPath}"
-				addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
+			script{
+				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+				if (FailedStage == 'Test') {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
+					ReadLogFile("FAILURE")
+				}
+				else {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
+				}
+				node("winnode"){
+					ErrorLogPathForRead = readFile "${ErrorLogPath}"
+					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
+				}
 			}
-		}
-		unstable {	      
-			echo "The Jenkins Pipeline UNSTABLE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 		}
 		always {
 			WriteParametrs()
@@ -270,7 +299,7 @@ def StartBatchTestComplete(){
 def BuildProject(Platform, PathToProject, Project, PathToRoot){
 	node("winnode"){
 		echo "Start build Project ${Project}.............................................................................."
-		def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=..\\Dcp /p:DCC_DcuOutput=..\\Dcu /p:DCC_BplOutput=..\\Bpl /v:m > @{PathToRoot}BuildLog.txt"
+def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcp /p:DCC_DcuOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcu /p:DCC_BplOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Bpl /v:m > ${PathToRoot}BuildLog.txt"
 		bat "${rsvsrbat}"
 		echo "Build project ${Project}________________________________________________________________________________SUCCESS"
 	}
@@ -282,7 +311,6 @@ def ReadLogFile(PostStatus){
 			FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
 			echo FailureLog 
 	}
-
 }
 
 	// Отправка ошибок в GitLab MR
@@ -292,7 +320,7 @@ def ReadLoggerFile(PathToFile){
 		Str = FailureLog.split("\n")
 		writeFile file: ErrorLogPath, text: "There are ERRORS during the build:"
 		script {
-		for(int i = 0; i < Str.length-1; i++) {
+		for(int i = 0; i < Str.length; i++) {
 			LogLine = Str[i]
 			if (LogLine.contains("error")) {
 				ExistTextInLog = readFile ErrorLogPath
@@ -305,20 +333,21 @@ def ReadLoggerFile(PathToFile){
 	}
 }
 
+
+
 def WriteParametrs() {
-	echo "************************* ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *************************"
-	echo "SOMETHING = ${env.SOMETHING}"
+	echo "***************************************** ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *****************************************"
 	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
 	echo "Значение JiraID		---------------------------------------------	${JiraID}"
 	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
 	echo "Пользователь		---------------------------------------------	" + env.gitlabUserName 
-	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
 	echo "Из какой ветки		---------------------------------------------	" + env.gitlabSourceBranch
-	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
-	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
 	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
+	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
+	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
+	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
 	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
-	echo "******************************************************************************"
+	echo "**************************************************************************************************************"
 }
 
 //
@@ -328,16 +357,6 @@ def WriteParametrs() {
 //
 //
 //
-
-// Вероятно, что при изменении настроек или содержимого Jobа в Jenkins, меняется директория для checkout репозитория. При измененном Jobе, необходимо вычислить в какой директории происходит последний checkout, и, дописать к <"cd/d ${JOB_NAME}"> через "@" номер новой папки, например <"cd/d ${JOB_NAME}">---> <"cd/d ${JOB_NAME}@2">
-//Так же обращаю внимание на rsvars.bat, точнее на его директорию. Версия Delphi должна поддерживать msbuild
-
-def OldBuildProject(platform, project){
-	echo "Start build Project ${project}..............................."
-	def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET PLATFORM=${platform}" + "\n" + "cd/d ..\\" + "\n" + "cd/d ${JOB_NAME}@2" + "\n" + "msbuild Projects\\${project}.groupproj /v:m > Log.${project}.txt"
-	bat "${rsvsrbat}"
-	echo "Build Project ${project}________________________________________SUCCESS"
-}
 
 def PrintEnvironment() {
 	for (LItem in scm) {
@@ -355,8 +374,6 @@ def PrintEnvironment() {
 		println LItem1.getClass().isArray()
 		println "_______________________________"
 	}
-//	env.gitlabSourceNamespace = 'origin'
-//	env.gitlabTargetNamespace = 'origin'
 	echo 'gitlabBranch ==' + env.gitlabBranch
 	echo 'gitlabSourceBranch ==' + env.gitlabSourceBranch
 	echo 'gitlabActionType ==' + env.gitlabActionType
@@ -386,6 +403,6 @@ def PrintEnvironment() {
 	echo 'gitlabBefore ==' + env.gitlabBefore
 //	echo 'gitlabAfter ==' env.gitlabAfter
 	echo 'gitlabTriggerPhrase ==' + env.gitlabTriggerPhrase
-	echo '{env.gitlabSourceRepoSshURL} = ' + env.gitlabSourceRepoSshURL 
-//	echo '{env.PATH} = ' + env.PATH
+	echo '{env.gitlabSourceRepoSshURL} == ' + env.gitlabSourceRepoSshURL 
+//	echo '{env.PATH} == ' + env.PATH
 }

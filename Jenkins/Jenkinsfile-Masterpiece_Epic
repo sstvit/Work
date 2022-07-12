@@ -1,0 +1,380 @@
+#!/usr/bin/env groovy
+
+TitleOfMR = env.gitlabMergeRequestTitle
+
+if (TitleOfMR != null) {
+	if (TitleOfMR.contains(" ")) {
+		Str = TitleOfMR.split(" ")
+		JiraID = Str[0]
+		JiraHost = JiraID.split("-")
+		Epic_Branch = Str[1]	//Это не используется
+	}
+	else {
+		JiraID = 'TD-1'
+		JiraHost = "TD"
+	}
+}
+else {
+	JiraID = 'TD-1'
+	JiraHost = "TD"
+}
+
+ErrorLogPath = "ErrorLog.txt"
+
+def FailedStage
+
+def credentialsId = scm.userRemoteConfigs[0].credentialsId
+
+def DeployLocation = "S:\\Retail\\Test"
+
+def cleanShopexe = "chcp 65001" + "\n" + "cd/d ${DeployLocation}" + "\n" + "del Shop.exe"
+
+def checkoutMergeParams = [$class: 'GitSCM',
+	branches: [
+		[name: env.gitlabSourceBranch]
+	],
+	extensions: [
+		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules: false], 
+		[$class: 'PruneStaleBranch'],
+		[$class: 'CleanCheckout'],
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: env.gitlabTargetBranch]]
+	],
+	submoduleCfg: [], 
+	userRemoteConfigs: [
+		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
+	]
+]
+
+
+def PullIfBranchExists(RepoName) {
+	bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git fetch"
+	bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git branch -a>branches.txt"
+	def RepoBranches = readFile "${RepoName}\\branches.txt"
+	if (RepoBranches.contains("${gitlabSourceBranch}") ) {
+		echo "RepoBranches.contains(${gitlabSourceBranch})  --- gitlabSourceBranch"
+		if ( RepoBranches.contains("${gitlabTargetBranch}") ) {
+			echo "RepoBranches.contains(${gitlabTargetBranch})  --- gitlabTargetBranch"
+			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
+			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabSourceBranch}"
+		}
+	}
+	else {
+		echo "RepoBranches. not contains(${gitlabSourceBranch})  --- gitlabSourceBranch"
+	}
+}
+
+pipeline {
+	agent any
+	environment {
+		GITLAB_SERVER_URL = 'https://git-data.ru'	
+	}
+	stages {
+		stage('Checkout branch') {
+			steps { 
+				script {
+					FailedStage = env.STAGE_NAME
+					if (env.gitlabMergeRequestId) {
+						node("winnode"){
+							BranchName = "Develop"
+								def checkoutEpicRepo = [$class: 'GitSCM',
+									branches: [
+										[name: BranchName]
+									],
+									extensions: [
+										[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules:false],
+										[$class: 'PruneStaleBranch'],
+										[$class: 'CleanCheckout'],
+										[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: BranchName]]
+									],
+									submoduleCfg: [],
+									userRemoteConfigs: [
+										[credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
+									]
+								]
+							checkout(checkoutEpicRepo)
+							bat "chcp 65001" + "\n" + "git branch -a>branches.txt"
+							def RepoBranches = readFile "branches.txt"
+							if ( RepoBranches.contains("${gitlabTargetBranch}") ) {
+								BranchName = gitlabTargetBranch
+							}
+							else {
+								BranchName = "Develop"
+							}
+							echo "BranchName == " + BranchName
+							if (BranchName != "Develop") {
+								def checkoutEpicRepoSecond = [$class: 'GitSCM',
+									branches: [
+										[name: BranchName]
+									],
+									extensions: [
+										[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules:false],
+										[$class: 'PruneStaleBranch'],
+										[$class: 'CleanCheckout'],
+										[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: BranchName]]
+									],
+									submoduleCfg: [],
+									userRemoteConfigs: [
+										[credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
+									]
+								]
+								checkout(checkoutEpicRepoSecond)
+							}
+							bat "chcp 65001" + "\n" + "git pull origin ${BranchName}"
+							echo "-------------------------------- End Of Checkout WORK ${BranchName} --------------------------------"
+							if (gitlabTargetRepoName != "Work") {
+								bat "chcp 65001" + "\n" + "git submodule foreach>All_submodules.txt"
+								def All_submodules = readFile "All_submodules.txt"
+								All_submodules = All_submodules.split("\n")
+								for (int i = 0; i < All_submodules.length; i++) {
+									if (All_submodules[i].contains("'")) {
+										LineOfSubmodule = All_submodules[i].split("'")
+										echo "-------------------------------- Start Checkout ${LineOfSubmodule[1]} --------------------------------"
+										PullIfBranchExists(LineOfSubmodule[1])
+										echo "--------------------------------------------------------------------------------------------------------------------------------"
+									}
+								}
+							}
+						}
+					}
+					else {
+						echo 'No merge request detected. Checking out current branch'
+						node("winnode"){
+							checkout (checkoutPushParams)
+						}
+					}
+				}
+			}
+		}
+		stage('Build DevExpressRTL') {
+			steps {
+				echo 'Start stage Building DevExpressRTL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
+            }
+        }
+		stage('Build DevExpressDCL') {
+			steps {
+				echo 'Start stage Building DevExpressDCL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
+            }
+        }
+		stage('Build FastReport FRRTL') {
+            steps {
+				echo 'Start stage Building FastReport FRRTL...'
+				script{FailedStage = env.STAGE_NAME}				
+				BuildProject("Win32", "ThirdParty\\FastReport", "FRRTL.groupproj", "..\\..\\")
+            }
+        }
+		stage('Build FastReport FRDCL') {
+            steps {
+				echo 'Start stage Building FastReport FRDCL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty\\FastReport", "FRDCL.groupproj", "..\\..\\")
+            }
+        }
+		stage('Build ThirdPartyRTL') {
+			steps {
+				echo 'Start stage Building ThirdPartyRTL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
+            }
+        }
+		stage('Build ThirdPartyDCL') {
+			steps {
+				echo 'Start stage Building ThirdPartyDCL...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
+            }
+        }
+		stage('Build Masterpiece') {
+			steps {
+				echo 'Start stage Building Masterpiece...'
+				script{FailedStage = env.STAGE_NAME}
+				BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj", "..\\")
+            }
+        }
+		// TEST ------> Сам по себе тест хранится в файлах TestComplete
+        stage('Test') {
+			steps {
+				script{FailedStage = env.STAGE_NAME}
+				echo 'Testing by TestComplete..'
+				TestCompleteRunnerAtNode()
+            }
+        }
+    }
+		// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
+	post{
+		success {	     
+			script {
+				if (env.gitlabMergeRequestState == "opened") {
+					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
+					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
+					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
+//					acceptGitLabMR()
+				jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+				}
+			}
+			script {
+				if (env.gitlabMergeRequestState == "merged") {
+					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+				}
+			}
+			jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
+		}
+		failure {	      
+			ReadLoggerFile("BuildLog.txt")
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
+			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
+			script{
+				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+				if (FailedStage == 'Test') {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
+					ReadLogFile("FAILURE")
+				}
+				else {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
+				}
+				node("winnode"){
+					ErrorLogPathForRead = readFile "${ErrorLogPath}"
+					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
+				}
+			}			
+		}
+		always {
+			WriteParametrs()
+		}
+ 	}
+}
+
+def TestCompleteRunnerAtNode(){
+	node("winnode"){
+		try {
+			echo "Start TestCompleteRunner.............................................................................."
+			StartBatchTestComplete()
+			bat "hostname"
+		} 
+		finally {	
+			bat "echo ITs FINALY"
+			bat "hostname"
+		}
+	}
+} 
+
+def StartBatchTestComplete(){
+	echo 'TestCompleteRunner started..'
+    def rsvsrbat = "Jenkins\\Tools\\DoubleInstall.bat"
+	bat "${rsvsrbat}"
+	echo 'TestCompleteRunner successfuly ended !'
+}
+
+def BuildProject(Platform, PathToProject, Project, PathToRoot){
+	node("winnode"){
+		echo "Start build Project ${Project}.............................................................................."
+def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcadero\\Studio\\22.0\\bin\\rsvars.bat""" + "\n" + "SET platform=${Platform}" + "\n" + "cd/d ${PathToProject}" + "\n" +  "msbuild ${Project} /p:DCC_DcpOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcp /p:DCC_DcuOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Dcu /p:DCC_BplOutput=D:\\MainNode\\workspace\\${JOB_NAME}\\Bpl /v:m > ${PathToRoot}BuildLog.txt"
+		bat "${rsvsrbat}"
+		echo "Build project ${Project}________________________________________________________________________________SUCCESS"
+	}
+}
+
+def ReadLogFile(PostStatus){
+	node("winnode"){
+			echo "Start ReadLogFile......................................."
+			FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+			echo FailureLog 
+	}
+}
+
+	// Отправка ошибок в GitLab MR
+def ReadLoggerFile(PathToFile){
+	node("winnode"){
+		def FailureLog = readFile "${PathToFile}"
+		Str = FailureLog.split("\n")
+		writeFile file: ErrorLogPath, text: "There are ERRORS during the build:"
+		script {
+		for(int i = 0; i < Str.length; i++) {
+			LogLine = Str[i]
+			if (LogLine.contains("error")) {
+				ExistTextInLog = readFile ErrorLogPath
+				writeFile file: ErrorLogPath, text: ExistTextInLog + "\n" + "${LogLine}"
+			}
+		}
+		}
+		def ErrorLogPathForRead = readFile "${ErrorLogPath}"
+		echo ErrorLogPathForRead
+	}
+}
+
+
+
+def WriteParametrs() {
+	echo "***************************************** ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *****************************************"
+	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
+	echo "Значение JiraID		---------------------------------------------	${JiraID}"
+	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
+	echo "Пользователь		---------------------------------------------	" + env.gitlabUserName 
+	echo "Из какой ветки		---------------------------------------------	" + env.gitlabSourceBranch
+	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
+	echo "Последний коммит	---------------------------------------------	" + env.gitlabMergeRequestLastCommit 
+	echo "Из какого репозитория	---------------------------------------------	" + env.gitlabSourceRepoName
+	echo "В какой репозиторий	---------------------------------------------	" + env.gitlabTargetRepoName
+	echo "gitlabMergeRequestIid	---------------------------------------------	" + env.gitlabMergeRequestIid
+	echo "**************************************************************************************************************"
+}
+
+//
+//
+//
+//
+//
+//
+//
+
+def PrintEnvironment() {
+	for (LItem in scm) {
+		println "_______________________________"
+		println LItem
+		println LItem.getClass()
+		println LItem.getClass().isArray()
+		println "_______________________________"
+	}
+
+	for (LItem1 in env) {
+		println "_______________________________"
+		println LItem1
+		println LItem1.getClass()
+		println LItem1.getClass().isArray()
+		println "_______________________________"
+	}
+	echo 'gitlabBranch ==' + env.gitlabBranch
+	echo 'gitlabSourceBranch ==' + env.gitlabSourceBranch
+	echo 'gitlabActionType ==' + env.gitlabActionType
+	echo 'gitlabUserName ==' + env.gitlabUserName
+	echo 'gitlabUserUsername ==' + env.gitlabUserUsername
+//	echo 'gitlabUserEmail ==' + env.gitlabUserEmail
+	echo 'gitlabSourceRepoHomepage ==' + env.gitlabSourceRepoHomepage
+	echo 'gitlabSourceRepoName ==' + env.gitlabSourceRepoName
+	echo 'gitlabSourceNamespace==' + env.gitlabSourceNamespace
+	echo 'gitlabSourceRepoURL ==' + env.gitlabSourceRepoURL
+	echo 'gitlabSourceRepoSshUrl ==' + env.gitlabSourceRepoSshUrl
+	echo 'gitlabSourceRepoHttpUrl ==' + env.gitlabSourceRepoHttpUrl
+	echo 'gitlabMergeRequestTitle ==' + env.gitlabMergeRequestTitle
+	echo 'gitlabMergeRequestDescription ==' + env.gitlabMergeRequestDescription
+	echo 'gitlabMergeRequestId ==' + env.gitlabMergeRequestId
+	echo 'gitlabMergeRequestIid ==' + env.gitlabMergeRequestIid
+	echo 'gitlabMergeRequestState ==' + env.gitlabMergeRequestState
+	echo 'gitlabMergedByUser ==' + env.gitlabMergedByUser
+	echo 'gitlabMergeRequestAssignee ==' + env.gitlabMergeRequestAssignee
+	echo 'gitlabMergeRequestLastCommit ==' + env.gitlabMergeRequestLastCommit
+	echo 'gitlabMergeRequestTargetProjectId ==' + env.gitlabMergeRequestTargetProjectId
+	echo 'gitlabTargetBranch ==' + env.gitlabTargetBranch
+	echo 'gitlabTargetRepoName ==' + env.gitlabTargetRepoName
+	echo 'gitlabTargetNamespace ==' + env.gitlabTargetNamespace
+	echo 'gitlabTargetRepoSshUrl ==' + env.gitlabTargetRepoSshUrl
+	echo 'gitlabTargetRepoHttpUrl ==' + env.gitlabTargetRepoHttpUrl
+	echo 'gitlabBefore ==' + env.gitlabBefore
+//	echo 'gitlabAfter ==' env.gitlabAfter
+	echo 'gitlabTriggerPhrase ==' + env.gitlabTriggerPhrase
+	echo '{env.gitlabSourceRepoSshURL} == ' + env.gitlabSourceRepoSshURL 
+//	echo '{env.PATH} == ' + env.PATH
+}
