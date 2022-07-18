@@ -339,7 +339,7 @@ def ReadLastCommitMessage() {
 
 
 def GitCommandLine() {
-	ReadLastCommitMessage()
+//	ReadLastCommitMessage()
 	echo 'Start Move Hash...........................'
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'
