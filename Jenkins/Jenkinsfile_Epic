@@ -12,6 +12,7 @@ if (TitleOfMR != null) {
 	else {
 		if ( TitleOfMR.contains("-") ) {
 			JiraID = TitleOfMR
+			JiraHost = JiraID.split("-")
 		}
 		else{
 			JiraID = 'TD-1'
