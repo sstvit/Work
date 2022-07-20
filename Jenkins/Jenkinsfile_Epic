@@ -3,15 +3,20 @@
 TitleOfMR = env.gitlabMergeRequestTitle
 
 if (TitleOfMR != null) {
-	if (TitleOfMR.contains(" ")) {
+	if (TitleOfMR.contains(" ") {
 		Str = TitleOfMR.split(" ")
 		JiraID = Str[0]
 		JiraHost = JiraID.split("-")
 		Epic_Branch = Str[1]	//Это не используется
 	}
 	else {
-		JiraID = 'TD-1'
-		JiraHost = "TD"
+		if TitleOfMR.contains("-") {
+			JiraID = TitleOfMR
+		}
+		else{
+			JiraID = 'TD-1'
+			JiraHost = "TD"
+		}
 	}
 }
 else {
