@@ -10,7 +10,7 @@ if (TitleOfMR != null) {
 		Epic_Branch = Str[1]	//Это не используется
 	}
 	else {
-		if (TitleOfMR.contains("-") ) {
+		if ( (TitleOfMR.contains("-") ) {
 			JiraID = TitleOfMR
 		}
 		else{
