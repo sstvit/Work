@@ -266,6 +266,8 @@ def GitCommandLine() {
 		if ( (env.gitlabSourceBranch == "master") | (env.gitlabSourceBranch == "git-data-master")) {
 			node('winnode') {
 				bat "chcp 65001" + "\n" + "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:Develop"
+				bat "chcp 65001" + "\n" + "git pull origin Release"
+				bat "chcp 65001" + "\n" + "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:Release"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
