@@ -39,13 +39,13 @@ def checkoutMergeParams = [$class: 'GitSCM',
 
 def checkoutDevOpsRepo = [$class: 'GitSCM',
 	branches: [
-		[name: "master"]
+		[name: "Develop"]
 	],
 	extensions: [
 		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules:false],
 		[$class: 'PruneStaleBranch'],
 		[$class: 'CleanCheckout'],
-		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "master"]]
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: "Develop"]]
 	],
 	submoduleCfg: [],
 	userRemoteConfigs: [
