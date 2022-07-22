@@ -56,10 +56,10 @@ def PullIfBranchExists(RepoName) {
 	bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git fetch"
 	bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git branch -a>branches.txt"
 	def RepoBranches = readFile "${RepoName}\\branches.txt"
-	if (RepoBranches.contains("${gitlabSourceBranch}") ) {
-		echo "RepoBranches.contains(${gitlabSourceBranch})  --- gitlabSourceBranch"
-		if ( RepoBranches.contains("${gitlabTargetBranch}") ) {
-			echo "RepoBranches.contains(${gitlabTargetBranch})  --- gitlabTargetBranch"
+	if (RepoBranches.contains("origin/${gitlabSourceBranch}") ) {
+		echo "RepoBranches.contains(origin/${gitlabSourceBranch})  --- gitlabSourceBranch"
+		if ( RepoBranches.contains("origin/${gitlabTargetBranch}") ) {
+			echo "RepoBranches.contains(origin/${gitlabTargetBranch})  --- gitlabTargetBranch"
 //			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
 //			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabSourceBranch}"
 			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git checkout ${gitlabTargetBranch}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git checkout ${gitlabSourceBranch}" + "\n" + "git pull origin ${gitlabSourceBranch}"
