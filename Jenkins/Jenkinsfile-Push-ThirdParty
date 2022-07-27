@@ -157,17 +157,6 @@ pipeline {
 				}
             }
         }
-//		stage('Build Masterpiece') {
-//			steps {
-//				script{FailedStage = env.STAGE_NAME}
-//				echo 'Start stage Building Masterpiece...'
-//				script {
-//					if ( (env.gitlabSourceBranch == "master") ) {
-//						BuildProject("Win32", "Masterpiece", "PLATFORM.groupproj", "..\\")
-//					}
-//				}
-//			}
-//		}
 	// TEST ------> Сам по себе тест хранится в файлах TestComplete
         stage('Test') {
 			steps {
@@ -220,21 +209,8 @@ pipeline {
  	}
 }
 
-def ReadLastCommitMessage() {
-    script {
-		node('winnode') { 
-//			bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git log -1"
-			bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git log -1>LastCommitMessage.txt"
-			MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
-		}
-	}
-    MyFile = MyFile.split("\n")
-	Str = MyFile[4]
-}
-
 
 def GitCommandLine() {
-//	ReadLastCommitMessage()
 	echo 'Start Move Hash...........................'
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'

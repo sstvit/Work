@@ -130,17 +130,11 @@ pipeline {
 					else {
 						echo 'No merge request detected. Checking out current branch'
 						node("winnode"){
-//							try {
-//								checkout (checkoutPushParams)
-								if (env.gitlabTargetBranch == "Release") {checkout(checkoutDevOpsRepoRelease)}
-								if (env.gitlabTargetBranch == "Develop") {checkout(checkoutDevOpsRepo)}
-								if ((env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop")) {
-									bat "chcp 65001" + "\n" + "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
-								}
-//							}
-//							finally {	
-//								bat "echo ITs FINALY"
-//							}
+							if (env.gitlabTargetBranch == "Release") {checkout(checkoutDevOpsRepoRelease)}
+							if (env.gitlabTargetBranch == "Develop") {checkout(checkoutDevOpsRepo)}
+							if ((env.gitlabTargetBranch == "Release") | (env.gitlabTargetBranch == "Develop")) {
+								bat "chcp 65001" + "\n" + "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
+							}
 						}
 					}
 				}
@@ -285,39 +279,17 @@ pipeline {
  	}
 }
 
-def ReadLastCommitMessage() {
-    script {
-		node('winnode') { 
-//			bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git log -1"
-			bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git log -1>LastCommitMessage.txt"
-			MyFile = readFile "${gitlabSourceRepoName}\\LastCommitMessage.txt"
-		}
-	}
-    MyFile = MyFile.split("\n")
-	Str = MyFile[4]
-}
-
-
 def GitCommandLine() {
-//	ReadLastCommitMessage()
 	echo 'Start Move Hash...........................'
 	echo 'Start Move Hash......................................................'
 	echo 'Start Move Hash.................................................................................'
 	script {
 		if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 			node('winnode') {
-//				if ( (env.gitlabSourceBranch == "Release") & (env.gitlabSourceRepoName == "Retail") ) {
-//					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash ${Str} - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
-//					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-//					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-//					echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-//				}
-//				else {
-					bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
+				bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 				echo "Hash has been moved!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-//				}
 			}	
 		}
 	}
