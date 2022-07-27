@@ -83,7 +83,7 @@ pipeline {
 					if (env.gitlabMergeRequestId) {
 						node("winnode"){
 							BranchName = "Develop"
-								def checkoutEpicRepo = [$class: 'GitSCM',
+								def DevelopRepo = [$class: 'GitSCM',
 									branches: [
 										[name: BranchName]
 									],
@@ -98,7 +98,7 @@ pipeline {
 										[credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
 									]
 								]
-							checkout(checkoutEpicRepo)
+							checkout(DevelopRepo)
 							bat "chcp 65001" + "\n" + "git branch -a>branches.txt"
 							def RepoBranches = readFile "branches.txt"
 							if ( RepoBranches.contains("${gitlabTargetBranch}") ) {
@@ -109,7 +109,7 @@ pipeline {
 							}
 							echo "BranchName == " + BranchName
 							if (BranchName != "Develop") {
-								def checkoutEpicRepoSecond = [$class: 'GitSCM',
+								def EpicRepo = [$class: 'GitSCM',
 									branches: [
 										[name: BranchName]
 									],
@@ -124,7 +124,7 @@ pipeline {
 										[credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
 									]
 								]
-								checkout(checkoutEpicRepoSecond)
+								checkout(EpicRepo)
 							}
 							bat "chcp 65001" + "\n" + "git pull origin ${BranchName}"
 							echo "-------------------------------- End Of Checkout WORK ${BranchName} --------------------------------"
