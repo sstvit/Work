@@ -255,6 +255,7 @@ pipeline {
 			WriteParametrs()
 		}
  	}
+}
 
 def TestCompleteRunnerAtNode(){
 	node("winnode"){
