@@ -101,7 +101,7 @@ pipeline {
 							checkout(DevelopRepo)
 							bat "chcp 65001" + "\n" + "git branch -a>branches.txt"
 							def RepoBranches = readFile "branches.txt"
-							if ( RepoBranches.contains("${gitlabTargetBranch}") ) {
+							if ( RepoBranches.contains("origin/${gitlabTargetBranch}") ) {
 								BranchName = gitlabTargetBranch
 							}
 							else {
@@ -196,33 +196,50 @@ pipeline {
             }
         }
     }
+	
 		// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
-		success {	     
+		success {
 			script {
 				if (env.gitlabMergeRequestState == "opened") {
-					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
 					addGitLabMRComment(comment: 'The Jenkins Pipeline success in Job: ' + "${JOB_NAME}")
 					echo "The Jenkins Pipeline success in Job: ${JOB_NAME}"
-//					acceptGitLabMR()
-				jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+					if ( (JiraHost[0] == 'SHP') | (JiraHost[0] == 'MP') | (JiraHost[0] == 'ADV') | (JiraHost[0] == 'TD') ) {
+						jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to CODE REVIEW", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+						jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
+					}
 				}
 			}
 			script {
 				if (env.gitlabMergeRequestState == "merged") {
-					jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+						if (env.gitlabTargetRepoName == "Work") {
+							addGitLabMRComment(comment: "Deploy SUCCSESSFULY ended")
+							echo "Deploy SUCCSESSFULY ended"
+						}
+						if ( (JiraHost[0] == 'SHP') | (JiraHost[0] == 'MP') | (JiraHost[0] == 'ADV') | (JiraHost[0] == 'TD') ) {
+							jiraAddComment comment: "This task has been connected to ${JiraID}, and moved to DONE", idOrKey: "${JiraID}", site: 'https://mega-team.atlassian.net/'
+							jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Cloners'
+						}
+					}
 				}
-			}
-			jiraLinkIssues inwardKey: "${JiraID}", outwardKey: 'TD-6', site: 'https://mega-team.atlassian.net/', type: 'Relates'
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'success'
+//			acceptGitLabMR()
+//			ReadLoggerFile("BuildLog.txt")
+//			script{
+//				node("winnode"){
+//					ErrorLogPathForRead = readFile "${ErrorLogPath}"
+//					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
+//				}
+//			}
 		}
-		failure {	      
+		failure {
 			ReadLoggerFile("BuildLog.txt")
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'	 
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 			script{
 				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
 				if (FailedStage == 'Test') {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:	  " + "\n" + "${FailureLog}")
 					ReadLogFile("FAILURE")
 				}
 				else {
@@ -232,13 +249,12 @@ pipeline {
 					ErrorLogPathForRead = readFile "${ErrorLogPath}"
 					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
 				}
-			}			
+			}
 		}
 		always {
 			WriteParametrs()
 		}
  	}
-}
 
 def TestCompleteRunnerAtNode(){
 	node("winnode"){
@@ -303,8 +319,10 @@ def ReadLoggerFile(PathToFile){
 def WriteParametrs() {
 	echo "***************************************** ЗНАЧЕНИЕ ВАЖНЫХ ПАРАМЕТРОВ *****************************************"
 	echo "Статус Job 		---------------------------------------------	" + env.gitlabMergeRequestState
-	echo "Значение JiraID		---------------------------------------------	${JiraID}"
+	echo "Work BranchName		---------------------------------------------	" + BranchName
 	echo "Текст Тайтла		---------------------------------------------	${TitleOfMR}"
+	echo "Значение JiraID		---------------------------------------------	${JiraID}"
+	echo "JiraHost		---------------------------------------------	" + JiraHost
 	echo "Пользователь		---------------------------------------------	" + env.gitlabUserName 
 	echo "Из какой ветки		---------------------------------------------	" + env.gitlabSourceBranch
 	echo "В какую ветку		---------------------------------------------	" + env.gitlabTargetBranch
