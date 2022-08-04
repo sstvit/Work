@@ -62,7 +62,7 @@ def PullIfBranchExists(RepoName) {
 			echo "RepoBranches.contains(origin/${gitlabTargetBranch})  --- gitlabTargetBranch"
 //			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
 //			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabSourceBranch}"
-			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git checkout ${gitlabTargetBranch}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git merge origin ${gitlabSourceBranch}" + "\n" + "git pull origin ${gitlabSourceBranch}"
+			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git checkout ${gitlabTargetBranch}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git merge origin/${gitlabSourceBranch}" + "\n" + "git pull origin ${gitlabSourceBranch}"
 		}
 	}
 	else {
