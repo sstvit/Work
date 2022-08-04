@@ -62,7 +62,7 @@ def PullIfBranchExists(RepoName) {
 			echo "RepoBranches.contains(origin/${gitlabTargetBranch})  --- gitlabTargetBranch"
 //			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
 //			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabSourceBranch}"
-			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git checkout ${gitlabTargetBranch}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git checkout ${gitlabSourceBranch}" + "\n" + "git pull origin ${gitlabSourceBranch}"
+			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git checkout ${gitlabTargetBranch}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git merge origin ${gitlabSourceBranch}" + "\n" + "git pull origin ${gitlabSourceBranch}"
 		}
 	}
 	else {
@@ -260,21 +260,28 @@ pipeline {
 //			}
 		}
 		failure {
-			ReadLoggerFile("BuildLog.txt")
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'	 
-			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 			script{
-				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
-				if (FailedStage == 'Test') {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:	  " + "\n" + "${FailureLog}")
-					ReadLogFile("FAILURE")
+				if ( FailedStage == "Checkout branch" ) {
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:	  " + "\n" + "CONFLICT")
 				}
 				else {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
-				}
-				node("winnode"){
-					ErrorLogPathForRead = readFile "${ErrorLogPath}"
-					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
+					ReadLoggerFile("BuildLog.txt")
+					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'	 
+					echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
+					script{
+						def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+						if (FailedStage == 'Test') {
+							addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:	  " + "\n" + "${FailureLog}")
+							ReadLogFile("FAILURE")
+						}
+						else {
+							addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
+						}
+						node("winnode"){
+							ErrorLogPathForRead = readFile "${ErrorLogPath}"
+							addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
+						}
+					}
 				}
 			}
 		}
