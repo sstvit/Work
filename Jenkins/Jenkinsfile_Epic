@@ -274,7 +274,7 @@ pipeline {
 //			}
 		}
 		failure {
-			if (FailedStage == 'Checkout branch') {
+			if ( "${FailedStage}" == "Checkout branch") {
 				addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:	  " + "\n" + "CONFLICT")
 			}
 			else {
