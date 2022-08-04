@@ -64,9 +64,12 @@ def PullIfBranchExists(RepoName) {
 //			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabSourceBranch}"
 			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git checkout ${gitlabTargetBranch}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git merge origin/${gitlabSourceBranch}" + "\n" + "git pull origin ${gitlabSourceBranch}"
 		}
+		else {
+			echo "RepoBranches. not contains(origin/${gitlabTargetBranch})  --- gitlabTargetBranch"
+		}
 	}
 	else {
-		echo "RepoBranches. not contains(${gitlabSourceBranch})  --- gitlabSourceBranch"
+		echo "RepoBranches. not contains(origin/${gitlabSourceBranch})  --- gitlabSourceBranch"
 	}
 }
 
