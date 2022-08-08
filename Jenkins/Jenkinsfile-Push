@@ -53,6 +53,16 @@ def checkoutMergeParams = [$class: 'GitSCM',
 	]
 ]
 
+def checkoutPushParams = [$class: 'GitSCM',	
+	branches: scm.branches,
+	extensions: [
+		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules: false], 
+		[$class: 'PruneStaleBranch'],
+		[$class: 'CleanCheckout']
+	],
+	userRemoteConfigs: scm.userRemoteConfigs
+]
+
 pipeline {
 	agent any
 	environment {
@@ -73,7 +83,7 @@ pipeline {
 						}
 						else {
 							echo 'Push detected'
-							checkout(checkoutMergeParams)
+							checkout(checkoutPushParams)
 							bat "chcp 65001" + "\n" + "git submodule foreach>All_submodules.txt"
 							def All_submodules = readFile "All_submodules.txt"
 							All_submodules = All_submodules.split("\n")
@@ -182,6 +192,7 @@ pipeline {
 				echo 'Start stage Move Hash...'
 				script{FailedStage = env.STAGE_NAME}
 				script {
+					checkout(checkoutPushParams)
 					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") | (env.gitlabSourceBranch == "DevOps_Develop") ) {
 						echo "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 						GitCommandLine()
