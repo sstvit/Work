@@ -37,6 +37,22 @@ def checkoutTargetBranch = [$class: 'GitSCM',
 	]
 ]
 
+def checkoutMergeParams = [$class: 'GitSCM',
+	branches: [
+		[name: env.gitlabSourceBranch]
+	],
+	extensions: [
+		[$class: 'SubmoduleOption', disableSubmodules: false, parentCredentials: true, recursiveSubmodules: true, reference: '', timeout: 60, trackingSubmodules: false], 
+		[$class: 'PruneStaleBranch'],
+		[$class: 'CleanCheckout'],
+		[$class: 'PreBuildMerge', options: [fastForwardMode: 'NO_FF', mergeRemote: 'origin', mergeTarget: env.gitlabTargetBranch]]
+	],
+	submoduleCfg: [], 
+	userRemoteConfigs: [
+		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
+	]
+]
+
 pipeline {
 	agent any
 	environment {
@@ -57,7 +73,7 @@ pipeline {
 						}
 						else {
 							echo 'Push detected'
-							checkout(checkoutTargetBranch)
+							checkout(checkoutMergeParams)
 							bat "chcp 65001" + "\n" + "git submodule foreach>All_submodules.txt"
 							def All_submodules = readFile "All_submodules.txt"
 							All_submodules = All_submodules.split("\n")
