@@ -48,25 +48,27 @@ pipeline {
     stages {
 		stage('Synch Checkout') {
 			steps {
-				FailedStage = env.STAGE_NAME
-				if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
-					if (env.gitlabMergeRequestId) {
-						echo 'Merge request detected'
-						echo 'BAD TRIGGER FROM GITLAB'
-					}
-					else {
-						echo 'Push detected'
-						checkout(checkoutTargetBranch)
-						bat "chcp 65001" + "\n" + "git submodule foreach>All_submodules.txt"
-						def All_submodules = readFile "All_submodules.txt"
-						All_submodules = All_submodules.split("\n")
-						for (int i = 0; i < All_submodules.length; i++) {
-							if (All_submodules[i].contains("'")) {
-								LineOfSubmodule = All_submodules[i].split("'")
-								RepoName = LineOfSubmodule[1]
-								echo "-------------------------------- Start Checkout ${RepoName} --------------------------------"
-								bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
-								echo "--------------------------------------------------------------------------------------------------------------------------------"
+				script{
+					FailedStage = env.STAGE_NAME
+					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+						if (env.gitlabMergeRequestId) {
+							echo 'Merge request detected'
+							echo 'BAD TRIGGER FROM GITLAB'
+						}
+						else {
+							echo 'Push detected'
+							checkout(checkoutTargetBranch)
+							bat "chcp 65001" + "\n" + "git submodule foreach>All_submodules.txt"
+							def All_submodules = readFile "All_submodules.txt"
+							All_submodules = All_submodules.split("\n")
+							for (int i = 0; i < All_submodules.length; i++) {
+								if (All_submodules[i].contains("'")) {
+									LineOfSubmodule = All_submodules[i].split("'")
+									RepoName = LineOfSubmodule[1]
+									echo "-------------------------------- Start Checkout ${RepoName} --------------------------------"
+									bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
+									echo "--------------------------------------------------------------------------------------------------------------------------------"
+								}
 							}
 						}
 					}
