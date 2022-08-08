@@ -33,7 +33,7 @@ def checkoutTargetBranch = [$class: 'GitSCM',
 	],
 	submoduleCfg: [], 
 	userRemoteConfigs: [
-		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
+		[credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
 	]
 ]
 
@@ -49,7 +49,7 @@ def checkoutMergeParams = [$class: 'GitSCM',
 	],
 	submoduleCfg: [], 
 	userRemoteConfigs: [
-		[credentialsId: credentialsId, url: env.gitlabTargetRepoSshURL]
+		[credentialsId: credentialsId, url: "git@git-data.ru:Stash/Work.git"]
 	]
 ]
 
