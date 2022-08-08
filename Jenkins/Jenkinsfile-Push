@@ -46,7 +46,7 @@ pipeline {
 	// Checkout RootRepo BuildBranch and then ----------------> checkout Source branch From target repository
 		
     stages {
-		stage(Synch Checkout) {
+		stage('Synch Checkout') {
 			FailedStage = env.STAGE_NAME
 			if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
 				if (env.gitlabMergeRequestId) {
