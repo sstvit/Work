@@ -25,6 +25,8 @@ else {
 	JiraHost = "TD"
 }
 
+BranchName = "skip this job"
+
 ErrorLogPath = "ErrorLog.txt"
 
 def FailedStage
