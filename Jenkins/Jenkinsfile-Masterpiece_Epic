@@ -225,9 +225,13 @@ pipeline {
 		// TEST ------> Сам по себе тест хранится в файлах TestComplete
         stage('Test') {
 			steps {
-				script{FailedStage = env.STAGE_NAME}
-				echo 'Testing by TestComplete..'
-				TestCompleteRunnerAtNode()
+				script{	
+					if (env.gitlabMergeRequestState == "opened") {
+						script{FailedStage = env.STAGE_NAME}
+						echo 'Testing by TestComplete..'
+						TestCompleteRunnerAtNode()
+					}
+				}
             }
         }
     }
