@@ -87,7 +87,7 @@ pipeline {
 	}
 	// Checkout RootRepo BuildBranch and then ----------------> checkout Source branch From target repository
 		
-    stages {
+	stages {
 		stage('Checkout branch') {
 			steps { 
 				script {
@@ -111,62 +111,62 @@ pipeline {
 				echo 'Start stage Clean all...'
 				build job: 'CleaningJob'
 				echo 'All is clean'
-            }
-        }
-		stage('Build DevExpressRTL') {
-            steps {
-				script{FailedStage = env.STAGE_NAME}				
-				echo 'Start stage Building DevExpressRTL...'
-				script {
-					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "DevExpress", "rtlRS26.groupproj", "..\\")
-					}
-				}
-            }
-        }
-		stage('Build DevExpressDCL') {
-            steps {
-				script{FailedStage = env.STAGE_NAME}
-				echo 'Start stage Building DevExpressDCL...'
-				script {
-					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "DevExpress", "dclRS26.groupproj", "..\\")
-					}
-				}
-            }
-        }
-		stage('Build ThirdPartyRTL') {
-            steps {
-				script{FailedStage = env.STAGE_NAME}
-				echo 'Start stage Building ThirdPartyRTL...'
-				script {
-					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "FastReport\\..\\", "RTL.groupproj", "FastReport\\..\\")
-					}
-				}
-            }
-        }
-		stage('Build ThirdPartyDCL') {
-            steps {
-				script{FailedStage = env.STAGE_NAME}
-				echo 'Start stage Building ThirdPartyDCL... '
-				script {
-					if ( (env.gitlabSourceBranch == "master") ) {
-						BuildProject("Win32", "FastReport\\..\\", "DCL.groupproj", "FastReport\\..\\")
-					}
-				}
-            }
-        }
-	// TEST ------> Сам по себе тест хранится в файлах TestComplete
-        stage('Test') {
-			steps {
-				script{FailedStage = env.STAGE_NAME}
-				echo 'Testing by TestComplete..'
-				echo 'Now TestComplete disabled'
-            }
+			}
 		}
-	stage('Move Hash if Merged') {
-            steps {
+//		stage('Build DevExpressRTL') {
+//			steps {
+//				script{FailedStage = env.STAGE_NAME}				
+//				echo 'Start stage Building DevExpressRTL...'
+//				script {
+//					if ( (env.gitlabSourceBranch == "master") ) {
+//						BuildProject("Win32", "DevExpress", "rtlRS26.groupproj", "..\\")
+//					}
+//				}
+//			}
+//		}
+//		stage('Build DevExpressDCL') {
+//			steps {
+//				script{FailedStage = env.STAGE_NAME}
+//				echo 'Start stage Building DevExpressDCL...'
+//				script {
+//					if ( (env.gitlabSourceBranch == "master") ) {
+//						BuildProject("Win32", "DevExpress", "dclRS26.groupproj", "..\\")
+//					}
+//				}
+//			}
+//		}
+//		stage('Build ThirdPartyRTL') {
+//			steps {
+//				script{FailedStage = env.STAGE_NAME}
+//				echo 'Start stage Building ThirdPartyRTL...'
+//				script {
+//					if ( (env.gitlabSourceBranch == "master") ) {
+//						BuildProject("Win32", "FastReport\\..\\", "RTL.groupproj", "FastReport\\..\\")
+//					}
+//				}
+//			}
+//		}
+//		stage('Build ThirdPartyDCL') {
+//			steps {
+//				script{FailedStage = env.STAGE_NAME}
+//				echo 'Start stage Building ThirdPartyDCL... '
+//				script {
+//					if ( (env.gitlabSourceBranch == "master") ) {
+//						BuildProject("Win32", "FastReport\\..\\", "DCL.groupproj", "FastReport\\..\\")
+//					}
+//				}
+//			}
+//		}
+//	// TEST ------> Сам по себе тест хранится в файлах TestComplete
+//		stage('Test') {
+//			steps {
+//				script{FailedStage = env.STAGE_NAME}
+//				echo 'Testing by TestComplete..'
+//				echo 'Now TestComplete disabled'
+//			}
+//		}
+	stage('Move Hash') {
+			steps {
 				echo 'Start stage Move Hash...'
 				script{FailedStage = env.STAGE_NAME}
 				script {
@@ -186,12 +186,12 @@ pipeline {
 		}
 		failure {
 			ReadLoggerFile("BuildLog.txt")
-			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'     
+			updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'	 
 			echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 			script{
 				def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
 				if (FailedStage == 'Test') {
-					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:      " + "\n" + "${FailureLog}")
+					addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:	  " + "\n" + "${FailureLog}")
 					ReadLogFile("FAILURE")
 				}
 				else {
@@ -245,7 +245,7 @@ def TestCompleteRunnerAtNode(){
 
 def StartBatchTestComplete(){
 	echo 'TestCompleteRunner started..'
-    def rsvsrbat = "Jenkins\\Tools\\DoubleInstall.bat"
+	def rsvsrbat = "Jenkins\\Tools\\DoubleInstall.bat"
 	bat "${rsvsrbat}"
 	echo 'TestCompleteRunner successfuly ended !'
 }
