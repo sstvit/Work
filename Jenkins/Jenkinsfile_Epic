@@ -167,46 +167,56 @@ pipeline {
 		}
 		stage('Build DevExpressRTL') {
 			steps {
-				if (env.gitlabMergeRequestState == "opened") {
-					echo 'Start stage Building DevExpressRTL...'
-					script{FailedStage = env.STAGE_NAME}				
-					BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
+				script{	
+					if (env.gitlabMergeRequestState == "opened") {
+						echo 'Start stage Building DevExpressRTL...'
+						script{FailedStage = env.STAGE_NAME}				
+						BuildProject("Win32", "ThirdParty\\DevExpress", "rtlRS26.groupproj", "..\\..\\")
+					}
 				}
 			}
 		}
 		stage('Build DevExpressDCL') {
 			steps {
-				if (env.gitlabMergeRequestState == "opened") {
-					echo 'Start stage Building DevExpressDCL...'
-					script{FailedStage = env.STAGE_NAME}
-					BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
+				script{
+					if (env.gitlabMergeRequestState == "opened") {
+						echo 'Start stage Building DevExpressDCL...'
+						script{FailedStage = env.STAGE_NAME}
+						BuildProject("Win32", "ThirdParty\\DevExpress", "dclRS26.groupproj", "..\\..\\")
+					}
 				}
 			}
 		}
 		stage('Build ThirdPartyRTL') {
 			steps {
-				if (env.gitlabMergeRequestState == "opened") {
-					echo 'Start stage Building ThirdPartyRTL...'
-					script{FailedStage = env.STAGE_NAME}
-					BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
+				script{
+					if (env.gitlabMergeRequestState == "opened") {
+						echo 'Start stage Building ThirdPartyRTL...'
+						script{FailedStage = env.STAGE_NAME}
+						BuildProject("Win32", "ThirdParty", "RTL.groupproj", "..\\")
+					}
 				}
 			}
 		}
 		stage('Build ThirdPartyDCL') {
 			steps {
-				if (env.gitlabMergeRequestState == "opened") {
-					echo 'Start stage Building ThirdPartyDCL...'
-					script{FailedStage = env.STAGE_NAME}
-					BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
+				script{
+					if (env.gitlabMergeRequestState == "opened") {
+						echo 'Start stage Building ThirdPartyDCL...'
+						script{FailedStage = env.STAGE_NAME}
+						BuildProject("Win32", "ThirdParty", "DCL.groupproj", "..\\")
+					}
 				}
 			}
 		}
 		stage('Build Shop') {
 			steps {
-				if (env.gitlabMergeRequestState == "opened") {
-					echo 'Start stage Building Shop...'
-					script{FailedStage = env.STAGE_NAME}
-					BuildProject("Win32", "Retail\\..\\", "WORK.groupproj", "Retail\\..\\")
+				script{
+					if (env.gitlabMergeRequestState == "opened") {
+						echo 'Start stage Building Shop...'
+						script{FailedStage = env.STAGE_NAME}
+						BuildProject("Win32", "Retail\\..\\", "WORK.groupproj", "Retail\\..\\")
+					}
 				}
 			}
 		}
