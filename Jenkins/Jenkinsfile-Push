@@ -75,25 +75,27 @@ pipeline {
 		stage('Synch Checkout') {
 			steps {
 				script{
-					FailedStage = env.STAGE_NAME
-					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
-						if (env.gitlabMergeRequestId) {
-							echo 'Merge request detected'
-							echo 'BAD TRIGGER FROM GITLAB'
-						}
-						else {
-							echo 'Push detected'
-							checkout(checkoutMergeParams)
-							bat "chcp 65001" + "\n" + "git submodule foreach>All_submodules.txt"
-							def All_submodules = readFile "All_submodules.txt"
-							All_submodules = All_submodules.split("\n")
-							for (int i = 0; i < All_submodules.length; i++) {
-								if (All_submodules[i].contains("'")) {
-									LineOfSubmodule = All_submodules[i].split("'")
-									RepoName = LineOfSubmodule[1]
-									echo "-------------------------------- Start Checkout ${RepoName} --------------------------------"
-									bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
-									echo "--------------------------------------------------------------------------------------------------------------------------------"
+					node("winnode"){
+						FailedStage = env.STAGE_NAME
+						if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+							if (env.gitlabMergeRequestId) {
+								echo 'Merge request detected'
+								echo 'BAD TRIGGER FROM GITLAB'
+							}
+							else {
+								echo 'Push detected'
+								checkout(checkoutMergeParams)
+								bat "chcp 65001" + "\n" + "git submodule foreach>All_submodules.txt"
+								def All_submodules = readFile "All_submodules.txt"
+								All_submodules = All_submodules.split("\n")
+								for (int i = 0; i < All_submodules.length; i++) {
+									if (All_submodules[i].contains("'")) {
+										LineOfSubmodule = All_submodules[i].split("'")
+										RepoName = LineOfSubmodule[1]
+										echo "-------------------------------- Start Checkout ${RepoName} --------------------------------"
+										bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
+										echo "--------------------------------------------------------------------------------------------------------------------------------"
+									}
 								}
 							}
 						}
@@ -192,21 +194,23 @@ pipeline {
 				echo 'Start stage Move Hash...'
 				script{FailedStage = env.STAGE_NAME}
 				script {
-					if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
-						checkout(checkoutMergeParams)
-						bat "chcp 65001" + "\n" + "git submodule foreach>All_submodules.txt"
-						def All_submodules = readFile "All_submodules.txt"
-						All_submodules = All_submodules.split("\n")
-						for (int i = 0; i < All_submodules.length; i++) {
-							if (All_submodules[i].contains("'")) {
-								LineOfSubmodule = All_submodules[i].split("'")
-								RepoName = LineOfSubmodule[1]
-								echo "-------------------------------- Start Checkout ${RepoName} --------------------------------"
-								bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
-								echo "--------------------------------------------------------------------------------------------------------------------------------"
+					node("winnode"){
+						if ( (env.gitlabSourceBranch == "Develop") | (env.gitlabSourceBranch == "Release") ) {
+							checkout(checkoutMergeParams)
+							bat "chcp 65001" + "\n" + "git submodule foreach>All_submodules.txt"
+							def All_submodules = readFile "All_submodules.txt"
+							All_submodules = All_submodules.split("\n")
+							for (int i = 0; i < All_submodules.length; i++) {
+								if (All_submodules[i].contains("'")) {
+									LineOfSubmodule = All_submodules[i].split("'")
+									RepoName = LineOfSubmodule[1]
+									echo "-------------------------------- Start Checkout ${RepoName} --------------------------------"
+									bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
+									echo "--------------------------------------------------------------------------------------------------------------------------------"
+								}
 							}
+							bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 						}
-						bat "cd/d ${gitlabSourceRepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "cd .." + "\n" + /git commit -a -m "AUTO-Hash - ${gitlabSourceRepoName}"/ + "\n" + "git push origin HEAD:${gitlabTargetBranch}"
 					}
 				}
 			}
