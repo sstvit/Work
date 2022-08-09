@@ -104,7 +104,7 @@ pipeline {
 							checkout(DevelopRepo)
 							bat "chcp 65001" + "\n" + "git branch -a>branches.txt"
 							def RepoBranches = readFile "branches.txt"
-							if ( RepoBranches.contains("${gitlabTargetBranch}") ) {
+							if ( RepoBranches.contains("origin/${gitlabTargetBranch}") ) {
 								BranchName = gitlabTargetBranch
 							}
 							else {

@@ -62,7 +62,7 @@ def PullIfBranchExists(RepoName) {
 			echo "RepoBranches.contains(origin/${gitlabTargetBranch})  --- gitlabTargetBranch"
 //			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabTargetBranch}"
 //			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git pull origin ${gitlabSourceBranch}"
-			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git checkout ${gitlabTargetBranch}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git merge origin/${gitlabSourceBranch}" + "\n" + "git pull origin ${gitlabSourceBranch}"
+			bat "chcp 65001" + "\n" + "cd/d ${RepoName}" + "\n" + "git checkout origin/${gitlabTargetBranch}" + "\n" + "git pull origin ${gitlabTargetBranch}" + "\n" + "git merge origin/${gitlabSourceBranch}" + "\n" + "git pull origin ${gitlabSourceBranch}"
 		}
 		else {
 			echo "RepoBranches. not contains(origin/${gitlabTargetBranch})  --- gitlabTargetBranch"
@@ -104,7 +104,7 @@ pipeline {
 							checkout(DevelopRepo)
 							bat "chcp 65001" + "\n" + "git branch -a>branches.txt"
 							def RepoBranches = readFile "branches.txt"
-							if ( RepoBranches.contains("${gitlabTargetBranch}") ) {
+							if ( RepoBranches.contains("origin/${gitlabTargetBranch}") ) {
 								BranchName = gitlabTargetBranch
 							}
 							else {
@@ -155,14 +155,11 @@ pipeline {
 				}
 			}
 		}
-	// Clean all стоит временно. Пока не решиться вопрос с конфликтом Masterpiece и Work 
+
 		stage('Clean all') {
 			steps {
 				WriteParametrs()
-//				bat "Jenkins\\Tools\\BDSTaskKill.bat"
 				script{FailedStage = env.STAGE_NAME}
-//				echo 'Start stage Clean all...'
-//				build job: 'CleaningJob'
 				echo 'All is clean'
             }
         }
