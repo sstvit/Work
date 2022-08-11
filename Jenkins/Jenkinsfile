@@ -235,7 +235,7 @@ pipeline {
 							bat "${cleanShopexe}"
 							echo 'Copying exe file from default folder to other location'
 							node ("winnode") {
-	// На данный момент место для экзешника прибито на диск D (сейчас ${DeployLocation} = "S:\\Retail\\Test")
+	// На данный момент место для экзешника прибито на диск S (сейчас ${DeployLocation} = "S:\\Retail\\Test")
 	// Пути в директорию для сохранения файла прописанны тут (копирование сбилженного экзешника в нужную папку)
 	// В процедуре удаления старого одноименного файла Shop.exe (описание в вверху)
 	// И в файле Deployer.ini 
@@ -259,8 +259,7 @@ pipeline {
 			steps {
 				script{FailedStage = env.STAGE_NAME}
 				echo 'Testing by TestComplete..'
-//				TestCompleteRunnerAtNode()
-				echo 'Now TestComplete disconnected'
+				TestCompleteRunnerAtNode()
 			}
 		}
 	}
@@ -348,7 +347,7 @@ def TestCompleteRunnerAtNode(){
 
 def StartBatchTestComplete(){
 	echo 'TestCompleteRunner started..'
-	def rsvsrbat = "Jenkins\\Tools\\DoubleInstall.bat"
+	def rsvsrbat = "Jenkins\\Tools\\StartShop_ShopRetail.bat"
 	bat "${rsvsrbat}"
 	echo 'TestCompleteRunner successfuly ended !'
 }
