@@ -1,4 +1,6 @@
-cd/d D:\View\Develop\Work ::Укажите свой путь к папке Work
+::cd/d D:\View\Develop\Work ::Укажите свой путь к папке Work
+cd ..
+cd ..
 git checkout "Develop"
 git pull origin Develop
 cd Adv
@@ -104,8 +106,8 @@ git checkout "FMX"
 git pull origin FMX
 cd ..
 cd MVC   
-git checkout "master"
-git pull origin master
+git checkout "SMSAero"
+git pull origin SMSAero
 cd ..
 cd ODAC  
 git checkout "11.2.5"

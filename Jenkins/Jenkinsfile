@@ -313,10 +313,10 @@ pipeline {
 					updateGitlabCommitStatus name: "${JOB_NAME}", state: 'failed'	 
 					echo "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}"
 					script{
-						def FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+						def FailureLog = readFile "TCLog.txt"
 						if (FailedStage == 'Test') {
 							addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}:	  " + "\n" + "${FailureLog}")
-							ReadLogFile("FAILURE")
+							ReadTCLog()
 						}
 						else {
 							addGitLabMRComment(comment: "The Jenkins Pipeline FAILURE in Job: ${JOB_NAME} in stage: ${FailedStage}")
@@ -365,10 +365,10 @@ def rsvsrbat = "chcp 65001" + "\n" + """@call "C:\\Program Files (x86)\\Embarcad
 	}
 }
 
-def ReadLogFile(PostStatus){
+def ReadTCLog(){
 	node("winnode"){
-			echo "Start ReadLogFile......................................."
-			FailureLog = readFile "D:\\Repo\\Logs\\1.txt"
+			echo "Start ReadTCLog......................................."
+			FailureLog = readFile "TCLog.txt"
 			echo FailureLog 
 	}
 }
