@@ -85,7 +85,7 @@ pipeline {
 			steps {
 				script {
 					if (env.gitlabMergeRequestState == "opened") {
-						FailedStage = env.gitlabMergeRequestState
+						FailedStage = env.STAGE_NAME
 						if (env.gitlabMergeRequestId) {
 							node("winnode"){
 								BranchName = "Develop"
