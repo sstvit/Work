@@ -222,6 +222,18 @@ pipeline {
 				}
 			}
 		}
+	// TEST ------> Сам по себе тест хранится в файлах TestComplete
+		stage('Test') {
+			steps {
+				script{
+					FailedStage = env.STAGE_NAME
+					if (env.gitlabMergeRequestState == "opened") {
+						echo 'Testing by TestComplete..'
+						TestCompleteRunnerAtNode()
+					}
+				}
+			}
+		}
 		stage('Deploy') {
 			steps {
 				script{FailedStage = env.STAGE_NAME}
@@ -253,20 +265,8 @@ pipeline {
 				echo "End Deploy stage"
 			}
 		}
-
-	// TEST ------> Сам по себе тест хранится в файлах TestComplete
-		stage('Test') {
-			steps {
-				script{
-					FailedStage = env.STAGE_NAME
-					if (env.gitlabMergeRequestState == "opened") {
-						echo 'Testing by TestComplete..'
-						TestCompleteRunnerAtNode()
-					}
-				}
-			}
-		}
 	}
+
 
 	// POST CHAPTER  ---  Changing CommitStatus for used repo in Global Setings of GitLab Plugin
 	post{
