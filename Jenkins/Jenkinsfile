@@ -158,6 +158,7 @@ pipeline {
 					}
 				}
 			}
+			jiraSendBuildInfo() 
 		}
 
 		stage('Clean all') {
@@ -166,6 +167,7 @@ pipeline {
 				script{FailedStage = env.STAGE_NAME}
 				echo 'All is clean'
 			}
+			jiraSendBuildInfo() 
 		}
 		stage('Build DevExpressRTL') {
 			steps {
@@ -177,6 +179,7 @@ pipeline {
 					}
 				}
 			}
+			jiraSendBuildInfo() 
 		}
 		stage('Build DevExpressDCL') {
 			steps {
@@ -188,6 +191,7 @@ pipeline {
 					}
 				}
 			}
+			jiraSendBuildInfo() 
 		}
 		stage('Build ThirdPartyRTL') {
 			steps {
@@ -199,6 +203,7 @@ pipeline {
 					}
 				}
 			}
+			jiraSendBuildInfo() 
 		}
 		stage('Build ThirdPartyDCL') {
 			steps {
@@ -210,6 +215,7 @@ pipeline {
 					}
 				}
 			}
+			jiraSendBuildInfo() 
 		}
 		stage('Build Shop') {
 			steps {
@@ -221,6 +227,7 @@ pipeline {
 					}
 				}
 			}
+			jiraSendBuildInfo() 
 		}
 	// TEST ------> Сам по себе тест хранится в файлах TestComplete
 		stage('Test') {
@@ -233,6 +240,7 @@ pipeline {
 					}
 				}
 			}
+			jiraSendBuildInfo() 
 		}
 		stage('Deploy') {
 			steps {
@@ -302,6 +310,7 @@ pipeline {
 //					addGitLabMRComment(comment: "The Jenkins Pipeline failed in " + "${JOB_NAME}" + "----------" + "${ErrorLogPathForRead}")
 //				}
 //			}
+//			jiraSendBuildInfo() 
 		}
 		failure {
 			script{
@@ -328,6 +337,7 @@ pipeline {
 					}
 				}
 			}
+//			jiraSendBuildInfo() 
 		}
 		always {
 			WriteParametrs()
