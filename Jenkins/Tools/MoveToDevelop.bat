@@ -61,6 +61,10 @@ cd BarcodeStudio
 git checkout "master"
 git pull origin master
 cd ..
+cd CustomContainersPack
+git checkout "master"
+git pull origin master
+cd ..
 cd DevExpress 
 git checkout "master"
 git pull origin master
