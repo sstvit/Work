@@ -26,3 +26,6 @@
 	path = Tools
 	url = git@git-data.ru:tools/Tools.git
 	branch = master
+[submodule "Test"]
+	path = Test
+	url = git@git-data.ru:Tests/Test.git
