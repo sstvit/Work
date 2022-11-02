@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<PersonalityInfo>
+		<Option>
+			<Option Name="Personality" Type="String">Default.Personality</Option>
+			<Option Name="ProjectType" Type="String"></Option>
+			<Option Name="Version" Type="String">1.0</Option>
+			<Option Name="GUID" Type="String">{E3F6DAA0-D557-4BF7-8EBE-BEA0262056A7}</Option>
+		</Option>
+	</PersonalityInfo>
+	<Default.Personality>  <Projects ActiveProject="TeeLanguage911.bpl">
+      <Projects Name="Tee911.bpl" Type="String">Tee911.bdsproj</Projects>
+      <Projects Name="TeeUI911.bpl" Type="String">TeeUI911.bdsproj</Projects>
+      <Projects Name="TeeDB911.bpl" Type="String">TeeDB911.bdsproj</Projects>
+      <Projects Name="TeePro911.bpl" Type="String">TeePro911.bdsproj</Projects>
+      <Projects Name="TeeLanguage911.bpl" Type="String">TeeLanguage911.bdsproj</Projects>
+      <Projects Name="TeeGL911.bpl" Type="String">TeeGL911.bdsproj</Projects>
+      <Projects Name="TeeImage911.bpl" Type="String">TeeImage911.bdsproj</Projects>
+      <Projects Name="DclTeePro911.bpl" Type="String">DclTeePro911.bdsproj</Projects>
+      <Projects Name="Targets" Type="String">Tee911.bpl TeeUI911.bpl TeeDB911.bpl TeePro911.bpl TeeLanguage911.bpl TeeGL911.bpl TeeImage911.bpl DclTeePro911.bpl</Projects>
+    </Projects>
+    <Dependencies/>
+  </Default.Personality>
+</BorlandProject>

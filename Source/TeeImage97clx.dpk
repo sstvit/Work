@@ -1,0 +1,50 @@
+package TeeImage97Clx;
+
+{$R *.RES}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $53200000}
+{$DESCRIPTION 'TeeChart Pro 2021 CLX Graphic Exporting formats'}
+{$IMPLICITBUILD OFF}
+{$DEFINE CLX}
+
+requires
+  visualclx,
+  TeeUI97Clx,
+  Tee97Clx,
+  TeePro97Clx;
+
+contains
+  TeeJPEG in 'TeeJPEG.pas',
+  TeePNG in 'TeePNG.pas', {TeePNGOptions}
+  TeeSVGCanvas in 'TeeSVGCanvas.pas',
+  TeeSVGCanvasEditor in 'TeeSVGCanvasEditor.pas',
+  TeePDFCanvas in 'TeePDFCanvas.pas',
+  TeePDFOptions in 'TeePDFOptions.pas' {PDFOptions},
+  TeePSCanvas in 'TeePSCanvas.pas',
+  TeeVMLCanvas in 'TeeVMLCanvas.pas',
+  TeeXAMLCanvas in 'TeeXAMLCanvas.pas',
+  TeeXAMLCanvasEditor in 'TeeXAMLCanvasEditor.pas',
+  TeeHTML5Canvas in 'TeeHTML5Canvas.pas',
+  TeeJavascript in 'TeeJavascript.pas',
+  TeeJavascriptEditor in 'TeeJavascriptEditor.pas';
+
+end.

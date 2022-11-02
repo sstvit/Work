@@ -1,0 +1,72 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{4D4A4C3E-841D-44CC-8B50-A10651EE8AA5}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="Tee.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="TeeUI.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="TeeDB.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="DclTee.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="Tee">
+			<MSBuild Projects="Tee.dproj"/>
+		</Target>
+		<Target Name="Tee:Clean">
+			<MSBuild Projects="Tee.dproj" Targets="Clean"/>
+		</Target>
+		<Target Name="Tee:Make">
+			<MSBuild Projects="Tee.dproj" Targets="Make"/>
+		</Target>
+		<Target Name="TeeUI">
+			<MSBuild Projects="TeeUI.dproj"/>
+		</Target>
+		<Target Name="TeeUI:Clean">
+			<MSBuild Projects="TeeUI.dproj" Targets="Clean"/>
+		</Target>
+		<Target Name="TeeUI:Make">
+			<MSBuild Projects="TeeUI.dproj" Targets="Make"/>
+		</Target>
+		<Target Name="TeeDB">
+			<MSBuild Projects="TeeDB.dproj"/>
+		</Target>
+		<Target Name="TeeDB:Clean">
+			<MSBuild Projects="TeeDB.dproj" Targets="Clean"/>
+		</Target>
+		<Target Name="TeeDB:Make">
+			<MSBuild Projects="TeeDB.dproj" Targets="Make"/>
+		</Target>
+		<Target Name="DclTee">
+			<MSBuild Projects="DclTee.dproj"/>
+		</Target>
+		<Target Name="DclTee:Clean">
+			<MSBuild Projects="DclTee.dproj" Targets="Clean"/>
+		</Target>
+		<Target Name="DclTee:Make">
+			<MSBuild Projects="DclTee.dproj" Targets="Make"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="Tee;TeeUI;TeeDB;DclTee"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="Tee:Clean;TeeUI:Clean;TeeDB:Clean;DclTee:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="Tee:Make;TeeUI:Make;TeeDB:Make;DclTee:Make"/>
+		</Target>
+		<Import Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')" Project="$(BDS)\Bin\CodeGear.Group.Targets"/>
+	</Project>

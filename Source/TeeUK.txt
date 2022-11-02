@@ -1,0 +1,192 @@
+13936	Barking and Dagenham
+13937	Bath and North East Somerset
+13938	Bedfordshire
+13939	Berkshire
+13940	Bexley
+13941	Blackburn with Darwen
+13942	Bournemouth
+13943	Brent
+13944	Brighton and Hove
+13945	Bristol
+13946	Bromley
+13947	Buckinghamshire
+13948	Cambridgeshire
+13949	Camden
+13950	Cheshire
+13951	Cornwall
+13952	Croydon
+13953	Cumbria
+13954	Darlington
+13955	Derby
+13956	Derbyshire
+13957	Devon
+13958	Dorset
+13959	Durham
+13960	Ealing
+13961	East Riding of Yorkshire
+13962	East Sussex
+13963	Enfield
+13964	Essex
+13965	Gloucestershire
+13966	Greenwich
+13967	Hackney
+13968	Halton
+13969	Hammersmith and Fulham
+13970	Hampshire
+13971	Haringey
+13972	Harrow
+13973	Hartlepool
+13974	Havering
+13975	Herefordshire
+13976	Hertfordshire
+13977	Hillingdon
+13978	Hounslow
+13979	Isle of Wight
+13980	Islington
+13981	Kensington and Chelsea
+13982	Kent
+13983	Kingston upon Hull
+13984	Kingston upon Thames
+13985	Lambeth
+13986	Lancashire
+13987	Leicester
+13988	Leicestershire
+13989	Lewisham
+13990	Lincolnshire
+13991	London
+13992	Luton
+13993	Manchester
+13994	Medway
+13995	Merseyside
+13996	Merton
+13997	Middlesbrough
+13998	Milton Keynes
+13999	Newham
+14000	Norfolk
+14001	North East Lincolnshire
+14002	North Lincolnshire
+14003	North Somerset
+14004	North Yorkshire
+14005	Northamptonshire
+14006	Northumberland
+14007	Nottingham
+14008	Nottinghamshire
+14009	Oxfordshire
+14010	Peterborough
+14011	Plymouth
+14012	Poole
+14013	Portsmouth
+14014	Redbridge
+14015	Redcar and Cleveland
+14016	Richmond upon Thames
+14017	Rutland
+14018	Shropshire
+14019	Somerset
+14020	South Gloucestershire
+14021	South Yorkshire
+14022	Southampton
+14023	Southend-on-Sea
+14024	Southwark
+14025	Staffordshire
+14026	Stockton-on-Tees
+14027	Stoke-on-Trent
+14028	Suffolk
+14029	Surrey
+14030	Sutton
+14031	Swindon
+14032	Telford and Wrekin
+14033	Thurrock
+14034	Torbay
+14035	Tower Hamlets
+14036	Tyne and Wear
+14037	Waltham Forest
+14038	Wandsworth
+14039	Warrington
+14040	Warwickshire
+14041	West Midlands
+14042	West Sussex
+14043	West Yorkshire
+14044	Westminster
+14045	Wiltshire
+14046	Worcestershire
+14047	York
+14048	Antrim
+14049	Ards
+14050	Armagh
+14051	Ballymena
+14052	Ballymoney
+14053	Banbridge
+14054	Belfast
+14055	Carrickfergus
+14056	Castlereagh
+14057	Coleraine
+14058	Cookstown
+14059	Craigavon
+14060	Derry
+14061	Down
+14062	Dungannon
+14063	Fermanagh
+14064	Larne
+14065	Limavady
+14066	Lisburn
+14067	Magherafelt
+14068	Moyle
+14069	Newry and Mourne
+14070	Newtownabbey
+14071	North Down
+14072	Omagh
+14073	Strabane
+14074	Aberdeen
+14075	Aberdeenshire
+14076	Angus
+14077	Argyll and Bute
+14078	Clackmannanshire
+14079	Dumfries and Galloway
+14080	Dundee
+14081	East Ayrshire
+14082	East Dunbartonshire
+14083	East Lothian
+14084	East Renfrewshire
+14085	Edinburgh
+14086	Eilean Siar
+14087	Falkirk
+14088	Fife
+14089	Glasgow
+14090	Highland
+14091	Inverclyde
+14092	Midlothian
+14093	Moray
+14094	North Ayshire
+14095	North Lanarkshire
+14096	Orkney Islands
+14097	Perthshire and Kinross
+14098	Renfrewshire
+14099	Scottish Borders
+14100	Shetland Islands
+14101	South Ayrshire
+14102	South Lanarkshire
+14103	Stirling
+14104	West Dunbartonshire
+14105	West Lothian
+14106	Anglesey
+14107	Blaenau Gwent
+14108	Bridgend
+14109	Caerphilly
+14110	Cardiff
+14111	Carmarthenshire
+14112	Ceredigion
+14113	Conwy
+14114	Denbighshire
+14115	Flintshire
+14116	Gwynedd
+14117	Merthyr Tydfil
+14118	Monmouthshire
+14119	Neath Port Talbot
+14120	Newport
+14121	Pembrokeshire
+14122	Powys
+14123	Rhondda, Cynon, Taff
+14124	Swansea
+14125	Torfaen
+14126	Vale of Glamorgan
+14127	Wrexham

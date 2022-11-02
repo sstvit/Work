@@ -1,0 +1,51 @@
+package FMXTee922;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$DESCRIPTION 'TeeChart 2021 for FireMonkey'}
+{$IMPLICITBUILD OFF}
+{$RUNONLY}
+
+requires
+  rtl,
+  fmx;
+
+contains
+  FMXTee.About in 'FMXTee.About.pas' {FormAbout},
+  FMXTee.Animations in 'FMXTee.Animations.pas',
+  FMXTee.Constants in 'FMXTee.Constants.pas',
+  FMXTee.Html in 'FMXTee.Html.pas',
+  FMXTee.Canvas in 'FMXTee.Canvas.pas',
+  FMXTee.Procs in 'FMXTee.Procs.pas',
+  FMXTee.Engine in 'FMXTee.Engine.pas',
+  FMXTee.Chart in 'FMXTee.Chart.pas',
+  FMXTee.Series in 'FMXTee.Series.pas',
+  FMXTee.Chart3D in 'FMXTee.Chart3D.pas',
+  FMXTee.Chart.Functions in 'FMXTee.Chart.Functions.pas',
+  FMXTee.Series.Spline in 'FMXTee.Series.Spline.pas',
+  FMXTee.Series.Shape in 'FMXTee.Series.Shape.pas',
+  FMXTee.Series.Gantt in 'FMXTee.Series.Gantt.pas',
+  FMXTee.Series.Bubble in 'FMXTee.Series.Bubble.pas',
+  FMXTee.Series.Arrow in 'FMXTee.Series.Arrow.pas',
+  FMXTee.Store in 'FMXTee.Store.pas';
+
+end.

@@ -1,0 +1,55 @@
+#------------------------------------------------------------------------------
+VERSION = BWS.01
+#------------------------------------------------------------------------------
+!ifndef ROOT
+ROOT = $(MAKEDIR)\..
+!endif
+#------------------------------------------------------------------------------
+MAKE = $(ROOT)\bin\make.exe -$(MAKEFLAGS) -f$**
+DCC = $(ROOT)\bin\dcc32.exe $**
+BRCC = $(ROOT)\bin\brcc32.exe $**
+#------------------------------------------------------------------------------
+PROJECTS = tee97.bpl TeeUI97.bpl TeeDB97.bpl DclTee97.bpl TeePro97.bpl \
+  TeeLanguage97.bpl DclTeePro97.bpl TeeGL97.bpl DclTGL97.bpl TeeImage97.bpl \
+  TeeQR97.bpl DclTQR97.bpl
+#------------------------------------------------------------------------------
+default: $(PROJECTS)
+#------------------------------------------------------------------------------
+
+tee97.bpl: tee97.dpk
+  $(DCC)
+
+TeeDB97.bpl: TeeDB97.dpk
+  $(DCC)
+
+TeeUI97.bpl: TeeUI97.dpk
+  $(DCC)
+
+DclTee97.bpl: DclTee97.dpk
+  $(DCC)
+
+TeePro97.bpl: TeePro97.dpk
+  $(DCC)
+
+TeeLanguage97.bpl: TeeLanguage97.dpk
+  $(DCC)
+
+DclTeePro97.bpl: DclTeePro97.dpk
+  $(DCC)
+
+TeeGL97.bpl: TeeGL97.dpk
+  $(DCC)
+
+DclTGL97.bpl: DclTGL97.dpk
+  $(DCC)
+
+TeeImage97.bpl: TeeImage97.dpk
+  $(DCC)
+
+TeeQR97.bpl: TeeQR97.dpk
+  $(DCC)
+
+DclTQR97.bpl: DclTQR97.dpk
+  $(DCC)
+
+

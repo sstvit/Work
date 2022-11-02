@@ -1,0 +1,76 @@
+package FMITeeLanguage916;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $43300000}
+{$DESCRIPTION 'TeeChart Pro 2021 FireMonkey Languages'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  fmi,
+  FMITee916,
+  FMITeePro916;
+
+contains
+  FMXTee_Languages in 'FMXTee_Languages.pas',
+  FMXTee_Languages_Translate in 'FMXTee_Languages_Translate.pas', 
+  FMXTee_Languages_Spanish in 'FMXTee_Languages_Spanish.pas',
+  FMXTee_Languages_German in 'FMXTee_Languages_German.pas',
+  FMXTee_Languages_Catalan in 'FMXTee_Languages_Catalan.pas',
+  FMXTee_Languages_French in 'FMXTee_Languages_French.pas',
+  FMXTee_Languages_Danish in 'FMXTee_Languages_Danish.pas',
+  FMXTee_Languages_Dutch in 'FMXTee_Languages_Dutch.pas',
+  FMXTee_Languages_Chinese in 'FMXTee_Languages_Chinese.pas',
+  FMXTee_Languages_ChineseSimp in 'FMXTee_Languages_ChineseSimp.pas',
+  FMXTee_Languages_Brazil in 'FMXTee_Languages_Brazil.pas',
+  FMXTee_Languages_Swedish in 'FMXTee_Languages_Swedish.pas',
+  FMXTee_Languages_Portuguese in 'FMXTee_Languages_Portuguese.pas',
+  FMXTee_Languages_Russian in 'FMXTee_Languages_Russian.pas',
+  FMXTee_Languages_Slovene in 'FMXTee_Languages_Slovene.pas',
+  FMXTee_Languages_Norwegian in 'FMXTee_Languages_Norwegian.pas',
+  FMXTee_Languages_Japanese in 'FMXTee_Languages_Japanese.pas',
+  FMXTee_Languages_Polish in 'FMXTee_Languages_Polish.pas',
+  FMXTee_Languages_Turkish in 'FMXTee_Languages_Turkish.pas',
+  FMXTee_Languages_Hungarian in 'FMXTee_Languages_Hungarian.pas',
+  FMXTee_Languages_Italian in 'FMXTee_Languages_Italian.pas',
+  FMXTee_Languages_Arabic in 'FMXTee_Languages_Arabic.pas',
+  FMXTee_Languages_Hebrew in 'FMXTee_Languages_Hebrew.pas',
+  FMXTee_Languages_Ukrainian in 'FMXTee_Languages_Ukrainian.pas',
+  FMXTee_Languages_Korean in 'FMXTee_Languages_Korean.pas',
+  FMXTee_Languages_Indonesian in 'FMXTee_Languages_Indonesian.pas',
+  FMXTee_Languages_Finnish in 'FMXTee_Languages_Finnish.pas',
+  FMXTee_Languages_Hellenic in 'FMXTee_Languages_Hellenic.pas',
+  FMXTee_Languages_Romanian in 'FMXTee_Languages_Romanian.pas',
+  FMXTee_Languages_Serbian in 'FMXTee_Languages_Serbian.pas',
+  FMXTee_Languages_Farsi in 'FMXTee_Languages_Farsi.pas',
+  FMXTee_Languages_Czech in 'FMXTee_Languages_Czech.pas',
+  FMXTee_Languages_Slovak in 'FMXTee_Languages_Slovak.pas',
+  FMXTee_Languages_Hindi in 'FMXTee_Languages_Hindi.pas',
+  FMXTee_Languages_Urdu in 'FMXTee_Languages_Urdu.pas',
+  FMXTee_Languages_Galician in 'FMXTee_Languages_Galician.pas',
+  FMXTee_Languages_Croatian in 'FMXTee_Languages_Croatian.pas',
+  FMXTee_Languages_Malaysian in 'FMXTee_Languages_Malaysian.pas',
+  FMXTee_Languages_Bulgarian in 'FMXTee_Languages_Bulgarian.pas',
+  FMXTee_Editor_Languages in 'FMXTee_Editor_Languages.pas' {AskLanguage};
+
+end.

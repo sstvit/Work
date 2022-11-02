@@ -1,0 +1,55 @@
+#------------------------------------------------------------------------------
+VERSION = BWS.01
+#------------------------------------------------------------------------------
+!ifndef ROOT
+ROOT = $(MAKEDIR)\..
+!endif
+#------------------------------------------------------------------------------
+MAKE = $(ROOT)\bin\make.exe -$(MAKEFLAGS) -f$**
+DCC = $(ROOT)\bin\dcc32.exe -Q $**
+BRCC = $(ROOT)\bin\brcc32.exe $**
+#----------------------------------------------------------------------------------
+PROJECTS = Tee94.bpl TeeUI94.bpl TeeDB94.bpl DclTee94.bpl TeeQR94.bpl \
+  DCLTQR94.bpl TeePro94.bpl TeeLanguage94.bpl DCLTeePro94.bpl TeeGL94.bpl \
+  DclTGL94.bpl TeeImage94.bpl
+#----------------------------------------------------------------------------------
+default: $(PROJECTS)
+#------------------------------------------------------------------------------
+
+Tee94.bpl: Tee94.dpk
+  $(DCC)
+
+TeeDB94.bpl: TeeDB94.dpk
+  $(DCC)
+
+TeeUI94.bpl: TeeUI94.dpk
+  $(DCC)
+
+DCLTee94.bpl: DCLTee94.dpk
+  $(DCC)
+
+TeeQR94.bpl: TeeQR94.dpk
+  $(DCC)
+
+DCLTQR94.bpl: DCLTQR94.dpk
+  $(DCC)
+
+TeePro94.bpl: TeePro94.dpk
+  $(DCC)
+
+TeeGL94.bpl: TeeGL94.dpk
+  $(DCC)
+
+DCLTeePro94.bpl: DCLTeePro94.dpk
+  $(DCC)
+
+DclTGL94.bpl: DclTGL94.dpk
+  $(DCC)
+
+TeeImage94.bpl: TeeImage94.dpk
+  $(DCC)
+
+TeeLanguage94.bpl: TeeLanguage94.dpk
+  $(DCC)
+
+

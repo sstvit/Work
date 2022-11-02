@@ -1,0 +1,113 @@
+object Point3DSeriesEditor: TPoint3DSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'Point3D Series Editor'
+  ClientHeight = 400
+  ClientWidth = 600
+  Visible = False
+  OnDestroy = FormDestroy
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 600.000000000000000000
+    Height = 400.000000000000000000
+    TabOrder = 0
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    OnChange = TabControl1Change
+    object TabOptions: TTabItem
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 0
+      Index = 0
+      Text = 'Options'
+      WordWrap = False
+      object UDTransp: TSpinBox
+        Position.Point = '(93,130)'
+        Width = 65.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 0
+        KeyboardType = vktDefault
+        OnChange = UDTranspChange
+        DecimalDigits = 0
+        Max = 100.000000000000000000
+        Increment = 1.000000000000000000
+      end
+      object Label6: TLabel
+        Position.Point = '(-3,134)'
+        Width = 89.000000000000000000
+        Height = 15.000000000000000000
+        TabOrder = 1
+        TextAlign = taTrailing
+        Text = 'Transparency:'
+      end
+      object GroupBox1: TGroupBox
+        Position.Point = '(16,8)'
+        Width = 137.000000000000000000
+        Height = 84.000000000000000000
+        TabOrder = 2
+        object BColor: TComboColorBox
+          Position.Point = '(16,24)'
+          Width = 100.000000000000000000
+          Height = 22.000000000000000000
+          TabOrder = 0
+          Color = claWhite
+        end
+        object CBColorEach: TCheckBox
+          Position.Point = '(16,55)'
+          Width = 105.000000000000000000
+          Height = 17.000000000000000000
+          TabOrder = 1
+          Text = 'Color Each '
+          OnChange = CBColorEachChange
+          Left = 10
+          Top = 63
+        end
+      end
+      object UDPointDepth: TSpinBox
+        Position.Point = '(94,101)'
+        Width = 64.000000000000000000
+        Height = 23.000000000000000000
+        HelpContext = 115
+        TabOrder = 3
+        KeyboardType = vktDefault
+        OnChange = UDPointDepthChange
+        Max = 100.000000000000000000
+        Increment = 1.000000000000000000
+        Left = 240
+        Top = 7
+      end
+      object Label2: TLabel
+        Position.Point = '(47,105)'
+        Width = 39.067867279052730000
+        Height = 18.630859375000000000
+        TabOrder = 4
+        AutoSize = True
+        TextAlign = taTrailing
+        Text = 'Depth:'
+        WordWrap = False
+        Left = 183
+        Top = 10
+      end
+    end
+    object TabLine: TTabItem
+      Position.Point = '(80,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 1
+      Index = 1
+      Text = 'Line'
+      WordWrap = False
+    end
+    object TabBaseLine: TTabItem
+      Position.Point = '(160,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 2
+      Index = 2
+      Text = 'Base Line'
+      WordWrap = False
+    end
+  end
+end

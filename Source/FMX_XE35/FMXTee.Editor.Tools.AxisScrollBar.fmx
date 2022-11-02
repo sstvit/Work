@@ -1,0 +1,67 @@
+inherited AxisScrollBarEditor: TAxisScrollBarEditor
+  Caption = ''
+  ClientHeight = 358
+  ClientWidth = 404
+  DesignerMobile = False
+  DesignerWidth = 0
+  DesignerHeight = 0
+  DesignerDeviceName = ''
+  DesignerOrientation = 0
+  inherited Panel1: TPanel
+    Width = 404.000000000000000000
+  end
+  object TabControl1: TTabControl
+    Align = alClient
+    Height = 296.000000000000000000
+    TabIndex = 0
+    TabOrder = 1
+    Width = 404.000000000000000000
+    OnChange = TabControl1Change
+    object TabItem1: TTabItem
+      WordWrap = False
+      Height = 23.000000000000000000
+      IsSelected = True
+      Position.X = 1.000000000000000000
+      TabOrder = 0
+      Text = 'Options'
+      Width = 58.000000000000000000
+      object CBAllowResize: TCheckBox
+        Height = 19.000000000000000000
+        Position.X = 16.000000000000000000
+        Position.Y = 16.000000000000000000
+        TabOrder = 0
+        Text = 'Allow Resize'
+        Width = 120.000000000000000000
+        OnChange = CBAllowResizeChange
+      end
+      object Label2: TLabel
+        Height = 17.000000000000000000
+        Position.X = 16.000000000000000000
+        Position.Y = 48.000000000000000000
+        Text = 'Margin:'
+        Width = 120.000000000000000000
+      end
+      object UDMargin: TSpinBox
+        TabOrder = 2
+        Cursor = crIBeam
+        DecimalDigits = 0
+        Max = 1300.000000000000000000
+        KeyboardType = vktDefault
+        Position.X = 14.000000000000000000
+        Position.Y = 69.000000000000000000
+        Width = 107.000000000000000000
+        Height = 22.000000000000000000
+        OnChangeTracking = UDMarginChangeTracking
+      end
+    end
+    object TabItem2: TTabItem
+      WordWrap = False
+      Height = 23.000000000000000000
+      IsSelected = False
+      Position.X = 59.000000000000000000
+      TabOrder = 1
+      Text = 'Format'
+      Width = 54.000000000000000000
+    end
+  end
+end

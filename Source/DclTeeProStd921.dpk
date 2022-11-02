@@ -1,0 +1,60 @@
+package DclTeeProStd921;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42900000}
+{$DEFINE NOUSE_BDE}
+{$DESCRIPTION 'TeeChart Pro 2021 Components for RAD Studio Starter'}
+{$DESIGNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl,
+//  bdertl,
+  Tee921,
+  TeeDB921,
+  TeeUI921,
+  TeeGL921,
+  TeePro921,
+  TeeLanguage921,
+  TeeImage921,
+  TeeWorld921,
+  TeeImport921,
+  designide,
+  vclactnband,
+  bindcomp,
+  vclx;
+
+contains
+  TeeChartReg in 'TeeChartReg.pas',
+  VCLTee.Bind.DBLinks in 'VCLTee.Bind.DBLinks.pas',
+  VCLTee.Bind.Editors in 'VCLTee.Bind.Editors.pas',
+  BindCompVCLTeeReg in 'BindCompVCLTeeReg.pas', 
+  TeeExpForm in 'VCLTee.TeeExpForm.pas',
+  TeeChartExp in 'VCLTee.TeeChartExp.pas',
+  TeeChartPro in 'TeeChartPro.pas',
+  TeeDesignOptions in 'VCLTee.TeeDesignOptions.pas',
+  TeeSeriesDesign in 'VCLTee.TeeSeriesDesign.pas' {SeriesEditor},
+  TeeOpenGLReg in 'VCLTee.TeeOpenGLReg.pas';
+
+end.

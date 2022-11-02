@@ -1,0 +1,42 @@
+object ActivityGaugeSeriesEditor: TActivityGaugeSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 255
+  ClientWidth = 359
+  Visible = False
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 359.000000000000000000
+    Height = 255.000000000000000000
+    TabOrder = 0
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    object TabOptions: TTabItem
+      Width = 62.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 0
+      Index = 0
+      Text = 'Options'
+      WordWrap = False
+      object BBackColor: TComboColorBox
+        Position.Point = '(88,24)'
+        Width = 60.000000000000000000
+        Height = 22.000000000000000000
+        StyleLookup = 'comboboxstyle'
+        TabOrder = 0
+        Color = claWhite
+        OnChange = BBackColorChange
+      end
+      object Label3: TLabel
+        Position.Point = '(17,28)'
+        Width = 80.000000000000000000
+        Height = 15.000000000000000000
+        TabOrder = 1
+        Text = 'Back Color:'
+      end
+    end
+  end
+end

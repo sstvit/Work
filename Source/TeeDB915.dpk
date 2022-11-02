@@ -1,0 +1,45 @@
+package TeeDB915;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42400000}
+{$DESCRIPTION 'TeeChart 2021 Database Components'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  Vcl,
+  VclDb,
+  Tee915,
+  TeeUI915;
+
+contains
+  DBChart in 'DBChart.pas',
+  DBEditCh in 'DBEditCh.pas' {DBChartEditor},
+  TeeData in 'TeeData.pas',
+  TeeDBCrosstab in 'TeeDBCrosstab.pas',
+  TeeDBCrossTabEditor in 'TeeDBCrossTabEditor.pas' {DBChartCrossTabEditor},
+  TeeDBEdit in 'TeeDBEdit.pas' {BaseDBChartEditor},
+  TeeDBSumEdit in 'TeeDBSumEdit.pas' {DBChartSumEditor},
+  TeeDBSourceEditor in 'TeeDBSourceEditor.pas' {DBChartSourceEditor};
+
+end.

@@ -1,0 +1,96 @@
+package FmxTeeUI917;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$DESCRIPTION 'TeeChart 2021 FMX User Interface'}
+{$LIBSUFFIX ''}
+{$IMPLICITBUILD OFF}
+{$RUNONLY}
+
+requires
+  rtl,
+  fmx,
+  FMXTee917;
+
+contains
+  FMXTee.Animate in 'FMXTee.Animate.pas',
+  FMXTee.Animations.Tools in 'FMXTee.Animations.Tools.pas',
+  FMXTee.Chart.GalleryPanel in 'FMXTee.Chart.GalleryPanel.pas',
+  FMXTee.Chart.Grid,
+  FMXTee.Chart.ListBox,
+  FMXTee.Tools.Gallery in 'FMXTee.Tools.Gallery.pas',
+  FMXTee.Editor.Animation,
+  FMXTee.Editor.Animations,
+  FMXTee.Editor.Aspect,
+  FMXTee.Editor.Axis,
+  FMXTee.Editor.AxisIncr,
+  FMXTee.Editor.AxisMaxMin,
+  FMXTee.Editor.Brush,
+  FMXTee.Editor.Chart,
+  FMXTee.Editor.Chart3D,
+  FMXTee.Editor.CustomShape,
+  FMXTee.Editor.Export,
+  FMXTee.Editor.Export.Bitmap,
+  FMXTee.Editor.FMXAnimations,
+  FMXTee.Editor.Font,
+  FMXTee.Editor.Formatting,
+  FMXTee.Editor.Functions,
+  FMXTee.Editor.Functions.Average,
+  FMXTee.Editor.Functions.Base,
+  FMXTee.Editor.Functions.Period,
+  FMXTee.Editor.Gallery,
+  FMXTee.Editor.General,
+  FMXTee.Editor.Gradient,
+  FMXTee.Editor.Legend,
+  FMXTee.Editor.Margins,
+  FMXTee.Editor.Paging,
+  FMXTee.Editor.Panel,
+  FMXTee.Editor.Picture,
+  FMXTee.Editor.SelectList,
+  FMXTee.Editor.Series.Area,
+  FMXTee.Editor.Series.Arrow,
+  FMXTee.Editor.Series.Bar.Stack,
+  FMXTee.Editor.Series.Bubble,
+  FMXTee.Editor.Series.Circled,
+  FMXTee.Editor.Series.Custom,
+  FMXTee.Editor.Series.CustomBar,
+  FMXTee.Editor.Series,
+  FMXTee.Editor.Series.FastLine,
+  FMXTee.Editor.Series.Gantt,
+  FMXTee.Editor.Series.Pie,
+  FMXTee.Editor.Series.Pointer,
+  FMXTee.Editor.Series.Shape,
+  FMXTee.Editor.Shadow,
+  FMXTee.Editor.Source,
+  FMXTee.Editor.Strings,
+  FMXTee.Editor.Stroke,
+  FMXTee.Editor.Symbol,
+  FMXTee.Editor.ThreeD.Lights,
+  FMXTee.Editor.Title,
+  FMXTee.Editor.Tools,
+  FMXTee.Editor.Wall,
+  FMXTee.Filters in 'FMXTee.Filters.pas',
+  FMXTee.Print.Preview,
+  FMXTee.Print.PreviewPanel,
+  FMXTee.RadioGroup in 'FMXTee.RadioGroup.pas';
+
+end.

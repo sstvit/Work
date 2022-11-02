@@ -1,0 +1,54 @@
+package DclFMXTeePro919;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42900000}
+{$DESCRIPTION 'TeeChart Pro 2021 for FireMonkey Components'}
+{$DESIGNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  FMXTee919,
+  FMXTeeDB919,
+  FMXTeeUI919,
+  FMXTeePro919,
+  FMXTeeLanguage919,
+  FMXTeeImport919,
+  bindcomp,
+  bindcompfmx,
+  designide;
+
+contains
+  FMXTeeChartReg in 'FMXTeeChartReg.pas',
+  FMXTee.Bind.Chart in 'FMXTee.Bind.Chart.pas',
+  FMXTee.Bind.DBLinks in 'FMXTee.Bind.DBLinks.pas',
+  FMXTee.Bind.Editors in 'FMXTee.Bind.Editors.pas',
+  BindCompFMXTeeReg in 'BindCompFMXTeeReg.pas',
+  //TeeExpForm in 'TeeExpForm.pas',
+  //TeeChartExp in 'TeeChartExp.pas',
+  //TeeDesignOptions in 'VCLTee.TeeDesignOptions.pas',
+  //TeeSeriesDesign in 'VCLTee.TeeSeriesDesign.pas' {SeriesEditor},
+  //TeeOpenGLReg in 'VCLTee.TeeOpenGLReg.pas',
+  FMXTeeChartPro in 'FMXTeeChartPro.pas';
+
+end.

@@ -1,0 +1,61 @@
+package DclTeePro928;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42900000}
+{$DESCRIPTION 'TeeChart Pro 2021 VCL Components'}
+{$DESIGNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  vcl,
+  Tee928,
+  TeeDB928,
+  TeeUI928,
+  TeeGL928,
+  TeePro928,
+  TeeLanguage928,
+  TeeWorld928,
+  TeeImport928,
+  adortl,
+  dclado,
+  rtl,
+  designide,
+  vclactnband,
+  vclx,
+  bindcomp,
+  TeeImage928;
+
+contains
+  TeeChartReg in 'TeeChartReg.pas',
+  VCLTee.Bind.Chart in 'VCLTee.Bind.Chart.pas',
+  VCLTee.Bind.DBLinks in 'VCLTee.Bind.DBLinks.pas',
+  VCLTee.Bind.Editors in 'VCLTee.Bind.Editors.pas',
+  BindCompVCLTeeReg in 'BindCompVCLTeeReg.pas', 
+  TeeExpForm in 'VCLTee.TeeExpForm.pas',
+  TeeChartExp in 'VCLTee.TeeChartExp.pas',
+  TeeChartPro in 'VCLTee.TeeChartPro.pas',
+  TeeDesignOptions in 'VCLTee.TeeDesignOptions.pas',
+  TeeSeriesDesign in 'VCLTee.TeeSeriesDesign.pas' {SeriesEditor},
+  TeeOpenGLReg in 'VCLTee.TeeOpenGLReg.pas';
+
+end.

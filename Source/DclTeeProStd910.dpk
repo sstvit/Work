@@ -1,0 +1,54 @@
+package DclTeeProStd910;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42900000}
+{$DESCRIPTION 'TeeChart Pro 2021 Components for BDS 2006 Personal'}
+{$DESIGNONLY}
+{$IMPLICITBUILD OFF}
+{$DEFINE NOUSE_BDE}
+
+requires
+  rtl,
+  vcl,
+  Tee910,
+  TeeUI910,
+  TeeGL910,
+  TeePro910,
+  TeeLanguage910,
+  TeeWorld910,
+  TeeImage910,
+  TeeImport910,
+  designide,
+  vclactnband,
+  vclx;
+
+contains
+  TeeChartReg in 'TeeChartReg.pas',
+  TeeExpForm in 'TeeExpForm.pas',
+  TeeChartExp in 'TeeChartExp.pas',
+  TeeChartPro in 'TeeChartPro.pas',
+  TeeDesignOptions in 'TeeDesignOptions.pas',
+  TeeSeriesDesign in 'TeeSeriesDesign.pas' {SeriesEditor},
+  TeeOpenGLReg in 'TeeOpenGLReg.pas';
+
+end.

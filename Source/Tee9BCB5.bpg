@@ -1,0 +1,54 @@
+#------------------------------------------------------------------------------
+VERSION = BWS.01
+#------------------------------------------------------------------------------
+!ifndef ROOT
+ROOT = $(MAKEDIR)\..
+!endif
+#------------------------------------------------------------------------------
+MAKE = $(ROOT)\bin\make.exe -$(MAKEFLAGS) -f$**
+DCC = $(ROOT)\bin\dcc32.exe $**
+BRCC = $(ROOT)\bin\brcc32.exe $**
+#------------------------------------------------------------------------------
+PROJECTS = Tee9C5 TeeUI9C5 TeeDB9C5 DclTee9C5 TeePro9C5 TeeLanguage9C5 \
+  DclTeePro9C5 TeeGL9C5 DclTGL9C5 TeeQR9C5 DclTQR9C5 TeeImage9C5
+#------------------------------------------------------------------------------
+default: $(PROJECTS)
+#------------------------------------------------------------------------------
+
+Tee9C5: Tee9C5.bpk
+  $(MAKE)
+
+TeeUI9C5: TeeUI9C5.bpk
+  $(MAKE)
+
+TeeDB9C5: TeeDB9C5.bpk
+  $(MAKE)
+
+DclTee9C5: DclTee9C5.bpk
+  $(MAKE)
+
+TeePro9C5: TeePro9C5.bpk
+  $(MAKE)
+
+TeeLanguage9C5: TeeLanguage9C5.bpk
+  $(MAKE)
+
+DclTeePro9C5: DclTeePro9C5.bpk
+  $(MAKE)
+
+TeeGL9C5: TeeGL9C5.bpk
+  $(MAKE)
+
+TeeQR9C5: TeeQR9C5.bpk
+  $(MAKE)
+
+DclTGL9C5: DclTGL9C5.bpk
+  $(MAKE)
+
+DclTQR9C5: DclTQR9C5.bpk
+  $(MAKE)
+
+TeeImage9C5: TeeImage9C5.bpk
+  $(MAKE)
+
+

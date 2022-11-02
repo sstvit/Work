@@ -1,0 +1,57 @@
+package DclFMXTeeProStd920;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42900000}
+{$DESCRIPTION 'TeeChart Pro 2021 FireMonkey Components for RAD Studio Starter'}
+{$DESIGNONLY}
+{$IMPLICITBUILD OFF}
+{$DEFINE NOUSE_BDE}
+
+requires
+  rtl,
+  fmx,
+  FMXTee920,
+  FMXTeeDB920,
+  FMXTeeUI920,
+  FMXTeePro920,
+  FMXTeeLanguage920,
+  FMXTeeImport920,
+  bindcomp,
+  bindcompfmx,
+  designide;
+
+contains
+  FMXTeeChartReg in 'FMXTeeChartReg.pas',
+  FMXTee.Bind.DBLinks in 'FMXTee.Bind.DBLinks.pas',
+  FMXTee.Bind.Editors in 'FMXTee.Bind.Editors.pas',
+  BindCompFMXTeeReg in 'BindCompFMXTeeReg.pas',
+  //TeeExpForm in 'TeeExpForm.pas',
+  //TeeChartExp in 'TeeChartExp.pas',
+  FMXTeeChartPro in 'FMXTeeChartPro.pas'
+  //,
+  //TeeDesignOptions in 'TeeDesignOptions.pas',
+  //TeeSeriesDesign in 'TeeSeriesDesign.pas' {SeriesEditor},
+  //TeeOpenGLReg in 'TeeOpenGLReg.pas',
+  ;
+
+end.

@@ -1,0 +1,110 @@
+package TeeUI917;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42300000}
+{$DESCRIPTION 'TeeChart 2021 User Interface Components'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl,
+  vclx,
+  Tee917;
+
+contains
+  EditChar in 'VCLTee.EditChar.pas',
+  TeeAreaEdit in 'VCLTee.TeeAreaEdit.pas' {AreaSeriesEditor},
+  TeeArrowEdi in 'VCLTee.TeeArrowEdi.pas' {ArrowSeriesEditor},
+  TeeAxisIncr in 'VCLTee.TeeAxisIncr.pas' {AxisIncrement},
+  TeeAxMaxMin in 'VCLTee.TeeAxMaxMin.pas' {AxisMaxMin},
+  TeeBarEdit in 'VCLTee.TeeBarEdit.pas' {BarSeriesEditor},
+  TeeBMPOptions in 'VCLTee.TeeBMPOptions.pas' {BMPOptions},
+  TeeBrushDlg in 'VCLTee.TeeBrushDlg.pas' {BrushDialog},
+  TeeChartGrid in 'VCLTee.TeeChartGrid.pas',
+  TeeCircledEdit in 'VCLTee.TeeCircledEdit.pas' {CircledSeriesEditor},
+  TeeCustEdit in 'VCLTee.TeeCustEdit.pas' {CustomSeriesEditor},
+  TeeCustomShapeEditor in 'VCLTee.TeeCustomShapeEditor.pas' {FormTeeShape},
+  TeeEdi3D in 'VCLTee.TeeEdi3D.pas' {FormTee3D},
+  TeeEdiAxis in 'VCLTee.TeeEdiAxis.pas' {FormTeeAxis},
+  TeeEdiFont in 'VCLTee.TeeEdiFont.pas' {TeeFontEditor},
+  TeeEdiGene in 'VCLTee.TeeEdiGene.pas' {FormTeeGeneral},
+  TeeEdiGrad in 'VCLTee.TeeEdiGrad.pas' {TeeGradientEditor},
+  TeeEdiLege in 'VCLTee.TeeEdiLege.pas' {FormTeeLegend},
+  TeeEdiPage in 'VCLTee.TeeEdiPage.pas' {FormTeePage},
+  TeeEdiPane in 'VCLTee.TeeEdiPane.pas' {FormTeePanel},
+  TeeEdiPeri in 'VCLTee.TeeEdiPeri.pas' {FormPeriod},
+  TeeEdiSeri in 'VCLTee.TeeEdiSeri.pas' {FormTeeSeries},
+  TeeEditCha in 'VCLTee.TeeEditCha.pas' {ChartEditForm},
+  TeeEdiTitl in 'VCLTee.TeeEdiTitl.pas' {FormTeeTitle},
+  TeeEditTools in 'VCLTee.TeeEditTools.pas' {FormTeeTools},
+  TeeEdiWall in 'VCLTee.TeeEdiWall.pas' {FormTeeWall},
+  TeeEMFOptions in 'VCLTee.TeeEMFOptions.pas' {EMFOptions},
+  TeeFLineEdi in 'VCLTee.TeeFLineEdi.pas' {FastLineSeriesEditor},
+  TeeFuncEdit in 'VCLTee.TeeFuncEdit.pas' {TeeFuncEditor},
+  TeeGalleryPanel in 'VCLTee.TeeGalleryPanel.pas',
+  TeeGally in 'VCLTee.TeeGally.pas' {TeeGallery},
+  TeeGanttEdi in 'VCLTee.TeeGanttEdi.pas' {GanttSeriesEditor},
+  TeeLisB in 'VCLTee.TeeLisB.pas',
+  TeeNavigator in 'VCLTee.TeeNavigator.pas',
+  TeePenDlg in 'VCLTee.TeePenDlg.pas' {PenDialog},
+  TeePieEdit in 'VCLTee.TeePieEdit.pas' {PieSeriesEditor},
+  TeePoEdi in 'VCLTee.TeePoEdi.pas' {SeriesPointerEditor},
+  TeePrevi in 'VCLTee.TeePrevi.pas' {ChartPreview},
+  TeePreviewPanel in 'VCLTee.TeePreviewPanel.pas',
+  TeeSelectList in 'VCLTee.TeeSelectList.pas' {SelectListForm},
+  TeeShapeEdi in 'VCLTee.TeeShapeEdi.pas' {ChartShapeEditor},
+  TeeSourceEdit in 'VCLTee.TeeSourceEdit.pas' {BaseSourceEditor},
+  TeeStackBarEdit in 'VCLTee.TeeStackBarEdit.pas' {StackBarSeriesEditor},
+  TeeToolsGallery in 'VCLTee.TeeToolsGallery.pas' {TeeToolsGallery},
+  TeeURL in 'VCLTee.TeeURL.pas',
+  TeeExport in 'VCLTee.TeeExport.pas',
+  TeExport in 'VCLTee.TeExport.pas' {TeeExportFormat},
+  TeeCustomFuncEditor in 'VCLTee.TeeCustomFuncEditor.pas' {CustomFunctionEditor},
+  TeeAvgFuncEditor in 'VCLTee.TeeAvgFuncEditor.pas',
+  TeeBaseFuncEdit in 'VCLTee.TeeBaseFuncEdit.pas' {BaseFunctionEditor},
+  TeeShadowEditor in 'VCLTee.TeeShadowEditor.pas' {TeeShadowEditor},
+  TeeBubbleEdit in 'VCLTee.TeeBubbleEdit.pas' {BubbleSeriesEditor},
+  TeeGalleryAlternate in 'VCLTee.TeeGalleryAlternate.pas' {TeeGalleryForm},
+  TeeFormatting in 'VCLTee.TeeFormatting.pas' {FormatEditor},
+  TeeSymbolEditor in 'VCLTee.TeeSymbolEditor.pas' {SymbolEditor},
+  TeeBackImage in 'VCLTee.TeeBackImage.pas' {BackImageEditor},
+  TeeFiltersEditor in 'VCLTee.TeeFiltersEditor.pas' {FiltersEditor},
+  TeeStringsEditor in 'VCLTee.TeeStringsEditor.pas' {StringsEditor},
+  TeeMargins in 'VCLTee.TeeMargins.pas' {MarginsEditor},
+  TeeAnimate in 'VCLTee.TeeAnimate.pas',
+  TeeEditAnimations in 'VCLTee.TeeEditAnimations.pas',
+  TeeAnimationsGallery in 'VCLTee.TeeAnimationsGallery.pas',
+  TeeMouseCursor in 'VCLTee.TeeMouseCursor.pas',
+  TeeGDIPlusEditor in 'VCLTee.TeeGDIPlusEditor.pas' {GDIPlusEditor},
+  TeeVisualsEditor in 'VCLTee.TeeVisualsEditor.pas',
+  TeeFrames in 'VCLTee.TeeFrames.pas' {FramedBorderEditor},
+  TeeFilterGallery in 'VCLTee.TeeFilterGallery.pas' {FilterGallery},
+  TeeODS in 'VCLTee.TeeODS.pas',
+  TeeAnimations in 'VCLTee.TeeAnimations.pas',
+  TeePreviewPanelEditor in 'VCLTee.TeePreviewPanelEditor.pas' {FormPreviewPanelEditor},
+  TeeAnimationEditors in 'VCLTee.TeeAnimationEditors.pas' {AnimationEditors},
+  TeeAnimationEditor in 'VCLTee.TeeAnimationEditor.pas' {AnimationEditor},
+  TeeTextShapeEditor in 'VCLTee.TeeTextShapeEditor.pas' {TextShapeEditor};
+
+end.

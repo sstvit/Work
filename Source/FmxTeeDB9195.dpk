@@ -1,0 +1,49 @@
+package FMXTeeDB9195;
+
+{$R *.res}
+{$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES ON}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$DEFINE DEBUG}
+{$ENDIF IMPLICITBUILDING}
+{$DESCRIPTION 'TeeChart 2021 Database for FMX'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  fmx,
+  dbrtl,
+  fmxtee9195,
+  fmxteeui9195;
+
+contains
+  FMXTee.DBChart in 'FMXTee.DBChart.pas',
+  FMXTee.Dataset in 'FMXTee.Dataset.pas',
+  FMXTee.Chart.Crosstab in 'FMXTee.Chart.Crosstab.pas',
+  FMXTee.Editor.DBChart in 'FMXTee.Editor.DBChart.pas' {DBChartEditor},
+  FMXTee.Editor.Crosstab in 'FMXTee.Editor.Crosstab.pas' {DBChartCrossTabEditor},
+  FMXTee.Editor.DB in 'FMXTee.Editor.DB.pas' {DBSourceEditor},
+  FMXTee.Editor.DBSummary in 'FMXTee.Editor.DBSummary.pas' {DBChartSumEditor},
+  FMXTee.Editor.DBSource in 'FMXTee.Editor.DBSource.pas' {DBChartSourceEditor};
+
+end.

@@ -1,0 +1,46 @@
+package DclFmxTeeStd917;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42600000}
+{$DESCRIPTION 'TeeChart 2021 FireMonkey Components (For RAD Studio XE3 Standard)'}
+{$DESIGNONLY}
+{$IMPLICITBUILD OFF}
+{$LIBSUFFIX ''}
+
+requires
+  rtl,
+  fmx,
+  FMXTee917,
+  FMXTeeDB917,
+  FMXTeeUI917,
+  bindcomp,
+  bindcompfmx,
+  designide;
+
+contains
+  FMXTeeChartReg in 'FMXTeeChartReg.pas',
+  FMXTee.Bind.DBLinks in 'FMXTee.Bind.DBLinks.pas',
+  FMXTee.Bind.Editors in 'FMXTee.Bind.Editors.pas',
+  BindCompFMXTeeReg in 'BindCompFMXTeeReg.pas';
+
+end.

@@ -1,0 +1,42 @@
+package FMITeeImport916;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42700000}
+{$DESCRIPTION 'TeeChart Pro 2021 Firemonkey iOS Components'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  dbrtl,
+  dsnap,
+  dbxcommondriver,
+  IndyProtocols,
+  FmiTeeDB916,
+  FmiTeePro916;
+
+contains
+  FMXTee_Import in 'FMXTee_Import.pas',
+  FMXTee_Editor_Import in 'FMXTee_Editor_Import.pas';
+  
+end.

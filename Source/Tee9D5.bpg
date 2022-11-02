@@ -1,0 +1,55 @@
+#------------------------------------------------------------------------------
+VERSION = BWS.01
+#------------------------------------------------------------------------------
+!ifndef ROOT
+ROOT = $(MAKEDIR)\..
+!endif
+#------------------------------------------------------------------------------
+MAKE = $(ROOT)\bin\make.exe -$(MAKEFLAGS) -f$**
+DCC = $(ROOT)\bin\dcc32.exe -Q $**
+BRCC = $(ROOT)\bin\brcc32.exe $**
+#----------------------------------------------------------------------------------
+PROJECTS = Tee95.bpl TeeUI95.bpl TeeDB95.bpl DclTee95.bpl TeeQR95.bpl \
+  DCLTQR95.bpl TeePro95.bpl TeeGL95.bpl TeeLanguage95.bpl DCLTeePro95.bpl \
+  DclTGL95.bpl TeeImage95.bpl
+#----------------------------------------------------------------------------------
+default: $(PROJECTS)
+#------------------------------------------------------------------------------
+
+Tee95.bpl: Tee95.dpk
+  $(DCC)
+
+TeeDB95.bpl: TeeDB95.dpk
+  $(DCC)
+
+TeeUI95.bpl: TeeUI95.dpk
+  $(DCC)
+
+DclTee95.bpl: DclTee95.dpk
+  $(DCC)
+
+TeeQR95.bpl: TeeQR95.dpk
+  $(DCC)
+
+DCLTQR95.bpl: DCLTQR95.dpk
+  $(DCC)
+
+TeePro95.bpl: TeePro95.dpk
+  $(DCC)
+
+TeeGL95.bpl: TeeGL95.dpk
+  $(DCC)
+
+TeeLanguage95.bpl: TeeLanguage95.dpk
+  $(DCC)
+
+DCLTeePro95.bpl: DCLTeePro95.dpk
+  $(DCC)
+
+DclTGL95.bpl: DclTGL95.dpk
+  $(DCC)
+
+TeeImage95.bpl: TeeImage95.dpk
+  $(DCC)
+
+

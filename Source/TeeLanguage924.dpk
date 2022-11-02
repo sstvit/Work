@@ -1,0 +1,76 @@
+package TeeLanguage924;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $43300000}
+{$DESCRIPTION 'TeeChart Pro 2021 Languages'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  vcl,
+  Tee924,
+  TeePro924;
+
+contains
+  TeeLanguages in 'VCLTee.TeeLanguages.pas',
+  TeeSpanish in 'VCLTee.TeeSpanish.pas',
+  TeeGerman in 'VCLTee.TeeGerman.pas',
+  TeeCatalan in 'VCLTee.TeeCatalan.pas',
+  TeeFrench in 'VCLTee.TeeFrench.pas',
+  TeeDanish in 'VCLTee.TeeDanish.pas',
+  TeeDutch in 'VCLTee.TeeDutch.pas',
+  TeeChinese in 'VCLTee.TeeChinese.pas',
+  TeeChineseSimp in 'VCLTee.TeeChineseSimp.pas',
+  TeeBrazil in 'VCLTee.TeeBrazil.pas',
+  TeeSwedish in 'VCLTee.TeeSwedish.pas',
+  TeePortuguese in 'VCLTee.TeePortuguese.pas',
+  TeeRussian in 'VCLTee.TeeRussian.pas',
+  TeeSlovene in 'VCLTee.TeeSlovene.pas',
+  TeeNorwegian in 'VCLTee.TeeNorwegian.pas',
+  TeeJapanese in 'VCLTee.TeeJapanese.pas',
+  TeePolish in 'VCLTee.TeePolish.pas',
+  TeeTurkish in 'VCLTee.TeeTurkish.pas',
+  TeeHungarian in 'VCLTee.TeeHungarian.pas',
+  TeeItalian in 'VCLTee.TeeItalian.pas',
+  TeeArabic in 'VCLTee.TeeArabic.pas',
+  TeeHebrew in 'VCLTee.TeeHebrew.pas',
+  TeeUkrainian in 'VCLTee.TeeUkrainian.pas',
+  TeeKorean in 'VCLTee.TeeKorean.pas',
+  TeeIndonesian in 'VCLTee.TeeIndonesian.pas',
+  TeeFinnish in 'VCLTee.TeeFinnish.pas',
+  TeeHellenic in 'VCLTee.TeeHellenic.pas',
+  TeeRomanian in 'VCLTee.TeeRomanian.pas',
+  TeeSerbian in 'VCLTee.TeeSerbian.pas',
+  TeeFarsi in 'VCLTee.TeeFarsi.pas',
+  TeeCzech in 'VCLTee.TeeCzech.pas',
+  TeeSlovak in 'VCLTee.TeeSlovak.pas',
+  TeeHindi in 'VCLTee.TeeHindi.pas',
+  TeeUrdu in 'VCLTee.TeeUrdu.pas',
+  TeeGalician in 'VCLTee.TeeGalician.pas',
+  TeeCroatian in 'VCLTee.TeeCroatian.pas',
+  TeeMalaysian in 'VCLTee.TeeMalaysian.pas',
+  TeeBulgarian in 'VCLTee.TeeBulgarian.pas',
+  TeeTranslate in 'VCLTee.TeeTranslate.pas',
+  TeeTranslateEditor in 'VCLTee.TeeTranslateEditor.pas' {AskLanguage};
+
+end.

@@ -1,0 +1,53 @@
+package FMITee916;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$DESCRIPTION 'TeeChart 2021 for FireMonkey (iOS)'}
+{$LIBSUFFIX ''}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  fmi;
+
+contains
+  FMXTee_About in 'FMXTee_About.pas' {FormAbout},
+  FMXTee_Animations in 'FMXTee_Animations.pas',
+  FMXTee_Constants in 'FMXTee_Constants.pas',
+  FMXTee_Html in 'FMXTee_Html.pas',
+  FMXTee_Canvas in 'FMXTee_Canvas.pas',
+  FMXTee_Procs in 'FMXTee_Procs.pas',
+  FMXTee_Engine in 'FMXTee_Engine.pas',
+  FMXTee_Chart in 'FMXTee_Chart.pas',
+  FMXTee_Series in 'FMXTee_Series.pas',
+  FMXTee_Chart3D in 'FMXTee_Chart3D.pas',
+  FMXTee_Chart_Functions in 'FMXTee_Chart_Functions.pas',
+  FMXTee_Series_Spline in 'FMXTee_Series_Spline.pas',
+  FMXTee_Series_Shape in 'FMXTee_Series_Shape.pas',
+  FMXTee_Series_Gantt in 'FMXTee_Series_Gantt.pas',
+  FMXTee_Series_Bubble in 'FMXTee_Series_Bubble.pas',
+  FMXTee_Series_Arrow in 'FMXTee_Series_Arrow.pas',
+  FMXTee_Store in 'FMXTee_Store.pas';
+
+end.

@@ -1,0 +1,42 @@
+package FMXTeeImport918;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$DESCRIPTION 'TeeChart Pro 2021 Firemonkey Components'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  xmlrtl,
+  dbrtl,
+  dsnap,
+  IndyProtocols,
+  dbxcommondriver,
+  FmxTeeDB918,
+  FmxTeePro918;
+
+contains
+  FMXTee.Import in 'FMXTee.Import.pas',
+  FMXTee.Editor.Import in 'FMXTee.Editor.Import.pas';
+  
+end.

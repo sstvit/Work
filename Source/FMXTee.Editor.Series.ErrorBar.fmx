@@ -1,0 +1,154 @@
+object ErrorBarSeriesEditor: TErrorBarSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'ErrorBar Series Editor'
+  ClientHeight = 400
+  ClientWidth = 600
+  Visible = False
+  OnDestroy = FormDestroy
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 600.000000000000000000
+    Height = 400.000000000000000000
+    TabOrder = 1
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    OnChange = TabControl1Change
+    object TabOptions: TTabItem
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 1
+      Index = 0
+      Text = 'Options'
+      WordWrap = False
+      object RGStyle: TGroupBox
+        Position.Point = '(19,100)'
+        Width = 269.000000000000000000
+        Height = 105.000000000000000000
+        TabOrder = 0
+        Text = 'Style'
+        object rbTop: TRadioButton
+          Position.Point = '(136,26)'
+          Width = 89.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 0
+          Text = 'Top'
+          GroupName = 'DrawingMode'
+        end
+        object rbRight: TRadioButton
+          Position.Point = '(16,50)'
+          Width = 89.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 1
+          Text = 'Right'
+          GroupName = 'DrawingMode'
+        end
+        object rbLeft: TRadioButton
+          Position.Point = '(16,26)'
+          Width = 81.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 2
+          Text = 'Left'
+          GroupName = 'DrawingMode'
+        end
+        object rbBottom: TRadioButton
+          Position.Point = '(136,50)'
+          Width = 120.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 4
+          Text = 'Bottom'
+        end
+        object rbLeftRight: TRadioButton
+          Position.Point = '(16,73)'
+          Width = 120.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 5
+          Text = 'Left and Right'
+        end
+        object rbTopBottom: TRadioButton
+          Position.Point = '(136,73)'
+          Width = 120.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 6
+          Text = 'Top and Bottom'
+        end
+      end
+      object BColor: TComboColorBox
+        Position.Point = '(24,16)'
+        Width = 100.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 1
+        Color = claWhite
+        OnChange = BColorChange
+      end
+      object CBColorEach: TCheckBox
+        Position.Point = '(24,47)'
+        Width = 105.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 2
+        Text = 'Color Each '
+        OnChange = CBColorEachChange
+        Left = 10
+        Top = 63
+      end
+      object LHeight: TLabel
+        Position.Point = '(24,77)'
+        Width = 65.821289062500000000
+        Height = 18.630859375000000000
+        TabOrder = 3
+        AutoSize = True
+        TextAlign = taTrailing
+        Text = 'Error Width:'
+        WordWrap = False
+        Left = 21
+        Top = 113
+      end
+      object UDBarWidth: TSpinBox
+        Position.Point = '(91,74)'
+        Width = 81.000000000000000000
+        Height = 21.000000000000000000
+        TabOrder = 4
+        KeyboardType = vktDefault
+        OnChange = UDBarWidthChange
+        Max = 1000.000000000000000000
+        Increment = 1.000000000000000000
+        Left = 109
+        Top = 109
+      end
+      object GroupBox2: TGroupBox
+        Position.Point = '(188,11)'
+        Width = 109.000000000000000000
+        Height = 89.000000000000000000
+        TabOrder = 5
+        Text = 'Width Units:'
+        object rbPixels: TRadioButton
+          Position.Point = '(16,54)'
+          Width = 89.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 0
+          Text = 'Pixels'
+          GroupName = 'DrawingMode'
+        end
+        object rbPercent: TRadioButton
+          Position.Point = '(16,26)'
+          Width = 81.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 1
+          Text = 'Percent'
+          GroupName = 'DrawingMode'
+        end
+      end
+    end
+    object TabBorder: TTabItem
+      Position.Point = '(80,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 2
+      Index = 1
+      Text = 'Border'
+      WordWrap = False
+    end
+  end
+end

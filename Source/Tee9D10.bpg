@@ -1,0 +1,41 @@
+#------------------------------------------------------------------------------
+VERSION = BWS.01
+#------------------------------------------------------------------------------
+!ifndef ROOT
+ROOT = $(MAKEDIR)\..
+!endif
+#------------------------------------------------------------------------------
+MAKE = $(ROOT)\bin\make.exe -$(MAKEFLAGS) -f$**
+DCC = $(ROOT)\bin\dcc32.exe $**
+BRCC = $(ROOT)\bin\brcc32.exe $**
+#------------------------------------------------------------------------------
+PROJECTS = tee910.bpl TeeUI910.bpl TeeDB910.bpl TeePro910.bpl \
+  TeeLanguage910.bpl TeeGL910.bpl TeeImage910.bpl DclTeePro910.bpl 
+
+#------------------------------------------------------------------------------
+default: $(PROJECTS)
+#------------------------------------------------------------------------------
+
+Tee910.bpl: Tee910.dpk
+  $(DCC)
+
+TeeDB910.bpl: TeeDB910.dpk
+  $(DCC)
+
+TeeUI910.bpl: TeeUI910.dpk
+  $(DCC)
+
+TeePro910.bpl: TeePro910.dpk
+  $(DCC)
+
+TeeLanguage910.bpl: TeeLanguage910.dpk
+  $(DCC)
+
+TeeGL910.bpl: TeeGL910.dpk
+  $(DCC)
+
+TeeImage910.bpl: TeeImage910.dpk
+  $(DCC)
+
+DclTeePro910.bpl: DclTeePro910.dpk
+  $(DCC)

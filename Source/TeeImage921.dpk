@@ -1,0 +1,58 @@
+package TeeImage921;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $43200000}
+{$DESCRIPTION 'TeeChart Pro 2021 Graphic Formats'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl,
+  vclimg,
+  Tee921,
+  TeeUI921,
+  TeePro921;
+
+contains
+  TeeJPEG in 'VCLTee.TeeJPEG.pas',
+  TeeGIF in 'VCLTee.TeeGIF.pas',
+  TeePNG in 'VCLTee.TeePNG.pas' {TeePNGOptions},
+  Teepcx in 'VCLTee.Teepcx.pas' {PCXOptions},
+  TeeVMLCanvas in 'VCLTee.TeeVMLCanvas.pas',
+  pcx in 'VCLTee.pcx.pas',
+  TeePDFCanvas in 'VCLTee.TeePDFCanvas.pas',
+  TeePDFOptions in 'VCLTee.TeePDFOptions.pas' {PDFOptions},
+  TeeSVGCanvas in 'VCLTee.TeeSVGCanvas.pas',
+  TeeSVGCanvasEditor in 'VCLTee.TeeSVGCanvasEditor.pas',
+  TeePSCanvas in 'VCLTee.TeePSCanvas.pas',
+  TeeXAMLCanvas in 'VCLTee.TeeXAMLCanvas.pas',
+  TeeXAMLCanvasEditor in 'VCLTee.TeeXAMLCanvasEditor.pas',
+  TeeFlexCanvas in 'VCLTee.TeeFlexCanvas.pas',
+  TeeDosCommand in 'VCLTee.TeeDosCommand.pas',
+  TeeVRML3D in 'VCLTee.TeeVRML3D.pas',
+  TeeHTML5Canvas in 'VCLTee.TeeHTML5Canvas.pas',
+  TeeJavascript in 'VCLTee.TeeJavascript.pas',
+  TeeJavaScriptEditor in 'VCLTee.TeeJavaScriptEditor.pas';
+
+end.

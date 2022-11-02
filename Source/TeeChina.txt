@@ -1,0 +1,346 @@
+Beijing Shixiaqu
+Beijing Shixiaxian
+Tianjin Shixiaqu
+Tianjin Shixiaxian
+Shijiazhuang Shi
+Tangshan Shi
+Qinhuangdao Shi
+Handan Shi
+Xingtai Shi
+Baoding Shi
+Zhangjiakou Shi
+Chengde Shi
+Cangzhou Shi
+Langfang Shi
+Handan Diqu
+Xingtai Diqu
+Shijiazhuang Diqu
+Baoding Diqu
+Zhangjiakou Diqu
+Chengde Diqu
+Cangzhou Diqu
+Hengshui Diqu
+Taiyuan Shi
+Datong Shi
+Yangquan Shi
+Changzhi Shi
+Jincheng Shi
+Shuozhou Shi
+Yanbei Diqu
+Xinzhou Diqu
+Lyuliang Diqu
+Jinzhong Diqu
+Linfen Diqu
+Yuncheng Diqu
+Huhehaote Shi
+Baotou Shi
+Wuhai Shi
+Chifeng Shi
+Hulunbeier Meng
+Xingan Meng
+Zhelimu Meng
+Xilinguole Meng
+Wulanchabu Meng
+Yikezhao Meng
+Bayannaoer Meng
+Alashan Meng
+Shenyang Shi
+Dalian Shi
+Anshan Shi
+Fushun Shi
+Benxi Shi
+Dandong Shi
+Jinzhou Shi
+Yingkou Shi
+Fuxin Shi
+Liaoyang Shi
+Panjin Shi
+Tieling Shi
+Chaoyang Shi
+Jinxi Shi
+Changchun Shi
+Jilin Shi
+Siping Shi Shi
+Liaoyuan Shi
+Tonghua Shi
+Hunjiang Shi
+Baicheng Diqu
+Yanbian Chaoxianzu Zizhiqu
+Ha'erbin Shi
+Qiqihaer Shi
+Jixi Shi
+Hegang Shi
+Shuangyashan Shi
+Daqing Shi
+Yichun Shi
+Jiamusi Shi
+Qitaihe Shi
+Mudanjiang Shi
+Songhuajiang Diqu
+Suihua Diqu
+Heihe Diqu
+Daxing'anling Diqu
+Shanghai Shixiaqu
+Nanjing Shi
+Wuxi Shi
+Xuzhou Shi
+Changzhou Shi
+Suzhou Shi
+Nantong Shi
+Lianyungang Shi
+Huaiyin Shi
+Yancheng Shi
+Yangzhou Shi
+Zhenjiang Shi
+Hangzhou Shi
+Ningbo Shi
+Wenzhou Shi
+Jiaxing Shi
+Huzhou Shi
+Shaoxing Shi
+Jinhua Shi
+Quzhou Shi
+Zhoushan Shi
+Lishui Diqu
+Taizhou Diqu
+Hefei Shi
+Wuhu Shi
+Bengbu Shi
+Huainan Shi
+Ma'anshan Shi
+Huaibei Shi
+Tongling Shi
+Anqing Shi
+Huangshan Shi
+Fuyang Diqu
+Su Xian Diqu
+Chu Xian Diqu
+Liu'an Diqu
+Xuancheng Diqu
+Chaohu Diqu
+Chi Zhou Diqu
+Fuzhou Shi
+Xiamen Shi
+Putian Shi
+Sanming Shi
+Quanzhou Shi
+Zhangzhou Shi
+Nanping Diqu
+Ningde Diqu
+Longyan Diqu
+Nanchang Shi
+Jingdezhen Shi
+Pingxiang Shi
+Jiujiang Shi
+Xinyu Shi
+Yingtan Shi
+Ganzhou Diqu
+Yichun Diqu
+Shangrao Diqu
+Ji'an Diqu
+Fuzhou Diqu
+Ji'nan Shi
+Qingdao Shi
+Zibo Shi
+Zaozhuang Shi
+Dongying Shi
+Yantai Shi
+Weifang Shi
+Ji'ning Shi
+Tai'an Shi
+Weihai Shi
+Rizhao Shi
+Zouping Xian
+Dezhou Diqu
+Liaocheng Diqu
+Linyi Diqu
+Heze Diqu
+Zhengzhou Shi
+Kaifeng Shi
+Luoyang Shi
+Pingdingshan Shi
+Anyang Shi
+Hebi Shi
+Xinxiang Shi
+Jiaozuo Shi
+Puyang Shi
+Xuchang Shi
+Luohe Shi
+Sanmenxia Shi
+Shangqiu Diqu
+Zhoukou Diqu
+Zhumadian Diqu
+Nanyang Diqu
+Xinyang Diqu
+Wuhan Shi
+Huangshi Shi
+Shiyan Shi
+Shashi Shi
+Yichang Shi
+Xiangfan Shi
+Ezhou Shi
+Jingmen Shi
+Huanggang Diqu
+Xiaogan Diqu
+Xianning Diqu
+Yichang Diqu
+E'xi Tujiazu Miaozu Zizhizhou
+Shengzhixia xingzhengdanwei
+Changsha Shi
+Zhuzhou Shi
+Xiangtan Shi
+Hengyang Shi
+Shaoyang Shi
+Yueyang Shi
+Changde Shi
+Dayong Shi
+Yiyang Diqu
+Loudi Diqu
+Chenzhou Diqu
+Lingling Diqu
+Huaihua Diqu
+Xiangxi Tujiazu Miaozu Zizhizhou
+Jingzhou Diqu
+Yunyang Diqu
+Guangzhou Shi
+Shaoguan Shi
+Shenzhen Shi
+Zhuhai Shi
+Shantou Shi
+Foshan Shi
+Jiangmen Shi
+Zhanjiang Shi
+Maoming Shi
+Zhaoqing Shi
+Huizhou Shi
+Meizhou Shi
+Shanwei Shi
+Heyuan Shi
+Yangjiang Shi
+Qingyuan Shi
+Dongguan Shi
+Zhongshan Shi
+Nanning Shi
+Liuzhou Shi
+Guilin Shi
+Wuzhou Shi
+Beihai Shi
+Nanning Diqu
+Liuzhou Diqu
+Guilin Diqu
+Wuzhou Diqu
+Yulin Diqu
+Baise Diqu
+Hechi Diqu
+Qinzhou Diqu
+Haikou Shi
+Sanya Shi
+Chengdu Shi
+Chongqing Shi
+Zigong Shi
+Panzhihua Shi
+Luzhou Shi
+Deyang Shi
+Mianyang Shi
+Guangyuan Shi
+Suining Shi
+Neijiang Shi
+Leshan Shi
+Wanxian Diqu
+Fuling Diqu
+Yibin Diqu
+Nanchong Diqu
+Daxian Diqu
+Ya'an Diqu
+Aba Zangzu Qiangzu Zizhizhou
+Ganzi Zangzu Zizhizhou
+Liangshan Yizu Zizhizhou
+Qianjiang Diqu
+Guiyang Shi
+Liupanshui Shi
+Zunyi Diqu
+Tongren Diqu
+Qianxi'nan Buyizu Miaozu Zizhizhou
+Bijie Diqu
+Anshun Diqu
+Qiandongnan Miaozu Dongzu Zizhizhou
+Qiannan Buyizu Miaozu Zizhizhou
+Kunming Shi
+Dongchuan Shi
+Zhaotong Diqu
+Qujing Diqu
+Chuxiong Yizu Zizhizhou
+Yuxi Diqu
+Honghe Ha'nizu Yizu Zizhizhou
+Wenshan Zhuangzu Miaozu Zizhizhou
+Simao Diqu
+Xishuangbanna Daizu Zizhizhou
+Dali Baizu Zizhizhou
+Baoshan Diqu
+Dehong Daizu Jingpozu Zizhizhou
+Lijiang Diqu
+Nujiang Lisuzu Zizhizhou
+Diqing Zangzu Zizhizhou
+Lincang Diqu
+Lasa Shi
+Changdu Diqu
+Shannan Diqu
+Rikaze Diqu
+Naqu Diqu
+Ali Diqu
+Linzhi Diqu
+Xi'an Shi
+Tongchuan Shi
+Baoji Shi
+Xianyang Shi
+Weinan Diqu
+Hanzhong Diqu
+Ankang Diqu
+Shangluo Diqu
+Yan'an Diqu
+Yulin Diqu
+Lanzhou Shi
+Jiayuguang Shi
+Jinchang Shi
+Baiyin Shi
+Tianshui Shi
+Jiuquan Diqu
+Zhangye Diqu
+Wuwei Diqu
+Dingxi Diqu
+Longnan Diqu
+Pingliang Diqu
+Qingyang Diqu
+Linxia Huizu Zizhizhou
+Gannan Zangzu Zizhizhou
+Qinghai Hu
+Xining Shi
+Haidong Diqu
+Haibei Zangzu Zizhizhou
+Huangnan Zangzu Zizhizhou
+Hainan Zangzu Zizhizhou
+Guoluo Zangzu Zizhizhou
+Yushu Zangzu Zizhizhou
+Haixi Mengguzu Zangzu Zizhizhou
+Yinchuan Shi
+Shizuishan Shi
+Yinnan Diqu
+Guyuan Diqu
+Wulumuqi Shi
+Kelamayi Shi
+Tulufan Diqu
+Hami Diqu
+Changji Huizu Zizhizhou
+Boertala Menggu Zizhizhou
+Bayinguoleng Menggu Zizhizhou
+Akesu Diqu
+Kezilesu Keerkezi Zizhizhou
+Kashi Diqu
+Hetian Diqu
+Yili Hasake Zizhizhou
+Tacheng Diqu
+Aletai Diqu
+Shengzhixia xingzhengdanwei
+Taiwan
+Hong Kong
+Macau
