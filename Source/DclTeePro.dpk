@@ -1,4 +1,4 @@
-package DclTeePro928;
+package DclTeePro;
 
 {$R *.res}
 {$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
@@ -31,14 +31,14 @@ package DclTeePro928;
 
 requires
   vcl,
-  Tee928,
-  TeeDB928,
-  TeeUI928,
-  TeeGL928,
-  TeePro928,
-  TeeLanguage928,
-  TeeWorld928,
-  TeeImport928,
+  Tee,
+  TeeDB,
+  TeeUI,
+  TeeGL,
+  TeePro,
+  TeeLanguage,
+  TeeWorld,
+  TeeImport,
   adortl,
   dclado,
   rtl,
@@ -46,7 +46,7 @@ requires
   vclactnband,
   vclx,
   bindcomp,
-  TeeImage928;
+  TeeImage;
 
 contains
   TeeChartReg in 'TeeChartReg.pas',

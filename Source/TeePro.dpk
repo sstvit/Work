@@ -1,4 +1,4 @@
-package TeePro928;
+package TeePro;
 
 {$R *.res}
 {$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
@@ -33,8 +33,8 @@ requires
   rtl,
   xmlrtl,
   vcl,
-  Tee928,
-  TeeUI928;
+  Tee,
+  TeeUI;
 
 contains
   OHLChart in 'OHLChart.pas',

@@ -1,4 +1,4 @@
-package TeeImage928;
+package TeeImage;
 
 {$R *.res}
 {$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
@@ -33,9 +33,9 @@ requires
   rtl,
   vcl,
   vclimg,
-  Tee928,
-  TeeUI928,
-  TeePro928;
+  Tee,
+  TeeUI,
+  TeePro;
 
 contains
   TeeJPEG in 'TeeJPEG.pas',

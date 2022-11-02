@@ -1,15 +1,15 @@
-package TeeWorld928;
+package TeeImport;
 
 {$R *.res}
 {$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
 {$ALIGN 8}
 {$ASSERTIONS OFF}
 {$BOOLEVAL OFF}
-{ DEBUGINFO OFF}
+{$DEBUGINFO OFF}
 {$EXTENDEDSYNTAX ON}
 {$IMPORTEDDATA ON}
 {$IOCHECKS ON}
-{ LOCALSYMBOLS OFF}
+{$LOCALSYMBOLS OFF}
 {$LONGSTRINGS ON}
 {$OPENSTRINGS ON}
 {$OPTIMIZATION OFF}
@@ -22,25 +22,27 @@ package TeeWorld928;
 {$VARSTRINGCHECKS ON}
 {$WRITEABLECONST OFF}
 {$MINENUMSIZE 1}
-{$IMAGEBASE $42900000}
+{$IMAGEBASE $42700000}
 {$DEFINE DEBUG}
 {$ENDIF IMPLICITBUILDING}
-{$DESCRIPTION 'TeeChart 2021 GIS / Mapping Components'}
+{$DESCRIPTION 'TeeChart Pro 2021 Components'}
 {$RUNONLY}
 {$IMPLICITBUILD OFF}
 
 requires
   rtl,
   vcl,
+  TeeDB,
+  TeePro,
+  TeeWorld,
+  xmlrtl,
   dbrtl,
-  TeePro928,
-  TeeUI928,
-  Tee928,
-  vclx;
+  dsnap,
+  RESTComponents,
+  IndyProtocols;
 
 contains
-  TeeSHP in 'TeeSHP.pas',
-  TeeWorldSeriesEditor in 'TeeWorldSeriesEditor.pas',
-  TeeWorldSeries in 'TeeWorldSeries.pas';
+  VCLTee.TeeImport in 'VCLTee.TeeImport.pas',
+  TeeImportEditor in 'TeeImportEditor.pas';
 
 end.

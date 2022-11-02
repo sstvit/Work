@@ -3,7 +3,7 @@
 { Copyright (c) 2013-2021 by Steema Software }
 { All Rights Reserved                        }
 {********************************************}
-unit TeeImport;
+unit VCLTee.TeeImport;
 {$I TeeDefs.inc}
 
 // This unit contains a component TDataImport, to automatically fill a Chart

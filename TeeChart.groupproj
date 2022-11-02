@@ -3,34 +3,34 @@
         <ProjectGuid>{AE55F27D-FA31-4D58-80FC-0AC2E2940523}</ProjectGuid>
     </PropertyGroup>
     <ItemGroup>
-        <Projects Include="Source\Tee928.dproj">
+        <Projects Include="Source\Tee.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Source\TeeUI928.dproj">
+        <Projects Include="Source\TeeUI.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Source\TeeDB928.dproj">
+        <Projects Include="Source\TeeDB.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Source\TeePro928.dproj">
+        <Projects Include="Source\TeePro.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Source\TeeImage928.dproj">
+        <Projects Include="Source\TeeImage.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Source\TeeLanguage928.dproj">
+        <Projects Include="Source\TeeLanguage.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Source\TeeWorld928.dproj">
+        <Projects Include="Source\TeeWorld.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Source\TeeGL928.dproj">
+        <Projects Include="Source\TeeGL.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Source\TeeImport928.dproj">
+        <Projects Include="Source\TeeImport.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Source\DclTeePro928.dproj">
+        <Projects Include="Source\DclTeePro.dproj">
             <Dependencies/>
         </Projects>
     </ItemGroup>
@@ -41,104 +41,104 @@
             <Default.Personality/>
         </BorlandProject>
     </ProjectExtensions>
-    <Target Name="Tee928">
-        <MSBuild Projects="Source\Tee928.dproj"/>
+    <Target Name="Tee">
+        <MSBuild Projects="Source\Tee.dproj"/>
     </Target>
-    <Target Name="Tee928:Clean">
-        <MSBuild Projects="Source\Tee928.dproj" Targets="Clean"/>
+    <Target Name="Tee:Clean">
+        <MSBuild Projects="Source\Tee.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="Tee928:Make">
-        <MSBuild Projects="Source\Tee928.dproj" Targets="Make"/>
+    <Target Name="Tee:Make">
+        <MSBuild Projects="Source\Tee.dproj" Targets="Make"/>
     </Target>
-    <Target Name="TeeUI928">
-        <MSBuild Projects="Source\TeeUI928.dproj"/>
+    <Target Name="TeeUI">
+        <MSBuild Projects="Source\TeeUI.dproj"/>
     </Target>
-    <Target Name="TeeUI928:Clean">
-        <MSBuild Projects="Source\TeeUI928.dproj" Targets="Clean"/>
+    <Target Name="TeeUI:Clean">
+        <MSBuild Projects="Source\TeeUI.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="TeeUI928:Make">
-        <MSBuild Projects="Source\TeeUI928.dproj" Targets="Make"/>
+    <Target Name="TeeUI:Make">
+        <MSBuild Projects="Source\TeeUI.dproj" Targets="Make"/>
     </Target>
-    <Target Name="TeeDB928">
-        <MSBuild Projects="Source\TeeDB928.dproj"/>
+    <Target Name="TeeDB">
+        <MSBuild Projects="Source\TeeDB.dproj"/>
     </Target>
-    <Target Name="TeeDB928:Clean">
-        <MSBuild Projects="Source\TeeDB928.dproj" Targets="Clean"/>
+    <Target Name="TeeDB:Clean">
+        <MSBuild Projects="Source\TeeDB.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="TeeDB928:Make">
-        <MSBuild Projects="Source\TeeDB928.dproj" Targets="Make"/>
+    <Target Name="TeeDB:Make">
+        <MSBuild Projects="Source\TeeDB.dproj" Targets="Make"/>
     </Target>
-    <Target Name="TeePro928">
-        <MSBuild Projects="Source\TeePro928.dproj"/>
+    <Target Name="TeePro">
+        <MSBuild Projects="Source\TeePro.dproj"/>
     </Target>
-    <Target Name="TeePro928:Clean">
-        <MSBuild Projects="Source\TeePro928.dproj" Targets="Clean"/>
+    <Target Name="TeePro:Clean">
+        <MSBuild Projects="Source\TeePro.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="TeePro928:Make">
-        <MSBuild Projects="Source\TeePro928.dproj" Targets="Make"/>
+    <Target Name="TeePro:Make">
+        <MSBuild Projects="Source\TeePro.dproj" Targets="Make"/>
     </Target>
-    <Target Name="TeeImage928">
-        <MSBuild Projects="Source\TeeImage928.dproj"/>
+    <Target Name="TeeImage">
+        <MSBuild Projects="Source\TeeImage.dproj"/>
     </Target>
-    <Target Name="TeeImage928:Clean">
-        <MSBuild Projects="Source\TeeImage928.dproj" Targets="Clean"/>
+    <Target Name="TeeImage:Clean">
+        <MSBuild Projects="Source\TeeImage.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="TeeImage928:Make">
-        <MSBuild Projects="Source\TeeImage928.dproj" Targets="Make"/>
+    <Target Name="TeeImage:Make">
+        <MSBuild Projects="Source\TeeImage.dproj" Targets="Make"/>
     </Target>
-    <Target Name="TeeLanguage928">
-        <MSBuild Projects="Source\TeeLanguage928.dproj"/>
+    <Target Name="TeeLanguage">
+        <MSBuild Projects="Source\TeeLanguage.dproj"/>
     </Target>
-    <Target Name="TeeLanguage928:Clean">
-        <MSBuild Projects="Source\TeeLanguage928.dproj" Targets="Clean"/>
+    <Target Name="TeeLanguage:Clean">
+        <MSBuild Projects="Source\TeeLanguage.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="TeeLanguage928:Make">
-        <MSBuild Projects="Source\TeeLanguage928.dproj" Targets="Make"/>
+    <Target Name="TeeLanguage:Make">
+        <MSBuild Projects="Source\TeeLanguage.dproj" Targets="Make"/>
     </Target>
-    <Target Name="TeeWorld928">
-        <MSBuild Projects="Source\TeeWorld928.dproj"/>
+    <Target Name="TeeWorld">
+        <MSBuild Projects="Source\TeeWorld.dproj"/>
     </Target>
-    <Target Name="TeeWorld928:Clean">
-        <MSBuild Projects="Source\TeeWorld928.dproj" Targets="Clean"/>
+    <Target Name="TeeWorld:Clean">
+        <MSBuild Projects="Source\TeeWorld.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="TeeWorld928:Make">
-        <MSBuild Projects="Source\TeeWorld928.dproj" Targets="Make"/>
+    <Target Name="TeeWorld:Make">
+        <MSBuild Projects="Source\TeeWorld.dproj" Targets="Make"/>
     </Target>
-    <Target Name="TeeGL928">
-        <MSBuild Projects="Source\TeeGL928.dproj"/>
+    <Target Name="TeeGL">
+        <MSBuild Projects="Source\TeeGL.dproj"/>
     </Target>
-    <Target Name="TeeGL928:Clean">
-        <MSBuild Projects="Source\TeeGL928.dproj" Targets="Clean"/>
+    <Target Name="TeeGL:Clean">
+        <MSBuild Projects="Source\TeeGL.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="TeeGL928:Make">
-        <MSBuild Projects="Source\TeeGL928.dproj" Targets="Make"/>
+    <Target Name="TeeGL:Make">
+        <MSBuild Projects="Source\TeeGL.dproj" Targets="Make"/>
     </Target>
-    <Target Name="TeeImport928">
-        <MSBuild Projects="Source\TeeImport928.dproj"/>
+    <Target Name="TeeImport">
+        <MSBuild Projects="Source\TeeImport.dproj"/>
     </Target>
-    <Target Name="TeeImport928:Clean">
-        <MSBuild Projects="Source\TeeImport928.dproj" Targets="Clean"/>
+    <Target Name="TeeImport:Clean">
+        <MSBuild Projects="Source\TeeImport.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="TeeImport928:Make">
-        <MSBuild Projects="Source\TeeImport928.dproj" Targets="Make"/>
+    <Target Name="TeeImport:Make">
+        <MSBuild Projects="Source\TeeImport.dproj" Targets="Make"/>
     </Target>
-    <Target Name="DclTeePro928">
-        <MSBuild Projects="Source\DclTeePro928.dproj"/>
+    <Target Name="DclTeePro">
+        <MSBuild Projects="Source\DclTeePro.dproj"/>
     </Target>
-    <Target Name="DclTeePro928:Clean">
-        <MSBuild Projects="Source\DclTeePro928.dproj" Targets="Clean"/>
+    <Target Name="DclTeePro:Clean">
+        <MSBuild Projects="Source\DclTeePro.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="DclTeePro928:Make">
-        <MSBuild Projects="Source\DclTeePro928.dproj" Targets="Make"/>
+    <Target Name="DclTeePro:Make">
+        <MSBuild Projects="Source\DclTeePro.dproj" Targets="Make"/>
     </Target>
     <Target Name="Build">
-        <CallTarget Targets="Tee928;TeeUI928;TeeDB928;TeePro928;TeeImage928;TeeLanguage928;TeeWorld928;TeeGL928;TeeImport928;DclTeePro928"/>
+        <CallTarget Targets="Tee;TeeUI;TeeDB;TeePro;TeeImage;TeeLanguage;TeeWorld;TeeGL;TeeImport;DclTeePro"/>
     </Target>
     <Target Name="Clean">
-        <CallTarget Targets="Tee928:Clean;TeeUI928:Clean;TeeDB928:Clean;TeePro928:Clean;TeeImage928:Clean;TeeLanguage928:Clean;TeeWorld928:Clean;TeeGL928:Clean;TeeImport928:Clean;DclTeePro928:Clean"/>
+        <CallTarget Targets="Tee:Clean;TeeUI:Clean;TeeDB:Clean;TeePro:Clean;TeeImage:Clean;TeeLanguage:Clean;TeeWorld:Clean;TeeGL:Clean;TeeImport:Clean;DclTeePro:Clean"/>
     </Target>
     <Target Name="Make">
-        <CallTarget Targets="Tee928:Make;TeeUI928:Make;TeeDB928:Make;TeePro928:Make;TeeImage928:Make;TeeLanguage928:Make;TeeWorld928:Make;TeeGL928:Make;TeeImport928:Make;DclTeePro928:Make"/>
+        <CallTarget Targets="Tee:Make;TeeUI:Make;TeeDB:Make;TeePro:Make;TeeImage:Make;TeeLanguage:Make;TeeWorld:Make;TeeGL:Make;TeeImport:Make;DclTeePro:Make"/>
     </Target>
     <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
 </Project>

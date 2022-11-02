@@ -1,4 +1,4 @@
-package TeeLanguage928;
+package TeeLanguage;
 
 {$R *.res}
 {$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
@@ -31,8 +31,8 @@ package TeeLanguage928;
 
 requires
   vcl,
-  Tee928,
-  TeePro928;
+  Tee,
+  TeePro;
 
 contains
   TeeLanguages in 'TeeLanguages.pas',

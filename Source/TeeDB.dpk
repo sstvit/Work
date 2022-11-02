@@ -1,4 +1,4 @@
-package TeeImport928;
+package TeeDB;
 
 {$R *.res}
 {$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
@@ -22,27 +22,28 @@ package TeeImport928;
 {$VARSTRINGCHECKS ON}
 {$WRITEABLECONST OFF}
 {$MINENUMSIZE 1}
-{$IMAGEBASE $42700000}
+{$IMAGEBASE $42400000}
+{$DEFINE DEBUG}
 {$DEFINE DEBUG}
 {$ENDIF IMPLICITBUILDING}
-{$DESCRIPTION 'TeeChart Pro 2021 Components'}
+{$DESCRIPTION 'TeeChart 2021 Database Components'}
 {$RUNONLY}
 {$IMPLICITBUILD OFF}
 
 requires
-  rtl,
-  vcl,
-  TeeDB928,
-  TeePro928,
-  TeeWorld928,
-  xmlrtl,
-  dbrtl,
-  dsnap,
-  RESTComponents,
-  IndyProtocols;
+  Vcl,
+  VclDb,
+  Tee,
+  TeeUI;
 
 contains
-  TeeImport in 'TeeImport.pas',
-  TeeImportEditor in 'TeeImportEditor.pas';
+  DBChart in 'DBChart.pas',
+  DBEditCh in 'DBEditCh.pas' {DBChartEditor},
+  TeeData in 'TeeData.pas',
+  TeeDBCrosstab in 'TeeDBCrosstab.pas',
+  TeeDBCrossTabEditor in 'TeeDBCrossTabEditor.pas' {DBChartCrossTabEditor},
+  TeeDBEdit in 'TeeDBEdit.pas' {BaseDBChartEditor},
+  TeeDBSumEdit in 'TeeDBSumEdit.pas' {DBChartSumEditor},
+  TeeDBSourceEditor in 'TeeDBSourceEditor.pas' {DBChartSourceEditor};
 
 end.
