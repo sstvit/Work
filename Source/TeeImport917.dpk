@@ -42,7 +42,7 @@ requires
   IndyProtocols;
 
 contains
-  TeeImport in 'VCLTee.TeeImport.pas',
-  TeeImportEditor in 'VCLTee.TeeImportEditor.pas';
+  TeeImport in 'TeeImport.pas',
+  TeeImportEditor in 'TeeImportEditor.pas';
 
 end.

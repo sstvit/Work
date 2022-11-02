@@ -3,7 +3,7 @@
 {  Copyright (c) 2012 by Steema Software      }
 {  All Rights Reserved                        }
 {*********************************************}
-unit VCLTee.Bind.DBLinks;
+unit Bind.DBLinks;
 {$I TeeDefs.inc}
 
 interface
@@ -11,7 +11,7 @@ interface
 {$IFDEF FMX}
 {$HPPEMIT '#pragma link "FMXTee.Bind.DBLinks"'}    {Do not Localize}
 {$ELSE}
-{$HPPEMIT '#pragma link "VCLTee.Bind.DBLinks"'}    {Do not Localize}
+{$HPPEMIT '#pragma link "Bind.DBLinks"'}    {Do not Localize}
 {$ENDIF}
 
 uses
@@ -20,7 +20,7 @@ uses
   {$IFDEF FMX}
   Fmx.Bind.DBLinks, FMXTee.Chart, FMXTee.Engine
   {$ELSE}
-  VCLTee.Chart, VCLTee.TeEngine
+  Chart, TeEngine
   {$ENDIF}
   ;
 
@@ -87,7 +87,7 @@ uses
   {$IFDEF FMX}
   FMX.Types, FMXTee.Series, FMXTee.Bind.Editors, FMXTee.DBChart
   {$ELSE}
-  VCLTee.Series, VCLTee.Bind.Editors, VCLTee.DBChart
+  Series, Bind.Editors, DBChart
   {$ENDIF}
   ;
 

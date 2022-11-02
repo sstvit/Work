@@ -41,10 +41,10 @@ requires
 
 contains
   TeeChartReg in 'TeeChartReg.pas',
-  VCLTee.Bind.DBLinks in 'VCLTee.Bind.DBLinks.pas',
-  VCLTee.Bind.Editors in 'VCLTee.Bind.Editors.pas',
+  Bind.DBLinks in 'Bind.DBLinks.pas',
+  Bind.Editors in 'Bind.Editors.pas',
   BindCompVCLTeeReg in 'BindCompVCLTeeReg.pas', 
-  TeeExpForm in 'VCLTee.TeeExpForm.pas',
-  TeeChartExp in 'VCLTee.TeeChartExp.pas';
+  TeeExpForm in 'TeeExpForm.pas',
+  TeeChartExp in 'TeeChartExp.pas';
 
 end.

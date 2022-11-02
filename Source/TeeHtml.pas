@@ -34,7 +34,7 @@ uses
   Graphics,
 
   {$IFDEF D17}
-  VCLTee.TeCanvas
+  TeCanvas
   {$ELSE} 
   TeCanvas
   {$ENDIF}

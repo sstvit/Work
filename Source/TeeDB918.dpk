@@ -34,13 +34,13 @@ requires
   TeeUI918;
 
 contains
-  DBChart in 'VCLTee.DBChart.pas',
-  DBEditCh in 'VCLTee.DBEditCh.pas' {DBChartEditor},
-  TeeData in 'VCLTee.TeeData.pas',
-  TeeDBCrosstab in 'VCLTee.TeeDBCrosstab.pas',
-  TeeDBCrossTabEditor in 'VCLTee.TeeDBCrossTabEditor.pas' {DBChartCrossTabEditor},
-  TeeDBEdit in 'VCLTee.TeeDBEdit.pas' {BaseDBChartEditor},
-  TeeDBSumEdit in 'VCLTee.TeeDBSumEdit.pas' {DBChartSumEditor},
-  TeeDBSourceEditor in 'VCLTee.TeeDBSourceEditor.pas' {DBChartSourceEditor};
+  DBChart in 'DBChart.pas',
+  DBEditCh in 'DBEditCh.pas' {DBChartEditor},
+  TeeData in 'TeeData.pas',
+  TeeDBCrosstab in 'TeeDBCrosstab.pas',
+  TeeDBCrossTabEditor in 'TeeDBCrossTabEditor.pas' {DBChartCrossTabEditor},
+  TeeDBEdit in 'TeeDBEdit.pas' {BaseDBChartEditor},
+  TeeDBSumEdit in 'TeeDBSumEdit.pas' {DBChartSumEditor},
+  TeeDBSourceEditor in 'TeeDBSourceEditor.pas' {DBChartSourceEditor};
 
 end.

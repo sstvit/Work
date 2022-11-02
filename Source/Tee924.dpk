@@ -32,24 +32,24 @@ requires
   vclimg;
 
 contains
-  VCLTee.TeeConst in 'VCLTee.TeeConst.pas',
-  VCLTee.TeeHtml in 'VCLTee.TeeHtml.pas',
-  VCLTee.TeCanvas in 'VCLTee.TeCanvas.pas',
-  VCLTee.TeeFilters in 'VCLTee.TeeFilters.pas',
-  VCLTee.TeeProcs in 'VCLTee.TeeProcs.pas',
-  VCLTee.TeEngine in 'VCLTee.TeEngine.pas',
-  VCLTee.Chart in 'VCLTee.Chart.pas',
-  VCLTee.TeeFunci in 'VCLTee.TeeFunci.pas',
-  VCLTee.Series in 'VCLTee.Series.pas',
-  VCLTee.TeeShape in 'VCLTee.TeeShape.pas',
-  VCLTee.GanttCh in 'VCLTee.GanttCh.pas',
-  VCLTee.BubbleCh in 'VCLTee.BubbleCh.pas',
-  VCLTee.ArrowCha in 'VCLTee.ArrowCha.pas',
-  VCLTee.TeeStore in 'VCLTee.TeeStore.pas',
-  VCLTee.TeeDraw3D in 'VCLTee.TeeDraw3D.pas',
-  VCLTee.TeeAbout in 'VCLTee.TeeAbout.pas' {TeeAboutForm},
-  VCLTee.TeeSpline in 'VCLTee.TeeSpline.pas',
-  VCLTee.TeeGDIPlus in 'VCLTee.TeeGDIPlus.pas',
-  VCLTee.TeeException in 'VCLTee.TeeException.pas' {TeeExceptionForm};
+  TeeConst in 'TeeConst.pas',
+  TeeHtml in 'TeeHtml.pas',
+  TeCanvas in 'TeCanvas.pas',
+  TeeFilters in 'TeeFilters.pas',
+  TeeProcs in 'TeeProcs.pas',
+  TeEngine in 'TeEngine.pas',
+  Chart in 'Chart.pas',
+  TeeFunci in 'TeeFunci.pas',
+  Series in 'Series.pas',
+  TeeShape in 'TeeShape.pas',
+  GanttCh in 'GanttCh.pas',
+  BubbleCh in 'BubbleCh.pas',
+  ArrowCha in 'ArrowCha.pas',
+  TeeStore in 'TeeStore.pas',
+  TeeDraw3D in 'TeeDraw3D.pas',
+  TeeAbout in 'TeeAbout.pas' {TeeAboutForm},
+  TeeSpline in 'TeeSpline.pas',
+  TeeGDIPlus in 'TeeGDIPlus.pas',
+  TeeException in 'TeeException.pas' {TeeExceptionForm};
 
 end.

@@ -35,24 +35,24 @@ requires
   TeePro918;
 
 contains
-  TeeJPEG in 'VCLTee.TeeJPEG.pas',
-  TeeGIF in 'VCLTee.TeeGIF.pas',
-  TeePNG in 'VCLTee.TeePNG.pas' {TeePNGOptions},
-  Teepcx in 'VCLTee.Teepcx.pas' {PCXOptions},
-  TeeVMLCanvas in 'VCLTee.TeeVMLCanvas.pas',
-  pcx in 'VCLTee.pcx.pas',
-  TeePDFCanvas in 'VCLTee.TeePDFCanvas.pas',
-  TeePDFOptions in 'VCLTee.TeePDFOptions.pas' {PDFOptions},
-  TeeSVGCanvas in 'VCLTee.TeeSVGCanvas.pas',
-  TeeSVGCanvasEditor in 'VCLTee.TeeSVGCanvasEditor.pas',
-  TeePSCanvas in 'VCLTee.TeePSCanvas.pas',
-  TeeXAMLCanvas in 'VCLTee.TeeXAMLCanvas.pas',
-  TeeXAMLCanvasEditor in 'VCLTee.TeeXAMLCanvasEditor.pas',
-  TeeFlexCanvas in 'VCLTee.TeeFlexCanvas.pas',
-  TeeDosCommand in 'VCLTee.TeeDosCommand.pas',
-  TeeVRML3D in 'VCLTee.TeeVRML3D.pas',
-  TeeHTML5Canvas in 'VCLTee.TeeHTML5Canvas.pas',
-  TeeJavascript in 'VCLTee.TeeJavascript.pas',
-  TeeJavaScriptEditor in 'VCLTee.TeeJavaScriptEditor.pas';
+  TeeJPEG in 'TeeJPEG.pas',
+  TeeGIF in 'TeeGIF.pas',
+  TeePNG in 'TeePNG.pas' {TeePNGOptions},
+  Teepcx in 'Teepcx.pas' {PCXOptions},
+  TeeVMLCanvas in 'TeeVMLCanvas.pas',
+  pcx in 'pcx.pas',
+  TeePDFCanvas in 'TeePDFCanvas.pas',
+  TeePDFOptions in 'TeePDFOptions.pas' {PDFOptions},
+  TeeSVGCanvas in 'TeeSVGCanvas.pas',
+  TeeSVGCanvasEditor in 'TeeSVGCanvasEditor.pas',
+  TeePSCanvas in 'TeePSCanvas.pas',
+  TeeXAMLCanvas in 'TeeXAMLCanvas.pas',
+  TeeXAMLCanvasEditor in 'TeeXAMLCanvasEditor.pas',
+  TeeFlexCanvas in 'TeeFlexCanvas.pas',
+  TeeDosCommand in 'TeeDosCommand.pas',
+  TeeVRML3D in 'TeeVRML3D.pas',
+  TeeHTML5Canvas in 'TeeHTML5Canvas.pas',
+  TeeJavascript in 'TeeJavascript.pas',
+  TeeJavaScriptEditor in 'TeeJavaScriptEditor.pas';
 
 end.

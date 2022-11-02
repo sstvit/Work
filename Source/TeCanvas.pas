@@ -3179,7 +3179,7 @@ Uses {$IFDEF FMX}
      {$ENDIF}
      {$ELSE}
      {$IFDEF D16}
-     VCLTee.TeeHtml, VCLTee.TeeConst
+     TeeHtml, TeeConst
      {$ELSE}
      TeeHtml, TeeConst
      {$ENDIF}

@@ -887,7 +887,7 @@ begin
       if tmp.Canvas is TGDIPlusCanvas then
       begin
         {$IFDEF D16}
-        Proc('VclTee.TeeGDIPlus');
+        Proc('TeeGDIPlus');
         {$ELSE}
         Proc('TeeGDIPlus');
         {$ENDIF}
@@ -899,7 +899,7 @@ begin
       if tmp.Canvas is TGLCanvas then
       begin
         {$IFDEF D16}
-        Proc('VclTee.TeeGLCanvas');
+        Proc('TeeGLCanvas');
         {$ELSE}
         Proc('TeeGLCanvas');
         {$ENDIF}

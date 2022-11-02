@@ -48,7 +48,7 @@ uses {$IFDEF LCL}
      FMXTee.Procs, FMXTee.Canvas
      {$ELSE}
      {$IFDEF D16}
-     VCLTee.TeeProcs, VCLTee.TeCanvas
+     TeeProcs, TeCanvas
      {$ELSE}
      TeeProcs, TeCanvas
      {$ENDIF}
@@ -18350,7 +18350,7 @@ begin
   if Assigned(ColorPalette) then
      result:=ColorPalette[Low(ColorPalette)+(Index mod Succ(High(ColorPalette)-Low(ColorPalette)))]
   else
-     result:={$IFDEF FMX}FMXTee.Procs{$ELSE}{$IFDEF D16}VCLTee.{$ENDIF}TeeProcs{$ENDIF}.GetDefaultColor(Index);
+     result:={$IFDEF FMX}FMXTee.Procs{$ELSE}{$IFDEF D16}{$ENDIF}TeeProcs{$ENDIF}.GetDefaultColor(Index);
 end;
 
 { Returns a color from the "color palette" global array that is

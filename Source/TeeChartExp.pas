@@ -248,7 +248,7 @@ begin
   ext:=UpperCase(FormExtension);
 
   if ext='DFM' then
-     result:='VCLTee.'
+     result:=''
   else
   if ext='FMX' then
      result:='FMXTee.'

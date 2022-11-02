@@ -3228,32 +3228,32 @@ begin
   end;
 
   {$IFDEF D16}
-  VCLTee.OpenGL2.SwapBuffers
+  OpenGL2.SwapBuffers
   {$ELSE}
   OpenGL2.SwapBuffers
   {$ENDIF}:=GetProcAddress(GLHandle,'wglSwapBuffers');
 
-  if not Assigned({$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.SwapBuffers) then
-     {$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.SwapBuffers:=Windows.SwapBuffers;
+  if not Assigned({$IFDEF D16}{$ENDIF}OpenGL2.SwapBuffers) then
+     {$IFDEF D16}{$ENDIF}OpenGL2.SwapBuffers:=Windows.SwapBuffers;
 
   //OpenGL2.ChoosePixelFormat:=GetProcAddress(GLHandle,'wglChoosePixelFormat');
-  if not Assigned({$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.ChoosePixelFormat) then
-     {$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.ChoosePixelFormat:=Windows.ChoosePixelFormat;
+  if not Assigned({$IFDEF D16}{$ENDIF}OpenGL2.ChoosePixelFormat) then
+     {$IFDEF D16}{$ENDIF}OpenGL2.ChoosePixelFormat:=Windows.ChoosePixelFormat;
 
   //OpenGL2.GetPixelFormat:=GetProcAddress(GLHandle,'wglGetPixelFormat');
-  if not Assigned({$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.GetPixelFormat) then
-     {$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.GetPixelFormat:=Windows.GetPixelFormat;
+  if not Assigned({$IFDEF D16}{$ENDIF}OpenGL2.GetPixelFormat) then
+     {$IFDEF D16}{$ENDIF}OpenGL2.GetPixelFormat:=Windows.GetPixelFormat;
 
-  {$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.wglSetPixelFormat:=GetProcAddress(GLHandle,'wglSetPixelFormat');
-  if not Assigned({$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.wglSetPixelFormat) then
-     {$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.wglSetPixelFormat:=Windows.SetPixelFormat;
+  {$IFDEF D16}{$ENDIF}OpenGL2.wglSetPixelFormat:=GetProcAddress(GLHandle,'wglSetPixelFormat');
+  if not Assigned({$IFDEF D16}{$ENDIF}OpenGL2.wglSetPixelFormat) then
+     {$IFDEF D16}{$ENDIF}OpenGL2.wglSetPixelFormat:=Windows.SetPixelFormat;
 
-  if not Assigned({$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.SetPixelFormat) then
-     {$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.SetPixelFormat:=Windows.SetPixelFormat;
+  if not Assigned({$IFDEF D16}{$ENDIF}OpenGL2.SetPixelFormat) then
+     {$IFDEF D16}{$ENDIF}OpenGL2.SetPixelFormat:=Windows.SetPixelFormat;
 
   //OpenGL2.DescribePixelFormat:=GetProcAddress(GLHandle,'wglDescribePixelFormat');
-  if not Assigned({$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.DescribePixelFormat) then
-     {$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.DescribePixelFormat:=Windows.DescribePixelFormat;
+  if not Assigned({$IFDEF D16}{$ENDIF}OpenGL2.DescribePixelFormat) then
+     {$IFDEF D16}{$ENDIF}OpenGL2.DescribePixelFormat:=Windows.DescribePixelFormat;
 end;
 
 //------------------------------------------------------------------------------
@@ -3680,19 +3680,19 @@ begin
 
   InitOpenGL; // just in case it didn't happen already
 
-  PixelFormat:={$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.ChoosePixelFormat(DC,@PFDescriptor);
+  PixelFormat:={$IFDEF D16}{$ENDIF}OpenGL2.ChoosePixelFormat(DC,@PFDescriptor);
 
   if PixelFormat<>0 then
   begin
-    if {$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.SetPixelFormat(DC,PixelFormat,@PFDescriptor) then
+    if {$IFDEF D16}{$ENDIF}OpenGL2.SetPixelFormat(DC,PixelFormat,@PFDescriptor) then
     begin
       // check the properties just set
-      if {$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.DescribePixelFormat(DC,PixelFormat,SizeOf(PFDescriptor),PFDescriptor) then
+      if {$IFDEF D16}{$ENDIF}OpenGL2.DescribePixelFormat(DC,PixelFormat,SizeOf(PFDescriptor),PFDescriptor) then
       with PFDescriptor do
         if (dwFlags and PFD_NEED_PALETTE) <> 0 then
            SetupPalette(DC,PFDescriptor);
 
-      Result:={$IFDEF D16}VCLTee.{$ENDIF}OpenGL2.wglCreateContext(DC);
+      Result:={$IFDEF D16}{$ENDIF}OpenGL2.wglCreateContext(DC);
 
       // read implementation properties
       if FirstContext and (Result > 0) then

@@ -2,7 +2,7 @@
 { TeeChart LiveBindings "Grid" DataSource }
 { Copyright(c) 2012 by Steema Software    }
 {*****************************************}
-unit VCLTee.Bind.Chart;
+unit Bind.Chart;
 {$I TeeDefs.inc}
 
 interface
@@ -10,7 +10,7 @@ interface
 {$IFDEF FMX}
 {$HPPEMIT '#pragma link "FMXTee.Bind.Chart"'}    {Do not Localize}
 {$ELSE}
-{$HPPEMIT '#pragma link "VCLTee.Bind.Chart"'}    {Do not Localize}
+{$HPPEMIT '#pragma link "Bind.Chart"'}    {Do not Localize}
 {$ENDIF}
 
 uses System.SysUtils, System.Classes, Data.Bind.Components, Data.Bind.Grid,
@@ -23,7 +23,7 @@ uses
   {$IFDEF FMX}
   FMXTee.Engine, FMXTee.Chart, FMXTee.Series
   {$ELSE}
-  VCLTee.TeEngine, VCLTee.Chart, VCLTee.Series
+  TeEngine, Chart, Series
   {$ENDIF}
   ;
 
@@ -450,8 +450,8 @@ end;
 function TBaseLinkChartToDataSourceColumnFactory.UsesUnits: TArray<string>;
 begin
   SetLength(Result, 2);
-  Result[0] := {$IFDEF FMX}'FMXTee.Bind.Chart'{$ELSE}'VCLTee.Bind.Chart'{$ENDIF}; // Do not localize
-  Result[1] := {$IFDEF FMX}'FMXTee.Bind.Editors'{$ELSE}'VCLTee.Bind.Editors'{$ENDIF}; // Do not localize
+  Result[0] := {$IFDEF FMX}'FMXTee.Bind.Chart'{$ELSE}'Bind.Chart'{$ENDIF}; // Do not localize
+  Result[1] := {$IFDEF FMX}'FMXTee.Bind.Editors'{$ELSE}'Bind.Editors'{$ENDIF}; // Do not localize
 end;
 
 { TLinkChartToDataSourceControlManager }

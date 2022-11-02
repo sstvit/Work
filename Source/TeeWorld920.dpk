@@ -36,8 +36,8 @@ requires
   vclx;
 
 contains
-  TeeSHP in 'VCLTee.TeeSHP.pas',
-  TeeWorldSeriesEditor in 'VCLTee.TeeWorldSeriesEditor.pas',
-  TeeWorldSeries in 'VCLTee.TeeWorldSeries.pas';
+  TeeSHP in 'TeeSHP.pas',
+  TeeWorldSeriesEditor in 'TeeWorldSeriesEditor.pas',
+  TeeWorldSeries in 'TeeWorldSeries.pas';
 
 end.

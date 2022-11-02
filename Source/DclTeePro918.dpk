@@ -48,15 +48,15 @@ requires
 
 contains
   TeeChartReg in 'TeeChartReg.pas',
-  VCLTee.Bind.Chart in 'VCLTee.Bind.Chart.pas',
-  VCLTee.Bind.DBLinks in 'VCLTee.Bind.DBLinks.pas',
-  VCLTee.Bind.Editors in 'VCLTee.Bind.Editors.pas',
+  Bind.Chart in 'Bind.Chart.pas',
+  Bind.DBLinks in 'Bind.DBLinks.pas',
+  Bind.Editors in 'Bind.Editors.pas',
   BindCompVCLTeeReg in 'BindCompVCLTeeReg.pas', 
-  TeeExpForm in 'VCLTee.TeeExpForm.pas',
-  TeeChartExp in 'VCLTee.TeeChartExp.pas',
-  TeeChartPro in 'VCLTee.TeeChartPro.pas',
-  TeeDesignOptions in 'VCLTee.TeeDesignOptions.pas',
-  TeeSeriesDesign in 'VCLTee.TeeSeriesDesign.pas' {SeriesEditor},
-  TeeOpenGLReg in 'VCLTee.TeeOpenGLReg.pas';
+  TeeExpForm in 'TeeExpForm.pas',
+  TeeChartExp in 'TeeChartExp.pas',
+  TeeChartPro in 'TeeChartPro.pas',
+  TeeDesignOptions in 'TeeDesignOptions.pas',
+  TeeSeriesDesign in 'TeeSeriesDesign.pas' {SeriesEditor},
+  TeeOpenGLReg in 'TeeOpenGLReg.pas';
 
 end.

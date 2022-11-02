@@ -24,8 +24,8 @@ uses
   // not available in XE5 \Lib\xxx folders
   // BindCompDesign, // <-- fix "Invalid LiveBindings Registration" exception
 
-  Controls, VCLTee.TeEngine,
-  VCLTee.Bind.DBLinks, VCLTee.Bind.Editors, VCLTee.TeCanvas
+  Controls, TeEngine,
+  Bind.DBLinks, Bind.Editors, TeCanvas
   {$ENDIF}
   ;
 

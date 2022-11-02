@@ -51,7 +51,7 @@ uses
   {$IFDEF FMX}
   FMXTee.Canvas
   {$ELSE}
-  VCLTee.TeCanvas
+  TeCanvas
   {$ENDIF}
   {$ELSE}
   TeCanvas
@@ -429,7 +429,7 @@ uses
   FMXTee.Constants
   {$ELSE}
   {$IFDEF D16}
-  VCLTee.TeeConst
+  TeeConst
   {$ELSE}
   TeeConst
   {$ENDIF}

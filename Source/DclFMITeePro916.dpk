@@ -42,8 +42,8 @@ contains
   //BindCompFMITeeReg in 'BindCompFMITeeReg.pas',
   //TeeExpForm in 'TeeExpForm.pas',
   //TeeChartExp in 'TeeChartExp.pas',
-  //TeeDesignOptions in 'VCLTee.TeeDesignOptions.pas',
-  //TeeSeriesDesign in 'VCLTee.TeeSeriesDesign.pas' {SeriesEditor},
+  //TeeDesignOptions in 'TeeDesignOptions.pas',
+  //TeeSeriesDesign in 'TeeSeriesDesign.pas' {SeriesEditor},
   FMITeeChartPro in 'FMITeeChartPro.pas',
   FMXTee_ChartLayout in 'FMXTee_ChartLayout.pas';
 

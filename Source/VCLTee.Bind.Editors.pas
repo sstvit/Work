@@ -3,7 +3,7 @@
 {  Copyright (c) 2012 by Steema Software      }
 {  All Rights Reserved                        }
 {*********************************************}
-unit VCLTee.Bind.Editors;
+unit Bind.Editors;
 {$I TeeDefs.inc}
 
 interface
@@ -13,7 +13,7 @@ uses
   {$IFDEF FMX}
   FMXTee.Engine
   {$ELSE}
-  VCLTee.TeEngine
+  TeEngine
   {$ENDIF}
   ;
 
@@ -28,7 +28,7 @@ uses
   {$IFDEF FMX}
   FMXTee.Procs, FMXTee.Chart, FMXTee.Series
   {$ELSE}
-  VCLTee.TeeProcs, VCLTee.Chart, VCLTee.Series
+  TeeProcs, Chart, Series
   {$ENDIF}
   ;
 

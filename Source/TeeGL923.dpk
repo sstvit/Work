@@ -32,10 +32,10 @@ requires
   TeeUI923;
 
 contains
-  OpenGL2 in 'VCLTee.OpenGL2.pas',
-  TeeGeometry in 'VCLTee.TeeGeometry.pas',
-  TeeGLCanvas in 'VCLTee.TeeGLCanvas.pas',
-  TeeOpenGL in 'VCLTee.TeeOpenGL.pas',
-  TeeGLEditor in 'VCLTee.TeeGLEditor.pas' {FormTeeGLEditor};
+  OpenGL2 in 'OpenGL2.pas',
+  TeeGeometry in 'TeeGeometry.pas',
+  TeeGLCanvas in 'TeeGLCanvas.pas',
+  TeeOpenGL in 'TeeOpenGL.pas',
+  TeeGLEditor in 'TeeGLEditor.pas' {FormTeeGLEditor};
 
 end.
