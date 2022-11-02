@@ -2,7 +2,7 @@
 { TeeChart LiveBindings "Grid" DataSource }
 { Copyright(c) 2012 by Steema Software    }
 {*****************************************}
-unit Bind.Chart;
+unit VCLTee.Bind.Chart;
 {$I TeeDefs.inc}
 
 interface

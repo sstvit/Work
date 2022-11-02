@@ -3,7 +3,7 @@
 {  Copyright (c) 2012 by Steema Software      }
 {  All Rights Reserved                        }
 {*********************************************}
-unit Bind.DBLinks;
+unit VCLTee.Bind.DBLinks;
 {$I TeeDefs.inc}
 
 interface
@@ -87,7 +87,7 @@ uses
   {$IFDEF FMX}
   FMX.Types, FMXTee.Series, FMXTee.Bind.Editors, FMXTee.DBChart
   {$ELSE}
-  Series, Bind.Editors, DBChart
+  Series, VCLTee.Bind.Editors, DBChart
   {$ENDIF}
   ;
 

@@ -1,6 +1,7 @@
 package TeePro928;
 
 {$R *.res}
+{$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
 {$ALIGN 8}
 {$ASSERTIONS OFF}
 {$BOOLEVAL OFF}
@@ -11,17 +12,19 @@ package TeePro928;
 { LOCALSYMBOLS OFF}
 {$LONGSTRINGS ON}
 {$OPENSTRINGS ON}
-{$OPTIMIZATION ON}
-{$OVERFLOWCHECKS OFF}
-{$RANGECHECKS OFF}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS ON}
+{$RANGECHECKS ON}
 {$REFERENCEINFO OFF}
 {$SAFEDIVIDE OFF}
-{$STACKFRAMES OFF}
+{$STACKFRAMES ON}
 {$TYPEDADDRESS OFF}
 {$VARSTRINGCHECKS ON}
 {$WRITEABLECONST OFF}
 {$MINENUMSIZE 1}
 {$IMAGEBASE $42700000}
+{$DEFINE DEBUG}
+{$ENDIF IMPLICITBUILDING}
 {$DESCRIPTION 'TeeChart Pro 2021 Components'}
 {$RUNONLY}
 {$IMPLICITBUILD OFF}
@@ -103,7 +106,7 @@ contains
   TeeMapSeriesEdit in 'TeeMapSeriesEdit.pas' {MapSeriesEditor},
   TeeMarksTipToolEdit in 'TeeMarksTipToolEdit.pas' {MarksTipToolEdit},
   TeeCalendar in 'TeeCalendar.pas',
-  TeeCalendareditor in 'TeeCalendarEditor.pas' {CalendarSeriesEditor},
+  TeeCalendarEditor in 'TeeCalendarEditor.pas' {CalendarSeriesEditor},
   TeeFunnel in 'TeeFunnel.pas',
   TeeFunnelEditor in 'TeeFunnelEditor.pas' {FunnelSeriesEditor},
   TeePageNumTool in 'TeePageNumTool.pas',
@@ -186,7 +189,6 @@ contains
   TeeAlligatorFuncEditor in 'TeeAlligatorFuncEditor.pas' {AlligatorFuncEditor},
   TeeRVIFuncEditor in 'TeeRVIFuncEditor.pas' {RVIFuncEditor},
   TeeTreeMapSeries in 'TeeTreeMapSeries.pas' {TreeMapSeriesEditor},
-  //TeeAnimations in 'TeeAnimations.pas',
   TeeAxisBreaks in 'TeeAxisBreaks.pas',
   TeeRoseEditor in 'TeeRoseEditor.pas',
   TeeTernaryEdit in 'TeeTernaryEdit.pas',
@@ -239,7 +241,7 @@ contains
   TeeToolsGalleryDemos in 'TeeToolsGalleryDemos.pas',
   TeeTransformAnimationEditor in 'TeeTransformAnimationEditor.pas',
   TeePolarGridEditor in 'TeePolarGridEditor.pas',
-  TeeDoubleHorizBar in 'TeeDoubleHorizBar.pas', 
+  TeeDoubleHorizBar in 'TeeDoubleHorizBar.pas',
   TeeDoubleHorizBarEditor in 'TeeDoubleHorizBarEditor.pas',
   TeePolarContour in 'TeePolarContour.pas',
   TeePolarContourEditor in 'TeePolarContourEditor.pas' {PolarContourSeriesEditor},
@@ -251,8 +253,9 @@ contains
   TeeActivityDonut in 'TeeActivityDonut.pas' {ActivityDonut},
   TeeActivityGauge in 'TeeActivityGauge.pas' {ActivityGauge},
   TeeActivityGaugeEdit in 'TeeActivityGaugeEdit.pas' {ActivityGaugeSeriesEditor},
-  TeeEqualizerSeries in 'TeeEqualizerSeries.pas' {EqualizerSeries},  
+  TeeEqualizerSeries in 'TeeEqualizerSeries.pas' {EqualizerSeries},
   TeeEqualizerEdit in 'TeeEqualizerEdit.pas' {EqualizerSeriesEdit},
   TeeViolinEdit in 'TeeViolinEdit.pas' {TViolinSeriesEditor},
   TeeKDEEdit in 'TeeKDEEdit.pas' {TKDEEdit};
+
 end.

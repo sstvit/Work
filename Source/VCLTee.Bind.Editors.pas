@@ -3,7 +3,7 @@
 {  Copyright (c) 2012 by Steema Software      }
 {  All Rights Reserved                        }
 {*********************************************}
-unit Bind.Editors;
+unit VCLTee.Bind.Editors;
 {$I TeeDefs.inc}
 
 interface

@@ -18,3 +18,4 @@
 *.GID
 *.bpi
 /RADSpecific/RADStudioXE10_5/EhLib280.res
+*.res

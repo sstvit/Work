@@ -25,7 +25,7 @@ uses
   // BindCompDesign, // <-- fix "Invalid LiveBindings Registration" exception
 
   Controls, TeEngine,
-  Bind.DBLinks, Bind.Editors, TeCanvas
+  VCLTee.Bind.DBLinks, VCLTee.Bind.Editors, TeCanvas
   {$ENDIF}
   ;
 
