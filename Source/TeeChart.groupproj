@@ -1,0 +1,72 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{AE55F27D-FA31-4D58-80FC-0AC2E2940523}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Tee928.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="TeeUI928.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="TeeDB928.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="TeePro928.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="Tee928">
+        <MSBuild Projects="Tee928.dproj"/>
+    </Target>
+    <Target Name="Tee928:Clean">
+        <MSBuild Projects="Tee928.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Tee928:Make">
+        <MSBuild Projects="Tee928.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeeUI928">
+        <MSBuild Projects="TeeUI928.dproj"/>
+    </Target>
+    <Target Name="TeeUI928:Clean">
+        <MSBuild Projects="TeeUI928.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeeUI928:Make">
+        <MSBuild Projects="TeeUI928.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeeDB928">
+        <MSBuild Projects="TeeDB928.dproj"/>
+    </Target>
+    <Target Name="TeeDB928:Clean">
+        <MSBuild Projects="TeeDB928.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeeDB928:Make">
+        <MSBuild Projects="TeeDB928.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeePro928">
+        <MSBuild Projects="TeePro928.dproj"/>
+    </Target>
+    <Target Name="TeePro928:Clean">
+        <MSBuild Projects="TeePro928.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeePro928:Make">
+        <MSBuild Projects="TeePro928.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="Tee928;TeeUI928;TeeDB928;TeePro928"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="Tee928:Clean;TeeUI928:Clean;TeeDB928:Clean;TeePro928:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="Tee928:Make;TeeUI928:Make;TeeDB928:Make;TeePro928:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>
