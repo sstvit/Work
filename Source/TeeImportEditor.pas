@@ -20,7 +20,7 @@ uses
   {$ENDIF}
 
   Graphics, Controls, Forms, Dialogs, StdCtrls, ExtCtrls, ComCtrls,
-  TeeImport, Chart, Buttons,
+  VCLTee.TeeImport, Chart, Buttons,
 
   {$IFDEF MSWINDOWS}
   TeeGDIPlus,
