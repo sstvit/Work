@@ -24,10 +24,10 @@
         <Projects Include="Masterpiece\Packages\rtl.Leaf.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Masterpiece\Packages\rtl.Controls.dproj">
+        <Projects Include="Masterpiece\Packages\rtl.DataLayer.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Masterpiece\Packages\rtl.DataLayer.dproj">
+        <Projects Include="Masterpiece\Packages\rtl.Controls.dproj">
             <Dependencies/>
         </Projects>
         <Projects Include="Domain\Packages\rtl.Domain.dproj">
@@ -45,6 +45,9 @@
         <Projects Include="Adv\Packages\dcl.Adv.dproj">
             <Dependencies/>
         </Projects>
+        <Projects Include="Masterpiece\Packages\rtl.Ui.dproj">
+            <Dependencies/>
+        </Projects>
         <Projects Include="Masterpiece\Packages\dcl.Demon.dproj">
             <Dependencies/>
         </Projects>
@@ -58,6 +61,9 @@
             <Dependencies/>
         </Projects>
         <Projects Include="Retail\Projects\Sklad.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Retail\Projects\Vanguard.dproj">
             <Dependencies/>
         </Projects>
     </ItemGroup>
@@ -131,15 +137,6 @@
     <Target Name="rtl_Leaf:Make">
         <MSBuild Projects="Masterpiece\Packages\rtl.Leaf.dproj" Targets="Make"/>
     </Target>
-    <Target Name="rtl_Controls">
-        <MSBuild Projects="Masterpiece\Packages\rtl.Controls.dproj"/>
-    </Target>
-    <Target Name="rtl_Controls:Clean">
-        <MSBuild Projects="Masterpiece\Packages\rtl.Controls.dproj" Targets="Clean"/>
-    </Target>
-    <Target Name="rtl_Controls:Make">
-        <MSBuild Projects="Masterpiece\Packages\rtl.Controls.dproj" Targets="Make"/>
-    </Target>
     <Target Name="rtl_DataLayer">
         <MSBuild Projects="Masterpiece\Packages\rtl.DataLayer.dproj"/>
     </Target>
@@ -148,6 +145,15 @@
     </Target>
     <Target Name="rtl_DataLayer:Make">
         <MSBuild Projects="Masterpiece\Packages\rtl.DataLayer.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Controls">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Controls.dproj"/>
+    </Target>
+    <Target Name="rtl_Controls:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Controls.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Controls:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Controls.dproj" Targets="Make"/>
     </Target>
     <Target Name="rtl_Domain">
         <MSBuild Projects="Domain\Packages\rtl.Domain.dproj"/>
@@ -194,6 +200,15 @@
     <Target Name="dcl_Adv:Make">
         <MSBuild Projects="Adv\Packages\dcl.Adv.dproj" Targets="Make"/>
     </Target>
+    <Target Name="rtl_Ui">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj"/>
+    </Target>
+    <Target Name="rtl_Ui:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Ui:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj" Targets="Make"/>
+    </Target>
     <Target Name="dcl_Demon">
         <MSBuild Projects="Masterpiece\Packages\dcl.Demon.dproj"/>
     </Target>
@@ -239,14 +254,23 @@
     <Target Name="Sklad:Make">
         <MSBuild Projects="Retail\Projects\Sklad.dproj" Targets="Make"/>
     </Target>
+    <Target Name="Vanguard">
+        <MSBuild Projects="Retail\Projects\Vanguard.dproj"/>
+    </Target>
+    <Target Name="Vanguard:Clean">
+        <MSBuild Projects="Retail\Projects\Vanguard.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Vanguard:Make">
+        <MSBuild Projects="Retail\Projects\Vanguard.dproj" Targets="Make"/>
+    </Target>
     <Target Name="Build">
-        <CallTarget Targets="Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Core;rtl_Leaf;rtl_Controls;rtl_DataLayer;rtl_Domain;rtl_Adv;rtl_Retail;dcl_Design;dcl_Adv;dcl_Demon;dcl_Masterpiece;queue;Shop;Sklad"/>
+        <CallTarget Targets="Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Core;rtl_Leaf;rtl_DataLayer;rtl_Controls;rtl_Domain;rtl_Adv;rtl_Retail;dcl_Design;dcl_Adv;rtl_Ui;dcl_Demon;dcl_Masterpiece;queue;Shop;Sklad;Vanguard"/>
     </Target>
     <Target Name="Clean">
-        <CallTarget Targets="Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_Controls:Clean;rtl_DataLayer:Clean;rtl_Domain:Clean;rtl_Adv:Clean;rtl_Retail:Clean;dcl_Design:Clean;dcl_Adv:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;queue:Clean;Shop:Clean;Sklad:Clean"/>
+        <CallTarget Targets="Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_DataLayer:Clean;rtl_Controls:Clean;rtl_Domain:Clean;rtl_Adv:Clean;rtl_Retail:Clean;dcl_Design:Clean;dcl_Adv:Clean;rtl_Ui:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;queue:Clean;Shop:Clean;Sklad:Clean;Vanguard:Clean"/>
     </Target>
     <Target Name="Make">
-        <CallTarget Targets="Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_Controls:Make;rtl_DataLayer:Make;rtl_Domain:Make;rtl_Adv:Make;rtl_Retail:Make;dcl_Design:Make;dcl_Adv:Make;dcl_Demon:Make;dcl_Masterpiece:Make;queue:Make;Shop:Make;Sklad:Make"/>
+        <CallTarget Targets="Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_DataLayer:Make;rtl_Controls:Make;rtl_Domain:Make;rtl_Adv:Make;rtl_Retail:Make;dcl_Design:Make;dcl_Adv:Make;rtl_Ui:Make;dcl_Demon:Make;dcl_Masterpiece:Make;queue:Make;Shop:Make;Sklad:Make;Vanguard:Make"/>
     </Target>
     <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
 </Project>
