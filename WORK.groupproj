@@ -66,9 +66,6 @@
         <Projects Include="Retail\Projects\Sklad.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Retail\Projects\Vanguard.dproj">
-            <Dependencies/>
-        </Projects>
     </ItemGroup>
     <ProjectExtensions>
         <Borland.Personality>Default.Personality.12</Borland.Personality>
@@ -266,23 +263,14 @@
     <Target Name="Sklad:Make">
         <MSBuild Projects="Retail\Projects\Sklad.dproj" Targets="Make"/>
     </Target>
-    <Target Name="Vanguard">
-        <MSBuild Projects="Retail\Projects\Vanguard.dproj"/>
-    </Target>
-    <Target Name="Vanguard:Clean">
-        <MSBuild Projects="Retail\Projects\Vanguard.dproj" Targets="Clean"/>
-    </Target>
-    <Target Name="Vanguard:Make">
-        <MSBuild Projects="Retail\Projects\Vanguard.dproj" Targets="Make"/>
-    </Target>
     <Target Name="Build">
-        <CallTarget Targets="Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Kernel;rtl_Core;rtl_Leaf;rtl_DataLayer;rtl_Controls;rtl_Domain;rtl_Adv;rtl_Retail;dcl_Design;dcl_Adv;rtl_Ui;dcl_Demon;dcl_Masterpiece;queue;Shop;Sklad;Vanguard"/>
+        <CallTarget Targets="Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Kernel;rtl_Core;rtl_Leaf;rtl_DataLayer;rtl_Controls;rtl_Domain;rtl_Adv;rtl_Retail;dcl_Design;dcl_Adv;rtl_Ui;dcl_Demon;dcl_Masterpiece;queue;Shop;Sklad"/>
     </Target>
     <Target Name="Clean">
-        <CallTarget Targets="Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Kernel:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_DataLayer:Clean;rtl_Controls:Clean;rtl_Domain:Clean;rtl_Adv:Clean;rtl_Retail:Clean;dcl_Design:Clean;dcl_Adv:Clean;rtl_Ui:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;queue:Clean;Shop:Clean;Sklad:Clean;Vanguard:Clean"/>
+        <CallTarget Targets="Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Kernel:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_DataLayer:Clean;rtl_Controls:Clean;rtl_Domain:Clean;rtl_Adv:Clean;rtl_Retail:Clean;dcl_Design:Clean;dcl_Adv:Clean;rtl_Ui:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;queue:Clean;Shop:Clean;Sklad:Clean"/>
     </Target>
     <Target Name="Make">
-        <CallTarget Targets="Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Kernel:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_DataLayer:Make;rtl_Controls:Make;rtl_Domain:Make;rtl_Adv:Make;rtl_Retail:Make;dcl_Design:Make;dcl_Adv:Make;rtl_Ui:Make;dcl_Demon:Make;dcl_Masterpiece:Make;queue:Make;Shop:Make;Sklad:Make;Vanguard:Make"/>
+        <CallTarget Targets="Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Kernel:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_DataLayer:Make;rtl_Controls:Make;rtl_Domain:Make;rtl_Adv:Make;rtl_Retail:Make;dcl_Design:Make;dcl_Adv:Make;rtl_Ui:Make;dcl_Demon:Make;dcl_Masterpiece:Make;queue:Make;Shop:Make;Sklad:Make"/>
     </Target>
     <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
 </Project>
