@@ -335,7 +335,6 @@ uses
 
 {$R TeeFlags.res} // ISO 3166-A2
 
-{$R TeeWorld.res}
 {$R TeeSpain.res}
 {$R TeeUK.res}
 {$R TeeGermany.res}
