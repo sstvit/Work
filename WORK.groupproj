@@ -3,7 +3,7 @@
         <ProjectGuid>{4C209682-5EE6-4924-AF89-0D517C0D2A6E}</ProjectGuid>
     </PropertyGroup>
     <ItemGroup>
-        <Projects Include="D:\Work\Masterpiece\Packages\rtl.Demon.dproj">
+        <Projects Include="Masterpiece\Packages\rtl.Demon.dproj">
             <Dependencies/>
         </Projects>
         <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj">
@@ -78,13 +78,13 @@
         </BorlandProject>
     </ProjectExtensions>
     <Target Name="rtl_Demon">
-        <MSBuild Projects="D:\Work\Masterpiece\Packages\rtl.Demon.dproj"/>
+        <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj"/>
     </Target>
     <Target Name="rtl_Demon:Clean">
-        <MSBuild Projects="D:\Work\Masterpiece\Packages\rtl.Demon.dproj" Targets="Clean"/>
+        <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj" Targets="Clean"/>
     </Target>
     <Target Name="rtl_Demon:Make">
-        <MSBuild Projects="D:\Work\Masterpiece\Packages\rtl.Demon.dproj" Targets="Make"/>
+        <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj" Targets="Make"/>
     </Target>
     <Target Name="Spring_Base">
         <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj"/>
