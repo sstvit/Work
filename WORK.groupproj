@@ -3,6 +3,9 @@
         <ProjectGuid>{4C209682-5EE6-4924-AF89-0D517C0D2A6E}</ProjectGuid>
     </PropertyGroup>
     <ItemGroup>
+        <Projects Include="Masterpiece\Packages\rtl.Demon.dproj">
+            <Dependencies/>
+        </Projects>
         <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj">
             <Dependencies/>
         </Projects>
@@ -36,16 +39,16 @@
         <Projects Include="Domain\Packages\rtl.Domain.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Adv\Packages\rtl.Adv.dproj">
+        <Projects Include="Masterpiece\Packages\rtl.Ui.dproj">
             <Dependencies/>
         </Projects>
         <Projects Include="Masterpiece\Packages\dcl.Design.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Adv\Packages\dcl.Adv.dproj">
+        <Projects Include="Adv\Packages\rtl.Adv.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Masterpiece\Packages\rtl.Ui.dproj">
+        <Projects Include="Adv\Packages\dcl.Adv.dproj">
             <Dependencies/>
         </Projects>
         <Projects Include="Retail\Packages\rtl.Retail.dproj">
@@ -74,6 +77,15 @@
             <Default.Personality/>
         </BorlandProject>
     </ProjectExtensions>
+    <Target Name="rtl_Demon">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj"/>
+    </Target>
+    <Target Name="rtl_Demon:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Demon:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj" Targets="Make"/>
+    </Target>
     <Target Name="Spring_Base">
         <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj"/>
     </Target>
@@ -173,14 +185,14 @@
     <Target Name="rtl_Domain:Make">
         <MSBuild Projects="Domain\Packages\rtl.Domain.dproj" Targets="Make"/>
     </Target>
-    <Target Name="rtl_Adv">
-        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj"/>
+    <Target Name="rtl_Ui">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj"/>
     </Target>
-    <Target Name="rtl_Adv:Clean">
-        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj" Targets="Clean"/>
+    <Target Name="rtl_Ui:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj" Targets="Clean"/>
     </Target>
-    <Target Name="rtl_Adv:Make">
-        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj" Targets="Make"/>
+    <Target Name="rtl_Ui:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj" Targets="Make"/>
     </Target>
     <Target Name="dcl_Design">
         <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj"/>
@@ -191,6 +203,15 @@
     <Target Name="dcl_Design:Make">
         <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj" Targets="Make"/>
     </Target>
+    <Target Name="rtl_Adv">
+        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj"/>
+    </Target>
+    <Target Name="rtl_Adv:Clean">
+        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Adv:Make">
+        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj" Targets="Make"/>
+    </Target>
     <Target Name="dcl_Adv">
         <MSBuild Projects="Adv\Packages\dcl.Adv.dproj"/>
     </Target>
@@ -199,15 +220,6 @@
     </Target>
     <Target Name="dcl_Adv:Make">
         <MSBuild Projects="Adv\Packages\dcl.Adv.dproj" Targets="Make"/>
-    </Target>
-    <Target Name="rtl_Ui">
-        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj"/>
-    </Target>
-    <Target Name="rtl_Ui:Clean">
-        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj" Targets="Clean"/>
-    </Target>
-    <Target Name="rtl_Ui:Make">
-        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj" Targets="Make"/>
     </Target>
     <Target Name="rtl_Retail">
         <MSBuild Projects="Retail\Packages\rtl.Retail.dproj"/>
@@ -264,13 +276,13 @@
         <MSBuild Projects="Retail\Projects\Sklad.dproj" Targets="Make"/>
     </Target>
     <Target Name="Build">
-        <CallTarget Targets="Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Kernel;rtl_Core;rtl_Leaf;rtl_DataLayer;rtl_Controls;rtl_Domain;rtl_Adv;dcl_Design;dcl_Adv;rtl_Ui;rtl_Retail;dcl_Demon;dcl_Masterpiece;queue;Shop;Sklad"/>
+        <CallTarget Targets="rtl_Demon;Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Kernel;rtl_Core;rtl_Leaf;rtl_DataLayer;rtl_Controls;rtl_Domain;rtl_Ui;dcl_Design;rtl_Adv;dcl_Adv;rtl_Retail;dcl_Demon;dcl_Masterpiece;queue;Shop;Sklad"/>
     </Target>
     <Target Name="Clean">
-        <CallTarget Targets="Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Kernel:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_DataLayer:Clean;rtl_Controls:Clean;rtl_Domain:Clean;rtl_Adv:Clean;dcl_Design:Clean;dcl_Adv:Clean;rtl_Ui:Clean;rtl_Retail:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;queue:Clean;Shop:Clean;Sklad:Clean"/>
+        <CallTarget Targets="rtl_Demon:Clean;Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Kernel:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_DataLayer:Clean;rtl_Controls:Clean;rtl_Domain:Clean;rtl_Ui:Clean;dcl_Design:Clean;rtl_Adv:Clean;dcl_Adv:Clean;rtl_Retail:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;queue:Clean;Shop:Clean;Sklad:Clean"/>
     </Target>
     <Target Name="Make">
-        <CallTarget Targets="Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Kernel:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_DataLayer:Make;rtl_Controls:Make;rtl_Domain:Make;rtl_Adv:Make;dcl_Design:Make;dcl_Adv:Make;rtl_Ui:Make;rtl_Retail:Make;dcl_Demon:Make;dcl_Masterpiece:Make;queue:Make;Shop:Make;Sklad:Make"/>
+        <CallTarget Targets="rtl_Demon:Make;Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Kernel:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_DataLayer:Make;rtl_Controls:Make;rtl_Domain:Make;rtl_Ui:Make;dcl_Design:Make;rtl_Adv:Make;dcl_Adv:Make;rtl_Retail:Make;dcl_Demon:Make;dcl_Masterpiece:Make;queue:Make;Shop:Make;Sklad:Make"/>
     </Target>
     <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
 </Project>
