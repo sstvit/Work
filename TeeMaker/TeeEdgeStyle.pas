@@ -1,4 +1,4 @@
-unit TeeEdgeStyle;
+﻿unit TeeEdgeStyle;
 {$I TeeDefs.inc}
 
 interface

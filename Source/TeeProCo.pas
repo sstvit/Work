@@ -1,4 +1,4 @@
-{********************************************}
+ï»¿{********************************************}
 { TeeChart Pro                               }
 { Constants for Pro components               }
 {                                            }
@@ -563,7 +563,7 @@ begin
   TeeCommanMsg_Save     :='Save';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Rotation: %d° Elevation: %d°';
+  TeeCommanMsg_Rotating :='Rotation: %dÂ° Elevation: %dÂ°';
   TeeCommanMsg_Rotate   :='Rotate';
 
   TeeCommanMsg_Moving   :='Horiz.Offset: %d Vert.Offset: %d';

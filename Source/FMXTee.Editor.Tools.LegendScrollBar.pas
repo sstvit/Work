@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.LegendScrollBar;
+﻿unit FMXTee.Editor.Tools.LegendScrollBar;
 
 interface
 

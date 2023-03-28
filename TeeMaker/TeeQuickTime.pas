@@ -1,4 +1,4 @@
-unit TeeQuickTime;
+﻿unit TeeQuickTime;
 
 interface
 

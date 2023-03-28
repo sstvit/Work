@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Circled;
+﻿unit FMXTee.Editor.Series.Circled;
 
 interface
 

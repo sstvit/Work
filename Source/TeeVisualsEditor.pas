@@ -1,4 +1,4 @@
-unit TeeVisualsEditor;
+﻿unit TeeVisualsEditor;
 {$I TeeDefs.inc}
 
 interface

@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.PageNumber;
+﻿unit FMXTee.Editor.Tools.PageNumber;
 
 interface
 

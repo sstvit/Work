@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.AxisScrollBar;
+﻿unit FMXTee.Editor.Tools.AxisScrollBar;
 {$I TeeDefs.inc}
 
 interface

@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Grid;
+﻿unit FMXTee.Editor.Series.Grid;
 
 interface
 

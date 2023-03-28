@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.Cursor;
+﻿unit FMXTee.Editor.Tools.Cursor;
 
 interface
 

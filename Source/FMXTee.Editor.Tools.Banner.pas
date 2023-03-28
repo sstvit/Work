@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.Banner;
+﻿unit FMXTee.Editor.Tools.Banner;
 
 interface
 

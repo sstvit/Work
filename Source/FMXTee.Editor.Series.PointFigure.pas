@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.PointFigure;
+﻿unit FMXTee.Editor.Series.PointFigure;
 
 interface
 

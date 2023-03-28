@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro Charting Library              }
 { Custom TeeFunction Editor                  }
 { Copyright (c) 2002-2021 by Steema Software }

@@ -1,4 +1,4 @@
-{************************************************}
+﻿{************************************************}
 { TCCIFunction (Commodity Chanel Index)          }
 { Copyright (c) 2002-2021 by Steema Software     }
 { Portions Copyright (c) 2004-2021 Inverline.com }

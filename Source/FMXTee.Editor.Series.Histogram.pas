@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Histogram;
+﻿unit FMXTee.Editor.Series.Histogram;
 
 interface
 

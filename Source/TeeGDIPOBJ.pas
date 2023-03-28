@@ -1,4 +1,4 @@
-      {******************************************************************}
+﻿      {******************************************************************}
       { GDI+ Class                                                       }
       {                                                                  }
       { home page : http://www.progdigy.com                              }
@@ -8000,7 +8000,7 @@ implementation
 
   constructor TGPPathGradientBrush.Create;
   begin
-     // �crase la fonction parent
+     // йcrase la fonction parent
   end;
 
 procedure TeeGDIPlusStartup;

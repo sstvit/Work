@@ -1,4 +1,4 @@
-unit TeeRomanian;
+ï»¿unit TeeRomanian;
 {$I TeeDefs.inc}
 
 interface
@@ -29,7 +29,7 @@ uses
 Procedure TeeRomanianConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 by Steema Software';
+  TeeMsg_Copyright          :='Â© 1995-2021 by Steema Software';
   TeeMsg_LegendFirstValue   :='Prima valoare din legenda trebuie sa fie > 0';
   TeeMsg_LegendColorWidth   :='Latimea benzilor colorate din legenda > 0%';
   TeeMsg_SeriesSetDataSource:='Nu exista o diagrama-parinte pentru validarea sursei';
@@ -379,7 +379,7 @@ begin
   TeeCommanMsg_Save     :='Salvare';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Rotire: %d° Elevatie: %d°';
+  TeeCommanMsg_Rotating :='Rotire: %dÂ° Elevatie: %dÂ°';
   TeeCommanMsg_Rotate   :='Roteste';
 
   TeeCommanMsg_Moving   :='Offset oriz.: %d Offset Vert.: %d';

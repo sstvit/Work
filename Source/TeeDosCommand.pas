@@ -1,4 +1,4 @@
-{
+ï»¿{
 this component let you execute a dos program (exe, com or batch file) and catch
 the ouput in order to put it in a memo or in a listbox, ...
   you can also send inputs.
@@ -174,7 +174,7 @@ type
                         // NORMAL_PRIORITY_CLASS, REALTIME_PRIORITY_CLASS]
     procedure SetOutputLines(Value: TStrings);
   protected
-    { Déclarations protégées }
+    { DÐ¹clarations protÐ¹gÐ¹es }
   public
     constructor Create(AOwner: TComponent); override;
     Destructor Destroy; override;

@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TeeChart Office / TeeTree                  }
 {   Recent Files class.                        }
 {   Copyright (c) 2001-2018 by Steema Software }

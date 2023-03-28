@@ -1,4 +1,4 @@
-unit TeeTorusEditor;
+﻿unit TeeTorusEditor;
 
 interface
 

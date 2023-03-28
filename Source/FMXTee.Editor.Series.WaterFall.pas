@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.WaterFall;
+﻿unit FMXTee.Editor.Series.WaterFall;
 
 interface
 

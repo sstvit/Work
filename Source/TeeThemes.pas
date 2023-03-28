@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro visual Themes                 }
 { Copyright (c) 2003-2021 by Steema Software }
 { All Rights Reserved                        }
@@ -447,7 +447,7 @@ end;
 
 function TExcelTheme.Description: string;
 begin
-  result:='Microsoft� Excel';
+  result:='Microsoft® Excel';
 end;
 
 procedure TExcelTheme.Apply;

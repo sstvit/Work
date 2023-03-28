@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 {   Design-Time Options Editor Dialog        }
 { Copyright (c) 2003-2021 by Steema Software }
 {        All Rights Reserved                 }

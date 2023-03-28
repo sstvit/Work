@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series;
+﻿unit FMXTee.Editor.Series;
 {$I TeeDefs.inc}
 
 interface

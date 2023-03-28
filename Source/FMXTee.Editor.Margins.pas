@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Margins;
+﻿unit FMXTee.Editor.Margins;
 
 interface
 

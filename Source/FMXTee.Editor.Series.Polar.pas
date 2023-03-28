@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Polar;
+﻿unit FMXTee.Editor.Series.Polar;
 
 interface
 

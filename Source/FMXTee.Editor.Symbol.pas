@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Symbol;
+﻿unit FMXTee.Editor.Symbol;
 
 interface
 

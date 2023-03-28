@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TeeChart Charting Library for FireMonkey   }
 {  Copyright (c) 2012-2020 by Steema Software }
 {  All Rights Reserved                        }

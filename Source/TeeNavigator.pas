@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TCustomTeeNavigator                        }
 {   Copyright (c) 2001-2021 by Steema Software }
 {   All Rights Reserved                        }

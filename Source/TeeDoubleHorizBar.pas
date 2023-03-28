@@ -1,4 +1,4 @@
-unit TeeDoubleHorizBar;
+﻿unit TeeDoubleHorizBar;
 {$I TeeDefs.inc}
 
 interface

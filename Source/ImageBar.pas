@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 {   TeeChart Pro Charting Library            }
 {   Custom Series Example: TImageBar         }
 {                                            }

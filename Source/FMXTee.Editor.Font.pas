@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Font;
+﻿unit FMXTee.Editor.Font;
 
 interface
 

@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.ActivityGauge;
+﻿unit FMXTee.Editor.Series.ActivityGauge;
 {$I TeeDefs.inc}
 interface
 

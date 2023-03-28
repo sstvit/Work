@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Functions.Period;
+﻿unit FMXTee.Editor.Functions.Period;
 
 interface
 

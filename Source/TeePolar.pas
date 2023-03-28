@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 { TeeChart Delphi Component Library           }
 { Polar and Radar Series Components           }
 { Copyright (c) 1995-2021 by Steema Software  }

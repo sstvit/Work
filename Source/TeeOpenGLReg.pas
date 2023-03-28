@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {      TeeOpenGL Component Registration        }
 {   Copyright (c) 1999-2021 by Steema Software }
 {         All Rights Reserved                  }

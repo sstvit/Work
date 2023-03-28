@@ -1,4 +1,4 @@
-unit TeeBlockFormat;
+﻿unit TeeBlockFormat;
 {$I TeeDefs.inc}
 
 interface

@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.ColorGrid;
+﻿unit FMXTee.Editor.Series.ColorGrid;
 
 interface
 

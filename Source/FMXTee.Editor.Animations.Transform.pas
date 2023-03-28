@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Animations.Transform;
+﻿unit FMXTee.Editor.Animations.Transform;
 {$I TeeDefs.inc}
 
 interface

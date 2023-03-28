@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TeeChart Pro Charting Library              }
 {  Themes Editor Dialog                       }
 {  Copyright (c) 2003-2021 by Steema Software }

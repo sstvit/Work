@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Paging;
+﻿unit FMXTee.Editor.Paging;
 
 interface
 

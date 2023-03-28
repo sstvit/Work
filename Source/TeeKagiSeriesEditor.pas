@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TeeChart Pro Charting Library              }
 {  Kagi Financial Series                      }
 {  Copyright (c) 2007-2021 by Marjan Slatinek }

@@ -1,4 +1,4 @@
-unit FMXTee.Animations.Gallery;
+﻿unit FMXTee.Animations.Gallery;
 
 interface
 

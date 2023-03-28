@@ -1,4 +1,4 @@
-{***************************************************}
+﻿{***************************************************}
 {   TTree Component Library, for VCL and FireMonkey }
 {   Copyright (c) 1998-2021 by Steema Software      }
 {***************************************************}
@@ -2070,7 +2070,7 @@ type
   public
     AssignParent      : Boolean;  // when True, newly added nodes copy format from parent node.
     CreateConnections : Boolean;  // when True, adding a child node also adds a connection object.
-    NegativeCoordinates : Boolean;  // when True, negative co�rdinates are allowed. Warning: Future versions might change.
+    NegativeCoordinates : Boolean;  // when True, negative coцrdinates are allowed. Warning: Future versions might change.
     NoOwnerShapes     : Boolean;  // when True, new nodes are created without VCL Owner (nil).
     ShowImages        : Boolean;  // when True, node images are displayed.
     ShowText          : Boolean;  // when True, node text is displayed.

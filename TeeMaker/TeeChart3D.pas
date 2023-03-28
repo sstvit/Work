@@ -1,4 +1,4 @@
-unit TeeChart3D;
+﻿unit TeeChart3D;
 {$I TeeDefs.inc}
 
 interface

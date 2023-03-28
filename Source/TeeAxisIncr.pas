@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TAxisIncrement Dialog Editor               }
 {   Copyright (c) 1996-2021 by Steema Software }
 {        All Rights Reserved                   }

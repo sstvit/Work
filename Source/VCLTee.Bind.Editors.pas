@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TeeChart LiveBindings Registration         }
 {  Copyright (c) 2012 by Steema Software      }
 {  All Rights Reserved                        }

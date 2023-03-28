@@ -1,4 +1,4 @@
-unit TeeMexican;
+Ôªøunit TeeMexican;
 {$I TeeDefs.inc}
 
 interface
@@ -29,19 +29,19 @@ uses
 Procedure TeeMexicanConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 por Steema Software';
+  TeeMsg_Copyright          :='¬© 1995-2021 por Steema Software';
   TeeMsg_LegendFirstValue   :='Valor de primera leyenda debe ser > 0';
   TeeMsg_LegendColorWidth   :='Ancho de Color de leyenda > 0%';
-  TeeMsg_SeriesSetDataSource:='No hay Gr·fico padre para validar DataSource';
-  TeeMsg_SeriesInvDataSource:='DataSource no v·lido: %s';
-  TeeMsg_AxisLogDateTime    :='Eje Fecha/Hora no puede ser LogarÌtmico';
-  TeeMsg_AxisLogNotPositive :='Valores Min y Max de Eje LogarÌtmico deben ser >= 0';
-  TeeMsg_AxisLabelSep       :='% SeparaciÛn de etiquetas debe ser > 0';
+  TeeMsg_SeriesSetDataSource:='No hay Gr–±fico padre para validar DataSource';
+  TeeMsg_SeriesInvDataSource:='DataSource no v–±lido: %s';
+  TeeMsg_AxisLogDateTime    :='Eje Fecha/Hora no puede ser Logar–Ωtmico';
+  TeeMsg_AxisLogNotPositive :='Valores Min y Max de Eje Logar–Ωtmico deben ser >= 0';
+  TeeMsg_AxisLabelSep       :='% Separaci—Én de etiquetas debe ser > 0';
   TeeMsg_AxisIncrementNeg   :='Incremento de eje debe ser >= 0';
-  TeeMsg_AxisMinMax         :='Valor mÌnimo de eje debe ser <= MÌnimo';
-  TeeMsg_AxisMaxMin         :='Valor m·ximo de eje debe ser >= MÌnimo';
-  TeeMsg_AxisLogBase        :='Base de eje logarÌtmico debe ser >= 2';
-  TeeMsg_MaxPointsPerPage   :='N˙mero de puntos por p·gina debe ser >= 0';
+  TeeMsg_AxisMinMax         :='Valor m–Ωnimo de eje debe ser <= M–Ωnimo';
+  TeeMsg_AxisMaxMin         :='Valor m–±ximo de eje debe ser >= M–Ωnimo';
+  TeeMsg_AxisLogBase        :='Base de eje logar–Ωtmico debe ser >= 2';
+  TeeMsg_MaxPointsPerPage   :='N—ämero de puntos por p–±gina debe ser >= 0';
   TeeMsg_CircularSeries     :='No se permiten referencias circulares de series';
 
   TeeMsg_DefaultPercentOf   :='%s de %s';
@@ -49,11 +49,11 @@ begin
   TeeMsg_DefPercentFormat   :='##0.## %';
   TeeMsg_DefValueFormat     :='#,##0.###';
   TeeMsg_DefLogValueFormat  :='#.0 "x10" E+0';
-  TeeMsg_AxisTitle          :='TÌtulo Eje';
+  TeeMsg_AxisTitle          :='T–Ωtulo Eje';
   TeeMsg_AxisLabels         :='Etiquetas Eje';
   TeeMsg_RefreshInterval    :='Intervalo de refresco debe estar entre 0 y 60';
-  TeeMsg_SeriesParentNoSelf :='°El Series.ParentChart no soy yo!';
-  TeeMsg_GalleryLine        :='LÌnea';
+  TeeMsg_SeriesParentNoSelf :='–éEl Series.ParentChart no soy yo!';
+  TeeMsg_GalleryLine        :='L–Ωnea';
   TeeMsg_GalleryPoint       :='Punto';
   TeeMsg_GalleryArea        :='Area';
   TeeMsg_GalleryBar         :='Barra';
@@ -61,14 +61,14 @@ begin
   TeeMsg_Stack              :='Apilado';
   TeeMsg_GalleryPie         :='Pastel';
   TeeMsg_GalleryCircled     :='Circular';
-  TeeMsg_GalleryFastLine    :='LÌnea r·pida';
-  TeeMsg_GalleryHorizLine   :='LÌnea Horiz.';
+  TeeMsg_GalleryFastLine    :='L–Ωnea r–±pida';
+  TeeMsg_GalleryHorizLine   :='L–Ωnea Horiz.';
 
   TeeMsg_PieSample1         :='Coches';
-  TeeMsg_PieSample2         :='TelÈfonos';
+  TeeMsg_PieSample2         :='Tel–πfonos';
   TeeMsg_PieSample3         :='Tablas';
   TeeMsg_PieSample4         :='Monitores';
-  TeeMsg_PieSample5         :='L·mparas';
+  TeeMsg_PieSample5         :='L–±mparas';
   TeeMsg_PieSample6         :='Teclados';
   TeeMsg_PieSample7         :='Bicis';
   TeeMsg_PieSample8         :='Sillas';
@@ -80,13 +80,13 @@ begin
   TeeMsg_GalleryExtended    :='Extendidas';
   TeeMsg_GalleryFunctions   :='Funciones';
 
-  TeeMsg_EditChart          :='E&ditar Gr·fico...';
+  TeeMsg_EditChart          :='E&ditar Gr–±fico...';
   TeeMsg_PrintPreview       :='&Previsualizar...';
-  TeeMsg_ExportChart        :='E&xportar Gr·fico...';
+  TeeMsg_ExportChart        :='E&xportar Gr–±fico...';
   TeeMsg_CustomAxes         :='Ejes Personalizados...';
 
-  TeeMsg_InvalidEditorClass :='%s: Clase Editor no v·lida: %s';
-  TeeMsg_MissingEditorClass :='%s: no tiene cuadro de ediciÛn';
+  TeeMsg_InvalidEditorClass :='%s: Clase Editor no v–±lida: %s';
+  TeeMsg_MissingEditorClass :='%s: no tiene cuadro de edici—Én';
 
   TeeMsg_GalleryArrow       :='Flecha';
 
@@ -95,7 +95,7 @@ begin
 
   TeeMsg_GalleryGantt       :='Gantt';
 
-  TeeMsg_GanttSample1       :='DiseÒo';
+  TeeMsg_GanttSample1       :='Dise—Åo';
   TeeMsg_GanttSample2       :='Prototipo';
   TeeMsg_GanttSample3       :='Desarrollo';
   TeeMsg_GanttSample4       :='Ventas';
@@ -103,29 +103,29 @@ begin
   TeeMsg_GanttSample6       :='Testear';
   TeeMsg_GanttSample7       :='Manufac.';
   TeeMsg_GanttSample8       :='Debugando';
-  TeeMsg_GanttSample9       :='Nueva VersiÛn';
+  TeeMsg_GanttSample9       :='Nueva Versi—Én';
   TeeMsg_GanttSample10      :='Finanzas';
 
-  TeeMsg_ChangeSeriesTitle  :='Cambiar TÌtulo de Series';
-  TeeMsg_NewSeriesTitle     :='Nuevo TÌtulo de Serie:';
+  TeeMsg_ChangeSeriesTitle  :='Cambiar T–Ωtulo de Series';
+  TeeMsg_NewSeriesTitle     :='Nuevo T–Ωtulo de Serie:';
   TeeMsg_DateTime           :='Fecha/Hora';
   TeeMsg_TopAxis            :='Eje superior';
   TeeMsg_BottomAxis         :='Eje inferior';
   TeeMsg_LeftAxis           :='Eje izquierdo';
   TeeMsg_RightAxis          :='Eje derecho';
 
-  TeeMsg_SureToDelete       :='øEliminar  %s?';
+  TeeMsg_SureToDelete       :='—óEliminar  %s?';
   TeeMsg_DateTimeFormat     :='For&mato Fecha/Hora:';
   TeeMsg_Default            :='Defecto';
   TeeMsg_ValuesFormat       :='For&mato Valores:';
-  TeeMsg_Maximum            :='M·ximo';
-  TeeMsg_Minimum            :='MÌnimo';
+  TeeMsg_Maximum            :='M–±ximo';
+  TeeMsg_Minimum            :='M–Ωnimo';
   TeeMsg_DesiredIncrement   :='Incremento Deseado %s';
 
   TeeMsg_IncorrectMaxMinValue:='Valor incorrecto. %s';
-  TeeMsg_EnterDateTime      :='Introduzca [N∫ de dÌas] '+TeeMsg_HHNNSS;
+  TeeMsg_EnterDateTime      :='Introduzca [N—î de d–Ωas] '+TeeMsg_HHNNSS;
 
-  TeeMsg_SureToApply        :='øAplicar cambios?';
+  TeeMsg_SureToApply        :='—óAplicar cambios?';
   TeeMsg_SelectedSeries     :='(Series Seleccionadas)';
   TeeMsg_RefreshData        :='&Refrescar datos';
 
@@ -146,11 +146,11 @@ begin
   TeeMsg_None               :='(ninguno)';
 
   TeeMsg_PrivateDeclarations:='{ Declaraciones privadas }';
-  TeeMsg_PublicDeclarations :='{ Declaraciones p˙blicas }';
+  TeeMsg_PublicDeclarations :='{ Declaraciones p—äblicas }';
 
   TeeMsg_DefaultFontName    :=TeeMsg_DefaultEngFontName;
 
-  TeeMsg_CheckPointerSize   :='TamaÒo de puntero debe ser mayor que cero';
+  TeeMsg_CheckPointerSize   :='Tama—Åo de puntero debe ser mayor que cero';
 
   tcAdditional              :='Additional';
   tcDControls               :='Data Controls';
@@ -161,19 +161,19 @@ begin
   TeeMsg_DataSet            :='Tabla/consulta';
   TeeMsg_AskDataSet         :='&Tabla/consulta:';
 
-  TeeMsg_SingleRecord       :='Registro ˙nico';
+  TeeMsg_SingleRecord       :='Registro —änico';
   TeeMsg_AskDataSource      :='&Fuente de datos:';
 
   TeeMsg_Summary            :='Sumario';
 
-  TeeMsg_FunctionPeriod     :='El periodo de la funciÛn debe ser >= 0';
+  TeeMsg_FunctionPeriod     :='El periodo de la funci—Én debe ser >= 0';
 
   TeeMsg_TeeChartWizard     :='Asistente TeeChart';
 
   TeeMsg_ClearImage         :='Quita&r';
   TeeMsg_BrowseImage        :='&Abrir...';
 
-  TeeMsg_WizardSureToClose  :='øEst· seguro de cerrar el Asistente TeeChart?';
+  TeeMsg_WizardSureToClose  :='—óEst–± seguro de cerrar el Asistente TeeChart?';
   TeeMsg_FieldNotFound      :='El campo %s no existe';
 
   TeeMsg_DepthAxis          :='Eje Prof.';
@@ -192,37 +192,37 @@ begin
   TeeMsg_ValuesArrowEndX    :='Fin X';
   TeeMsg_ValuesArrowEndY    :='Fin Y';
   TeeMsg_Legend             :='Leyenda';
-  TeeMsg_Title              :='TÌtulo';
+  TeeMsg_Title              :='T–Ωtulo';
   TeeMsg_Foot               :='Pie';
   TeeMsg_Period             :='Periodo';
   TeeMsg_PeriodRange        :='Rango Periodo';
   TeeMsg_CalcPeriod         :='Calcular %s cada:';
   TeeMsg_SmallDotsPen       :='Puntitos';
 
-  TeeMsg_InvalidTeeFile     :='Gr·fico no v·lido en archivo *.'+TeeMsg_TeeExtension;
+  TeeMsg_InvalidTeeFile     :='Gr–±fico no v–±lido en archivo *.'+TeeMsg_TeeExtension;
   TeeMsg_WrongTeeFileFormat :='Formato de archivo *.'+TeeMsg_TeeExtension+' incorrecto.';
   TeeMsg_EmptyTeeFile       :='Archivo *.'+TeeMsg_TeeExtension+' vacio.';
 
-  TeeMsg_ChartAxesCategoryName   := 'Ejes Gr·fico';
+  TeeMsg_ChartAxesCategoryName   := 'Ejes Gr–±fico';
   TeeMsg_ChartAxesCategoryDesc   := 'Propiedades y Eventos de Ejes';
-  TeeMsg_ChartWallsCategoryName  := 'Paredes del Gr·fico';
-  TeeMsg_ChartWallsCategoryDesc  := 'Propiedades y Eventos de la pared del gr·fico';
-  TeeMsg_ChartTitlesCategoryName := 'TÌtulos del Gr·fico';
-  TeeMsg_ChartTitlesCategoryDesc := 'Eventos y propiedades del tÌtulo del gr·fico';
-  TeeMsg_Chart3DCategoryName     := 'Gr·fico 3D';
-  TeeMsg_Chart3DCategoryDesc     := 'Propiedades y eventos del gr·fico 3D';
+  TeeMsg_ChartWallsCategoryName  := 'Paredes del Gr–±fico';
+  TeeMsg_ChartWallsCategoryDesc  := 'Propiedades y Eventos de la pared del gr–±fico';
+  TeeMsg_ChartTitlesCategoryName := 'T–Ωtulos del Gr–±fico';
+  TeeMsg_ChartTitlesCategoryDesc := 'Eventos y propiedades del t–Ωtulo del gr–±fico';
+  TeeMsg_Chart3DCategoryName     := 'Gr–±fico 3D';
+  TeeMsg_Chart3DCategoryDesc     := 'Propiedades y eventos del gr–±fico 3D';
 
   TeeMsg_CustomAxesEditor       :='Personalizado ';
   TeeMsg_Series                 :='Series';
   TeeMsg_SeriesList             :='Series...';
 
-  TeeMsg_PageOfPages            :='P·gina %d de %d';
+  TeeMsg_PageOfPages            :='P–±gina %d de %d';
   TeeMsg_FileSize               :='%d bytes';
 
   TeeMsg_First  :='Primero';
   TeeMsg_Prior  :='Anterior';
   TeeMsg_Next   :='Siguiente';
-  TeeMsg_Last   :='⁄ltimo';
+  TeeMsg_Last   :='–™ltimo';
   TeeMsg_Insert :='Insertar';
   TeeMsg_Delete :='Eliminar';
   TeeMsg_Edit   :='Editar';
@@ -237,7 +237,7 @@ begin
   TeeMsg_BMPFilter    :='Bitmaps (*.bmp)|*.bmp';
   TeeMsg_AsEMF        :='como &Metafile';
   TeeMsg_EMFFilter    :='Metafiles mejorados (*.emf)|*.emf|Metafiles (*.wmf)|*.wmf';
-  TeeMsg_ExportPanelNotSet := 'La propiedad Panel no est· asignada.';
+  TeeMsg_ExportPanelNotSet := 'La propiedad Panel no est–± asignada.';
 
   TeeMsg_Normal    :='Normal';
   TeeMsg_NoBorder  :='Sin Borde';
@@ -250,35 +250,35 @@ begin
   TeeMsg_Height    :='Altura';
   TeeMsg_Hollow    :='Hueco';
   TeeMsg_Point2D   :='Punto 2D';
-  TeeMsg_Triangle  :='Tri·ngulos';
+  TeeMsg_Triangle  :='Tri–±ngulos';
   TeeMsg_Star      :='Estrella';
   TeeMsg_Circle    :='Circulo';
   TeeMsg_DownTri   :='Tri. Bajo';
   TeeMsg_Cross     :='Cruz';
   TeeMsg_Diamond   :='Diamante';
-  TeeMsg_NoLines   :='Sin lÌneas';
+  TeeMsg_NoLines   :='Sin l–Ωneas';
   TeeMsg_Stack100  :='Apilado 100%';
-  TeeMsg_Pyramid   :='Pir·mide';
+  TeeMsg_Pyramid   :='Pir–±mide';
   TeeMsg_Ellipse   :='Elipse';
-  TeeMsg_InvPyramid:='Pir·mide Inv.';
+  TeeMsg_InvPyramid:='Pir–±mide Inv.';
   TeeMsg_Sides     :='Caras';
   TeeMsg_SideAll   :='Todas las caras';
   TeeMsg_Patterns  :='Patrones';
   TeeMsg_Exploded  :='Expandido';
   TeeMsg_Shadow    :='Sombra';
   TeeMsg_SemiPie   :='Semi Tarta';
-  TeeMsg_Rectangle :='Rect·ngulo';
-  TeeMsg_VertLine  :='LÌn.Vert.';
-  TeeMsg_HorizLine :='LÌn.Horiz.';
-  TeeMsg_Line      :='LÌnea';
+  TeeMsg_Rectangle :='Rect–±ngulo';
+  TeeMsg_VertLine  :='L–Ωn.Vert.';
+  TeeMsg_HorizLine :='L–Ωn.Horiz.';
+  TeeMsg_Line      :='L–Ωnea';
   TeeMsg_Cube      :='Cubo';
   TeeMsg_DiagCross :='Aspa';
 
   TeeMsg_CanNotFindTempPath    :='No se puede localizar la carpeta Temp';
   TeeMsg_CanNotCreateTempChart :='No se puede crear archivo Temp';
-  TeeMsg_CanNotEmailChart      :='No se puede enviar Gr·fico por correo elec. Error Mapi: %d';
+  TeeMsg_CanNotEmailChart      :='No se puede enviar Gr–±fico por correo elec. Error Mapi: %d';
 
-  TeeMsg_SeriesDelete :='Borrar Series: Indice de Series fuera de lÌmites %d (0 a %d).';
+  TeeMsg_SeriesDelete :='Borrar Series: Indice de Series fuera de l–Ωmites %d (0 a %d).';
 
   TeeMsg_AskLanguage  :='&Lenguaje...';
 
@@ -286,7 +286,7 @@ begin
   TeeMsg_GalleryPolar       :='Polar';
   TeeMsg_GalleryCandle      :='Vela';
   TeeMsg_GalleryVolume      :='Volumen';
-  TeeMsg_GallerySurface     :='SuperfÌcie';
+  TeeMsg_GallerySurface     :='Superf–Ωcie';
   TeeMsg_GalleryContour     :='Contorno';
   TeeMsg_GalleryBezier      :='Bezier';
   TeeMsg_GalleryPoint3D     :='Puntos 3D';
@@ -295,7 +295,7 @@ begin
   TeeMsg_GalleryCursor      :='Cursor';
   TeeMsg_GalleryBar3D       :='Barras 3D';
   TeeMsg_GalleryBigCandle   :='Vela Grande';
-  TeeMsg_GalleryLinePoint   :='Punto LÌnea';
+  TeeMsg_GalleryLinePoint   :='Punto L–Ωnea';
   TeeMsg_GalleryHistogram   :='Histograma';
   TeeMsg_GalleryViolin      :='Violin';
   TeeMsg_GalleryWaterFall   :='Caida de Agua';
@@ -306,11 +306,11 @@ begin
   TeeMsg_GalleryHorizBoxPlot:='Esquema Horizontal';
   TeeMsg_GalleryBarJoin     :='Union de Barras';
   TeeMsg_GallerySmith       :='Smith';
-  TeeMsg_GalleryPyramid     :='Pir·mide';
+  TeeMsg_GalleryPyramid     :='Pir–±mide';
   TeeMsg_GalleryMap         :='Mapa';
 
   TeeMsg_PolyDegreeRange     :='El grado polinomial debe estar entre 1 y 20';
-  TeeMsg_AnswerVectorIndex   :='El Ìndice de matriz de vectores debe estar entre 1 y %d';
+  TeeMsg_AnswerVectorIndex   :='El –Ωndice de matriz de vectores debe estar entre 1 y %d';
   TeeMsg_FittingError        :='No es posible calcular el ajuste';
   TeeMsg_PeriodRange         :='El periodo debe ser >= 0';
   TeeMsg_ExpAverageWeight    :='Peso de Promedio Exp. debe estar entre 0 y 1';
@@ -318,21 +318,21 @@ begin
   TeeMsg_GalleryError        :='Error';
   TeeMsg_GalleryHighLow      :='Alto-Bajo';
   TeeMsg_FunctionMomentum    :='Momento';
-  TeeMsg_FunctionMomentumDiv :='Mom. DivisiÛn';
+  TeeMsg_FunctionMomentumDiv :='Mom. Divisi—Én';
   TeeMsg_FunctionExpAverage  :='Promedio Exp.';
-  TeeMsg_FunctionMovingAverage:='Media MÛvil';
-  TeeMsg_FunctionExpMovAve   :='Media MÛvil Exp.';
+  TeeMsg_FunctionMovingAverage:='Media M—Évil';
+  TeeMsg_FunctionExpMovAve   :='Media M—Évil Exp.';
   TeeMsg_FunctionRSI         :='R.S.I.';
   TeeMsg_FunctionCurveFitting:='Ajuste a Curva';
   TeeMsg_FunctionTrend       :='Tendencia';
   TeeMsg_FunctionExpTrend    :='Tendencia Exp.';
-  TeeMsg_FunctionLogTrend    :='Tendencia LogarÌtm.';
+  TeeMsg_FunctionLogTrend    :='Tendencia Logar–Ωtm.';
   TeeMsg_FunctionCumulative  :='Acumular';
-  TeeMsg_FunctionStdDeviation:='DesviaciÛn Estand.';
+  TeeMsg_FunctionStdDeviation:='Desviaci—Én Estand.';
   TeeMsg_FunctionBollinger   :='Bollinger';
   TeeMsg_FunctionRMS         :='Raiz Media Cuad.';
   TeeMsg_FunctionMACD        :='MACD';
-  TeeMsg_FunctionStochastic  :='Estoc·stico';
+  TeeMsg_FunctionStochastic  :='Estoc–±stico';
   TeeMsg_FunctionADX         :='ADX';
 
   TeeMsg_FunctionCount       :='Contar';
@@ -341,12 +341,12 @@ begin
   TeeMsg_TeeFiles            :='Archivos TeeChart Pro';
 
   TeeMsg_GallerySamples      :='Otras';
-  TeeMsg_GalleryStats        :='EstadÌsticas';
+  TeeMsg_GalleryStats        :='Estad–Ωsticas';
 
   TeeMsg_CannotFindEditor    :='No puedo localizar el formulario %s';
 
-  TeeMsg_CannotLoadChartFromURL:='CÛdigo de error: %d descargando gr·fico de Web: %s';
-  TeeMsg_CannotLoadSeriesDataFromURL:='CÛdigo de error: %d descargando datos de series de Web: %s';
+  TeeMsg_CannotLoadChartFromURL:='C—Édigo de error: %d descargando gr–±fico de Web: %s';
+  TeeMsg_CannotLoadSeriesDataFromURL:='C—Édigo de error: %d descargando datos de series de Web: %s';
 
   TeeMsg_Test                :='Test...';
 
@@ -360,7 +360,7 @@ begin
 
   TeeMsg_Grid3D              :='Rejilla3D';
 
-  TeeMsg_LowBezierPoints     :='N˙mero de puntos Bezier debe ser > 1';
+  TeeMsg_LowBezierPoints     :='N—ämero de puntos Bezier debe ser > 1';
 
   { TeeCommander component... }
 
@@ -371,7 +371,7 @@ begin
   TeeCommanMsg_Save     :='Guardar';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='RotaciÛn: %d∞ ElevaciÛn: %d∞';
+  TeeCommanMsg_Rotating :='Rotaci—Én: %d¬∞ Elevaci—Én: %d¬∞';
   TeeCommanMsg_Rotate   :='Rotar';
 
   TeeCommanMsg_Moving   :='Desp.Horiz.: %d Desp.Vert.: %d';
@@ -391,15 +391,15 @@ begin
   TeeCommanMsg_ZoomLabel  :='Arrastrar %s para Zoom';
   TeeCommanMsg_DepthLabel :='Arrastrar %s para Profundidad 3D';
 
-  TeeCommanMsg_NormalLabel:='Arrastrar botÛn izq. para ampliar, der. para desplazar';
-  TeeCommanMsg_NormalPieLabel:='Arrastrar PorciÛn de Pastel para expandir.';
+  TeeCommanMsg_NormalLabel:='Arrastrar bot—Én izq. para ampliar, der. para desplazar';
+  TeeCommanMsg_NormalPieLabel:='Arrastrar Porci—Én de Pastel para expandir.';
 
-  TeeCommanMsg_PieExploding := 'PorciÛn: %d Expandida: %d %%';
+  TeeCommanMsg_PieExploding := 'Porci—Én: %d Expandida: %d %%';
 
-  TeeMsg_TriSurfaceLess:='N˙mero de puntos debe ser >= 4';
+  TeeMsg_TriSurfaceLess:='N—ämero de puntos debe ser >= 4';
   TeeMsg_TriSurfaceAllColinear:='Todos los puntos estan alineados.';
-  TeeMsg_TriSurfaceSimilar:='Puntos similares - no se pueden calcular tri·ngulos.';
-  TeeMsg_GalleryTriSurface:='Sup. Tri·ng.';
+  TeeMsg_TriSurfaceSimilar:='Puntos similares - no se pueden calcular tri–±ngulos.';
+  TeeMsg_GalleryTriSurface:='Sup. Tri–±ng.';
 
   TeeMsg_AllSeries := 'Todas las Series';
   TeeMsg_Edit      := 'Editar';
@@ -409,14 +409,14 @@ begin
   TeeMsg_CursorTool    :='Cursor';
   TeeMsg_DragMarksTool :='Arrastrar Marcas';
   TeeMsg_AxisArrowTool :='Flechas en Ejes';
-  TeeMsg_DrawLineTool  :='Dibujar LÌneas';
-  TeeMsg_NearestTool   :='Punto m·s cercano';
+  TeeMsg_DrawLineTool  :='Dibujar L–Ωneas';
+  TeeMsg_NearestTool   :='Punto m–±s cercano';
   TeeMsg_ColorBandTool :='Bandas de color';
-  TeeMsg_ColorLineTool :='LÌneas de color';
+  TeeMsg_ColorLineTool :='L–Ωneas de color';
   TeeMsg_RotateTool    :='Rotar';
   TeeMsg_ImageTool     :='Imagen';
   TeeMsg_MarksTipTool  :='Marcas';
-  TeeMsg_AnnotationTool:='AnotaciÛn';
+  TeeMsg_AnnotationTool:='Anotaci—Én';
 
   TeeMsg_CantDeleteAncestor  :='No puedo eliminar componente heredado. (Ancestor)';
 
@@ -431,11 +431,11 @@ begin
   TeeMsg_Action3DHint           :='Intercambiar 2D / 3D';
   TeeMsg_ActionSeriesActive     :='&Activo';
   TeeMsg_ActionSeriesActiveHint :='Mostrar / Ocultar Series';
-  TeeMsg_ActionEditHint         :='Editar Gr·fico';
+  TeeMsg_ActionEditHint         :='Editar Gr–±fico';
   TeeMsg_ActionEdit             :='&Editar...';
   TeeMsg_ActionCopyHint         :='Copiar al portapapeles';
   TeeMsg_ActionCopy             :='&Copiar';
-  TeeMsg_ActionPrintHint        :='PrevisualizaciÛn de gr·fico';
+  TeeMsg_ActionPrintHint        :='Previsualizaci—Én de gr–±fico';
   TeeMsg_ActionPrint            :='&Imprimir...';
   TeeMsg_ActionAxesHint         :='Mostrar / Ocultar Ejes';
   TeeMsg_ActionAxes             :='&Ejes';
@@ -446,13 +446,13 @@ begin
   TeeMsg_ActionSeriesEditHint   :='Editar Series';
   TeeMsg_ActionSeriesMarksHint  :='Mostrar / Ocultar marcas de series';
   TeeMsg_ActionSeriesMarks      :='&Marcas';
-  TeeMsg_ActionSaveHint         :='Guardar Gr·fico';
+  TeeMsg_ActionSaveHint         :='Guardar Gr–±fico';
   TeeMsg_ActionSave             :='&Guardar...';
 
   TeeMsg_CandleBar              :='Barras';
   TeeMsg_CandleNoOpen           :='Sin Apertura';
   TeeMsg_CandleNoClose          :='Sin Cierre';
-  TeeMsg_NoLines                :='Sin LÌneas';
+  TeeMsg_NoLines                :='Sin L–Ωneas';
   TeeMsg_NoHigh                 :='Sin valor Alto';
   TeeMsg_NoLow                  :='Sin valor Bajo';
   TeeMsg_ColorRange             :='Rango de Color';
@@ -461,10 +461,10 @@ begin
   TeeMsg_Positions              :='Posiciones';
   TeeMsg_NoGrid                 :='Sin rejilla';
   TeeMsg_NoPoint                :='Sin punto';
-  TeeMsg_NoLine                 :='Sin lÌnea';
+  TeeMsg_NoLine                 :='Sin l–Ωnea';
   TeeMsg_Labels                 :='Etiquetas';
   TeeMsg_NoCircle               :='Sin circulo';
-  TeeMsg_Lines                  :='LÌneas';
+  TeeMsg_Lines                  :='L–Ωneas';
   TeeMsg_Border                 :='Borde';
 
   TeeMsg_SmithResistance      :='Resistencia';
@@ -501,15 +501,15 @@ begin
   TeeMsg_Box                  := 'Caja';
   TeeMsg_ExtrOut              := 'ExtrOut';
   TeeMsg_MildOut              := 'MildOut';
-  TeeMsg_PageNumber           := 'N˙m P·gina';
+  TeeMsg_PageNumber           := 'N—äm P–±gina';
   TeeMsg_TextFile             := 'Archivos Texto';
 
   TeeMsg_Gradient             :='Gradiente';
-  TeeMsg_WantToSave           :='øDesea guardar %s?';
+  TeeMsg_WantToSave           :='—óDesea guardar %s?';
 
   TeeMsg_Property            :='Propiedad';
   TeeMsg_Value               :='Valor';
-  TeeMsg_Yes                 :='SÌ';
+  TeeMsg_Yes                 :='S–Ω';
   TeeMsg_No                  :='No';
   TeeMsg_Image                :='(imagen)';
 
@@ -518,7 +518,7 @@ begin
   TeeMsg_QuoteValues          :='QuoteValues';
 
   {$IFDEF TEEOCX}
-  TeeMsg_ActiveXVersion      := 'VersiÛn ActiveX ' + AXVer;
+  TeeMsg_ActiveXVersion      := 'Versi—Én ActiveX ' + AXVer;
   TeeMsg_ActiveXCannotImport := 'No se puede importar TeeChart desde %s';
   TeeMsg_ActiveXVerbPrint    := 'Vista &Preliminar...';
   TeeMsg_ActiveXVerbExport   := 'E&xportar...';
@@ -529,8 +529,8 @@ begin
   TeeMsg_DatasourceError     := 'El Datsource no es una Series o Recordset';
   TeeMsg_SeriesTextSrcError  := 'Tipo de Series invalido';
   TeeMsg_AxisTextSrcError    := 'Tipo de Eje invalido';
-  TeeMsg_DelSeriesDatasource := 'øEsta seguro que quiere borrar %s ?';
-  TeeMsg_OCXNoPrinter        := 'No hay una ninguna impresora instalada por omissiÛn';
+  TeeMsg_DelSeriesDatasource := '—óEsta seguro que quiere borrar %s ?';
+  TeeMsg_OCXNoPrinter        := 'No hay una ninguna impresora instalada por omissi—Én';
   TeeMsg_ActiveXPictureNotValid:='Imagen no valida';
   {$ENDIF}
 
@@ -539,22 +539,22 @@ begin
   TeeMsg_AsPS             :='como PostScript';
   TeeMsg_PSFilter         :='Archivos PostScript (*.eps)|*.eps';
   TeeMsg_GalleryHorizArea :='Area'#13'Horizontal';
-  TeeMsg_SelfStack        :='Apilado Èl mismo';
+  TeeMsg_SelfStack        :='Apilado –πl mismo';
   TeeMsg_DarkPen          :='Borde oscuro';
   TeeMsg_SelectFolder     :='Seleccione carpeta base datos';
   TeeMsg_BDEAlias         :='&Alias:';
-  TeeMsg_ADOConnection    :='&ConexiÛn:';
+  TeeMsg_ADOConnection    :='&Conexi—Én:';
 
   TeeMsg_FunctionSmooth       :='Suavizado';
   TeeMsg_FunctionCross        :='Puntos de corte';
   TeeMsg_GridTranspose        :='Invertir matriz 3D';
-  TeeMsg_FunctionCompress     :='CompresiÛn';
+  TeeMsg_FunctionCompress     :='Compresi—Én';
   TeeMsg_ExtraLegendTool      :='Leyenda Extra';
   TeeMsg_FunctionCLV          :='Close Location'#13'Value';
   TeeMsg_FunctionOBV          :='On Balance'#13'Volume';
   TeeMsg_FunctionCCI          :='Commodity'#13'Channel Index';
   TeeMsg_FunctionPVO          :='Volume'#13'Oscillator';
-  TeeMsg_SeriesAnimTool       :='AnimaciÛn de Series';
+  TeeMsg_SeriesAnimTool       :='Animaci—Én de Series';
   TeeMsg_GalleryPointFigure   :='Punto y Figura';
   TeeMsg_Up                   :='Arriba';
   TeeMsg_Down                 :='Abajo';
@@ -591,20 +591,20 @@ begin
 'TEXT=Texto'+NewLine+
 'GRADIENT=Gradiente'+NewLine+
 'SHADOW=Sombra'+NewLine+
-'POSITION=PosiciÛn'+NewLine+
+'POSITION=Posici—Én'+NewLine+
 'LEFT=Izquierda'+NewLine+
 'TOP=Arriba'+NewLine+
 'CUSTOM=Person.'+NewLine+
-'PEN=L·piz'+NewLine+
+'PEN=L–±piz'+NewLine+
 'PATTERN=Trama'+NewLine+
-'SIZE=TamaÒo'+NewLine+
+'SIZE=Tama—Åo'+NewLine+
 'BEVEL=Marco'+NewLine+
 'INVERTED=Invertido'+NewLine+
 'INVERTED SCROLL=Desplaz. Invertido'+NewLine+
 'BORDER=Borde'+NewLine+
 'ORIGIN=Origen'+NewLine+
 'USE ORIGIN=Usar Origen'+NewLine+
-'AREA LINES=LÌneas Area'+NewLine+
+'AREA LINES=L–Ωneas Area'+NewLine+
 'AREA=Area'+NewLine+
 'COLOR=Color'+NewLine+
 'SERIES=Series'+NewLine+
@@ -620,7 +620,7 @@ begin
 'Y=Y'+NewLine+
 'Z=Z'+NewLine+
 '3D=3D'+NewLine+
-'HORIZ. LINE=LÌnea Horiz.'+NewLine+
+'HORIZ. LINE=L–Ωnea Horiz.'+NewLine+
 'LABEL AND PERCENT=Etiqueta y Porcentaje'+NewLine+
 'LABEL AND VALUE=Etiqueta y Valor'+NewLine+
 'LABEL AND PERCENT TOTAL=Etiqueta Porc. Total'+NewLine+
@@ -650,13 +650,13 @@ begin
 'INCREMENT=Incremento'+NewLine+
 'VALUE=Valor'+NewLine+
 'STYLE=Estilo'+NewLine+
-'JOIN=UniÛn'+NewLine+
+'JOIN=Uni—Én'+NewLine+
 'AXIS INCREMENT=Incremento de Eje'+NewLine+
-'AXIS MAXIMUM AND MINIMUM=M·ximo y MÌnimo de Eje'+NewLine+
+'AXIS MAXIMUM AND MINIMUM=M–±ximo y M–Ωnimo de Eje'+NewLine+
 '% BAR WIDTH=Ancho Barra %'+NewLine+
 '% BAR OFFSET=Desplaz. Barra %'+NewLine+
-'BAR SIDE MARGINS=M·rgenes Laterales'+NewLine+
-'AUTO MARK POSITION=PosiciÛn Marcas Auto.'+NewLine+
+'BAR SIDE MARGINS=M–±rgenes Laterales'+NewLine+
+'AUTO MARK POSITION=Posici—Én Marcas Auto.'+NewLine+
 'DARK BAR 3D SIDES=Lados Barra Oscuros'+NewLine+
 'MONOCHROME=Monocromo'+NewLine+
 'COLORS=Colores'+NewLine+
@@ -668,8 +668,8 @@ begin
 'TODAY=Hoy'+NewLine+
 'SUNDAY=Domingo'+NewLine+
 'MONTHS=Meses'+NewLine+
-'LINES=LÌneas'+NewLine+
-'UPPERCASE=May˙sculas'+NewLine+
+'LINES=L–Ωneas'+NewLine+
+'UPPERCASE=May—äsculas'+NewLine+
 'STICK=Candle'+NewLine+
 'CANDLE WIDTH=Ancho Candle'+NewLine+
 'BAR=Barra'+NewLine+
@@ -681,9 +681,9 @@ begin
 'UP CLOSE=Cierre Arriba'+NewLine+
 'DOWN CLOSE=Cierre Abajo'+NewLine+
 'CIRCLED=Circular'+NewLine+
-'CIRCLE=CÌrculo'+NewLine+
+'CIRCLE=C–Ωrculo'+NewLine+
 '3 DIMENSIONS=3 Dimensiones'+NewLine+
-'ROTATION=RotaciÛn'+NewLine+
+'ROTATION=Rotaci—Én'+NewLine+
 'RADIUS=Radios'+NewLine+
 'HOURS=Horas'+NewLine+
 'HOUR=Hora'+NewLine+
@@ -694,18 +694,18 @@ begin
 'ROTATED=Rotar'+NewLine+
 'ROMAN=Romanos'+NewLine+
 'TRANSPARENCY=Transparencia'+NewLine+
-'DRAW BEHIND=Dibujar Detr·s'+NewLine+
+'DRAW BEHIND=Dibujar Detr–±s'+NewLine+
 'RANGE=Rango'+NewLine+
 'PALETTE=Paleta'+NewLine+
 'STEPS=Pasos'+NewLine+
 'GRID=Rejilla'+NewLine+
-'GRID SIZE=TamaÒo Rejilla'+NewLine+
+'GRID SIZE=Tama—Åo Rejilla'+NewLine+
 'ALLOW DRAG=Permite arrastrar'+NewLine+
-'AUTOMATIC=Autom·tico'+NewLine+
+'AUTOMATIC=Autom–±tico'+NewLine+
 'LEVEL=Nivel'+NewLine+
-'LEVELS POSITION=PosiciÛn Niveles'+NewLine+
+'LEVELS POSITION=Posici—Én Niveles'+NewLine+
 'SNAP=Ajustar'+NewLine+
-'FOLLOW MOUSE=Seguir RatÛn'+NewLine+
+'FOLLOW MOUSE=Seguir Rat—Én'+NewLine+
 'TRANSPARENT=Transparente'+NewLine+
 'ROUND FRAME=Marco Redondo'+NewLine+
 'FRAME=Marco'+NewLine+
@@ -713,7 +713,7 @@ begin
 'END=Final'+NewLine+
 'MIDDLE=Medio'+NewLine+
 'NO MIDDLE=Sin Medio'+NewLine+
-'DIRECTION=DirecciÛn'+NewLine+
+'DIRECTION=Direcci—Én'+NewLine+
 'DATASOURCE=Origen de Datos'+NewLine+
 'AVAILABLE=Disponibles'+NewLine+
 'SELECTED=Seleccionados'+NewLine+
@@ -722,7 +722,7 @@ begin
 'OF=de'+NewLine+
 'HOLE %=Agujero %'+NewLine+
 'RESET POSITIONS=Posiciones defecto'+NewLine+
-'MOUSE BUTTON=BotÛn RatÛn'+NewLine+
+'MOUSE BUTTON=Bot—Én Rat—Én'+NewLine+
 'ENABLE DRAWING=Permite Dibujar'+NewLine+
 'ENABLE SELECT=Permite Seleccionar'+NewLine+
 'ORTHOGONAL=Ortogonal'+NewLine+
@@ -730,11 +730,11 @@ begin
 'ZOOM TEXT=Amplia Textos'+NewLine+
 'PERSPECTIVE=Perspectiva'+NewLine+
 'ZOOM=Ampliar'+NewLine+
-'ELEVATION=ElevaciÛn'+NewLine+
-'BEHIND=Detr·s'+NewLine+
+'ELEVATION=Elevaci—Én'+NewLine+
+'BEHIND=Detr–±s'+NewLine+
 'AXES=Ejes'+NewLine+
 'SCALES=Escalas'+NewLine+
-'TITLE=TÌtulo'+NewLine+
+'TITLE=T–Ωtulo'+NewLine+
 'TICKS=Marcas'+NewLine+
 'MINOR=Menores'+NewLine+
 'CENTERED=Centrado'+NewLine+
@@ -743,58 +743,58 @@ begin
 'START VALUE=Valor Inicial'+NewLine+
 'END VALUE=Valor Final'+NewLine+
 'COLOR MODE=Modo de Color'+NewLine+
-'LINE MODE=Modo de LÌnea'+NewLine+
+'LINE MODE=Modo de L–Ωnea'+NewLine+
 'HEIGHT 3D=Alto 3D'+NewLine+
 'OUTLINE=Borde'+NewLine+
 'PRINT PREVIEW=Imprimir'+NewLine+
 'ANIMATED=Animado'+NewLine+
 'ALLOW=Permitir'+NewLine+
-'DASH=LÌneas'+NewLine+
+'DASH=L–Ωneas'+NewLine+
 'DOT=Puntos'+NewLine+
-'DASH DOT DOT=LÌnea Punto Punto'+NewLine+
+'DASH DOT DOT=L–Ωnea Punto Punto'+NewLine+
 'PALE=Suave'+NewLine+
 'STRONG=Fuerte'+NewLine+
 'WIDTH UNITS=Unidades'+NewLine+
 'FOOT=Pie'+NewLine+
 'SUBFOOT=Sub Pie'+NewLine+
-'SUBTITLE=SubtÌtulo'+NewLine+
+'SUBTITLE=Subt–Ωtulo'+NewLine+
 'LEGEND=Leyenda'+NewLine+
 'COLON=Dos puntos'+NewLine+
 'AXIS ORIGIN=Origen Eje'+NewLine+
 'UNITS=Unidades'+NewLine+
-'PYRAMID=Pir·mide'+NewLine+
+'PYRAMID=Pir–±mide'+NewLine+
 'DIAMOND=Diamante'+NewLine+
 'CUBE=Cubo'+NewLine+
-'TRIANGLE=Tri·ngulo'+NewLine+
+'TRIANGLE=Tri–±ngulo'+NewLine+
 'STAR=Estrella'+NewLine+
 'SQUARE=Cuadrado'+NewLine+
-'DOWN TRIANGLE=Tri·ngulo Invert.'+NewLine+
+'DOWN TRIANGLE=Tri–±ngulo Invert.'+NewLine+
 'SMALL DOT=Puntito'+NewLine+
 'LOAD=Cargar'+NewLine+
 'FILE=Archivo'+NewLine+
-'RECTANGLE=Rect·ngulo'+NewLine+
+'RECTANGLE=Rect–±ngulo'+NewLine+
 'HEADER=Cabecera'+NewLine+
 'CLEAR=Borrar'+NewLine+
 'ONE HOUR=Una Hora'+NewLine+
-'ONE YEAR=Un AÒo'+NewLine+
+'ONE YEAR=Un A—Åo'+NewLine+
 'ELLIPSE=Elipse'+NewLine+
 'CONE=Cono'+NewLine+
 'ARROW=Flecha'+NewLine+
 'CYLLINDER=Cilindro'+NewLine+
 'TIME=Hora'+NewLine+
 'BRUSH=Trama'+NewLine+
-'LINE=LÌnea'+NewLine+
-'VERTICAL LINE=LÌnea Vertical'+NewLine+
+'LINE=L–Ωnea'+NewLine+
+'VERTICAL LINE=L–Ωnea Vertical'+NewLine+
 'AXIS ARROWS=Flechas en Ejes'+NewLine+
 'MARK TIPS=Sugerencias'+NewLine+
-'DASH DOT=LÌnea Punto'+NewLine+
+'DASH DOT=L–Ωnea Punto'+NewLine+
 'COLOR BAND=Bandas de Color'+NewLine+
 'COLOR LINE=Linea de Color'+NewLine+
-'INVERT. TRIANGLE=Tri·ngulo Invert.'+NewLine+
-'INVERT. PYRAMID=Pir·mide Invert.'+NewLine+
-'INVERTED PYRAMID=Pir·mide Invert.'+NewLine+
+'INVERT. TRIANGLE=Tri–±ngulo Invert.'+NewLine+
+'INVERT. PYRAMID=Pir–±mide Invert.'+NewLine+
+'INVERTED PYRAMID=Pir–±mide Invert.'+NewLine+
 'SERIES DATASOURCE TEXT EDITOR=Editor de Origen de Datos de Texto'+NewLine+
-'SOLID=SÛlido'+NewLine+
+'SOLID=S—Élido'+NewLine+
 'WIREFRAME=Alambres'+NewLine+
 'DOTFRAME=Puntos'+NewLine+
 'SIDE BRUSH=Trama Lateral'+NewLine+
@@ -802,36 +802,36 @@ begin
 'SIDE ALL=Lateral'+NewLine+
 'ROTATE=Rotar'+NewLine+
 'SMOOTH PALETTE=Paleta suavizada'+NewLine+
-'CHART TOOLS GALLERY=GalerÌa de Herramientas'+NewLine+
-'ADD=AÒadir'+NewLine+
+'CHART TOOLS GALLERY=Galer–Ωa de Herramientas'+NewLine+
+'ADD=A—Åadir'+NewLine+
 'BORDER EDITOR=Editor de Borde'+NewLine+
 'DRAWING MODE=Modo de Dibujo'+NewLine+
-'CLOSE CIRCLE=Cerrar CÌrculo'+NewLine+
+'CLOSE CIRCLE=Cerrar C–Ωrculo'+NewLine+
 'PICTURE=Imagen'+NewLine+
 'NATIVE=Nativo'+NewLine+
 'DATA=Datos'+NewLine+
-'KEEP ASPECT RATIO=Mantener proporciÛn'+NewLine+
+'KEEP ASPECT RATIO=Mantener proporci—Én'+NewLine+
 'COPY=Copiar'+NewLine+
 'SAVE=Guardar'+NewLine+
 'SEND=Enviar'+NewLine+
 'INCLUDE SERIES DATA=Incluir Datos de Series'+NewLine+
-'FILE SIZE=TamaÒo del Archivo'+NewLine+
+'FILE SIZE=Tama—Åo del Archivo'+NewLine+
 'INCLUDE=Incluir'+NewLine+
 'POINT INDEX=Indice de Puntos'+NewLine+
 'POINT LABELS=Etiquetas de Puntos'+NewLine+
 'DELIMITER=Delimitador'+NewLine+
 'DEPTH=Profund.'+NewLine+
-'COMPRESSION LEVEL=Nivel CompresiÛn'+NewLine+
-'COMPRESSION=CompresiÛn'+NewLine+
+'COMPRESSION LEVEL=Nivel Compresi—Én'+NewLine+
+'COMPRESSION=Compresi—Én'+NewLine+
 'PATTERNS=Tramas'+NewLine+
 'LABEL=Etiqueta'+NewLine+
 'GROUP SLICES=Agrupar porciones'+NewLine+
-'EXPLODE BIGGEST=Separar PorciÛn'+NewLine+
+'EXPLODE BIGGEST=Separar Porci—Én'+NewLine+
 'TOTAL ANGLE=Angulo Total'+NewLine+
-'HORIZ. SIZE=TamaÒo Horiz.'+NewLine+
-'VERT. SIZE=TamaÒo Vert.'+NewLine+
+'HORIZ. SIZE=Tama—Åo Horiz.'+NewLine+
+'VERT. SIZE=Tama—Åo Vert.'+NewLine+
 'SHAPES=Formas'+NewLine+
-'INFLATE MARGINS=Ampliar M·rgenes'+NewLine+
+'INFLATE MARGINS=Ampliar M–±rgenes'+NewLine+
 'QUALITY=Calidad'+NewLine+
 'SPEED=Velocidad'+NewLine+
 '% QUALITY=% Calidad'+NewLine+
@@ -841,8 +841,8 @@ begin
 'TILED=Mosaico'+NewLine+
 'HIGH=Alto'+NewLine+
 'LOW=Bajo'+NewLine+
-'DATABASE CHART=Gr·fico con Base de Datos'+NewLine+
-'NON DATABASE CHART=Gr·fico sin Base de Datos'+NewLine+
+'DATABASE CHART=Gr–±fico con Base de Datos'+NewLine+
+'NON DATABASE CHART=Gr–±fico sin Base de Datos'+NewLine+
 'HELP=Ayuda'+NewLine+
 'NEXT >=Siguiente >'+NewLine+
 '< BACK=< Anterior'+NewLine+
@@ -854,79 +854,79 @@ begin
 'VISIBLE WALLS=Ver Paredes'+NewLine+
 'ACTIVE=Activo'+NewLine+
 'DELETE=Borrar'+NewLine+
-'ALIGNMENT=AlineaciÛn'+NewLine+
+'ALIGNMENT=Alineaci—Én'+NewLine+
 'ADJUST FRAME=Ajustar Marco'+NewLine+
 'HORIZONTAL=Horizontal'+NewLine+
 'VERTICAL=Vertical'+NewLine+
-'VERTICAL POSITION=PosiciÛn Vertical'+NewLine+
-'NUMBER=N˙mero'+NewLine+
+'VERTICAL POSITION=Posici—Én Vertical'+NewLine+
+'NUMBER=N—ämero'+NewLine+
 'LEVELS=Niveles'+NewLine+
 'OVERLAP=Sobreponer'+NewLine+
 'STACK 100%=Apilar 100%'+NewLine+
 'MOVE=Mover'+NewLine+
 'CLICK=Clic'+NewLine+
 'DELAY=Retraso'+NewLine+
-'DRAW LINE=Dibujar LÌnea'+NewLine+
+'DRAW LINE=Dibujar L–Ωnea'+NewLine+
 'FUNCTIONS=Funciones'+NewLine+
 'SOURCE SERIES=Series Origen'+NewLine+
 'ABOVE=Arriba'+NewLine+
 'BELOW=Abajo'+NewLine+
-'Dif. Limit=LÌmite Dif.'+NewLine+
+'Dif. Limit=L–Ωmite Dif.'+NewLine+
 'WITHIN=Dentro'+NewLine+
 'EXTENDED=Extendidas'+NewLine+
 'STANDARD=Estandard'+NewLine+
-'STATS=EstadÌstica'+NewLine+
+'STATS=Estad–Ωstica'+NewLine+
 'FINANCIAL=Financieras'+NewLine+
 'OTHER=Otras'+NewLine+
-'TEECHART GALLERY=GalerÌa de Gr·ficos TeeChart'+NewLine+
-'CONNECTING LINES=LÌneas de ConexiÛn'+NewLine+
-'REDUCTION=ReducciÛn'+NewLine+
+'TEECHART GALLERY=Galer–Ωa de Gr–±ficos TeeChart'+NewLine+
+'CONNECTING LINES=L–Ωneas de Conexi—Én'+NewLine+
+'REDUCTION=Reducci—Én'+NewLine+
 'LIGHT=Luz'+NewLine+
 'INTENSITY=Intensidad'+NewLine+
 'FONT OUTLINES=Borde Fuentes'+NewLine+
 'SMOOTH SHADING=Sombras suaves'+NewLine+
 'AMBIENT LIGHT=Luz Ambiente'+NewLine+
-'MOUSE ACTION=AcciÛn del RatÛn'+NewLine+
+'MOUSE ACTION=Acci—Én del Rat—Én'+NewLine+
 'CLOCKWISE=Segun horario'+NewLine+
 'ANGLE INCREMENT=Incremento Angulo'+NewLine+
 'RADIUS INCREMENT=Incremento Radio'+NewLine+
 'PRINTER=Impresora'+NewLine+
 'SETUP=Opciones'+NewLine+
-'ORIENTATION=OrientaciÛn'+NewLine+
+'ORIENTATION=Orientaci—Én'+NewLine+
 'PORTRAIT=Vertical'+NewLine+
 'LANDSCAPE=Horizontal'+NewLine+
-'MARGINS (%)=M·rgenes (%)'+NewLine+
-'MARGINS=M·rgenes'+NewLine+
+'MARGINS (%)=M–±rgenes (%)'+NewLine+
+'MARGINS=M–±rgenes'+NewLine+
 'DETAIL=Detalle'+NewLine+
-'MORE=M·s'+NewLine+
+'MORE=M–±s'+NewLine+
 'PROPORTIONAL=Proporcional'+NewLine+
-'VIEW MARGINS=Ver M·rgenes'+NewLine+
-'RESET MARGINS=M·rg. Defecto'+NewLine+
+'VIEW MARGINS=Ver M–±rgenes'+NewLine+
+'RESET MARGINS=M–±rg. Defecto'+NewLine+
 'PRINT=Imprimir'+NewLine+
-'TEEPREVIEW EDITOR=Editor ImpresiÛn Preliminar'+NewLine+
+'TEEPREVIEW EDITOR=Editor Impresi—Én Preliminar'+NewLine+
 'ALLOW MOVE=Permitir Mover'+NewLine+
 'ALLOW RESIZE=Permitir Redimensionar'+NewLine+
 'SHOW IMAGE=Ver Imagen'+NewLine+
 'DRAG IMAGE=Arrastrar Imagen'+NewLine+
 'AS BITMAP=Como mapa de bits'+NewLine+
-'SIZE %=TamaÒo %'+NewLine+
+'SIZE %=Tama—Åo %'+NewLine+
 'FIELDS=Campos'+NewLine+
 'SOURCE=Origen'+NewLine+
 'SEPARATOR=Separador'+NewLine+
-'NUMBER OF HEADER LINES=LÌneas de cabecera'+NewLine+
+'NUMBER OF HEADER LINES=L–Ωneas de cabecera'+NewLine+
 'COMMA=Coma'+NewLine+
 'EDITING=Editando'+NewLine+
-'TAB=TabulaciÛn'+NewLine+
+'TAB=Tabulaci—Én'+NewLine+
 'SPACE=Espacio'+NewLine+
-'ROUND RECTANGLE=Rect·ng. Redondeado'+NewLine+
+'ROUND RECTANGLE=Rect–±ng. Redondeado'+NewLine+
 'BOTTOM=Abajo'+NewLine+
 'RIGHT=Derecha'+NewLine+
-'C PEN=L·piz C'+NewLine+
-'R PEN=L·piz R'+NewLine+
+'C PEN=L–±piz C'+NewLine+
+'R PEN=L–±piz R'+NewLine+
 'C LABELS=Textos C'+NewLine+
 'R LABELS=Textos R'+NewLine+
-'MULTIPLE BAR=Barras M˙ltiples'+NewLine+
-'MULTIPLE AREAS=Areas M˙ltiples'+NewLine+
+'MULTIPLE BAR=Barras M—ältiples'+NewLine+
+'MULTIPLE AREAS=Areas M—ältiples'+NewLine+
 'STACK GROUP=Grupo de Apilado'+NewLine+
 'BOTH=Ambos'+NewLine+
 'BACK DIAGONAL=Diagonal Invertida'+NewLine+
@@ -942,28 +942,28 @@ begin
 'FROM BOTTOM LEFT=Desde Izq. Abajo'+NewLine+
 'SHOW WEEKDAYS=Ver Laborables'+NewLine+
 'SHOW MONTHS=Ver Meses'+NewLine+
-'SHOW PREVIOUS BUTTON=Ver BotÛn Anterior'+NewLine+
-'SHOW NEXT BUTTON=Ver BotÛn Siguiente'+NewLine+
-'TRAILING DAYS=Ver otros DÌas'+NewLine+
+'SHOW PREVIOUS BUTTON=Ver Bot—Én Anterior'+NewLine+
+'SHOW NEXT BUTTON=Ver Bot—Én Siguiente'+NewLine+
+'TRAILING DAYS=Ver otros D–Ωas'+NewLine+
 'SHOW TODAY=Ver Hoy'+NewLine+
-'TRAILING=Otros DÌas'+NewLine+
+'TRAILING=Otros D–Ωas'+NewLine+
 'LOWERED=Hundido'+NewLine+
 'RAISED=Elevado'+NewLine+
 'HORIZ. OFFSET=Desplaz. Horiz.'+NewLine+
 'VERT. OFFSET=Desplaz. Vert.'+NewLine+
 'INNER=Dentro'+NewLine+
 'LEN=Long.'+NewLine+
-'AT LABELS ONLY=SÛlo en etiquetas'+NewLine+
-'MAXIMUM=M·ximo'+NewLine+
-'MINIMUM=MÌnimo'+NewLine+
+'AT LABELS ONLY=S—Élo en etiquetas'+NewLine+
+'MAXIMUM=M–±ximo'+NewLine+
+'MINIMUM=M–Ωnimo'+NewLine+
 'CHANGE=Cambiar'+NewLine+
-'LOGARITHMIC=LogarÌtmico'+NewLine+
+'LOGARITHMIC=Logar–Ωtmico'+NewLine+
 'LOG BASE=Base Log.'+NewLine+
 'DESIRED INCREMENT=Incremento'+NewLine+
 '(INCREMENT)=(Incremento)'+NewLine+
-'MULTI-LINE=Multi-LÌnea'+NewLine+
-'MULTI LINE=MultilÌnea'+NewLine+
-'RESIZE CHART=Redim. Gr·fico'+NewLine+
+'MULTI-LINE=Multi-L–Ωnea'+NewLine+
+'MULTI LINE=Multil–Ωnea'+NewLine+
+'RESIZE CHART=Redim. Gr–±fico'+NewLine+
 'X AND PERCENT=X y Porcentaje'+NewLine+
 'X AND VALUE=X y Valor'+NewLine+
 'RIGHT PERCENT=Porcentaje derecha'+NewLine+
@@ -979,19 +979,19 @@ begin
 'PANEL COLOR=Color de fondo'+NewLine+
 'TOP BOTTOM=Arriba Abajo'+NewLine+
 'BOTTOM TOP=Abajo Arriba'+NewLine+
-'DEFAULT ALIGNMENT=AlineaciÛn defecto'+NewLine+
+'DEFAULT ALIGNMENT=Alineaci—Én defecto'+NewLine+
 'EXPONENTIAL=Exponencial'+NewLine+
 'LABELS FORMAT=Formato Etiquetas'+NewLine+
-'MIN. SEPARATION %=Min. SeparaciÛn %'+NewLine+
-'YEAR=AÒo'+NewLine+
+'MIN. SEPARATION %=Min. Separaci—Én %'+NewLine+
+'YEAR=A—Åo'+NewLine+
 'MONTH=Mes'+NewLine+
 'WEEK=Semana'+NewLine+
 'WEEKDAY=Dia Laborable'+NewLine+
 'MARK=Marcas'+NewLine+
 'ROUND FIRST=Redondear primera'+NewLine+
 'LABEL ON AXIS=Etiqueta en eje'+NewLine+
-'COUNT=N˙mero'+NewLine+
-'POSITION %=PosiciÛn %'+NewLine+
+'COUNT=N—ämero'+NewLine+
+'POSITION %=Posici—Én %'+NewLine+
 'START %=Empieza %'+NewLine+
 'END %=Termina %'+NewLine+
 'OTHER SIDE=Lado opuesto'+NewLine+
@@ -1016,52 +1016,52 @@ begin
 'QUANTIZE=Cuantifica'+NewLine+
 'QUANTIZE 256=Cuantifica 256'+NewLine+
 'DITHER=Reduce'+NewLine+
-'VERTICAL SMALL=Vertical PequeÒo'+NewLine+
-'HORIZ. SMALL=Horizontal PequeÒo'+NewLine+
-'DIAG. SMALL=Diagonal PequeÒo'+NewLine+
+'VERTICAL SMALL=Vertical Peque—Åo'+NewLine+
+'HORIZ. SMALL=Horizontal Peque—Åo'+NewLine+
+'DIAG. SMALL=Diagonal Peque—Åo'+NewLine+
 'BACK DIAG. SMALL=Diagonal Invert. Peq.'+NewLine+
 'DIAG. CROSS SMALL=Cruz Diagonal Peq.'+NewLine+
-'MINIMUM PIXELS=MÌnimos pixels'+NewLine+
+'MINIMUM PIXELS=M–Ωnimos pixels'+NewLine+
 'ALLOW SCROLL=Permitir Desplaz.'+NewLine+
 'SWAP=Cambiar'+NewLine+
 'GRADIENT EDITOR=Editor de Gradiente'+NewLine+
 'TEXT STYLE=Estilo de textos'+NewLine+
-'DIVIDING LINES=LÌneas de DivisiÛn'+NewLine+
-'SYMBOLS=SÌmbolos'+NewLine+
+'DIVIDING LINES=L–Ωneas de Divisi—Én'+NewLine+
+'SYMBOLS=S–Ωmbolos'+NewLine+
 'CHECK BOXES=Casillas'+NewLine+
 'FONT SERIES COLOR=Color de Series'+NewLine+
 'LEGEND STYLE=Estilo de Leyenda'+NewLine+
-'POINTS PER PAGE=Puntos por p·gina'+NewLine+
-'SCALE LAST PAGE=Escalar ˙ltima p·gina'+NewLine+
-'CURRENT PAGE LEGEND=Leyenda con p·gina actual'+NewLine+
+'POINTS PER PAGE=Puntos por p–±gina'+NewLine+
+'SCALE LAST PAGE=Escalar —ältima p–±gina'+NewLine+
+'CURRENT PAGE LEGEND=Leyenda con p–±gina actual'+NewLine+
 'BACKGROUND=Fondo'+NewLine+
 'BACK IMAGE=Imagen fondo'+NewLine+
 'STRETCH=Ajustar'+NewLine+
 'TILE=Mosaico'+NewLine+
 'BORDERS=Bordes'+NewLine+
 'CALCULATE EVERY=Calcular cada'+NewLine+
-'NUMBER OF POINTS=N˙mero puntos'+NewLine+
+'NUMBER OF POINTS=N—ämero puntos'+NewLine+
 'RANGE OF VALUES=Rango de valores'+NewLine+
 'FIRST=Primero'+NewLine+
 'LAST=Ultimo'+NewLine+
 'ALL POINTS=Todos los puntos'+NewLine+
 'DATA SOURCE=Origen de Datos'+NewLine+
 'WALLS=Pared'+NewLine+
-'PAGING=P·gina'+NewLine+
+'PAGING=P–±gina'+NewLine+
 'CLONE=Duplicar'+NewLine+
-'TITLES=TÌtulo'+NewLine+
+'TITLES=T–Ωtulo'+NewLine+
 'TOOLS=Herramientas'+NewLine+
 'EXPORT=Exportar'+NewLine+
-'CHART=Gr·fico'+NewLine+
+'CHART=Gr–±fico'+NewLine+
 'BACK=Fondo'+NewLine+
 'LEFT AND RIGHT=Izq. y Derecha'+NewLine+
-'SELECT A CHART STYLE=Seleccione tipo de Gr·fico'+NewLine+
+'SELECT A CHART STYLE=Seleccione tipo de Gr–±fico'+NewLine+
 'SELECT A DATABASE TABLE=Seleccione una Tabla'+NewLine+
 'TABLE=Tabla'+NewLine+
 'SELECT THE DESIRED FIELDS TO CHART=Seleccione los campos a graficar'+NewLine+
 'SELECT A TEXT LABELS FIELD=Campo de etiquetas'+NewLine+
 'CHOOSE THE DESIRED CHART TYPE=Seleccione el tipo deseado'+NewLine+
-'CHART PREVIEW=VisiÛn Preliminar'+NewLine+
+'CHART PREVIEW=Visi—Én Preliminar'+NewLine+
 'SHOW LEGEND=Ver Leyenda'+NewLine+
 'SHOW MARKS=Ver Marcas'+NewLine+
 'FINISH=Terminar'+NewLine+
@@ -1084,13 +1084,13 @@ begin
 'BEVEL OUTER=Marco exterior'+NewLine+
 'PANEL EDITOR=Editor de Panel'+NewLine+
 'CONTINUOUS=Continuos'+NewLine+
-'HORIZ. ALIGNMENT=AlineaciÛn Horiz.'+NewLine+
-'EXPORT CHART=Exportar Gr·fico'+NewLine+
+'HORIZ. ALIGNMENT=Alineaci—Én Horiz.'+NewLine+
+'EXPORT CHART=Exportar Gr–±fico'+NewLine+
 'BELOW %=Inferior a %'+NewLine+
 'BELOW VALUE=Inferior a Valor'+NewLine+
 'NEAREST POINT=Punto cercano'+NewLine+
 'DRAG MARKS=Mover Marcas'+NewLine+
-'TEECHART PRINT PREVIEW=ImpresiÛn Preliminar'+NewLine+
+'TEECHART PRINT PREVIEW=Impresi—Én Preliminar'+NewLine+
 'X VALUE=Valor X'+NewLine+
 'X AND Y VALUES=Valores X Y'+NewLine+
 'SHININESS=Brillo'+NewLine+
@@ -1103,9 +1103,9 @@ begin
 'RIGHT BOTTOM=Derecha Abajo'+NewLine+
 'EXACT DATE TIME=Fecha/Hora Exacta'+NewLine+
 'RECT. GRADIENT=Gradiente'+NewLine+
-'CROSS SMALL=Cruz pequeÒa'+NewLine+
+'CROSS SMALL=Cruz peque—Åa'+NewLine+
 'AVG=Media'+NewLine+
-'FUNCTION=FunciÛn'+NewLine+
+'FUNCTION=Funci—Én'+NewLine+
 'AUTO=Auto'+NewLine+
 'ONE MILLISECOND=Un milisegundo'+NewLine+
 'ONE SECOND=Un segundo'+NewLine+
@@ -1140,24 +1140,24 @@ begin
 'BUBBLE=Burbuja'+NewLine+
 'SHAPE=Forma'+NewLine+
 'POINT=Puntos'+NewLine+
-'FAST LINE=LÌnea R·pida'+NewLine+
+'FAST LINE=L–Ωnea R–±pida'+NewLine+
 'CANDLE=Vela'+NewLine+
 'VOLUME=Volumen'+NewLine+
-'HORIZ LINE=LÌnea Horiz.'+NewLine+
-'SURFACE=SuperfÌcie'+NewLine+
+'HORIZ LINE=L–Ωnea Horiz.'+NewLine+
+'SURFACE=Superf–Ωcie'+NewLine+
 'LEFT AXIS=Eje Izquierdo'+NewLine+
 'RIGHT AXIS=Eje Derecho'+NewLine+
 'TOP AXIS=Eje Superior'+NewLine+
 'BOTTOM AXIS=Eje Inferior'+NewLine+
-'CHANGE SERIES TITLE=Cambiar TÌtulo de Series'+NewLine+
+'CHANGE SERIES TITLE=Cambiar T–Ωtulo de Series'+NewLine+
 'DELETE %S ?=Eliminar %s ?'+NewLine+
 'DESIRED %S INCREMENT=Incremento %s deseado'+NewLine+
-'INCORRECT VALUE. REASON: %S=Valor incorrecto. RazÛn: %s'+NewLine+
-'FillSampleValues NumValues must be > 0=FillSampleValues. N˙mero de valores debe ser > 0.'+NewLine+
+'INCORRECT VALUE. REASON: %S=Valor incorrecto. Raz—Én: %s'+NewLine+
+'FillSampleValues NumValues must be > 0=FillSampleValues. N—ämero de valores debe ser > 0.'+NewLine+
 'VISIT OUR WEB SITE !=Visite nuestra Web !'+NewLine+
-'SHOW PAGE NUMBER=Ver N˙mero de P·gina'+NewLine+
-'PAGE NUMBER=N˙mero de P·gina'+NewLine+
-'PAGE %D OF %D=P·g. %d de %d'+NewLine+
+'SHOW PAGE NUMBER=Ver N—ämero de P–±gina'+NewLine+
+'PAGE NUMBER=N—ämero de P–±gina'+NewLine+
+'PAGE %D OF %D=P–±g. %d de %d'+NewLine+
 'TEECHART LANGUAGES=Lenguajes de TeeChart'+NewLine+
 'CHOOSE A LANGUAGE=Escoja un idioma'+NewLine+
 'SELECT ALL=Seleccionar Todas'+NewLine+
@@ -1165,9 +1165,9 @@ begin
 'MOVE DOWN=Mover Abajo'+NewLine+
 'DRAW ALL=Dibujar todo'+NewLine+
 'TEXT FILE=Archivo de Texto'+NewLine+
-'IMAG. SYMBOL=SÌmbolo Imag.'+NewLine+
+'IMAG. SYMBOL=S–Ωmbolo Imag.'+NewLine+
 'DRAG REPAINT=Repinta todo'+NewLine+
-'NO LIMIT DRAG=Sin lÌmites arrastre'+NewLine+
+'NO LIMIT DRAG=Sin l–Ωmites arrastre'+NewLine+
 'AVAILABLE LANGUAGES=Lenguajes disponibles'+NewLine+
 'PERIOD=Periodo'+NewLine+
 'FILL 80%=Relleno 80%'+NewLine+
@@ -1182,7 +1182,7 @@ begin
 'LIGHT 2=Luz 2'+NewLine+
 'DRAW STYLE=Estilo'+NewLine+
 'POINTS=Puntos'+NewLine+
-'EXPORT DIALOG=Di·logo de ExportaciÛn'+NewLine+
+'EXPORT DIALOG=Di–±logo de Exportaci—Én'+NewLine+
 'POINT COLORS=Color de puntos'+NewLine+
 'OUTLINE GRADIENT=Gradiente en borde'+NewLine+
 'GAUGES=Indicadores'+NewLine+
@@ -1193,11 +1193,11 @@ begin
 'EXTRA LEGEND=Leyenda Extra'+NewLine+
 'GANTT DRAG=Arrastra Gantt'+NewLine+
 'GRID BAND TOOL=Bandas en rejilla'+NewLine+
-'SERIES ANIMATION=AnimaciÛn de Series'+NewLine+
+'SERIES ANIMATION=Animaci—Én de Series'+NewLine+
 'UP=Arriba'+NewLine+
 'DOWN=Abajo'+NewLine+
 'CALLOUT=Enlace'+NewLine+
-'TEXT ALIGNMENT=AlineaciÛn texto'+NewLine+
+'TEXT ALIGNMENT=Alineaci—Én texto'+NewLine+
 'DISTANCE=Distancia'+NewLine+
 'ARROW HEAD=Cabeza flecha'+NewLine+
 'POINTER=Puntero'+NewLine+
@@ -1209,7 +1209,7 @@ begin
 'ENTER DATE=Entrar fecha'+NewLine+
 'ENTER TIME=Entrar hora'+NewLine+
 'CYLINDER=Cilindro'+NewLine+
-'DEVIATION=DesviaciÛn'+NewLine+
+'DEVIATION=Desviaci—Én'+NewLine+
 'UPPER=Superior'+NewLine+
 'LOWER=Inferior'+NewLine+
 'CONSTANT=Constante'+NewLine+
@@ -1225,13 +1225,13 @@ begin
 'NUM. POINTS=Num. puntos'+NewLine+
 'COLOR EACH LINE=Color cada linea'+NewLine+
 'SORT BY=Ordenar por'+NewLine+
-'CALCULATION=C·lculo'+NewLine+
+'CALCULATION=C–±lculo'+NewLine+
 'GROUP=Grupo'+NewLine+
 'WEIGHT=Ponderar'+NewLine+
 'EDIT LEGEND=Editar Leyenda'+NewLine+
 'OFFSET=Desplaz.'+NewLine+
 'DEFAULT BORDER=Borde defecto'+NewLine+
-'SEPARATION=SeparaciÛn'+NewLine+
+'SEPARATION=Separaci—Én'+NewLine+
 'ROUND BORDER=Borde redondo'+NewLine+
 'NUMBER OF SAMPLE VALUES=Num. muestras'+NewLine+
 'DIF. LIMIT=Limite dif.'+NewLine+
@@ -1242,8 +1242,8 @@ begin
 'BAND 2=Banda 2'+NewLine+
 'TRANSPOSE NOW=Invertir'+NewLine+
 'NOTHING=Nada'+NewLine+
-'LEFT TRIANGLE=Tri·ngulo Izq.'+NewLine+
-'RIGHT TRIANGLE=Tri·ngulo Der.'+NewLine+
+'LEFT TRIANGLE=Tri–±ngulo Izq.'+NewLine+
+'RIGHT TRIANGLE=Tri–±ngulo Der.'+NewLine+
 'PERIOD 1=Periodo 1'+NewLine+
 'PERIOD 2=Periodo 2'+NewLine+
 'PERIOD 3=Periodo 3'+NewLine+
@@ -1251,16 +1251,16 @@ begin
 'EXP. LINE=Linea Exp.'+NewLine+
 'WEIGHTED=Ponderado'+NewLine+
 'WEIGHTED BY INDEX=Ponderar indices'+NewLine+
-'BOX SIZE=TamaÒo caja'+NewLine+
-'REVERSAL AMOUNT=Valor inversiÛn'+NewLine+
+'BOX SIZE=Tama—Åo caja'+NewLine+
+'REVERSAL AMOUNT=Valor inversi—Én'+NewLine+
 'PERCENTAGE=Porcentaje'+NewLine+
 'COMPLETE R.M.S.=RMS completa'+NewLine+
-'BUTTON=BotÛn'+NewLine+
+'BUTTON=Bot—Én'+NewLine+
 'ALL=Todo'+NewLine+
-'START AT MIN. VALUE=Empezar en valor mÌn.'+NewLine+
+'START AT MIN. VALUE=Empezar en valor m–Ωn.'+NewLine+
 'EXECUTE !=Ejecutar !'+NewLine+
-'WEB URL=DirecciÛn web'+NewLine+
-'SELF STACK=Apilado sÌ mismo'+NewLine+
+'WEB URL=Direcci—Én web'+NewLine+
+'SELF STACK=Apilado s–Ω mismo'+NewLine+
 'SIDE LINES=Lineas laterales'+NewLine+
 'COVER=Cubierta'+NewLine+
 'VALUE SOURCE=Fuente valores'+NewLine+
@@ -1270,10 +1270,10 @@ begin
 'VOLUME SERIES=Serie Volumen'+NewLine+
 'SINGLE=Unico'+NewLine+
 'REMOVE CUSTOM COLORS=Eliminar colores'+NewLine+
-'USE PALETTE MINIMUM=Usar mÌnimo paleta'+NewLine+
-'AXIS MAXIMUM=M·ximo eje'+NewLine+
+'USE PALETTE MINIMUM=Usar m–Ωnimo paleta'+NewLine+
+'AXIS MAXIMUM=M–±ximo eje'+NewLine+
 'AXIS CENTER=Centro eje'+NewLine+
-'AXIS MINIMUM=MÌnimo eje'+NewLine+
+'AXIS MINIMUM=M–Ωnimo eje'+NewLine+
 'DAILY (NONE)=Diario'+NewLine+
 'WEEKLY=Semanal'+NewLine+
 'MONTHLY=Mensual'+NewLine+

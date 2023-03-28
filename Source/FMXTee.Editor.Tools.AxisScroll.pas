@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.AxisScroll;
+﻿unit FMXTee.Editor.Tools.AxisScroll;
 
 interface
 

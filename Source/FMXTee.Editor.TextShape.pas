@@ -1,4 +1,4 @@
-unit FMXTee.Editor.TextShape;
+﻿unit FMXTee.Editor.TextShape;
 
 interface
 

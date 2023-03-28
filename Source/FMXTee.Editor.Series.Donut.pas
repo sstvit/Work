@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Donut;
+﻿unit FMXTee.Editor.Series.Donut;
 
 interface
 

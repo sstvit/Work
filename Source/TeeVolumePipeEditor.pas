@@ -1,4 +1,4 @@
-{**************************************************************}
+﻿{**************************************************************}
 {                                                              }
 { Purpose  : The Editor dialog for the Volume Pipeline Series  }
 { Author   : Marc Meumann, marc@steema.com                     }

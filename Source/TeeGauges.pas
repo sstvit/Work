@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TeeChart Gauge Series Types                }
 {  Copyright (c) 2002-2021 by Steema Software }
 {  All Rights Reserved                        }

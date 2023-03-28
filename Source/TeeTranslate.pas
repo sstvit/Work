@@ -1,4 +1,4 @@
-{**********************************************}
+ï»¿{**********************************************}
 {   Automatic Translation Unit  -Internal-     }
 {   Copyright (c) 2001-2021 by Steema Software }
 {**********************************************}
@@ -383,13 +383,13 @@ begin
                   (s2<>'SERIES 2') and
                   (s2<>'#.#') and
                   (s2<>'0.0%') and
-                  (s2<>'DDD° MM'' SS".ZZZ') and
+                  (s2<>'DDDÂ° MM'' SS".ZZZ') and
                   (s2<>'DDD MM'' SS".ZZZ') and
                   (s2<>'DDD DEG MM'' SS".ZZZ') and
                   (s2<>'DDD MM SS.ZZZ') and
                   (s2<>'DDD MM SS') and
                   (s2<>'DDD MM') and
-                  (s2<>'DDD°') and
+                  (s2<>'DDDÂ°') and
                   (not InTheLanguage(s2)) then
                begin
                  s2:=''''+s2+'=''#13+';

@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.ErrorBar;
+﻿unit FMXTee.Editor.Series.ErrorBar;
 
 interface
 

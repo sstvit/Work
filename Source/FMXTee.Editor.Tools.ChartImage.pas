@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.ChartImage;
+﻿unit FMXTee.Editor.Tools.ChartImage;
 
 interface
 

@@ -1,4 +1,4 @@
-unit TeeRoundRect;
+﻿unit TeeRoundRect;
 {$I TeeDefs.inc}
 
 interface

@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.Link;
+﻿unit FMXTee.Editor.Tools.Link;
 
 interface
 

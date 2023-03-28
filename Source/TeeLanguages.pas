@@ -1,4 +1,4 @@
-unit TeeLanguages;
+﻿unit TeeLanguages;
 {$I TeeDefs.inc}
 
 interface

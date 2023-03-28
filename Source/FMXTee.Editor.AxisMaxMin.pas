@@ -1,4 +1,4 @@
-unit FMXTee.Editor.AxisMaxMin;
+﻿unit FMXTee.Editor.AxisMaxMin;
 
 interface
 

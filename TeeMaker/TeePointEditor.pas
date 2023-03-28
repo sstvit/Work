@@ -1,4 +1,4 @@
-unit TeePointEditor;
+﻿unit TeePointEditor;
 {$I TeeDefs.inc}
 
 interface

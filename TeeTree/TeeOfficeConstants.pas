@@ -1,4 +1,4 @@
-{**********************************************}
+п»ї{**********************************************}
 {   TeeChart Office - Constant strings         }
 {   Copyright (c) 2001-2018 by Steema Software }
 {   All Rights Reserved.                       }
@@ -196,17 +196,17 @@ Procedure TeeOfficeSpanish;
 
 Procedure SetSpanishConstants;
 begin
-  TeeMsg_ZoomInstructions    :='Arrastrar ratуn derecha-abajo para zoom. Izquierda-arriba para quitar zoom.';
-  TeeMsg_ScrollInstructions  :='Arrastrar ratуn para desplazar el contenido del grбfico.';
-  TeeMsg_DrawLineInstructions:='Arrastrar ratуn para dibujar, seleccionar y mover lineas.';
+  TeeMsg_ZoomInstructions    :='Arrastrar ratСѓn derecha-abajo para zoom. Izquierda-arriba para quitar zoom.';
+  TeeMsg_ScrollInstructions  :='Arrastrar ratСѓn para desplazar el contenido del grР±fico.';
+  TeeMsg_DrawLineInstructions:='Arrastrar ratСѓn para dibujar, seleccionar y mover lineas.';
 
-  TeeMsg_SureToDeleteDataSet :='їSeguro que desea eliminar la Tabla?';
+  TeeMsg_SureToDeleteDataSet :='С—Seguro que desea eliminar la Tabla?';
   TeeMsg_Select              :='Selecciona';
   TeeMsg_EMail               :='e-mail';
   TeeMsg_Open                :='Abrir';
   TeeMsg_New                 :='Nuevo';
   TeeMsg_ImportingWeb        :='Importando del Web: %s';
-  TeeMsg_Annotation          :='Anotaciуn';
+  TeeMsg_Annotation          :='AnotaciСѓn';
   TeeMsg_Modified            :='Modific.';
 
   TeeMsg_Next                :='&Siguiente >';
@@ -215,48 +215,48 @@ begin
   TeeMsg_Go                  :='&Ir !';
   TeeMsg_Upload              :='&Subir !';
 
-  TeeMsg_CannotGetVersion    :='No se puede obtener la versiуn mбs actual.'+#13+
+  TeeMsg_CannotGetVersion    :='No se puede obtener la versiСѓn mР±s actual.'+#13+
                               'Error: %d %s';
 
-  TeeMsg_CannotGetNewVersion :='No se puede descargar la versiуn mбs actual.'+#13+
+  TeeMsg_CannotGetNewVersion :='No se puede descargar la versiСѓn mР±s actual.'+#13+
                               'Error: %d %s';
 
-  TeeMsg_WrongVersion        :='Nъmero de versiуn recibido errуneo.';
-  TeeMsg_HasLatestVersion    :='Ya tiene la ъltima versiуn.';
-  TeeMsg_ClickToUpdateVersion:='Pulse Actualizar para recibir la versiуn actualizada.';
+  TeeMsg_WrongVersion        :='NСЉmero de versiСѓn recibido errСѓneo.';
+  TeeMsg_HasLatestVersion    :='Ya tiene la СЉltima versiСѓn.';
+  TeeMsg_ClickToUpdateVersion:='Pulse Actualizar para recibir la versiСѓn actualizada.';
   TeeMsg_UpdateButton        :='&Actualizar...';
-  TeeMsg_WrongZip            :='Archivo de versiуn recibido incorrecto.';
-  TeeMsg_VersionReceived     :='Ultima versiуn recibida. Pulse Aceptar para instalar.';
+  TeeMsg_WrongZip            :='Archivo de versiСѓn recibido incorrecto.';
+  TeeMsg_VersionReceived     :='Ultima versiСѓn recibida. Pulse Aceptar para instalar.';
 
   TeeMsg_SelectFolder        :='Seleccionar Carpeta';
-  TeeMsg_EmailNotValid       :='La direcciуn de Correo no es correcta.';
+  TeeMsg_EmailNotValid       :='La direcciСѓn de Correo no es correcta.';
   TeeMsg_NameNotValid        :='Por favor escriba su Nombre.';
-  TeeMsg_WrongPassword       :='La contraseсa estб vacia. Por favor escriba su contraseсa o '+#13+
-                               'pulse el botуn Obtener Contraseсa para recibirla por correo.';
-  TeeMsg_WrongChartID        :='El nombre de grбfico estб vacio. Por favor escriba un nombre de grбfico para '+
+  TeeMsg_WrongPassword       :='La contraseСЃa estР± vacia. Por favor escriba su contraseСЃa o '+#13+
+                               'pulse el botСѓn Obtener ContraseСЃa para recibirla por correo.';
+  TeeMsg_WrongChartID        :='El nombre de grР±fico estР± vacio. Por favor escriba un nombre de grР±fico para '+
                                'identificarlo en la Galeria Web.';
 
-  TeeMsg_CannotObtainPassword:='No es posible conectar para obtener su contraseсa.';
-  TeeMsg_PasswordSent        :='Se ha enviado la Contraseсa a su direcciуn de Correo.';
+  TeeMsg_CannotObtainPassword:='No es posible conectar para obtener su contraseСЃa.';
+  TeeMsg_PasswordSent        :='Se ha enviado la ContraseСЃa a su direcciСѓn de Correo.';
   TeeMsg_Congrats            :='Felicidades.'+#13+'Ha sido incluido el base de datos de usuarios de '+
-                              'la galeria de grбficos Web.'+#13+
+                              'la galeria de grР±ficos Web.'+#13+
                               TeeMsg_PasswordSent;
 
   TeeMsg_UploadingWeb        :='Subiendo %s a la galeria Web...';
   TeeMsg_Uploaded       :='%s ha sido cargado en la galeria Web.';
 
-  TeeMsg_TitleEditor         :='Editor de Tнtulo';
+  TeeMsg_TitleEditor         :='Editor de TРЅtulo';
   TeeMsg_EnterValue          :='Entrar valor';
   TeeMsg_PointWidth          :='Ancho';
   TeeMsg_PointHeight         :='Alto';
 
-  TeeMsg_Position            :='Posiciуn: %d,%d';
-  TeeMsg_Size                :='Tamaсo: %d x %d';
+  TeeMsg_Position            :='PosiciСѓn: %d,%d';
+  TeeMsg_Size                :='TamaСЃo: %d x %d';
 
   TeeMsg_BetaWarning         :='Nota: '+
                               'Este Software es Pre-Release.'+#13+#13+
                               'Algunas funciones pueden ser incompletas o'+#13+
-                              'eliminadas en la versiуn final del producto.'+#13+#13+
+                              'eliminadas en la versiСѓn final del producto.'+#13+#13+
                               'Envienos preguntas y sugerencias en nuestro web:'+#13+#13+
                               'www.steema.com';
 
@@ -264,7 +264,7 @@ begin
   TeeMsg_Num                :='NUM';
   TeeMsg_SCR                :='DES';
   TeeMsg_SaveAs             :='Guardar como...';
-  TeeMsg_ShouldClose        :='Por favor cierre y rearranque la aplicaciуn.';
+  TeeMsg_ShouldClose        :='Por favor cierre y rearranque la aplicaciСѓn.';
   TeeMsg_Table              :='Tabla';
   TeeMsg_Query              :='Consulta';
 end;
@@ -285,18 +285,18 @@ begin
     'PROPERTIES=Propiedades'+#13+
     'CHART TOOLS=Herramientas'+#13+
     'HELP INDEX=Indice de la Ayuda'+#13+
-    'WHAT''S THIS ?=Quй es esto?'+#13+
+    'WHAT''S THIS ?=QuР№ es esto?'+#13+
     'VIEW=Ver'+#13+
     'STATUS BAR=Barra de estado'+#13+
-    'GALLERY=Galerнa'+#13+
+    'GALLERY=GalerРЅa'+#13+
     'TOOLBARS=Barras de Herramientas'#13+
-    'PAGE=Pбgina'#13+
+    'PAGE=PР±gina'#13+
     'AS TAB=Como tapeta'#13+
     'AS WINDOW=Como ventana'#13+
     'HIDE=Ocultar'#13+
-    'UPDATE VERSION=Actualizar versiуn'#13+
+    'UPDATE VERSION=Actualizar versiСѓn'#13+
     'TEXT MODE=Modo Texto'#13+
-    'ONLINE SUPPORT=Soporte en lнnea'#13+
+    'ONLINE SUPPORT=Soporte en lРЅnea'#13+
     'EXIT=Salir'#13+
     'SEND BY E-MAIL=Enviar por Correo'#13+
     'TEXT LABELS=Etiquetas'#13+
@@ -306,8 +306,8 @@ begin
     'MOVE DOWN=Mover Abajo'#13+
     'HIDE SERIES LIST=Ocultar Lista'#13+
     'VIEW 3D=Ver en 3D'#13+
-    'AUTO SIZE=Tamaсo Autom.'#13+
-    'ADD ANNOTATION=Aсadir Anotaciуn'#13+
+    'AUTO SIZE=TamaСЃo Autom.'#13+
+    'ADD ANNOTATION=AСЃadir AnotaciСѓn'#13+
     'ENABLE ZOOM=Permitir Zoom'#13+
     'ENABLE SCROLL=Permitir Desplazamiento'#13+
     'DRAW LINES=Dibujar Lineas'#13+
@@ -321,7 +321,7 @@ begin
     'ALIGN TO BOTTOM=Alinear abajo'#13+
     'FONT COLOR=Color de Fuente'#13+
     'FONT NAME=Nombre de Fuente'#13+
-    'FONT SIZE=Tamaсo de Fuente'#13+
+    'FONT SIZE=TamaСЃo de Fuente'#13+
     'BOLD=Negrita'#13+
     'ITALIC=Cursiva'#13+
     'UNDERLINE=Subrayado'#13+
@@ -331,20 +331,20 @@ begin
     'INTER-CHAR SIZE=Espacio entre caracteres'#13+
     'HIDE INSPECTOR=Ocultar Inspector'#13+
     'SELECT=Selecciona'#13+
-    'CUSTOM POSITION=Posiciуn cust.'#13+
+    'CUSTOM POSITION=PosiciСѓn cust.'#13+
     'CAPS=MAYU'#13+
     'NUM=NUM'#13+
     'SCR=DES'#13+
-    'YES=Sн'#13+
+    'YES=SРЅ'#13+
     'NO=No'#13+
     'CHECK-BOXES=Casillas'#13+
-    'ANNOTATION=Anotaciуn'#13+
-    'CONNECT TO STEEMA.COM TO UPDATE THIS SOFTWARE.=Conecte a Steema.com para actualizar su versiуn.'#13+
-    'CURRENT VERSION=Versiуn actual'#13+
-    'LATEST VERSION=Ultima versiуn'#13+
+    'ANNOTATION=AnotaciСѓn'#13+
+    'CONNECT TO STEEMA.COM TO UPDATE THIS SOFTWARE.=Conecte a Steema.com para actualizar su versiСѓn.'#13+
+    'CURRENT VERSION=VersiСѓn actual'#13+
+    'LATEST VERSION=Ultima versiСѓn'#13+
     'CONNECT=Conectar'#13+
     'UPDATE=Actualizar'#13+
-    'HANDLES=Lбpiz'#13+
+    'HANDLES=LР±piz'#13+
     'DRAG POINT=Arrastrar puntos'#13+
     'DRAG STYLE=Estilo arrastre'#13+
     'LANGUAGE=Lenguaje'#13+
@@ -362,14 +362,14 @@ begin
     'FORMATTING=Formato'#13+
     'FLOATING POINT=Decimal'#13+
     'DATE-TIME=Fecha / Hora'#13+
-    'CHOOSE AN OPTION=Escoja una opciуn'#13+
+    'CHOOSE AN OPTION=Escoja una opciСѓn'#13+
     'IMPORTING FROM WEB: %S=Importando del web: %s'#13+
     'GO !=Ir !'#13+
     'UPLOAD !=Subir !'#13+
     'YOUR NAME=Su Nombre'#13+
     'YOUR E-MAIL=Su e-Mail'#13+
-    'PASSWORD=Contraseсa'#13+
-    'OBTAIN PASSWORD=Obtener Contraseсa'#13+
+    'PASSWORD=ContraseСЃa'#13+
+    'OBTAIN PASSWORD=Obtener ContraseСЃa'#13+
     'FIRST=Primera'#13+
     'PRIOR=Anterior'#13+
     'NEXT=Siguiente'#13+
@@ -387,7 +387,7 @@ begin
     'LABELS RANGE=Rango Textos'#13+
     'FOCUS=Resaltar'#13+
     'EXPLODE=Expandir'#13+
-    'AUTOSIZE=Tamaсo Auto.'#13
+    'AUTOSIZE=TamaСЃo Auto.'#13
     ;
 end;
 
@@ -395,17 +395,17 @@ Procedure TeeOfficeGalician;
 
 Procedure SetGalicianConstants;
 begin
-  TeeMsg_ZoomInstructions    :='Arrastrar ratуn derecha-abajo para zoom. Izquierda-arriba para quitar zoom.';
-  TeeMsg_ScrollInstructions  :='Arrastrar ratуn para desplazar el contenido del grбfico.';
-  TeeMsg_DrawLineInstructions:='Arrastrar ratуn para dibujar, seleccionar y mover lineas.';
+  TeeMsg_ZoomInstructions    :='Arrastrar ratСѓn derecha-abajo para zoom. Izquierda-arriba para quitar zoom.';
+  TeeMsg_ScrollInstructions  :='Arrastrar ratСѓn para desplazar el contenido del grР±fico.';
+  TeeMsg_DrawLineInstructions:='Arrastrar ratСѓn para dibujar, seleccionar y mover lineas.';
 
-  TeeMsg_SureToDeleteDataSet :='їSeguro que desea eliminar la Tabla?';
+  TeeMsg_SureToDeleteDataSet :='С—Seguro que desea eliminar la Tabla?';
   TeeMsg_Select              :='Selecciona';
   TeeMsg_EMail               :='e-mail';
   TeeMsg_Open                :='Abrir';
   TeeMsg_New                 :='Nuevo';
   TeeMsg_ImportingWeb        :='Importando del Web: %s';
-  TeeMsg_Annotation          :='Anotaciуn';
+  TeeMsg_Annotation          :='AnotaciСѓn';
   TeeMsg_Modified            :='Modific.';
 
   TeeMsg_Next                :='&Siguiente >';
@@ -414,48 +414,48 @@ begin
   TeeMsg_Go                  :='&Ir !';
   TeeMsg_Upload              :='&Subir !';
 
-  TeeMsg_CannotGetVersion    :='No se puede obtener la versiуn mбs actual.'+#13+
+  TeeMsg_CannotGetVersion    :='No se puede obtener la versiСѓn mР±s actual.'+#13+
                               'Error: %d %s';
 
-  TeeMsg_CannotGetNewVersion :='No se puede descargar la versiуn mбs actual.'+#13+
+  TeeMsg_CannotGetNewVersion :='No se puede descargar la versiСѓn mР±s actual.'+#13+
                               'Error: %d %s';
 
-  TeeMsg_WrongVersion        :='Nъmero de versiуn recibido errуneo.';
-  TeeMsg_HasLatestVersion    :='Ya tiene la ъltima versiуn.';
-  TeeMsg_ClickToUpdateVersion:='Pulse Actualizar para recibir la versiуn actualizada.';
+  TeeMsg_WrongVersion        :='NСЉmero de versiСѓn recibido errСѓneo.';
+  TeeMsg_HasLatestVersion    :='Ya tiene la СЉltima versiСѓn.';
+  TeeMsg_ClickToUpdateVersion:='Pulse Actualizar para recibir la versiСѓn actualizada.';
   TeeMsg_UpdateButton        :='&Actualizar...';
-  TeeMsg_WrongZip            :='Archivo de versiуn recibido incorrecto.';
-  TeeMsg_VersionReceived     :='Ultima versiуn recibida. Pulse Aceptar para instalar.';
+  TeeMsg_WrongZip            :='Archivo de versiСѓn recibido incorrecto.';
+  TeeMsg_VersionReceived     :='Ultima versiСѓn recibida. Pulse Aceptar para instalar.';
 
   TeeMsg_SelectFolder        :='Seleccionar Carpeta';
-  TeeMsg_EmailNotValid       :='La direcciуn de Correo no es correcta.';
+  TeeMsg_EmailNotValid       :='La direcciСѓn de Correo no es correcta.';
   TeeMsg_NameNotValid        :='Por favor escriba su Nombre.';
-  TeeMsg_WrongPassword       :='La contraseсa estб vacia. Por favor escriba su contraseсa o '+#13+
-                               'pulse el botуn Obtener Contraseсa para recibirla por correo.';
-  TeeMsg_WrongChartID        :='El nombre de grбfico estб vacio. Por favor escriba un nombre de grбfico para '+
+  TeeMsg_WrongPassword       :='La contraseСЃa estР± vacia. Por favor escriba su contraseСЃa o '+#13+
+                               'pulse el botСѓn Obtener ContraseСЃa para recibirla por correo.';
+  TeeMsg_WrongChartID        :='El nombre de grР±fico estР± vacio. Por favor escriba un nombre de grР±fico para '+
                                'identificarlo en la Galeria Web.';
 
-  TeeMsg_CannotObtainPassword:='No es posible conectar para obtener su contraseсa.';
-  TeeMsg_PasswordSent        :='Se ha enviado la Contraseсa a su direcciуn de Correo.';
+  TeeMsg_CannotObtainPassword:='No es posible conectar para obtener su contraseСЃa.';
+  TeeMsg_PasswordSent        :='Se ha enviado la ContraseСЃa a su direcciСѓn de Correo.';
   TeeMsg_Congrats            :='Felicidades.'+#13+'Ha sido incluido el base de datos de usuarios de '+
-                              'la galeria de grбficos Web.'+#13+
+                              'la galeria de grР±ficos Web.'+#13+
                               TeeMsg_PasswordSent;
 
   TeeMsg_UploadingWeb        :='Subiendo %s a la galeria Web...';
   TeeMsg_Uploaded       :='%s ha sido cargado en la galeria Web.';
 
-  TeeMsg_TitleEditor         :='Editor de Tнtulo';
+  TeeMsg_TitleEditor         :='Editor de TРЅtulo';
   TeeMsg_EnterValue          :='Entrar valor';
   TeeMsg_PointWidth          :='Ancho';
   TeeMsg_PointHeight         :='Alto';
 
-  TeeMsg_Position            :='Posiciуn: %d,%d';
-  TeeMsg_Size                :='Tamaсo: %d x %d';
+  TeeMsg_Position            :='PosiciСѓn: %d,%d';
+  TeeMsg_Size                :='TamaСЃo: %d x %d';
 
   TeeMsg_BetaWarning         :='Nota: '+
                               'Este Software es Pre-Release.'+#13+#13+
                               'Algunas funciones pueden ser incompletas o'+#13+
-                              'eliminadas en la versiуn final del producto.'+#13+#13+
+                              'eliminadas en la versiСѓn final del producto.'+#13+#13+
                               'Envienos preguntas y sugerencias en nuestro web:'+#13+#13+
                               'www.steema.com';
 
@@ -463,7 +463,7 @@ begin
   TeeMsg_Num                :='NUM';
   TeeMsg_SCR                :='DES';
   TeeMsg_SaveAs             :='Guardar como...';
-  TeeMsg_ShouldClose        :='Por favor cierre y rearranque la aplicaciуn.';
+  TeeMsg_ShouldClose        :='Por favor cierre y rearranque la aplicaciСѓn.';
   TeeMsg_Table              :='Tabla';
   TeeMsg_Query              :='Consulta';
 end;
@@ -484,21 +484,21 @@ begin
     'PROPERTIES=Propiedades'+#13+
     'CHART TOOLS=Herramientas'+#13+
     'HELP INDEX=Indice de la Ayuda'+#13+
-    'WHAT''S THIS ?=Quй es esto?'+#13+
+    'WHAT''S THIS ?=QuР№ es esto?'+#13+
     'VIEW=Ver'+#13+
     'STATUS BAR=Barra de estado'+#13+
     'SERIES LIST=Lista de Series'#13+
-    'GALLERY=Galerнa'+#13+
+    'GALLERY=GalerРЅa'+#13+
     'TOOLBARS=Barras de Herramientas'#13+
-    'PAGE=Pбgina'#13+
+    'PAGE=PР±gina'#13+
     'AS TAB=Como tapeta'#13+
     'AS WINDOW=Como ventana'#13+
     'HIDE=Ocultar'#13+
-    'WEB CHARTS GALLERY=Galerнa de Grбficos en Web'#13+
-    'UPDATE VERSION=Actualizar versiуn'#13+
+    'WEB CHARTS GALLERY=GalerРЅa de GrР±ficos en Web'#13+
+    'UPDATE VERSION=Actualizar versiСѓn'#13+
     'TEXT MODE=Modo Texto'#13+
     'TEECHART WEB=Web de TeeChart'#13+
-    'ONLINE SUPPORT=Soporte en lнnea'#13+
+    'ONLINE SUPPORT=Soporte en lРЅnea'#13+
     'EXIT=Salir'#13+
     'SEND BY E-MAIL=Enviar por Correo'#13+
     'TEXT LABELS=Etiquetas'#13+
@@ -509,8 +509,8 @@ begin
     'MOVE DOWN=Mover Abajo'#13+
     'HIDE SERIES LIST=Ocultar Lista'#13+
     'VIEW 3D=Ver en 3D'#13+
-    'AUTO SIZE=Tamaсo Autom.'#13+
-    'ADD ANNOTATION=Aсadir Anotaciуn'#13+
+    'AUTO SIZE=TamaСЃo Autom.'#13+
+    'ADD ANNOTATION=AСЃadir AnotaciСѓn'#13+
     'ENABLE ZOOM=Permitir Zoom'#13+
     'ENABLE SCROLL=Permitir Desplazamiento'#13+
     'DRAW LINES=Dibujar Lineas'#13+
@@ -528,7 +528,7 @@ begin
     'ALIGN TO BOTTOM=Alinear abajo'#13+
     'FONT COLOR=Color de Fuente'#13+
     'FONT NAME=Nombre de Fuente'#13+
-    'FONT SIZE=Tamaсo de Fuente'#13+
+    'FONT SIZE=TamaСЃo de Fuente'#13+
     'BOLD=Negrita'#13+
     'ITALIC=Cursiva'#13+
     'UNDERLINE=Subrayado'#13+
@@ -538,22 +538,22 @@ begin
     'INTER-CHAR SIZE=Espacio entre caracteres'#13+
     'HIDE INSPECTOR=Ocultar Inspector'#13+
     'SELECT=Selecciona'#13+
-    'CUSTOM POSITION=Posiciуn cust.'#13+
+    'CUSTOM POSITION=PosiciСѓn cust.'#13+
     'AXIS LINE=Linea de Eje'+#13+
     'MINOR GRID=Rejilla menor'#13+
     'CAPS=MAYU'#13+
     'NUM=NUM'#13+
     'SCR=DES'#13+
-    'YES=Sн'#13+
+    'YES=SРЅ'#13+
     'NO=No'#13+
     'CHECK-BOXES=Casillas'#13+
-    'ANNOTATION=Anotaciуn'#13+
-    'CONNECT TO STEEMA.COM TO UPDATE YOUR TEECHART OFFICE VERSION.=Conecte a Steema.com para actualizar su versiуn.'#13+
-    'CURRENT VERSION=Versiуn actual'#13+
-    'LATEST VERSION=Ultima versiуn'#13+
+    'ANNOTATION=AnotaciСѓn'#13+
+    'CONNECT TO STEEMA.COM TO UPDATE YOUR TEECHART OFFICE VERSION.=Conecte a Steema.com para actualizar su versiСѓn.'#13+
+    'CURRENT VERSION=VersiСѓn actual'#13+
+    'LATEST VERSION=Ultima versiСѓn'#13+
     'CONNECT=Conectar'#13+
     'UPDATE=Actualizar'#13+
-    'HANDLES=Lбpiz'#13+
+    'HANDLES=LР±piz'#13+
     'AXIS DIVIDER=Divisor de Ejes'#13+
     'DRAG POINT=Arrastrar puntos'#13+
     'PIE SLICES=Porciones de Pastel'#13+
@@ -579,19 +579,19 @@ begin
     'FORMATTING=Formato'#13+
     'FLOATING POINT=Decimal'#13+
     'DATE-TIME=Fecha / Hora'#13+
-    'CHOOSE AN OPTION=Escoja una opciуn'#13+
+    'CHOOSE AN OPTION=Escoja una opciСѓn'#13+
     'IMPORTING FROM WEB: %S=Importando del web: %s'#13+
-    'LOAD CHART FROM WEB ADDRESS=Cargar grбfico de Web'#13+
-    'BROWSE THE TEECHART GALLERY AT WWW.STEEMA.COM=Ver la Galerнa de Grбficos en www.Steema.com'#13+
+    'LOAD CHART FROM WEB ADDRESS=Cargar grР±fico de Web'#13+
+    'BROWSE THE TEECHART GALLERY AT WWW.STEEMA.COM=Ver la GalerРЅa de GrР±ficos en www.Steema.com'#13+
     'GO !=Ir !'#13+
     'UPLOAD !=Subir !'#13+
-    'UPLOAD CURRENT CHART TO WEB GALLERY=Subir su Grбfico a la Galerнa en el Web'#13+
-    'TEECHART OFFICE WEB GALLERY=Galerнa de Grбficos en el Web'#13+
+    'UPLOAD CURRENT CHART TO WEB GALLERY=Subir su GrР±fico a la GalerРЅa en el Web'#13+
+    'TEECHART OFFICE WEB GALLERY=GalerРЅa de GrР±ficos en el Web'#13+
     'YOUR NAME=Su Nombre'#13+
     'YOUR E-MAIL=Su e-Mail'#13+
-    'PASSWORD=Contraseсa'#13+
-    'OBTAIN PASSWORD=Obtener Contraseсa'#13+
-    'CHART NAME=Nombre Grбfico'#13+
+    'PASSWORD=ContraseСЃa'#13+
+    'OBTAIN PASSWORD=Obtener ContraseСЃa'#13+
+    'CHART NAME=Nombre GrР±fico'#13+
     'FIRST=Primera'#13+
     'PRIOR=Anterior'#13+
     'NEXT=Siguiente'#13+
@@ -609,7 +609,7 @@ begin
     'LABELS RANGE=Rango Textos'#13+
     'FOCUS=Resaltar'#13+
     'EXPLODE=Expandir'#13+
-    'AUTOSIZE=Tamaсo Auto.'#13+
+    'AUTOSIZE=TamaСЃo Auto.'#13+
     'AXIS 2=Eje 2'
     ;
 end;
@@ -628,7 +628,7 @@ begin
   TeeMsg_Open                :='Obrir';
   TeeMsg_New                 :='Nou';
   TeeMsg_ImportingWeb        :='Important del Web: %s';
-  TeeMsg_Annotation          :='Anotaciу';
+  TeeMsg_Annotation          :='AnotaciСѓ';
   TeeMsg_Modified            :='Modificat';
 
   TeeMsg_Next                :='&Seguent >';
@@ -644,14 +644,14 @@ begin
                               'Error: %d %s';
 
   TeeMsg_WrongVersion        :='Wrong version number received.';
-  TeeMsg_HasLatestVersion    :='Ja tй l''ъltima versiу.';
-  TeeMsg_ClickToUpdateVersion:='Premi Actualitzar per rebre la versiу actualitzada.';
+  TeeMsg_HasLatestVersion    :='Ja tР№ l''СЉltima versiСѓ.';
+  TeeMsg_ClickToUpdateVersion:='Premi Actualitzar per rebre la versiСѓ actualitzada.';
   TeeMsg_UpdateButton        :='&Actualitza...';
   TeeMsg_WrongZip            :='Wrong version file received.';
   TeeMsg_VersionReceived     :='Latest version received. Click Ok to Install.';
 
   TeeMsg_SelectFolder        :='Seleccionar carpeta';
-  TeeMsg_EmailNotValid       :='L''adreзa de Correu no йs correcte.';
+  TeeMsg_EmailNotValid       :='L''adreР·a de Correu no Р№s correcte.';
   TeeMsg_NameNotValid        :='Si us plau escrigui el seu Nom.';
   TeeMsg_WrongPassword       :='Password is empty. Please type your password or '+#13+
                                'click the Obtain Password button to receive it by e-mail.';
@@ -659,7 +659,7 @@ begin
                                'identify it at the Web Gallery database.';
 
   TeeMsg_CannotObtainPassword:='Cannot connect to obtain your Password.';
-  TeeMsg_PasswordSent        :='La Clau s''ha enviat a la seva adreзa de Correu.';
+  TeeMsg_PasswordSent        :='La Clau s''ha enviat a la seva adreР·a de Correu.';
   TeeMsg_Congrats            :='Congratulations.'+#13+'You have been included in TeeChart Office '+
                               'Web Charts Gallery user database.'+#13+
                               TeeMsg_PasswordSent;
@@ -667,12 +667,12 @@ begin
   TeeMsg_UploadingWeb        :='Uploading %s to Web Gallery...';
   TeeMsg_Uploaded            :='%s has been uploaded to Web Gallery.';
 
-  TeeMsg_TitleEditor         :='Editor de Tнtol';
+  TeeMsg_TitleEditor         :='Editor de TРЅtol';
   TeeMsg_EnterValue          :='Entrar valor';
   TeeMsg_PointWidth          :='Ample';
   TeeMsg_PointHeight         :='Alt';
 
-  TeeMsg_Position            :='Posiciу: %d,%d';
+  TeeMsg_Position            :='PosiciСѓ: %d,%d';
   TeeMsg_Size                :='Tamany: %d x %d';
 
   TeeMsg_BetaWarning         :='Nota: '+
@@ -704,25 +704,25 @@ begin
     'SAVE AS=Guardar com'#13+
     'SAVE AS...=Guardar com...'#13+
     'REOPEN=Reobrir'#13+
-    'ABOUT=A propуsit de'+#13+
+    'ABOUT=A propСѓsit de'+#13+
     'PROPERTIES=Propietats'+#13+
     'CHART TOOLS=Eines'+#13+
     'HELP INDEX=Index de l''Ajuda'+#13+
-    'WHAT''S THIS ?=Quй йs aixт?'+#13+
+    'WHAT''S THIS ?=QuР№ Р№s aixС‚?'+#13+
     'VIEW=Veure'+#13+
     'STATUS BAR=Barra d''estat'+#13+
     'SERIES LIST=Llista de Series'#13+
-    'GALLERY=Galerнa'+#13+
+    'GALLERY=GalerРЅa'+#13+
     'TOOLBARS=Barres d''Eines'#13+
-    'PAGE=Pаgina'#13+
+    'PAGE=PР°gina'#13+
     'AS TAB=Com tapeta'#13+
     'AS WINDOW=Com finestre'#13+
     'HIDE=Ocultar'#13+
-    'WEB CHARTS GALLERY=Galerнa de Grбfics al Web'#13+
-    'UPDATE VERSION=Actualitzar versiу'#13+
+    'WEB CHARTS GALLERY=GalerРЅa de GrР±fics al Web'#13+
+    'UPDATE VERSION=Actualitzar versiСѓ'#13+
     'TEXT MODE=Modus Texte'#13+
     'TEECHART WEB=Web de TeeChart'#13+
-    'ONLINE SUPPORT=Suport en lнnea'#13+
+    'ONLINE SUPPORT=Suport en lРЅnea'#13+
     'EXIT=Sortir'#13+
     'SEND BY E-MAIL=Enviar per Correu'#13+
     'TEXT LABELS=Etiquetes'#13+
@@ -734,7 +734,7 @@ begin
     'HIDE SERIES LIST=Ocultar Llista'#13+
     'VIEW 3D=Veure en 3D'#13+
     'AUTO SIZE=Tamany Autom.'#13+
-    'ADD ANNOTATION=Afegir Anotaciу'#13+
+    'ADD ANNOTATION=Afegir AnotaciСѓ'#13+
     'ENABLE ZOOM=Permetre Zoom'#13+
     'ENABLE SCROLL=Permetre Desplazament'#13+
     'DRAW LINES=Dibuixar Linees'#13+
@@ -762,22 +762,22 @@ begin
     'INTER-CHAR SIZE=Espai entre caracters'#13+
     'HIDE INSPECTOR=Ocultar Inspector'#13+
     'SELECT=Selecciona'#13+
-    'CUSTOM POSITION=Posiciу person.'#13+
+    'CUSTOM POSITION=PosiciСѓ person.'#13+
     'AXIS LINE=Linea d''Eix'+#13+
     'MINOR GRID=Rejilla menor'#13+
     'CAPS=MAJU'#13+
     'NUM=NUM'#13+
     'SCR=DES'#13+
-    'YES=Sн'#13+
+    'YES=SРЅ'#13+
     'NO=No'#13+
     'CHECK-BOXES=Casillas'#13+
-    'ANNOTATION=Anotaciу'#13+
-    'CONNECT TO STEEMA.COM TO UPDATE YOUR TEECHART OFFICE VERSION.=Conecti a Steema.com per actualitzar la versiу.'#13+
-    'CURRENT VERSION=Versiу actual'#13+
-    'LATEST VERSION=Ultima versiу'#13+
+    'ANNOTATION=AnotaciСѓ'#13+
+    'CONNECT TO STEEMA.COM TO UPDATE YOUR TEECHART OFFICE VERSION.=Conecti a Steema.com per actualitzar la versiСѓ.'#13+
+    'CURRENT VERSION=VersiСѓ actual'#13+
+    'LATEST VERSION=Ultima versiСѓ'#13+
     'CONNECT=Conectar'#13+
     'UPDATE=Actualitzar'#13+
-    'HANDLES=Llбpis'#13+
+    'HANDLES=LlР±pis'#13+
     'AXIS DIVIDER=Divisor d''Eixos'#13+
     'DRAG POINT=Arrastrar punts'#13+
     'PIE SLICES=Porcions de Pastel'#13+
@@ -803,19 +803,19 @@ begin
     'FORMATTING=Format'#13+
     'FLOATING POINT=Decimal'#13+
     'DATE-TIME=Data / Hora'#13+
-    'CHOOSE AN OPTION=Escolli una opciу'+#13+
+    'CHOOSE AN OPTION=Escolli una opciСѓ'+#13+
     'IMPORTING FROM WEB: %S=Agafant del web: %s'#13+
-    'LOAD CHART FROM WEB ADDRESS=Agafar grбfic del Web'#13+
-    'BROWSE THE TEECHART GALLERY AT WWW.STEEMA.COM=Veure la Galerнa de Grаfics a www.Steema.com'#13+
+    'LOAD CHART FROM WEB ADDRESS=Agafar grР±fic del Web'#13+
+    'BROWSE THE TEECHART GALLERY AT WWW.STEEMA.COM=Veure la GalerРЅa de GrР°fics a www.Steema.com'#13+
     'GO !=Anar !'#13+
     'UPLOAD !=Pujar !'#13+
-    'UPLOAD CURRENT CHART TO WEB GALLERY=Pujar el seu Grаfic a la Galerнa al Web'#13+
-    'TEECHART OFFICE WEB GALLERY=Galerнa de Grаfics al Web'#13+
+    'UPLOAD CURRENT CHART TO WEB GALLERY=Pujar el seu GrР°fic a la GalerРЅa al Web'#13+
+    'TEECHART OFFICE WEB GALLERY=GalerРЅa de GrР°fics al Web'#13+
     'YOUR NAME=El seu Nom'#13+
     'YOUR E-MAIL=El seu e-Mail'#13+
     'PASSWORD=Mot de clau'#13+
     'OBTAIN PASSWORD=Obtenir Clau'#13+
-    'CHART NAME=Nom Grаfic'#13+
+    'CHART NAME=Nom GrР°fic'#13+
     'FIRST=Primera'#13+
     'PRIOR=Anterior'#13+
     'NEXT=Seguent'#13+
@@ -839,22 +839,22 @@ Procedure TeeOfficeGerman;
 
 Procedure SetGermanConstants;
 begin
-  TeeMsg_ZoomInstructions    :='Ziehen Sie die Maus nach rechts unten fьr Zoom.';
+  TeeMsg_ZoomInstructions    :='Ziehen Sie die Maus nach rechts unten fСЊr Zoom.';
   TeeMsg_ScrollInstructions  :='Ziehen Sie die Maus, um die Chartinhalte zu srollen.';
-  TeeMsg_DrawLineInstructions:='Ziehen Sie die Maus, um Linien zu zeichnen, auszuwдhlen und zu bewegen.';
+  TeeMsg_DrawLineInstructions:='Ziehen Sie die Maus, um Linien zu zeichnen, auszuwРґhlen und zu bewegen.';
 
-  TeeMsg_SureToDeleteDataSet :='Soll der Datensatz wirklich gelцscht werden?';
-  TeeMsg_Select              :='Auswдhlen'; 
+  TeeMsg_SureToDeleteDataSet :='Soll der Datensatz wirklich gelС†scht werden?';
+  TeeMsg_Select              :='AuswРґhlen'; 
   TeeMsg_EMail               :='e-mail';
-  TeeMsg_Open                :='Цffnen';
+  TeeMsg_Open                :='Р¦ffnen';
   TeeMsg_New                 :='Neu'; 
   TeeMsg_ImportingWeb        :='Aus dem Web importieren: %s'; 
   TeeMsg_Annotation          :='Kommentar';
   TeeMsg_Modified            :='Modifiziert'; 
  
-  TeeMsg_Next                :='&Nдchster>'; 
+  TeeMsg_Next                :='&NРґchster>'; 
   TeeMsg_OK                  :='OK'; 
-  TeeMsg_Close               :='SchlieЯen'; 
+  TeeMsg_Close               :='SchlieРЇen'; 
   TeeMsg_Go                  :='&Go !'; 
   TeeMsg_Upload              :='&Upload !';
 
@@ -865,20 +865,20 @@ begin
  
   TeeMsg_WrongVersion        :='Falsche Version erhalten.'; 
   TeeMsg_HasLatestVersion    :='Sie besitzen bereits die letzte Version.';
-  TeeMsg_ClickToUpdateVersion:='Klicken Sie die Schaltflдche ''Update'', um die letzt Version zu erhalten.';
+  TeeMsg_ClickToUpdateVersion:='Klicken Sie die SchaltflРґche ''Update'', um die letzt Version zu erhalten.';
   TeeMsg_UpdateButton        :='&Update...';
   TeeMsg_WrongZip            :='Falscher File der Version empfangen.';
   TeeMsg_VersionReceived     :='Letzte Version empfangen. Klicken Sie OK zur Installation.';
 
-  TeeMsg_SelectFolder        :='Ordner auswдhlen';
+  TeeMsg_SelectFolder        :='Ordner auswРґhlen';
   TeeMsg_EmailNotValid       :='Email-Adresse ist nicht korrekt.';
   TeeMsg_NameNotValid        :='Ihr Name ist leer. Bitte geben Sie Ihren Namen an.';
-  TeeMsg_WrongPassword       :='PaЯwort ist leer. Bitte geben Sie Ihr PaЯwort an oder'
-                                +#13+'klicken Sie auf ''PaЯwort erhalten'', um es als e-mail zu empfangen.';
+  TeeMsg_WrongPassword       :='PaРЇwort ist leer. Bitte geben Sie Ihr PaРЇwort an oder'
+                                +#13+'klicken Sie auf ''PaРЇwort erhalten'', um es als e-mail zu empfangen.';
   TeeMsg_WrongChartID        :='Chartname ist leer. Bitte geben Sie einen Chartnamen an, um ihn '+' in der Datenbank der Web-Galerie zu identifizieren.';
  
-  TeeMsg_CannotObtainPassword:='Kann nicht verbinden, um Ihr PaЯwort zu erhalten.'; 
-  TeeMsg_PasswordSent        :='Ihr PaЯwort wurde an Ihre  e-mail Adresse gesendet.';
+  TeeMsg_CannotObtainPassword:='Kann nicht verbinden, um Ihr PaРЇwort zu erhalten.'; 
+  TeeMsg_PasswordSent        :='Ihr PaРЇwort wurde an Ihre  e-mail Adresse gesendet.';
   TeeMsg_Congrats            :='Gratulation.'+#13+'Sie stehen in der Anwender-Datenbank der TeeChart Office'+'Web Charts-Galerie.'+#13+TeeMsg_PasswordSent;
  
   TeeMsg_UploadingWeb        :='Speichern von %s in die Web Galerie...'; 
@@ -887,22 +887,22 @@ begin
   TeeMsg_TitleEditor         :='Titel Editor'; 
   TeeMsg_EnterValue          :='Wert eingeben';
   TeeMsg_PointWidth          :='Breite';
-  TeeMsg_PointHeight         :='Hцhe'; 
+  TeeMsg_PointHeight         :='HС†he'; 
  
   TeeMsg_Position            :='Position: %d,%d'; 
-  TeeMsg_Size                :='GrцЯe: %d x %d'; 
+  TeeMsg_Size                :='GrС†РЇe: %d x %d'; 
 
   TeeMsg_BetaWarning         :='Achtung: '+'Das ist eine Pre-Release Software.'+#13+#13+
-                               'Einige Features kцnnen unvollstдndig oder'+#13+
-                               ' in der spдteren Produkt-Version entfernt sein.'+#13+#13+
-                               'Geben Sie Probleme und Vorschlдge in unsere Website:'+#13+#13+
+                               'Einige Features kС†nnen unvollstРґndig oder'+#13+
+                               ' in der spРґteren Produkt-Version entfernt sein.'+#13+#13+
+                               'Geben Sie Probleme und VorschlРґge in unsere Website:'+#13+#13+
                                'www.steema.com';
  
   TeeMsg_Caps               :='CAPS';
   TeeMsg_Num                :='NUM';
   TeeMsg_SCR                :='SCR';
   TeeMsg_SaveAs             :='Speichern unter...';
-  TeeMsg_ShouldClose        :='Bitte schlieЯen und starten Sie TeeChart Office neu.';
+  TeeMsg_ShouldClose        :='Bitte schlieРЇen und starten Sie TeeChart Office neu.';
 
   { pending }
   TeeMsg_Table              :='Table';
@@ -918,10 +918,10 @@ begin
     with TeeGermanLanguage do
     Text:=Text+#13+
     'NEW USING WIZARD=Neuer Assistent'#13+
-    'OPEN=Цffnen'+#13+
+    'OPEN=Р¦ffnen'+#13+
     'SAVE AS=Speichern unter'#13+
     'REOPEN=Wiederherstellen'#13+
-    'ABOUT=Ьber'+#13+
+    'ABOUT=Р¬ber'+#13+
     'PROPERTIES=Eigenschaft'+#13+
     'CHART TOOLS=Werkzeuge'+#13+
     'HELP INDEX=Hilfe Index'+#13+
@@ -945,13 +945,13 @@ begin
     'TEXT LABELS=Text Labels'#13+
     'X VALUES=X Werte'#13+
     'DUPLICATE=Dublizieren'#13+
-    'SELECT ALL=Alles auswдhlen'#13+
+    'SELECT ALL=Alles auswРґhlen'#13+
     'MOVE UP=Nach oben bewegen'#13+
     'MOVE DOWN=Nach unten bewegen'#13+
     'HIDE SERIES LIST=Reihenliste verbergen'#13+
     'VIEW 3D=3D Ansicht'#13+
-    'AUTO SIZE=Autom. GrцЯe'#13+
-    'ADD ANNOTATION=Kommentar hinzufьgen'#13+
+    'AUTO SIZE=Autom. GrС†РЇe'#13+
+    'ADD ANNOTATION=Kommentar hinzufСЊgen'#13+
     'ENABLE ZOOM=Zoom erlauben'#13+
     'ENABLE SCROLL=Scroll erlauben'#13+
     'DRAW LINES=Linien zeichnen'#13+
@@ -960,41 +960,41 @@ begin
     'SHOW AT LEGEND=In Legende anzeigen'#13+
     'SHOW SERIES MARKS=ReihenMarks anzeigen'#13+
     'PROPERTY=Eigenschaft'#13+
-    'MODIFIED=Verдndert'#13+
+    'MODIFIED=VerРґndert'#13+
     'WALL=Wand'#13+
     'SERIES MARKS=ReihenMarks'#13+
-    'SIDE MARGINS=Randabstдnde'#13+
+    'SIDE MARGINS=RandabstРґnde'#13+
     'RIGHT SIDE=Rechte Seite'#13+
     'ALIGN TO TOP=Obere Ausrichtung'#13+
     'ALIGN TO BOTTOM=Untere Ausrichtung'#13+
     'FONT COLOR=Schriftfarbe'#13+
     'FONT NAME=Schriftname'#13+
-    'FONT SIZE=SchriftgrцЯe'#13+
+    'FONT SIZE=SchriftgrС†РЇe'#13+
     'BOLD=Fett'#13+
     'ITALIC=Kursiv'#13+
     'UNDERLINE=Unterstrichen'#13+
     'STRIKE OUT=Durchgestrichen'#13+
-    'LEFT JUSTIFY=Linksbьndig'#13+
-    'RIGHT JUSTIFY=Rechsbьndig'#13+
+    'LEFT JUSTIFY=LinksbСЊndig'#13+
+    'RIGHT JUSTIFY=RechsbСЊndig'#13+
     'INTER-CHAR SIZE=Abstand zwischen Buchstaben'#13+
     'HIDE INSPECTOR=Inspector verbergen'#13+
-    'SELECT=Auswдhlen'#13+
+    'SELECT=AuswРґhlen'#13+
     'CUSTOM POSITION=Benutzerdef. Position'#13+
     'AXIS LINE=Achslinie'+#13+
     'MINOR GRID=Untergitter'#13+
-    'CAPS=GroЯbuchstabe'#13+
+    'CAPS=GroРЇbuchstabe'#13+
     'NUM=NUM'#13+
     'SCR=SCR'#13+
     'YES=Ja'#13+
     'NO=Nein'#13+
-    'CHECK-BOXES=Kontrollkдstchen'#13+
+    'CHECK-BOXES=KontrollkРґstchen'#13+
     'ANNOTATION=Kommentar'#13+
     'CONNECT TO STEEMA.COM TO UPDATE YOUR TEECHART OFFICE VERSION.=Verbinden mit Steema.com zur Aktualisierung ihrer TeeChart Office Version.'#13+
     'CURRENT VERSION=Aktuelle Version'#13+
     'LATEST VERSION=Letzte Version'#13+
     'CONNECT=Verbinden'#13+
     'UPDATE=Aktualisieren'#13+
-    'HANDLES=Lбpiz'#13+
+    'HANDLES=LР±piz'#13+
     'AXIS DIVIDER=Achsteiler'#13+
     'DRAG POINT=Punkte ziehen'#13+
     'PIE SLICES=Kreisscheiben'#13+
@@ -1004,7 +1004,7 @@ begin
     'RED=Rot'#13+
     'GREEN=Green'#13+
     'BLUE=Blau'#13+
-    'WHITE=WeiЯ'#13+
+    'WHITE=WeiРЇ'#13+
     'YELLOW=Gelb'#13+
     'BLACK=Schwarz'#13+
     'SILVER=Silber'#13+
@@ -1020,7 +1020,7 @@ begin
     'FORMATTING=Formatieren'#13+
     'FLOATING POINT=Dezimal'#13+
     'DATE-TIME=Datum/Uhrzeit'#13+
-    'CHOOSE AN OPTION=Option auswдhlen'#13+
+    'CHOOSE AN OPTION=Option auswРґhlen'#13+
     'IMPORTING FROM WEB: %S=Aus dem Web importieren: %s'#13+
     'LOAD CHART FROM WEB ADDRESS=Chart aus Web-Adresse laden'#13+
     'BROWSE THE TEECHART GALLERY AT WWW.STEEMA.COM=TeeChart Galerie unter www.Steema.com durchsuchen'#13+
@@ -1030,8 +1030,8 @@ begin
     'TEECHART OFFICE WEB GALLERY=TeeChart Office Web Galerie'#13+
     'YOUR NAME=Ihr Name'#13+
     'YOUR E-MAIL=Ihre E-mail'#13+
-    'PASSWORD=PaЯwort'#13+
-    'OBTAIN PASSWORD=PaЯwort erhalten'#13+
+    'PASSWORD=PaРЇwort'#13+
+    'OBTAIN PASSWORD=PaРЇwort erhalten'#13+
     'CHART NAME=Chart-Name'#13
     ;
   end;
@@ -1402,72 +1402,72 @@ Procedure TeeOfficeSwedish;
 
 Procedure SetSwedishConstants;
 begin
-  TeeMsg_ZoomInstructions    :='Drag mus till hцger-botten fцr att zooma. Till vдnster-upp fцr att zooma ut.';
-  TeeMsg_ScrollInstructions  :='Drag mus fцr att skrolla kartans innehеll.';
-  TeeMsg_DrawLineInstructions:='Drag mus fцr att rita, vдlja och flytta linjer.';
+  TeeMsg_ZoomInstructions    :='Drag mus till hС†ger-botten fС†r att zooma. Till vРґnster-upp fС†r att zooma ut.';
+  TeeMsg_ScrollInstructions  :='Drag mus fС†r att skrolla kartans innehРµll.';
+  TeeMsg_DrawLineInstructions:='Drag mus fС†r att rita, vРґlja och flytta linjer.';
 
-  TeeMsg_SureToDeleteDataSet :='Дr du sдker pе att du vill radera data set?';
-  TeeMsg_Select              :='Vдlj';
+  TeeMsg_SureToDeleteDataSet :='Р”r du sРґker pРµ att du vill radera data set?';
+  TeeMsg_Select              :='VРґlj';
   TeeMsg_EMail               :='e-mail';
-  TeeMsg_Open                :='Цppna';
+  TeeMsg_Open                :='Р¦ppna';
   TeeMsg_New                 :='Nytt';
-  TeeMsg_ImportingWeb        :='Importera frеn Web: %s';
+  TeeMsg_ImportingWeb        :='Importera frРµn Web: %s';
   TeeMsg_Annotation          :='Kommentar';
   TeeMsg_Modified            :='Modifierad';
 
-  TeeMsg_Next                :='&Nдsta >';
+  TeeMsg_Next                :='&NРґsta >';
   TeeMsg_OK                  :='OK';
-  TeeMsg_Close               :='Stдng';
-  TeeMsg_Go                  :='&Kцr !';
+  TeeMsg_Close               :='StРґng';
+  TeeMsg_Go                  :='&KС†r !';
   TeeMsg_Upload              :='&Ladda upp!';
 
-  TeeMsg_CannotGetVersion    :='Kan inte koppla upp fцr att erhеlla aktuell version.'+#13+
+  TeeMsg_CannotGetVersion    :='Kan inte koppla upp fС†r att erhРµlla aktuell version.'+#13+
                               'Fel: %d %s';
 
   TeeMsg_CannotGetNewVersion :='Kan inte ladda ner aktuell version.'+#13+
                               'Fel: %d %s';
 
-  TeeMsg_WrongVersion        :='Erhеllet version nummer дr fel.';
+  TeeMsg_WrongVersion        :='ErhРµllet version nummer Рґr fel.';
   TeeMsg_HasLatestVersion    :='Du har redan senaste versionen.';
-  TeeMsg_ClickToUpdateVersion:='Klicka Uppdatera fцr att erhеlla senaste versionen.';
+  TeeMsg_ClickToUpdateVersion:='Klicka Uppdatera fС†r att erhРµlla senaste versionen.';
   TeeMsg_UpdateButton        :='&Uppdatera...';
-  TeeMsg_WrongZip            :='Fel version fil erhеllen.';
-  TeeMsg_VersionReceived     :='Senaste versionen erhеllen. Klicka OK fцr att installera.';
+  TeeMsg_WrongZip            :='Fel version fil erhРµllen.';
+  TeeMsg_VersionReceived     :='Senaste versionen erhРµllen. Klicka OK fС†r att installera.';
 
-  TeeMsg_SelectFolder        :='Vдlj mapp';
-  TeeMsg_EmailNotValid       :='Email adress дr inte korrekt.';
-  TeeMsg_NameNotValid        :='Ditt namn дr tomt. Skriv in ditt namn.';
-  TeeMsg_WrongPassword       :='Lцsenord дr tomt. Skriv in ditt lцsenord eller klicka Erhеll Lцsenord fцr att erhеlla det med email';
-  TeeMsg_WrongChartID        :='Kart namn дr tomt. Skriv in ett namn fцr att identifiera karta i Web galleriets data bas';
+  TeeMsg_SelectFolder        :='VРґlj mapp';
+  TeeMsg_EmailNotValid       :='Email adress Рґr inte korrekt.';
+  TeeMsg_NameNotValid        :='Ditt namn Рґr tomt. Skriv in ditt namn.';
+  TeeMsg_WrongPassword       :='LС†senord Рґr tomt. Skriv in ditt lС†senord eller klicka ErhРµll LС†senord fС†r att erhРµlla det med email';
+  TeeMsg_WrongChartID        :='Kart namn Рґr tomt. Skriv in ett namn fС†r att identifiera karta i Web galleriets data bas';
 
-  TeeMsg_CannotObtainPassword:='Kan inte koppla upp fцr att erhеlla ditt lцsenord.';
-  TeeMsg_PasswordSent        :='Ditt lцsenord har skickats till din email adress.';
+  TeeMsg_CannotObtainPassword:='Kan inte koppla upp fС†r att erhРµlla ditt lС†senord.';
+  TeeMsg_PasswordSent        :='Ditt lС†senord har skickats till din email adress.';
   TeeMsg_Congrats            :='Gratulerar.'+#13+'Du har blivit inkluderad i TeeChart Office '+
-                              'Web Charts Galleri anvдndar data bas.';
+                              'Web Charts Galleri anvРґndar data bas.';
 
 
   TeeMsg_UploadingWeb        :='Laddar upp till Web galleriet...';
   TeeMsg_Uploaded            :='%s har blivit uppladdat till Web Galleriet.';
 
   TeeMsg_TitleEditor         :='Titel Editor';
-  TeeMsg_EnterValue          :='Skriv in vдrde';
+  TeeMsg_EnterValue          :='Skriv in vРґrde';
   TeeMsg_PointWidth          :='Bredd';
-  TeeMsg_PointHeight         :='Hцjd';
+  TeeMsg_PointHeight         :='HС†jd';
 
   TeeMsg_Position            :='Position: %d,%d';
   TeeMsg_Size                :='Storlek: %d x %d';
 
   TeeMsg_BetaWarning         :='Kommentar: '+
-                              'Detta дr beta mjukvara.'+#13+#13+
+                              'Detta Рґr beta mjukvara.'+#13+#13+
                               'Vissa egenskaper kan vara inkompletta eller borttagna i den slutliga produktversionen'+#13+
-                              'Skicka problem och fцrslag till vеr Web plats:'+#13+#13+
+                              'Skicka problem och fС†rslag till vРµr Web plats:'+#13+#13+
                               'www.steema.com';
 
   TeeMsg_Caps               :='CAPS';
   TeeMsg_Num                :='NUM';
   TeeMsg_SCR                :='SCR';
   TeeMsg_SaveAs             :='Spara som...';
-  TeeMsg_ShouldClose        :='Stдng och starta om TeeTreeOffice.';
+  TeeMsg_ShouldClose        :='StРґng och starta om TeeTreeOffice.';
 
   TeeMsg_Table              :='Table';
   TeeMsg_Query              :='Query';
@@ -1761,78 +1761,78 @@ Procedure TeeOfficeRussian;
 
 Procedure SetRussianConstants;
 begin
-  TeeMsg_ZoomInstructions    :='Передвиньте мышь вправо вниз для увеличения. Влево вверх для уменьшения.';
-  TeeMsg_ScrollInstructions  :='Передвиньте мышь для прокрутки содержимого диаграммы.';
-  TeeMsg_DrawLineInstructions:='Передвиньте мышь для рисования, выделения и перемещения линий.';
+  TeeMsg_ZoomInstructions    :='РџРµСЂРµРґРІРёРЅСЊС‚Рµ РјС‹С€СЊ РІРїСЂР°РІРѕ РІРЅРёР· РґР»СЏ СѓРІРµР»РёС‡РµРЅРёСЏ. Р’Р»РµРІРѕ РІРІРµСЂС… РґР»СЏ СѓРјРµРЅСЊС€РµРЅРёСЏ.';
+  TeeMsg_ScrollInstructions  :='РџРµСЂРµРґРІРёРЅСЊС‚Рµ РјС‹С€СЊ РґР»СЏ РїСЂРѕРєСЂСѓС‚РєРё СЃРѕРґРµСЂР¶РёРјРѕРіРѕ РґРёР°РіСЂР°РјРјС‹.';
+  TeeMsg_DrawLineInstructions:='РџРµСЂРµРґРІРёРЅСЊС‚Рµ РјС‹С€СЊ РґР»СЏ СЂРёСЃРѕРІР°РЅРёСЏ, РІС‹РґРµР»РµРЅРёСЏ Рё РїРµСЂРµРјРµС‰РµРЅРёСЏ Р»РёРЅРёР№.';
 
-  TeeMsg_SureToDeleteDataSet :='Вы действительно хотите удалить данные?';
-  TeeMsg_Select              :='Выделить';
-  TeeMsg_EMail               :='"Электронная почта';
-  TeeMsg_Open                :='Открыть';
-  TeeMsg_New                 :='Новый';
-  TeeMsg_ImportingWeb        :='Вставить из Интернета: %s';
-  TeeMsg_Annotation          :='Комментарий';
-  TeeMsg_Modified            :='Изменено';
+  TeeMsg_SureToDeleteDataSet :='Р’С‹ РґРµР№СЃС‚РІРёС‚РµР»СЊРЅРѕ С…РѕС‚РёС‚Рµ СѓРґР°Р»РёС‚СЊ РґР°РЅРЅС‹Рµ?';
+  TeeMsg_Select              :='Р’С‹РґРµР»РёС‚СЊ';
+  TeeMsg_EMail               :='"Р­Р»РµРєС‚СЂРѕРЅРЅР°СЏ РїРѕС‡С‚Р°';
+  TeeMsg_Open                :='РћС‚РєСЂС‹С‚СЊ';
+  TeeMsg_New                 :='РќРѕРІС‹Р№';
+  TeeMsg_ImportingWeb        :='Р’СЃС‚Р°РІРёС‚СЊ РёР· РРЅС‚РµСЂРЅРµС‚Р°: %s';
+  TeeMsg_Annotation          :='РљРѕРјРјРµРЅС‚Р°СЂРёР№';
+  TeeMsg_Modified            :='РР·РјРµРЅРµРЅРѕ';
 
-  TeeMsg_Next                :='&Следующий >';
+  TeeMsg_Next                :='&РЎР»РµРґСѓСЋС‰РёР№ >';
   TeeMsg_OK                  :='OK';
-  TeeMsg_Close               :='Закрыть';
-  TeeMsg_Go                  :='&Вперед !';
-  TeeMsg_Upload              :='&Загрузить !';
+  TeeMsg_Close               :='Р—Р°РєСЂС‹С‚СЊ';
+  TeeMsg_Go                  :='&Р’РїРµСЂРµРґ !';
+  TeeMsg_Upload              :='&Р—Р°РіСЂСѓР·РёС‚СЊ !';
 
-  TeeMsg_CannotGetVersion    :='Невозможно найти существующую версию.'+#13+
-                              'Ошибка: %d %s';
+  TeeMsg_CannotGetVersion    :='РќРµРІРѕР·РјРѕР¶РЅРѕ РЅР°Р№С‚Рё СЃСѓС‰РµСЃС‚РІСѓСЋС‰СѓСЋ РІРµСЂСЃРёСЋ.'+#13+
+                              'РћС€РёР±РєР°: %d %s';
 
-  TeeMsg_CannotGetNewVersion :='Невозможно получить существующую версию.'+#13+
-                              'Ошибка: %d %s';
+  TeeMsg_CannotGetNewVersion :='РќРµРІРѕР·РјРѕР¶РЅРѕ РїРѕР»СѓС‡РёС‚СЊ СЃСѓС‰РµСЃС‚РІСѓСЋС‰СѓСЋ РІРµСЂСЃРёСЋ.'+#13+
+                              'РћС€РёР±РєР°: %d %s';
 
-  TeeMsg_WrongVersion        :='получен неправильный номер версии.';
-  TeeMsg_HasLatestVersion    :='Вы уже имеете последнюю версию.';
-  TeeMsg_ClickToUpdateVersion:='Нажмите кнопку Обновить для получения последней версии.';
-  TeeMsg_UpdateButton        :='&Обновление...';
-  TeeMsg_WrongZip            :='Принят файл неправильной версии.';
-  TeeMsg_VersionReceived     :='Последняя версия получена. Нажмите Ok для установки.';
+  TeeMsg_WrongVersion        :='РїРѕР»СѓС‡РµРЅ РЅРµРїСЂР°РІРёР»СЊРЅС‹Р№ РЅРѕРјРµСЂ РІРµСЂСЃРёРё.';
+  TeeMsg_HasLatestVersion    :='Р’С‹ СѓР¶Рµ РёРјРµРµС‚Рµ РїРѕСЃР»РµРґРЅСЋСЋ РІРµСЂСЃРёСЋ.';
+  TeeMsg_ClickToUpdateVersion:='РќР°Р¶РјРёС‚Рµ РєРЅРѕРїРєСѓ РћР±РЅРѕРІРёС‚СЊ РґР»СЏ РїРѕР»СѓС‡РµРЅРёСЏ РїРѕСЃР»РµРґРЅРµР№ РІРµСЂСЃРёРё.';
+  TeeMsg_UpdateButton        :='&РћР±РЅРѕРІР»РµРЅРёРµ...';
+  TeeMsg_WrongZip            :='РџСЂРёРЅСЏС‚ С„Р°Р№Р» РЅРµРїСЂР°РІРёР»СЊРЅРѕР№ РІРµСЂСЃРёРё.';
+  TeeMsg_VersionReceived     :='РџРѕСЃР»РµРґРЅСЏСЏ РІРµСЂСЃРёСЏ РїРѕР»СѓС‡РµРЅР°. РќР°Р¶РјРёС‚Рµ Ok РґР»СЏ СѓСЃС‚Р°РЅРѕРІРєРё.';
 
-  TeeMsg_SelectFolder        :='Выбор папки';
-  TeeMsg_EmailNotValid       :='Неправильный адрес электронной почты.';
-  TeeMsg_NameNotValid        :='Поле вашего имени пусто. Пожалуйста, введите Ваше имя.';
-  TeeMsg_WrongPassword       :='Поле пароля пусто. Пожалуйста, введите пароль или '+#13+
-                              'нажмите кнопку Получить пароль для получения пароля по электронной почте.';
-  TeeMsg_WrongChartID        :='Имя диаграммы пусто. Пожалуйста, введите имя диаграммы для '+
-                              'идентификации в базе данных Web Gallery.';
+  TeeMsg_SelectFolder        :='Р’С‹Р±РѕСЂ РїР°РїРєРё';
+  TeeMsg_EmailNotValid       :='РќРµРїСЂР°РІРёР»СЊРЅС‹Р№ Р°РґСЂРµСЃ СЌР»РµРєС‚СЂРѕРЅРЅРѕР№ РїРѕС‡С‚С‹.';
+  TeeMsg_NameNotValid        :='РџРѕР»Рµ РІР°С€РµРіРѕ РёРјРµРЅРё РїСѓСЃС‚Рѕ. РџРѕР¶Р°Р»СѓР№СЃС‚Р°, РІРІРµРґРёС‚Рµ Р’Р°С€Рµ РёРјСЏ.';
+  TeeMsg_WrongPassword       :='РџРѕР»Рµ РїР°СЂРѕР»СЏ РїСѓСЃС‚Рѕ. РџРѕР¶Р°Р»СѓР№СЃС‚Р°, РІРІРµРґРёС‚Рµ РїР°СЂРѕР»СЊ РёР»Рё '+#13+
+                              'РЅР°Р¶РјРёС‚Рµ РєРЅРѕРїРєСѓ РџРѕР»СѓС‡РёС‚СЊ РїР°СЂРѕР»СЊ РґР»СЏ РїРѕР»СѓС‡РµРЅРёСЏ РїР°СЂРѕР»СЏ РїРѕ СЌР»РµРєС‚СЂРѕРЅРЅРѕР№ РїРѕС‡С‚Рµ.';
+  TeeMsg_WrongChartID        :='РРјСЏ РґРёР°РіСЂР°РјРјС‹ РїСѓСЃС‚Рѕ. РџРѕР¶Р°Р»СѓР№СЃС‚Р°, РІРІРµРґРёС‚Рµ РёРјСЏ РґРёР°РіСЂР°РјРјС‹ РґР»СЏ '+
+                              'РёРґРµРЅС‚РёС„РёРєР°С†РёРё РІ Р±Р°Р·Рµ РґР°РЅРЅС‹С… Web Gallery.';
 
-  TeeMsg_CannotObtainPassword:='Невозможно подключиться к сети для получения вашего пароля.';
-  TeeMsg_PasswordSent        :='Ваш паролб отослан на ваш адрес электронной почты.';
-  TeeMsg_Congrats            :='Поздравляем.'+#13+'Вы включены в пользовательскую базу данных TeeChart Office '+
+  TeeMsg_CannotObtainPassword:='РќРµРІРѕР·РјРѕР¶РЅРѕ РїРѕРґРєР»СЋС‡РёС‚СЊСЃСЏ Рє СЃРµС‚Рё РґР»СЏ РїРѕР»СѓС‡РµРЅРёСЏ РІР°С€РµРіРѕ РїР°СЂРѕР»СЏ.';
+  TeeMsg_PasswordSent        :='Р’Р°С€ РїР°СЂРѕР»Р± РѕС‚РѕСЃР»Р°РЅ РЅР° РІР°С€ Р°РґСЂРµСЃ СЌР»РµРєС‚СЂРѕРЅРЅРѕР№ РїРѕС‡С‚С‹.';
+  TeeMsg_Congrats            :='РџРѕР·РґСЂР°РІР»СЏРµРј.'+#13+'Р’С‹ РІРєР»СЋС‡РµРЅС‹ РІ РїРѕР»СЊР·РѕРІР°С‚РµР»СЊСЃРєСѓСЋ Р±Р°Р·Сѓ РґР°РЅРЅС‹С… TeeChart Office '+
                               'Web Charts Gallery.'+#13+
                               TeeMsg_PasswordSent;
 
-  TeeMsg_UploadingWeb        :='Загрузка %s в Web Gallery...';
-  TeeMsg_Uploaded            :='%s загружено в Web Gallery.';
+  TeeMsg_UploadingWeb        :='Р—Р°РіСЂСѓР·РєР° %s РІ Web Gallery...';
+  TeeMsg_Uploaded            :='%s Р·Р°РіСЂСѓР¶РµРЅРѕ РІ Web Gallery.';
 
-  TeeMsg_TitleEditor         :='Редактор названия';
+  TeeMsg_TitleEditor         :='Р РµРґР°РєС‚РѕСЂ РЅР°Р·РІР°РЅРёСЏ';
 
-  TeeMsg_EnterValue          :='Введите значение';
-  TeeMsg_PointWidth          :='Ширина';
-  TeeMsg_PointHeight         :='Высота';
+  TeeMsg_EnterValue          :='Р’РІРµРґРёС‚Рµ Р·РЅР°С‡РµРЅРёРµ';
+  TeeMsg_PointWidth          :='РЁРёСЂРёРЅР°';
+  TeeMsg_PointHeight         :='Р’С‹СЃРѕС‚Р°';
 
-  TeeMsg_Position            :='Положение: %d,%d';
-  TeeMsg_Size                :='Размер: %d x %d';
+  TeeMsg_Position            :='РџРѕР»РѕР¶РµРЅРёРµ: %d,%d';
+  TeeMsg_Size                :='Р Р°Р·РјРµСЂ: %d x %d';
 
-  TeeMsg_BetaWarning         :='Внимание: '+
-                              'Это не полностью готовое программное обеспечение.'+#13+#13+
-                              'Нокоторые возможности могут быть неполными или'+#13+
-                              'вовсе исключены из финальной версии программы.'+#13+#13+
-                              'Вопросы и пожелания направляйте на наш сайт:'+#13+#13+
+  TeeMsg_BetaWarning         :='Р’РЅРёРјР°РЅРёРµ: '+
+                              'Р­С‚Рѕ РЅРµ РїРѕР»РЅРѕСЃС‚СЊСЋ РіРѕС‚РѕРІРѕРµ РїСЂРѕРіСЂР°РјРјРЅРѕРµ РѕР±РµСЃРїРµС‡РµРЅРёРµ.'+#13+#13+
+                              'РќРѕРєРѕС‚РѕСЂС‹Рµ РІРѕР·РјРѕР¶РЅРѕСЃС‚Рё РјРѕРіСѓС‚ Р±С‹С‚СЊ РЅРµРїРѕР»РЅС‹РјРё РёР»Рё'+#13+
+                              'РІРѕРІСЃРµ РёСЃРєР»СЋС‡РµРЅС‹ РёР· С„РёРЅР°Р»СЊРЅРѕР№ РІРµСЂСЃРёРё РїСЂРѕРіСЂР°РјРјС‹.'+#13+#13+
+                              'Р’РѕРїСЂРѕСЃС‹ Рё РїРѕР¶РµР»Р°РЅРёСЏ РЅР°РїСЂР°РІР»СЏР№С‚Рµ РЅР° РЅР°С€ СЃР°Р№С‚:'+#13+#13+
                               'www.steema.com';
 
   TeeMsg_Caps               :='CAPS';
   TeeMsg_Num                :='NUM';
   TeeMsg_SCR                :='SCR';
-  TeeMsg_SaveAs             :='Сохранить как...';
-  TeeMsg_ShouldClose        :='Пожалуйста, перезапустите TeeChartOffice.';
-  TeeMsg_Table              :='Таблица';
-  TeeMsg_Query              :='Запрос';
+  TeeMsg_SaveAs             :='РЎРѕС…СЂР°РЅРёС‚СЊ РєР°Рє...';
+  TeeMsg_ShouldClose        :='РџРѕР¶Р°Р»СѓР№СЃС‚Р°, РїРµСЂРµР·Р°РїСѓСЃС‚РёС‚Рµ TeeChartOffice.';
+  TeeMsg_Table              :='РўР°Р±Р»РёС†Р°';
+  TeeMsg_Query              :='Р—Р°РїСЂРѕСЃ';
 end;
 
 begin
@@ -1842,141 +1842,141 @@ begin
   if TeeRussianLanguage.IndexOf('NEW USING WIZARD')=-1 then
   with TeeRussianLanguage do
     Text:=Text+#13+
-    'NEW USING WIZARD=Новый Мастер'#13+
-    'OPEN=Открыть'+#13+
-    'SAVE AS=Сохранить'#13+
-    'SAVE AS...=Сохранить как...'#13+
-    'REOPEN=Открыть вновь'#13+
-    'ABOUT=О программе'+#13+
-    'PROPERTIES=Свойства'+#13+
-    'CHART TOOLS=Инструменты'+#13+
-    'HELP INDEX=Указатель'+#13+
-    'WHAT''S THIS ?=Что это?'+#13+
-    'VIEW=Вид'+#13+
-    'STATUS BAR=Строка статуса'+#13+
-    'SERIES LIST=Список Последовательностей'#13+
-    'GALLERY=Галерея'+#13+
-    'TOOLBARS=Панель инструментов'#13+
-    'PAGE=Станица'#13+
-    'AS TAB=Как таблица'#13+
-    'AS WINDOW=Как окно'#13+
-    'HIDE=Скрыть'#13+
-    'WEB CHARTS GALLERY=Диаграммы WEB Gallery'#13+
-    'UPDATE VERSION=Обновить'#13+
-    'TEXT MODE=Текстовый режим'#13+
-    'TEECHART WEB=Диаграмма из Интернета'#13+
-    'ONLINE SUPPORT=Поддержка'#13+
-    'EXIT=Выход'#13+
-    'SEND BY E-MAIL=Отослать по электронной почте'#13+
-    'TEXT LABELS=Метки'#13+
-    'X VALUES=Значения по X'#13+
-    'DUPLICATE=Дублировать'#13+
+    'NEW USING WIZARD=РќРѕРІС‹Р№ РњР°СЃС‚РµСЂ'#13+
+    'OPEN=РћС‚РєСЂС‹С‚СЊ'+#13+
+    'SAVE AS=РЎРѕС…СЂР°РЅРёС‚СЊ'#13+
+    'SAVE AS...=РЎРѕС…СЂР°РЅРёС‚СЊ РєР°Рє...'#13+
+    'REOPEN=РћС‚РєСЂС‹С‚СЊ РІРЅРѕРІСЊ'#13+
+    'ABOUT=Рћ РїСЂРѕРіСЂР°РјРјРµ'+#13+
+    'PROPERTIES=РЎРІРѕР№СЃС‚РІР°'+#13+
+    'CHART TOOLS=РРЅСЃС‚СЂСѓРјРµРЅС‚С‹'+#13+
+    'HELP INDEX=РЈРєР°Р·Р°С‚РµР»СЊ'+#13+
+    'WHAT''S THIS ?=Р§С‚Рѕ СЌС‚Рѕ?'+#13+
+    'VIEW=Р’РёРґ'+#13+
+    'STATUS BAR=РЎС‚СЂРѕРєР° СЃС‚Р°С‚СѓСЃР°'+#13+
+    'SERIES LIST=РЎРїРёСЃРѕРє РџРѕСЃР»РµРґРѕРІР°С‚РµР»СЊРЅРѕСЃС‚РµР№'#13+
+    'GALLERY=Р“Р°Р»РµСЂРµСЏ'+#13+
+    'TOOLBARS=РџР°РЅРµР»СЊ РёРЅСЃС‚СЂСѓРјРµРЅС‚РѕРІ'#13+
+    'PAGE=РЎС‚Р°РЅРёС†Р°'#13+
+    'AS TAB=РљР°Рє С‚Р°Р±Р»РёС†Р°'#13+
+    'AS WINDOW=РљР°Рє РѕРєРЅРѕ'#13+
+    'HIDE=РЎРєСЂС‹С‚СЊ'#13+
+    'WEB CHARTS GALLERY=Р”РёР°РіСЂР°РјРјС‹ WEB Gallery'#13+
+    'UPDATE VERSION=РћР±РЅРѕРІРёС‚СЊ'#13+
+    'TEXT MODE=РўРµРєСЃС‚РѕРІС‹Р№ СЂРµР¶РёРј'#13+
+    'TEECHART WEB=Р”РёР°РіСЂР°РјРјР° РёР· РРЅС‚РµСЂРЅРµС‚Р°'#13+
+    'ONLINE SUPPORT=РџРѕРґРґРµСЂР¶РєР°'#13+
+    'EXIT=Р’С‹С…РѕРґ'#13+
+    'SEND BY E-MAIL=РћС‚РѕСЃР»Р°С‚СЊ РїРѕ СЌР»РµРєС‚СЂРѕРЅРЅРѕР№ РїРѕС‡С‚Рµ'#13+
+    'TEXT LABELS=РњРµС‚РєРё'#13+
+    'X VALUES=Р—РЅР°С‡РµРЅРёСЏ РїРѕ X'#13+
+    'DUPLICATE=Р”СѓР±Р»РёСЂРѕРІР°С‚СЊ'#13+
     'SELECT ALL=Seleccionar Todas'#13+
-    'MOVE UP=Вверх'#13+
-    'MOVE DOWN=Вниз'#13+
-    'HIDE SERIES LIST=Скрыть список последовательностей'#13+
-    'VIEW 3D=Трёхмерный вид'#13+
-    'AUTO SIZE=Автомасштаб'#13+
-    'ADD ANNOTATION=Добать пометку'#13+
-    'ENABLE ZOOM=Разрешить увеличение'#13+
-    'ENABLE SCROLL=Резрешить прокрутку'#13+
-    'DRAW LINES=Рисовать линии'#13+
-    'SHOW HINTS=Показывать подсказки'#13+
-    'COLOR EACH POINT=Цветные точки'#13+
-    'SHOW AT LEGEND=Показывать в легенде'#13+
-    'SHOW SERIES MARKS=Показывать метки последовательности'#13+
-    'PROPERTY=Свойства'#13+
-    'MODIFIED=Изменен'#13+
-    'WALL=Граница'#13+
-    'SERIES MARKS=Метки последовательности'#13+
-    'SIDE MARGINS=Края'#13+
-    'RIGHT SIDE=Правая сторона'#13+
-    'ALIGN TO TOP=Расположить в центре'#13+
-    'ALIGN TO BOTTOM=Расположить снизу'#13+
-    'FONT COLOR=Цвет шрифта'#13+
-    'FONT NAME=Шрифт'#13+
-    'FONT SIZE=Размер шрифта'#13+
-    'BOLD=Жирный'#13+
-    'ITALIC=Наклонный'#13+
-    'UNDERLINE=Подчеркнутый'#13+
-    'STRIKE OUT=Зачеркнутый'#13+
-    'LEFT JUSTIFY=Выравнивание по левому краю'#13+
-    'RIGHT JUSTIFY=Выравнивание по правому краю'#13+
-    'INTER-CHAR SIZE=Моноширинный'#13+
-    'HIDE INSPECTOR=Скрыть Инспектора'#13+
-    'SELECT=Выделить'#13+
-    'CUSTOM POSITION=Произвольное положение'#13+
-    'AXIS LINE=Линия оси'+#13+
-    'MINOR GRID=Убывающая решетка'#13+
+    'MOVE UP=Р’РІРµСЂС…'#13+
+    'MOVE DOWN=Р’РЅРёР·'#13+
+    'HIDE SERIES LIST=РЎРєСЂС‹С‚СЊ СЃРїРёСЃРѕРє РїРѕСЃР»РµРґРѕРІР°С‚РµР»СЊРЅРѕСЃС‚РµР№'#13+
+    'VIEW 3D=РўСЂС‘С…РјРµСЂРЅС‹Р№ РІРёРґ'#13+
+    'AUTO SIZE=РђРІС‚РѕРјР°СЃС€С‚Р°Р±'#13+
+    'ADD ANNOTATION=Р”РѕР±Р°С‚СЊ РїРѕРјРµС‚РєСѓ'#13+
+    'ENABLE ZOOM=Р Р°Р·СЂРµС€РёС‚СЊ СѓРІРµР»РёС‡РµРЅРёРµ'#13+
+    'ENABLE SCROLL=Р РµР·СЂРµС€РёС‚СЊ РїСЂРѕРєСЂСѓС‚РєСѓ'#13+
+    'DRAW LINES=Р РёСЃРѕРІР°С‚СЊ Р»РёРЅРёРё'#13+
+    'SHOW HINTS=РџРѕРєР°Р·С‹РІР°С‚СЊ РїРѕРґСЃРєР°Р·РєРё'#13+
+    'COLOR EACH POINT=Р¦РІРµС‚РЅС‹Рµ С‚РѕС‡РєРё'#13+
+    'SHOW AT LEGEND=РџРѕРєР°Р·С‹РІР°С‚СЊ РІ Р»РµРіРµРЅРґРµ'#13+
+    'SHOW SERIES MARKS=РџРѕРєР°Р·С‹РІР°С‚СЊ РјРµС‚РєРё РїРѕСЃР»РµРґРѕРІР°С‚РµР»СЊРЅРѕСЃС‚Рё'#13+
+    'PROPERTY=РЎРІРѕР№СЃС‚РІР°'#13+
+    'MODIFIED=РР·РјРµРЅРµРЅ'#13+
+    'WALL=Р“СЂР°РЅРёС†Р°'#13+
+    'SERIES MARKS=РњРµС‚РєРё РїРѕСЃР»РµРґРѕРІР°С‚РµР»СЊРЅРѕСЃС‚Рё'#13+
+    'SIDE MARGINS=РљСЂР°СЏ'#13+
+    'RIGHT SIDE=РџСЂР°РІР°СЏ СЃС‚РѕСЂРѕРЅР°'#13+
+    'ALIGN TO TOP=Р Р°СЃРїРѕР»РѕР¶РёС‚СЊ РІ С†РµРЅС‚СЂРµ'#13+
+    'ALIGN TO BOTTOM=Р Р°СЃРїРѕР»РѕР¶РёС‚СЊ СЃРЅРёР·Сѓ'#13+
+    'FONT COLOR=Р¦РІРµС‚ С€СЂРёС„С‚Р°'#13+
+    'FONT NAME=РЁСЂРёС„С‚'#13+
+    'FONT SIZE=Р Р°Р·РјРµСЂ С€СЂРёС„С‚Р°'#13+
+    'BOLD=Р–РёСЂРЅС‹Р№'#13+
+    'ITALIC=РќР°РєР»РѕРЅРЅС‹Р№'#13+
+    'UNDERLINE=РџРѕРґС‡РµСЂРєРЅСѓС‚С‹Р№'#13+
+    'STRIKE OUT=Р—Р°С‡РµСЂРєРЅСѓС‚С‹Р№'#13+
+    'LEFT JUSTIFY=Р’С‹СЂР°РІРЅРёРІР°РЅРёРµ РїРѕ Р»РµРІРѕРјСѓ РєСЂР°СЋ'#13+
+    'RIGHT JUSTIFY=Р’С‹СЂР°РІРЅРёРІР°РЅРёРµ РїРѕ РїСЂР°РІРѕРјСѓ РєСЂР°СЋ'#13+
+    'INTER-CHAR SIZE=РњРѕРЅРѕС€РёСЂРёРЅРЅС‹Р№'#13+
+    'HIDE INSPECTOR=РЎРєСЂС‹С‚СЊ РРЅСЃРїРµРєС‚РѕСЂР°'#13+
+    'SELECT=Р’С‹РґРµР»РёС‚СЊ'#13+
+    'CUSTOM POSITION=РџСЂРѕРёР·РІРѕР»СЊРЅРѕРµ РїРѕР»РѕР¶РµРЅРёРµ'#13+
+    'AXIS LINE=Р›РёРЅРёСЏ РѕСЃРё'+#13+
+    'MINOR GRID=РЈР±С‹РІР°СЋС‰Р°СЏ СЂРµС€РµС‚РєР°'#13+
     'CAPS=CAPS'#13+
     'NUM=NUM'#13+
     'SCR=SCR'#13+
-    'YES=Да'#13+
-    'NO=Нет'#13+
-    'CHECK-BOXES=Галочка'#13+
-    'ANNOTATION=Пометка'#13+
-    'CONNECT TO STEEMA.COM TO UPDATE THIS SOFTWARE.=Соединиться со Steema.com для обновления программы.'#13+
-    'CURRENT VERSION=Текущая версия'#13+
-    'LATEST VERSION=Последняя версия'#13+
-    'CONNECT=Соединение'#13+
-    'UPDATE=Обновление'#13+
-    'HANDLES=Указатели'#13+
-    'AXIS DIVIDER=Делитель оси'#13+
-    'PIE SLICES=Секторы'#13+
-    'DRAG STYLE=Перетащить стиль'#13+
-    'TEECHART OFFICE OPTIONS=Настройки TeeChart Office'#13+
-    'LANGUAGE=Язык'#13+
-    'RED=Красный'#13+
-    'GREEN=Зеленый'#13+
-    'BLUE=Синий'#13+
-    'WHITE=Белый'#13+
-    'YELLOW=Желтый'#13+
-    'BLACK=Черный'#13+
-    'SILVER=Серебреный'#13+
-    'DKGRAY=Темно серый'#13+
-    'BTNFACE=Поверхность кнопки'#13+
-    'GRAY SCALE VISUAL=Градации серого'#13+
-    'INVERTED GRAY SCALE=Инв. градации серого'#13+
-    'LEFT WALL=Левая граница'#13+
-    'BOTTOM WALL=Левая граница'#13+
-    'RIGHT WALL=Правая граница'#13+
-    'BACK WALL=Задняя граница'#13+
-    'STAIRS INVERTED=Инв. градиент'#13+
-    'FORMATTING=Форматирование'#13+
-    'FLOATING POINT=Плав. точка'#13+
-    'DATE-TIME=Дата-время'#13+
-    'CHOOSE AN OPTION=Выберите опции'#13+
-    'IMPORTING FROM WEB: %S=Импортировать из Интернета: %s'#13+
-    'LOAD CHART FROM WEB ADDRESS=Загрузить с адреса:'#13+
-    'BROWSE THE TEECHART GALLERY AT WWW.STEEMA.COM=Просмотр WEB GALLERY на WWW.STEEMA.COM'#13+
-    'GO !=Вперед !'#13+
-    'UPLOAD !=Загрузить !'#13+
-    'UPLOAD CURRENT CHART TO WEB GALLERY=Загрузить текущиую диаграмму в Web Gallery '#13+
+    'YES=Р”Р°'#13+
+    'NO=РќРµС‚'#13+
+    'CHECK-BOXES=Р“Р°Р»РѕС‡РєР°'#13+
+    'ANNOTATION=РџРѕРјРµС‚РєР°'#13+
+    'CONNECT TO STEEMA.COM TO UPDATE THIS SOFTWARE.=РЎРѕРµРґРёРЅРёС‚СЊСЃСЏ СЃРѕ Steema.com РґР»СЏ РѕР±РЅРѕРІР»РµРЅРёСЏ РїСЂРѕРіСЂР°РјРјС‹.'#13+
+    'CURRENT VERSION=РўРµРєСѓС‰Р°СЏ РІРµСЂСЃРёСЏ'#13+
+    'LATEST VERSION=РџРѕСЃР»РµРґРЅСЏСЏ РІРµСЂСЃРёСЏ'#13+
+    'CONNECT=РЎРѕРµРґРёРЅРµРЅРёРµ'#13+
+    'UPDATE=РћР±РЅРѕРІР»РµРЅРёРµ'#13+
+    'HANDLES=РЈРєР°Р·Р°С‚РµР»Рё'#13+
+    'AXIS DIVIDER=Р”РµР»РёС‚РµР»СЊ РѕСЃРё'#13+
+    'PIE SLICES=РЎРµРєС‚РѕСЂС‹'#13+
+    'DRAG STYLE=РџРµСЂРµС‚Р°С‰РёС‚СЊ СЃС‚РёР»СЊ'#13+
+    'TEECHART OFFICE OPTIONS=РќР°СЃС‚СЂРѕР№РєРё TeeChart Office'#13+
+    'LANGUAGE=РЇР·С‹Рє'#13+
+    'RED=РљСЂР°СЃРЅС‹Р№'#13+
+    'GREEN=Р—РµР»РµРЅС‹Р№'#13+
+    'BLUE=РЎРёРЅРёР№'#13+
+    'WHITE=Р‘РµР»С‹Р№'#13+
+    'YELLOW=Р–РµР»С‚С‹Р№'#13+
+    'BLACK=Р§РµСЂРЅС‹Р№'#13+
+    'SILVER=РЎРµСЂРµР±СЂРµРЅС‹Р№'#13+
+    'DKGRAY=РўРµРјРЅРѕ СЃРµСЂС‹Р№'#13+
+    'BTNFACE=РџРѕРІРµСЂС…РЅРѕСЃС‚СЊ РєРЅРѕРїРєРё'#13+
+    'GRAY SCALE VISUAL=Р“СЂР°РґР°С†РёРё СЃРµСЂРѕРіРѕ'#13+
+    'INVERTED GRAY SCALE=РРЅРІ. РіСЂР°РґР°С†РёРё СЃРµСЂРѕРіРѕ'#13+
+    'LEFT WALL=Р›РµРІР°СЏ РіСЂР°РЅРёС†Р°'#13+
+    'BOTTOM WALL=Р›РµРІР°СЏ РіСЂР°РЅРёС†Р°'#13+
+    'RIGHT WALL=РџСЂР°РІР°СЏ РіСЂР°РЅРёС†Р°'#13+
+    'BACK WALL=Р—Р°РґРЅСЏСЏ РіСЂР°РЅРёС†Р°'#13+
+    'STAIRS INVERTED=РРЅРІ. РіСЂР°РґРёРµРЅС‚'#13+
+    'FORMATTING=Р¤РѕСЂРјР°С‚РёСЂРѕРІР°РЅРёРµ'#13+
+    'FLOATING POINT=РџР»Р°РІ. С‚РѕС‡РєР°'#13+
+    'DATE-TIME=Р”Р°С‚Р°-РІСЂРµРјСЏ'#13+
+    'CHOOSE AN OPTION=Р’С‹Р±РµСЂРёС‚Рµ РѕРїС†РёРё'#13+
+    'IMPORTING FROM WEB: %S=РРјРїРѕСЂС‚РёСЂРѕРІР°С‚СЊ РёР· РРЅС‚РµСЂРЅРµС‚Р°: %s'#13+
+    'LOAD CHART FROM WEB ADDRESS=Р—Р°РіСЂСѓР·РёС‚СЊ СЃ Р°РґСЂРµСЃР°:'#13+
+    'BROWSE THE TEECHART GALLERY AT WWW.STEEMA.COM=РџСЂРѕСЃРјРѕС‚СЂ WEB GALLERY РЅР° WWW.STEEMA.COM'#13+
+    'GO !=Р’РїРµСЂРµРґ !'#13+
+    'UPLOAD !=Р—Р°РіСЂСѓР·РёС‚СЊ !'#13+
+    'UPLOAD CURRENT CHART TO WEB GALLERY=Р—Р°РіСЂСѓР·РёС‚СЊ С‚РµРєСѓС‰РёСѓСЋ РґРёР°РіСЂР°РјРјСѓ РІ Web Gallery '#13+
     'TEECHART OFFICE WEB GALLERY=Web Gallery TeeChart Office'#13+
-    'YOUR NAME=Ваше имя'#13+
-    'YOUR E-MAIL=Ваш адрес электронной почты'#13+
-    'PASSWORD=Пароль'#13+
-    'OBTAIN PASSWORD=Получить пароль'#13+
-    'CHART NAME=Название диаграммы'#13+
-    'FIRST=Первый'#13+
-    'PRIOR=Предыдущий'#13+
-    'NEXT=Следующий'#13+
-    'LAST=Последний'#13+
-    'CREATE NEW DATASET=Создать новый набор данных'#13+
-    'DATASET STYLE=Стиль набора данных'#13+
-    'SQL QUERY=SQL запрос'#13+
-    'FROM=От'#13+
-    'TO=До'#13+
-    'STEP=Шаг'#13+
-    'VALUE=Значение'#13+
-    'EXCEL FILE=Файл Excel'#13+
-    'WORKSHEET=Лист'#13+
-    'VALUES RANGE=Диапазон значений'#13+
-    'LABELS RANGE=Диапазон меток'#13+
-    'FOCUS=Фокус'#13+
-    'EXPLODE=Растянуть'#13+
-    'AUTOSIZE=Авторазмер'#13+
-    'AXIS 2=Ось 2';
+    'YOUR NAME=Р’Р°С€Рµ РёРјСЏ'#13+
+    'YOUR E-MAIL=Р’Р°С€ Р°РґСЂРµСЃ СЌР»РµРєС‚СЂРѕРЅРЅРѕР№ РїРѕС‡С‚С‹'#13+
+    'PASSWORD=РџР°СЂРѕР»СЊ'#13+
+    'OBTAIN PASSWORD=РџРѕР»СѓС‡РёС‚СЊ РїР°СЂРѕР»СЊ'#13+
+    'CHART NAME=РќР°Р·РІР°РЅРёРµ РґРёР°РіСЂР°РјРјС‹'#13+
+    'FIRST=РџРµСЂРІС‹Р№'#13+
+    'PRIOR=РџСЂРµРґС‹РґСѓС‰РёР№'#13+
+    'NEXT=РЎР»РµРґСѓСЋС‰РёР№'#13+
+    'LAST=РџРѕСЃР»РµРґРЅРёР№'#13+
+    'CREATE NEW DATASET=РЎРѕР·РґР°С‚СЊ РЅРѕРІС‹Р№ РЅР°Р±РѕСЂ РґР°РЅРЅС‹С…'#13+
+    'DATASET STYLE=РЎС‚РёР»СЊ РЅР°Р±РѕСЂР° РґР°РЅРЅС‹С…'#13+
+    'SQL QUERY=SQL Р·Р°РїСЂРѕСЃ'#13+
+    'FROM=РћС‚'#13+
+    'TO=Р”Рѕ'#13+
+    'STEP=РЁР°Рі'#13+
+    'VALUE=Р—РЅР°С‡РµРЅРёРµ'#13+
+    'EXCEL FILE=Р¤Р°Р№Р» Excel'#13+
+    'WORKSHEET=Р›РёСЃС‚'#13+
+    'VALUES RANGE=Р”РёР°РїР°Р·РѕРЅ Р·РЅР°С‡РµРЅРёР№'#13+
+    'LABELS RANGE=Р”РёР°РїР°Р·РѕРЅ РјРµС‚РѕРє'#13+
+    'FOCUS=Р¤РѕРєСѓСЃ'#13+
+    'EXPLODE=Р Р°СЃС‚СЏРЅСѓС‚СЊ'#13+
+    'AUTOSIZE=РђРІС‚РѕСЂР°Р·РјРµСЂ'#13+
+    'AXIS 2=РћСЃСЊ 2';
 end;
 
 Procedure TeeOfficeItalian;
@@ -2256,14 +2256,14 @@ Procedure TeeOfficePolish;
 
 Procedure SetPolishConstants;
 begin
-  TeeMsg_ZoomInstructions    :='Przesuс myszkк do gуry w lewo aby powiкkszyж, a do doіu w prawo aby zmniejszyж.';
-  TeeMsg_ScrollInstructions  :='Przesuс myszkк aby przewin№ж zawartoњж wykresu.';
-  TeeMsg_DrawLineInstructions:='Przesuс myszkк aby rysowaж, wybieraж i przesuwaж linie.';
+  TeeMsg_ZoomInstructions    :='PrzesuСЃ myszkРє do gСѓry w lewo aby powiРєkszyР¶, a do doС–u w prawo aby zmniejszyР¶.';
+  TeeMsg_ScrollInstructions  :='PrzesuСЃ myszkРє aby przewinв„–Р¶ zawartoСљР¶ wykresu.';
+  TeeMsg_DrawLineInstructions:='PrzesuСЃ myszkРє aby rysowaР¶, wybieraР¶ i przesuwaР¶ linie.';
 
-  TeeMsg_SureToDeleteDataSet :='Jesteњ pewien, їe chcesz usun№ж џrуdіo danych?';
+  TeeMsg_SureToDeleteDataSet :='JesteСљ pewien, С—e chcesz usunв„–Р¶ СџrСѓdС–o danych?';
   TeeMsg_Select              :='Wybierz';
   TeeMsg_EMail               :='e-mail';
-  TeeMsg_Open                :='Otwуrz';
+  TeeMsg_Open                :='OtwСѓrz';
   TeeMsg_New                 :='Nowy';
   TeeMsg_ImportingWeb        :='Import z sieci: %s';
   TeeMsg_Annotation          :='Notatka';
@@ -2273,50 +2273,50 @@ begin
   TeeMsg_OK                  :='OK';
   TeeMsg_Close               :='Zamknij';
   TeeMsg_Go                  :='&Wykonaj !';
-  TeeMsg_Upload              :='W&yњlij !';
+  TeeMsg_Upload              :='W&yСљlij !';
 
-  TeeMsg_CannotGetVersion    :='Nie moїna pobraж nowej wersji.'+#13+
-                              'Bі№d: %d %s';
+  TeeMsg_CannotGetVersion    :='Nie moС—na pobraР¶ nowej wersji.'+#13+
+                              'BС–в„–d: %d %s';
 
-  TeeMsg_CannotGetNewVersion :='Nie moїna њci№gn№ж beї№cej wersji.'+#13+
-                              'Bі№d: %d %s';
+  TeeMsg_CannotGetNewVersion :='Nie moС—na Сљciв„–gnв„–Р¶ beС—в„–cej wersji.'+#13+
+                              'BС–в„–d: %d %s';
 
-  TeeMsg_WrongVersion        :='Odebrano nieprawidіowy numer wersji.';
-  TeeMsg_HasLatestVersion    :='Masz juї najnowsz№ wersjк.';
-  TeeMsg_ClickToUpdateVersion:='Kliknij klawisz Odњwieї aby pobraж najnowsz№ wersjк.';
-  TeeMsg_UpdateButton        :='&Odњwieї...';
-  TeeMsg_WrongZip            :='Odebrano nieprawidіow№ wersjк.';
-  TeeMsg_VersionReceived     :='Odebrano najnowsz№ wersjк. Kliknij OK aby zainstalowaж.';
+  TeeMsg_WrongVersion        :='Odebrano nieprawidС–owy numer wersji.';
+  TeeMsg_HasLatestVersion    :='Masz juС— najnowszв„– wersjРє.';
+  TeeMsg_ClickToUpdateVersion:='Kliknij klawisz OdСљwieС— aby pobraР¶ najnowszв„– wersjРє.';
+  TeeMsg_UpdateButton        :='&OdСљwieС—...';
+  TeeMsg_WrongZip            :='Odebrano nieprawidС–owв„– wersjРє.';
+  TeeMsg_VersionReceived     :='Odebrano najnowszв„– wersjРє. Kliknij OK aby zainstalowaР¶.';
 
   TeeMsg_SelectFolder        :='Wybierz folder';
-  TeeMsg_EmailNotValid       :='Nieprawidіowy adres internetowy.';
-  TeeMsg_NameNotValid        :='Brak identyfikatora. Podaj swуj identyfikator.';
-  TeeMsg_WrongPassword       :='Brak hasіa. Podaj swoje hasіo lub '+#13+
-                              'kliknij Pobierz Hasіo aby je odebraж przez pocztк.';
-  TeeMsg_WrongChartID        :='Brak nazwy wykresu. Podaj nazwк wykresu aby '+
-                              'go identyfikowaж w galerii sieciowej.';
+  TeeMsg_EmailNotValid       :='NieprawidС–owy adres internetowy.';
+  TeeMsg_NameNotValid        :='Brak identyfikatora. Podaj swСѓj identyfikator.';
+  TeeMsg_WrongPassword       :='Brak hasС–a. Podaj swoje hasС–o lub '+#13+
+                              'kliknij Pobierz HasС–o aby je odebraР¶ przez pocztРє.';
+  TeeMsg_WrongChartID        :='Brak nazwy wykresu. Podaj nazwРє wykresu aby '+
+                              'go identyfikowaР¶ w galerii sieciowej.';
 
-  TeeMsg_CannotObtainPassword:='Nie moїna siк poі№czyж aby odebraж hasіo.';
-  TeeMsg_PasswordSent        :='Hasіo zostaіo ci wysіane na adres email.';
-  TeeMsg_Congrats            :='Gratulacje.'+#13+'Zostaіeњ wprowadzony do bazy galerii TeeChart '+
-                              'sieciowej bazy wykresуw.'+#13+
+  TeeMsg_CannotObtainPassword:='Nie moС—na siРє poС–в„–czyР¶ aby odebraР¶ hasС–o.';
+  TeeMsg_PasswordSent        :='HasС–o zostaС–o ci wysС–ane na adres email.';
+  TeeMsg_Congrats            :='Gratulacje.'+#13+'ZostaС–eСљ wprowadzony do bazy galerii TeeChart '+
+                              'sieciowej bazy wykresСѓw.'+#13+
                               TeeMsg_PasswordSent;
 
-  TeeMsg_UploadingWeb        :='Wysyіanie %s Galerii Wykresуw...';
-  TeeMsg_Uploaded            :='%s zostaі wysі№ny do Galerii Wykresуw.';
+  TeeMsg_UploadingWeb        :='WysyС–anie %s Galerii WykresСѓw...';
+  TeeMsg_Uploaded            :='%s zostaС– wysС–в„–ny do Galerii WykresСѓw.';
 
-  TeeMsg_TitleEditor         :='Edytor tytuіu';
-  TeeMsg_EnterValue          :='Podaj wartoњж';
-  TeeMsg_PointWidth          :='Szerokoњж';
-  TeeMsg_PointHeight         :='Wysokoњж';
+  TeeMsg_TitleEditor         :='Edytor tytuС–u';
+  TeeMsg_EnterValue          :='Podaj wartoСљР¶';
+  TeeMsg_PointWidth          :='SzerokoСљР¶';
+  TeeMsg_PointHeight         :='WysokoСљР¶';
 
   TeeMsg_Position            :='Pozycja: %d,%d';
   TeeMsg_Size                :='Rozmiar: %d x %d';
 
   TeeMsg_BetaWarning         :='Notatka: '+
                               'To jest wczesna wersja programu.'+#13+#13+
-                              'Niektуre moїliwoњci mag№ byж niekompletne lub'+#13+
-                              'zostan№ usuniкte w wersji finalnej.'+#13+#13+
+                              'NiektСѓre moС—liwoСљci magв„– byР¶ niekompletne lub'+#13+
+                              'zostanв„– usuniРєte w wersji finalnej.'+#13+#13+
                               'Informuj nas o problemach i sugestiach na naszej stronie:'+#13+#13+
                               'www.steema.com';
 
@@ -2340,97 +2340,97 @@ begin
   Text:=Text+
     'FLOWCHART=Wykresy'#13+
     'INSERT=Wstawianie'#13+
-    'NODES=Wкzіy'#13+
+    'NODES=WРєzС–y'#13+
     'DESIGN=Projekt'#13+
-    'PREVIEW=Podgl№d'#13+
+    'PREVIEW=Podglв„–d'#13+
     'ABOUT TEETREE=O TeeTree'#13+
     'EDITOR TIPS=Porady dla edytora'#13+
     'TEETREE WEB SITE=Strona TeeTree'#13+
-    'LINK NODES=Poі№czone wкzіy'#13+
-    'PRUNE NODES=Rozі№czone wкzіy'#13+
+    'LINK NODES=PoС–в„–czone wРєzС–y'#13+
+    'PRUNE NODES=RozС–в„–czone wРєzС–y'#13+
     'CLIP TEXT=Obszar tekstu'#13+
     'SHADOW COLOR=Kolor cienia'#13+
     'NEW CHILD=Nowy potomek'#13+
     'NEW BROTHER=Nowy brat'#13+
-    'NEW ROOT=Nowy korzeс'#13+
+    'NEW ROOT=Nowy korzeСЃ'#13+
     'NEW PARENT=Nowy przodek'#13+
-    'CONNECTIONS=Poі№czenia'#13+
+    'CONNECTIONS=PoС–в„–czenia'#13+
     'IMAGES=Obrazki'#13+
     'CROSS BOXES=Rozszerzone obszary'#13+
-    'EDITOR TABS=Edytor odstкpуw'#13+
-    'SHAPE TABS=Edytor ksztaіtуw'#13+
+    'EDITOR TABS=Edytor odstРєpСѓw'#13+
+    'SHAPE TABS=Edytor ksztaС–tСѓw'#13+
     'RULERS=Linijki'#13+
-    'TOOLBAR=Pasek narzкdzi'#13+
+    'TOOLBAR=Pasek narzРєdzi'#13+
     'FONT TOOLBAR=Pasek czcionek'#13+
     'BORDER TOOLBAR=Pasek ramek'#13+
-    'NODE TREE=Ukіad wкzіуw'#13+
+    'NODE TREE=UkС–ad wРєzС–Сѓw'#13+
     'CUT=Wytnij'#13+
     'PASTE=Wklej'#13+
     'SEARCH=Szukaj'#13+
-    'ALIGN TO GRID=Wyrуwnaj do siatki'#13+
+    'ALIGN TO GRID=WyrСѓwnaj do siatki'#13+
     'IMPORT=Import'#13+
     'NEW TREE=Nowe drzewo'#13+
     'PRINT TREE=Drukuj drzewo'#13+
     'ZOOM IN=Powieksz'#13+
     'ZOOM OUT=Pomniejsz'#13+
-    'CONNECT NODES=Poі№cz wкzіy'#13+
+    'CONNECT NODES=PoС–в„–cz wРєzС–y'#13+
     'ADD CHILD=Dodaj potomka'#13+
     'ADD BROTHER=Dodaj brata'#13+
-    'PRUNE=Rozі№cz'#13+
-    'BRING TO FRONT=Przesuс na wierzch'#13+
-    'SEND TO BACK=Przesuс pod spуd'#13+
-    'ADD NEW ROOT=Dodaj nowy korzeс'#13+
+    'PRUNE=RozС–в„–cz'#13+
+    'BRING TO FRONT=PrzesuСЃ na wierzch'#13+
+    'SEND TO BACK=PrzesuСЃ pod spСѓd'#13+
+    'ADD NEW ROOT=Dodaj nowy korzeСЃ'#13+
     'SHOW NAMES=Pokazuj nazwy'#13+
-    'ALIGN TO LEFT=Wyrуwnaj do lewej'#13+
+    'ALIGN TO LEFT=WyrСѓwnaj do lewej'#13+
     'AUTO SCROLL=Automat. przewijanie'#13+
     'BORDER STYLE=Styl ramki'#13+
     'BORDER COLOR=Kolor ramki'#13+
-    'BORDER WIDTH=Gruboњж ramki'#13+
+    'BORDER WIDTH=GruboСљР¶ ramki'#13+
     'DESIGN MODE=Tryb projektowania'#13+
-    'BUFFERED DISPLAY=Buforowanie wyњwietlania'#13+
+    'BUFFERED DISPLAY=Buforowanie wyСљwietlania'#13+
     'PRINT PANEL=Drukuj panel'#13+
-    'ZOOM FROM CENTER=Powiкksz od њrodka'#13+
-    'CROSS BOX=Krzyїyki'#13+
+    'ZOOM FROM CENTER=PowiРєksz od Сљrodka'#13+
+    'CROSS BOX=KrzyС—yki'#13+
     'SIGN PEN=Znacznik'#13+
     'MODE=Tryb'#13+
-    'STRETCHED=Rozci№gaj'#13+
-    'ALIGN=Wyrуwnanie'#13+
+    'STRETCHED=Rozciв„–gaj'#13+
+    'ALIGN=WyrСѓwnanie'#13+
     'MOUSE=Mysz'#13+
-    'ALLOW ZOOM=Pozwуl powiкkszaж'#13+
-    'HOTTRACK=Њledzenie'#13+
-    'MOUSE WHEEL=Pokrкtіo myszki'#13+
-    'SELECT NODES=Wybierz wкzіy'#13+
+    'ALLOW ZOOM=PozwСѓl powiРєkszaР¶'#13+
+    'HOTTRACK=РЉledzenie'#13+
+    'MOUSE WHEEL=PokrРєtС–o myszki'#13+
+    'SELECT NODES=Wybierz wРєzС–y'#13+
     'SCROLL VERT.=Przesuw pionowy'#13+
     'SCROLL HORIZ.=Przesuw poziomy'#13+
     'TEXT COLOR=Kolor tekstu'#13+
-    'SCROLL TO VIEW=Przesuс na widok'#13+
+    'SCROLL TO VIEW=PrzesuСЃ na widok'#13+
     'UNFOCUSED COLOR=Kolor nieaktywny'#13+
     'UNFOCUSED BORDER=Ramka nieaktywna'#13+
-    'ALLOW DELETE=Pozwуl usuwaж'#13+
-    'SINGLE SELECTION=Pojedynczy wybуr'#13+
+    'ALLOW DELETE=PozwСѓl usuwaР¶'#13+
+    'SINGLE SELECTION=Pojedynczy wybСѓr'#13+
     'SCROLL BARS=Paski przesuwu'#13+
     'GRID VISIBLE=Siatka widoczna'#13+
-    'SNAP TO GRID=Wyrуwnaj do siatki'#13+
-    'SHOW RULERS=Pokaї linijki'#13+
-    'INTERCHAR SPACING=Odstкp liter'#13+
-    'VERT. ALIGN=Wyrуwnanie pionowe'#13+
-    'ARROW FROM=Start strzaіki'#13+
-    'ARROW TO=Koniec strzaіki'#13+
+    'SNAP TO GRID=WyrСѓwnaj do siatki'#13+
+    'SHOW RULERS=PokaС— linijki'#13+
+    'INTERCHAR SPACING=OdstРєp liter'#13+
+    'VERT. ALIGN=WyrСѓwnanie pionowe'#13+
+    'ARROW FROM=Start strzaС–ki'#13+
+    'ARROW TO=Koniec strzaС–ki'#13+
     'SIDES=Strony'#13+
     'CURVE=Krzywa'#13+
-    'CHILDREN CONNECTIONS=Poі№czenia'#13+
-    'CROSS-BOX=Krzyїyk'#13+
-    'HORIZONTAL ALIGNMENT=Wyrуwnanie poziome'#13+
-    'DEFAULT IMAGE=Domyњlny obrazek'#13+
+    'CHILDREN CONNECTIONS=PoС–в„–czenia'#13+
+    'CROSS-BOX=KrzyС—yk'#13+
+    'HORIZONTAL ALIGNMENT=WyrСѓwnanie poziome'#13+
+    'DEFAULT IMAGE=DomyСљlny obrazek'#13+
     'HORIZONTAL SIZE=Rozmiar poziomy'#13+
     'VERTICAL SIZE=Rozmiar pionowy'#13+
     'MOVE HORIZ=Przesuw poziomy.'#13+
     'MOVE VERT=Przesuw pionowy'#13+
-    'EDIT CONNECTION=Edycja poіaczeс'#13+
-    'DELETE CONNECTION=Usuс poі№czenia'#13+
+    'EDIT CONNECTION=Edycja poС–aczeСЃ'#13+
+    'DELETE CONNECTION=UsuСЃ poС–в„–czenia'#13+
     'ADD NEW POINT=Dodaj punkt'#13+
-    'DELETE POINT=Usuс punkt'#13+
-    'FIXED=Staіy'
+    'DELETE POINT=UsuСЃ punkt'#13+
+    'FIXED=StaС–y'
     ;
 end;
 

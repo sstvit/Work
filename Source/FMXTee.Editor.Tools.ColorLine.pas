@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.ColorLine;
+﻿unit FMXTee.Editor.Tools.ColorLine;
 
 interface
 

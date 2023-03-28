@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TSmoothingFunction                         }
 {  Copyright (c) 2002-2021 by Steema Software }
 {  With permission from M. v. Engeland        }

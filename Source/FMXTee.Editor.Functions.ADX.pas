@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Functions.ADX;
+﻿unit FMXTee.Editor.Functions.ADX;
 
 interface
 

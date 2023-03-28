@@ -1,4 +1,4 @@
-{**********************************************}
+ï»¿{**********************************************}
 {   TeeChart Formatting Editor                 }
 {   Copyright (c) 2001-2021 by Steema Software }
 {   All Rights Reserved.                       }
@@ -220,14 +220,14 @@ begin
   CBCustom.Items.Add('0.0%');
 
   CBGeo.Items.Clear;
-  CBGeo.Items.Add('ddd° mm'' ss".zzz');
+  CBGeo.Items.Add('dddÂ° mm'' ss".zzz');
   CBGeo.Items.Add('ddd mm'' ss".zzz');
   CBGeo.Items.Add('ddd deg mm'' ss".zzz');
   CBGeo.Items.Add('ddd mm'' ss".zzz');
   CBGeo.Items.Add('ddd mm ss.zzz');
   CBGeo.Items.Add('ddd mm ss');
   CBGeo.Items.Add('ddd mm');
-  CBGeo.Items.Add('ddd°');
+  CBGeo.Items.Add('dddÂ°');
   CBGeo.Items.Add('ddd');
 
 

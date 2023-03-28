@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Bubble;
+﻿unit FMXTee.Editor.Series.Bubble;
 
 interface
 

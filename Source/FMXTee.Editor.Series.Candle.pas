@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Candle;
+﻿unit FMXTee.Editor.Series.Candle;
 
 interface
 

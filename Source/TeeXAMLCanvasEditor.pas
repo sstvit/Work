@@ -1,4 +1,4 @@
-{*************************************************}
+﻿{*************************************************}
 { TeeChart Pro XAML (XAML) Canvas and Exporting   }
 { Windows Presentation Foundation Graphics / 3D   }
 { Copyright (c) 2004-2021 by Steema Software      }

@@ -1,4 +1,4 @@
-{********************************************}
+ï»¿{********************************************}
 { TeeMaker 2.0                               }
 { Copyright (c) 2002-2021 by Steema Software }
 { All Rights Reserved                        }
@@ -232,13 +232,13 @@ begin
 
   TeeMsg_OpenWithTeeMaker:='Abrir con &TeeMaker';
   TeeMsg_TeeMakerFile:='Archivo TeeMaker';
-  TeeMsg_SureNewFile:=string('¿Está seguro de crear un nuevo archivo?');
+  TeeMsg_SureNewFile:=string('Ñ—EstÐ± seguro de crear un nuevo archivo?');
 
   TeeMsg_TeeMakerWelcome:= 'Bienvenido a TeeMaker !'#13+#13+
-                    'NOTE: Una carpeta de nombre "Libreria" se creará en la carpeta actual:'+#13+
+                    'NOTE: Una carpeta de nombre "Libreria" se crearÐ± en la carpeta actual:'+#13+
                     '(%s)'+#13+
-                    'para almacenar objetos reutilizables, sonidos e imágenes.'#13+#13+
-                    'Es posible cambiar la carpeta "Libreria" usando la opción de menú: '+#13+#13+
+                    'para almacenar objetos reutilizables, sonidos e imÐ±genes.'#13+#13+
+                    'Es posible cambiar la carpeta "Libreria" usando la opciÑƒn de menÑŠ: '+#13+#13+
                     'Herramientas --> Carpeta de Libreria';
 
   TeeMsg_MakerLibraryFolder:='Libreria';
@@ -248,16 +248,16 @@ begin
 
   TeeMsg_TeeMakerFiles:='Archivos TeeMaker (*%s)|*%s';
 
-  TeeMsg_SureToDelete:=string('¿Está seguro de borrar: %s?');
+  TeeMsg_SureToDelete:=string('Ñ—EstÐ± seguro de borrar: %s?');
   TeeMsg_Untitled:='(sin nombre)';
   TeeMsg_TeeMaker:='TeeMaker - %s';
   TeeMsg_MakerLoaded:='Cargado en: %s msec.';
   TeeMsg_CannotFindFile:='No es posible encontrar el archivo: '#13+'%s';
 
-  TeeMsg_FileReadOnly:='El archivo: %s es de sólo lectura.'+#13+
-                     '¿Desea reescribirlo?';
+  TeeMsg_FileReadOnly:='El archivo: %s es de sÑƒlo lectura.'+#13+
+                     'Ñ—Desea reescribirlo?';
 
-  TeeMsg_SaveChanges:='¿Grabar los cambios efectuados en %s?';
+  TeeMsg_SaveChanges:='Ñ—Grabar los cambios efectuados en %s?';
 
   TeeMsg_CopyOfBlock:='Copia de %s';
   TeeMsg_LinkToBlock:='Enlace a %s';
@@ -265,20 +265,20 @@ begin
 
   TeeMsg_SelectLibraryFolder:='Seleccione la carpeta de Libreria por defecto';
   TeeMsg_ObjectBlock:='Objeto';
-  TeeMsg_CannotExecute:='No es posible ejecutar la aplicación: %s';
+  TeeMsg_CannotExecute:='No es posible ejecutar la aplicaciÑƒn: %s';
   TeeMsg_ColorReplacer:='Reemplazar Color';
 
-  TeeMsg_Animation:='Animación %s';
+  TeeMsg_Animation:='AnimaciÑƒn %s';
   TeeMsg_Animations:='Animaciones';
-  TeeMsg_NewAnimation:='Nombre de nueva animación';
-  TeeMsg_RenameAnimation:='Renombrar animación';
+  TeeMsg_NewAnimation:='Nombre de nueva animaciÑƒn';
+  TeeMsg_RenameAnimation:='Renombrar animaciÑƒn';
 
-  TeeMsg_RotateBlockHelp:='Arrastrar el ratón para rotar el objeto. Presione la tecla CTRL para inclinarlo.';
-  TeeMsg_MoveBlockHelp:='Arrastrar el ratón para mover el objeto. Presione la tecla CTRL para moverlo verticalmente.';
-  TeeMsg_SizeBlockHelp:='Arrastrar el ratón para redimensionar el objeto. Presione la tecla CTRL para cambiar la profundidad.';
+  TeeMsg_RotateBlockHelp:='Arrastrar el ratÑƒn para rotar el objeto. Presione la tecla CTRL para inclinarlo.';
+  TeeMsg_MoveBlockHelp:='Arrastrar el ratÑƒn para mover el objeto. Presione la tecla CTRL para moverlo verticalmente.';
+  TeeMsg_SizeBlockHelp:='Arrastrar el ratÑƒn para redimensionar el objeto. Presione la tecla CTRL para cambiar la profundidad.';
 
-  TeeMsg_SureToReload:=string('¿Está seguro de recargar el texto fuente?');
-  TeeMsg_SureToConvertLink:=string('¿Está seguro de convertir el enlace en una copia local?');
+  TeeMsg_SureToReload:=string('Ñ—EstÐ± seguro de recargar el texto fuente?');
+  TeeMsg_SureToConvertLink:=string('Ñ—EstÐ± seguro de convertir el enlace en una copia local?');
 
   TeeMsg_MakerBasic:='Basicos';
   TeeMsg_WebLibrary:='Web';
@@ -298,25 +298,25 @@ begin
   TeeMsg_MakerRender:='Render';
   TeeMsg_MakerBlocks:='Objetos';
 
-  TeeMsg_CreateFolder:='La carpeta no existe.'#13+'¿Desea crearla?'+#13+'%s';
+  TeeMsg_CreateFolder:='La carpeta no existe.'#13+'Ñ—Desea crearla?'+#13+'%s';
   TeeMsg_CannotSaveFile:='No es posible grabar el archivo: '#13+'%s';
 
   TeeMsg_SelfBlock:='Objeto Actual';
 
-  Tee_MouseLeft     := 'Ratón.Botón izquierdo.Clic';
-  Tee_MouseRight    := 'Ratón.Botón derecho.Clic';
-  Tee_MouseLeftDrag := 'Ratón.Botón izquierdo.Arrastrar';
-  Tee_MouseRightDrag:= 'Ratón.Botón derecho.Arrastrar';
-  Tee_MouseEnter    := 'Ratón.Entrada';
-  Tee_MouseExit     := 'Ratón.Salida';
-  Tee_MouseLeftDoubleClick := 'Ratón.Botón izquierdo.Doble Clic';
-  Tee_MouseRightDoubleClick := 'Ratón.Botón derecho.Doble Clic';
-  Tee_MouseWheelDrag:=  'Ratón.Rueda.Arrastrar';
+  Tee_MouseLeft     := 'RatÑƒn.BotÑƒn izquierdo.Clic';
+  Tee_MouseRight    := 'RatÑƒn.BotÑƒn derecho.Clic';
+  Tee_MouseLeftDrag := 'RatÑƒn.BotÑƒn izquierdo.Arrastrar';
+  Tee_MouseRightDrag:= 'RatÑƒn.BotÑƒn derecho.Arrastrar';
+  Tee_MouseEnter    := 'RatÑƒn.Entrada';
+  Tee_MouseExit     := 'RatÑƒn.Salida';
+  Tee_MouseLeftDoubleClick := 'RatÑƒn.BotÑƒn izquierdo.Doble Clic';
+  Tee_MouseRightDoubleClick := 'RatÑƒn.BotÑƒn derecho.Doble Clic';
+  Tee_MouseWheelDrag:=  'RatÑƒn.Rueda.Arrastrar';
 
-  TeeMsg_SureToDeleteAction:='¿Estás seguro de eliminar la acción?';
-  TeeMsg_SureToDeleteProperty:='¿Estás seguro de eliminar la propiedad [%s]?';
-  TeeMsg_PropertyCannotBeEmpty:='La propiedad no puede tener un nombre vacío.';
-  TeeMsg_PropertyAlreadyExists:='La propiedad ya existe con éste nombre.';
+  TeeMsg_SureToDeleteAction:='Ñ—EstÐ±s seguro de eliminar la acciÑƒn?';
+  TeeMsg_SureToDeleteProperty:='Ñ—EstÐ±s seguro de eliminar la propiedad [%s]?';
+  TeeMsg_PropertyCannotBeEmpty:='La propiedad no puede tener un nombre vacÐ½o.';
+  TeeMsg_PropertyAlreadyExists:='La propiedad ya existe con Ð¹ste nombre.';
   TeeMsg_NewProperty:='Nueva Propiedad';
   TeeMsg_Property:='Propiedad';
   TeeMsg_ChangeProperty:='Cambiar el nombre de la Propiedad';

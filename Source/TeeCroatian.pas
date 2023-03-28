@@ -1,15 +1,15 @@
-//Fran Supek - comments (last update: 3-Jun-2004)
-//mark = oznaka; label = oznaka? uvesti razliËite termine (label:natpis,etiketa; mark:znak)
-//stack = stog (alternative: slog, slagalina, hrpa); glagol=sloûiti (alt: naslagati)
+Ôªø//Fran Supek - comments (last update: 3-Jun-2004)
+//mark = oznaka; label = oznaka? uvesti razli–∏ite termine (label:natpis,etiketa; mark:znak)
+//stack = stog (alternative: slog, slagalina, hrpa); glagol=slo—õiti (alt: naslagati)
 //poravnavanje ili poravnanje?
-//scroll = skrolati? skrolanje? (bolje od "pomicanje", to je nedovoljno specifiËno)
+//scroll = skrolati? skrolanje? (bolje od "pomicanje", to je nedovoljno specifi–∏no)
 //bevel = izdignuti rub?
 //explode, exploded = razdvoji, razdvojeno (cijelu tortu) ili izdvoji, izdvojeno (jedan komad)
 //bar = stupac; alternative: stup, kolona, traka, pravokutnik
-//cylinder = valjak; conus = stoûac
-//drag = povlaËenje; alt: vuËenje, vuËa, potezanje
+//cylinder = valjak; conus = sto—õac
+//drag = povla–∏enje; alt: vu–∏enje, vu–∏a, potezanje
 //transpose = preuredi; alt: razmjesti?
-//native = prirodno; alt: uroeno(?), normalno, osnovno
+//native = prirodno; alt: uro—Äeno(?), normalno, osnovno
 
 unit TeeCroatian;   
 {$I TeeDefs.inc}
@@ -42,22 +42,22 @@ uses
 Procedure TeeCroatianConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 by Steema Software';
+  TeeMsg_Copyright          :='¬© 1995-2021 by Steema Software';
 
   TeeMsg_Test               :='Test...';
-  TeeMsg_LegendFirstValue   :='Prva vrijednost legende mora biti veÊa od 0';
-  TeeMsg_LegendColorWidth   :='Obojeni dio legende mora biti öiri od 0 %';
+  TeeMsg_LegendFirstValue   :='Prva vrijednost legende mora biti ve–∂a od 0';
+  TeeMsg_LegendColorWidth   :='Obojeni dio legende mora biti —ôiri od 0 %';
   TeeMsg_SeriesSetDataSource:='Ne postoji graf za provjeru valjanosti izvora podataka';
   TeeMsg_SeriesInvDataSource:='Ne postoji valjani izvor podataka: %s';
-  TeeMsg_AxisLogDateTime    :='DatumSat os ne moûe biti logaritamska';
-  TeeMsg_AxisLogNotPositive :='Min i Max vrijednost logaritamske osi trebaju biti veÊe ili jednake 0';
-  TeeMsg_AxisLabelSep       :='Odvajanje oznaka mora biti veÊe od 0 %';
-  TeeMsg_AxisIncrementNeg   :='Prirast osi mora biti veÊi ili jednak 0';
+  TeeMsg_AxisLogDateTime    :='DatumSat os ne mo—õe biti logaritamska';
+  TeeMsg_AxisLogNotPositive :='Min i Max vrijednost logaritamske osi trebaju biti ve–∂e ili jednake 0';
+  TeeMsg_AxisLabelSep       :='Odvajanje oznaka mora biti ve–∂e od 0 %';
+  TeeMsg_AxisIncrementNeg   :='Prirast osi mora biti ve–∂i ili jednak 0';
   TeeMsg_AxisMinMax         :='Minimalna vrijednost osi mora biti manja ili jednaka maksimalnoj vrijednosti';
-  TeeMsg_AxisMaxMin         :='Maksimalna vrijednost osi mora biti veÊa ili jednaka minimalnoj vrijednosti';
-  TeeMsg_AxisLogBase        :='Baza logaritamske osi treba biti veÊa ili jednaka 2';
-  TeeMsg_MaxPointsPerPage   :='Maksimalni broj toËaka po strani mora biti veÊi ili jednak 0';
-  TeeMsg_CircularSeries     :='Cirkularne ovisnosti izmeu serija nisu dozvoljene';
+  TeeMsg_AxisMaxMin         :='Maksimalna vrijednost osi mora biti ve–∂a ili jednaka minimalnoj vrijednosti';
+  TeeMsg_AxisLogBase        :='Baza logaritamske osi treba biti ve–∂a ili jednaka 2';
+  TeeMsg_MaxPointsPerPage   :='Maksimalni broj to–∏aka po strani mora biti ve–∂i ili jednak 0';
+  TeeMsg_CircularSeries     :='Cirkularne ovisnosti izme—Äu serija nisu dozvoljene';
 
   TeeMsg_DefaultPercentOf   :='%s od %s';
   TeeMsg_DefaultPercentOf2  :='%s'+NewLine+'od %s';
@@ -66,16 +66,16 @@ begin
   TeeMsg_DefLogValueFormat  :='#,0 "x10" E+0';
   TeeMsg_AxisTitle          :='Naziv osi';
   TeeMsg_AxisLabels         :='Oznake osi';
-  TeeMsg_RefreshInterval    :='Interval osvjeûavanja mora biti izmeu 0 i 60';
+  TeeMsg_RefreshInterval    :='Interval osvje—õavanja mora biti izme—Äu 0 i 60';
   TeeMsg_SeriesParentNoSelf :='Series.ParentChart nije self!';
   TeeMsg_GalleryLine        :='Linija';
-  TeeMsg_GalleryPoint       :='ToËka';
-  TeeMsg_GalleryArea        :='PodruËje';
+  TeeMsg_GalleryPoint       :='To–∏ka';
+  TeeMsg_GalleryArea        :='Podru–∏je';
   TeeMsg_GalleryBar         :='Stupac';
   TeeMsg_GalleryHorizBar    :='Horiz. stupac';
   TeeMsg_Stack              :='Red';
   TeeMsg_GalleryPie         :='Torta';
-  TeeMsg_GalleryCircled     :='Kruûno';
+  TeeMsg_GalleryCircled     :='Kru—õno';
   TeeMsg_GalleryFastLine    :='Brza linija';
   TeeMsg_GalleryHorizLine   :='Horiz. linija';
 
@@ -89,23 +89,23 @@ begin
   TeeMsg_PieSample8         :='Stolice';
 
   TeeMsg_GalleryLogoFont    :='Courier New';
-  TeeMsg_Editing            :='Ureivanje %s';
+  TeeMsg_Editing            :='Ure—Äivanje %s';
 
   TeeMsg_GalleryStandard    :='Standardno';
-  TeeMsg_GalleryExtended    :='Proöireno';
+  TeeMsg_GalleryExtended    :='Pro—ôireno';
   TeeMsg_GalleryFunctions   :='Funkcije';
 
-  TeeMsg_EditChart          :='U&reivanje grafikona...';
+  TeeMsg_EditChart          :='U&re—Äivanje grafikona...';
   TeeMsg_PrintPreview       :='&Pretpregled ispisa...';
   TeeMsg_ExportChart        :='I&zvoz grafikona...';
-  TeeMsg_CustomAxes         :='KorisniËke osi...';
+  TeeMsg_CustomAxes         :='Korisni–∏ke osi...';
 
-  TeeMsg_InvalidEditorClass :='%s: NepostojeÊa klasa Editora: %s';
+  TeeMsg_InvalidEditorClass :='%s: Nepostoje–∂a klasa Editora: %s';
   TeeMsg_MissingEditorClass :='%s: nema dijaloga Editora';
 
   TeeMsg_GalleryArrow       :='Strelica';
 
-  TeeMsg_ExpFinish          :='&Zavröi';
+  TeeMsg_ExpFinish          :='&Zavr—ôi';
   TeeMsg_ExpNext            :='&Naprijed >';
 
   TeeMsg_GalleryGantt       :='Gantt';
@@ -129,42 +129,42 @@ begin
   TeeMsg_LeftAxis           :='Lijeva os';
   TeeMsg_RightAxis          :='Desna os';
 
-  TeeMsg_SureToDelete       :='Briöi %s ?';
+  TeeMsg_SureToDelete       :='Bri—ôi %s ?';
   TeeMsg_DateTimeFormat     :='DatumSat format:';
   TeeMsg_Default            :='Podrazumijevano';
   TeeMsg_ValuesFormat       :='Format vrijednosti:';
   TeeMsg_Maximum            :='Maksimum';
   TeeMsg_Minimum            :='Minimum';
-  TeeMsg_DesiredIncrement   :='éeljeni %s prirast';
+  TeeMsg_DesiredIncrement   :='–ãeljeni %s prirast';
 
-  TeeMsg_IncorrectMaxMinValue:='NetoËna vrijednost. Razlog: %s';
+  TeeMsg_IncorrectMaxMinValue:='Neto–∏na vrijednost. Razlog: %s';
   TeeMsg_EnterDateTime      :='Unesi [Broj dana] '+TeeMsg_HHNNSS;
 
   TeeMsg_SureToApply        :='Primjeni promjene ?';
-  TeeMsg_SelectedSeries     :='(OznaËene serije)';
-  TeeMsg_RefreshData        :='&Osvjeûi podatke';
+  TeeMsg_SelectedSeries     :='(Ozna–∏ene serije)';
+  TeeMsg_RefreshData        :='&Osvje—õi podatke';
 
   TeeMsg_DefaultFontSize    :={$IFDEF LINUX}'10'{$ELSE}'8'{$ENDIF};
   TeeMsg_DefaultEditorSize  :='414';
   TeeMsg_FunctionAdd        :='Dodaj';
   TeeMsg_FunctionSubtract   :='Oduzmi';
-  TeeMsg_FunctionMultiply   :='Pomnoûi';
+  TeeMsg_FunctionMultiply   :='Pomno—õi';
   TeeMsg_FunctionDivide     :='Podijeli';
-  TeeMsg_FunctionHigh       :='Najviöe';
-  TeeMsg_FunctionLow        :='Najniûe';
+  TeeMsg_FunctionHigh       :='Najvi—ôe';
+  TeeMsg_FunctionLow        :='Najni—õe';
   TeeMsg_FunctionAverage    :='Prosjek';
 
   TeeMsg_GalleryShape       :='Oblik';
   TeeMsg_GalleryBubble      :='Balon';
   TeeMsg_FunctionNone       :='Kopiraj';
 
-  TeeMsg_None               :='(niöta)';
+  TeeMsg_None               :='(ni—ôta)';
 
   TeeMsg_PrivateDeclarations:='{ Privatne deklaracije }';
   TeeMsg_PublicDeclarations :='{ Javne deklaracije }';
   TeeMsg_DefaultFontName    :=TeeMsg_DefaultEngFontName;
 
-  TeeMsg_CheckPointerSize   :='VeliËina pokazivaËa mora biti veÊa od nule';
+  TeeMsg_CheckPointerSize   :='Veli–∏ina pokaziva–∏a mora biti ve–∂a od nule';
   TeeMsg_About              :='&O TeeChart...';
 
   tcAdditional              :='Dodatno';
@@ -179,15 +179,15 @@ begin
 
   TeeMsg_Summary            :='Sumiranje';
 
-  TeeMsg_FunctionPeriod     :='Period funkcije treba biti veÊi ili jednak 0';
+  TeeMsg_FunctionPeriod     :='Period funkcije treba biti ve–∂i ili jednak 0';
 
   TeeMsg_WizardTab          :='Posao';
-  TeeMsg_TeeChartWizard     :='TeeChart »arobnjak';
+  TeeMsg_TeeChartWizard     :='TeeChart –òarobnjak';
 
   TeeMsg_ClearImage         :='Isprazni';
   TeeMsg_BrowseImage        :='Pregled...';
 
-  TeeMsg_WizardSureToClose  :='Da li ste sigurni da ûelite zatvoriti TeeChart »arobnjaka?';
+  TeeMsg_WizardSureToClose  :='Da li ste sigurni da —õelite zatvoriti TeeChart –òarobnjaka?';
   TeeMsg_FieldNotFound      :='Polje %s ne postoji';
 
   TeeMsg_DepthAxis          :='Dubina osi';
@@ -201,32 +201,32 @@ begin
   TeeMsg_ValuesAngle        :='Ugao';
   TeeMsg_ValuesGanttStart   :='Start';
   TeeMsg_ValuesGanttEnd     :='Kraj';
-  TeeMsg_ValuesGanttNextTask:='SljedeÊiZadatak';
+  TeeMsg_ValuesGanttNextTask:='Sljede–∂iZadatak';
   TeeMsg_ValuesBubbleRadius :='Radijus';
   TeeMsg_ValuesArrowEndX    :='KrajnjeX';
   TeeMsg_ValuesArrowEndY    :='KrajnjeY';
   TeeMsg_Legend             :='Legenda';
   TeeMsg_Title              :='Naslov';
-  TeeMsg_Foot               :='Podnoûje';
+  TeeMsg_Foot               :='Podno—õje';
   TeeMsg_Period             :='Period';
   TeeMsg_PeriodRange        :='Opseg perioda';
-  TeeMsg_CalcPeriod         :='IzraËunaj %s svaki:';
-  TeeMsg_SmallDotsPen       :='Male toËke';
+  TeeMsg_CalcPeriod         :='Izra–∏unaj %s svaki:';
+  TeeMsg_SmallDotsPen       :='Male to–∏ke';
 
-  TeeMsg_InvalidTeeFile     :='NepostojeÊi grafikon u *.'+TeeMsg_TeeExtension+' datoteci';
-  TeeMsg_WrongTeeFileFormat :='Pogreöan *.'+TeeMsg_TeeExtension+' format datoteke';
+  TeeMsg_InvalidTeeFile     :='Nepostoje–∂i grafikon u *.'+TeeMsg_TeeExtension+' datoteci';
+  TeeMsg_WrongTeeFileFormat :='Pogre—ôan *.'+TeeMsg_TeeExtension+' format datoteke';
   TeeMsg_EmptyTeeFile       :='Prazna *.'+TeeMsg_TeeExtension+' datoteka';
 
   TeeMsg_ChartAxesCategoryName   := 'Osi grafikona';
-  TeeMsg_ChartAxesCategoryDesc   := 'Osobine i dogaaji osi grafikona';
+  TeeMsg_ChartAxesCategoryDesc   := 'Osobine i doga—Äaji osi grafikona';
   TeeMsg_ChartWallsCategoryName  := 'Zidovi grafikona';
-  TeeMsg_ChartWallsCategoryDesc  := 'Osobine i dogaaji zidova grafikona';
+  TeeMsg_ChartWallsCategoryDesc  := 'Osobine i doga—Äaji zidova grafikona';
   TeeMsg_ChartTitlesCategoryName := 'Naslovi grafikona';
-  TeeMsg_ChartTitlesCategoryDesc := 'Osobine i dogaaji naslova grafikona';
+  TeeMsg_ChartTitlesCategoryDesc := 'Osobine i doga—Äaji naslova grafikona';
   TeeMsg_Chart3DCategoryName     := '3D svojstva grafikona';
-  TeeMsg_Chart3DCategoryDesc     := 'Osobine i dogaaji 3D grafikona';
+  TeeMsg_Chart3DCategoryDesc     := 'Osobine i doga—Äaji 3D grafikona';
 
-  TeeMsg_CustomAxesEditor       :='KorisniËki editor osi ';
+  TeeMsg_CustomAxesEditor       :='Korisni–∏ki editor osi ';
   TeeMsg_Series                 :='Serije';
   TeeMsg_SeriesList             :='Serije...';
 
@@ -235,10 +235,10 @@ begin
 
   TeeMsg_First  :='Prvi';
   TeeMsg_Prior  :='Prethodni';
-  TeeMsg_Next   :='SljedeÊi';
+  TeeMsg_Next   :='Sljede–∂i';
   TeeMsg_Last   :='Poslijednji';
   TeeMsg_Insert :='Umetni';
-  TeeMsg_Delete :='Obriöi';
+  TeeMsg_Delete :='Obri—ôi';
   TeeMsg_Edit   :='Uredi';
   TeeMsg_Post   :='Snimi';
   TeeMsg_Cancel :='Prekini';
@@ -251,24 +251,24 @@ begin
   TeeMsg_BMPFilter    :='Bitmape (*.bmp)|*.bmp';
   TeeMsg_AsEMF        :='kao &Metafile';
   TeeMsg_EMFFilter    :='Enhanced Metafile (*.emf)|*.emf|Metafile (*.wmf)|*.wmf';
-  TeeMsg_ExportPanelNotSet := 'Osobina panela nije podeöena u formatu za izvoz';
+  TeeMsg_ExportPanelNotSet := 'Osobina panela nije pode—ôena u formatu za izvoz';
 
   TeeMsg_Normal    :='Normalno';
   TeeMsg_NoBorder  :='Bez okvira';
-  TeeMsg_Dotted    :='ToËkasto';
+  TeeMsg_Dotted    :='To–∏kasto';
   TeeMsg_Colors    :='Boje';
   TeeMsg_Filled    :='Popunjeno';
   TeeMsg_Marks     :='Oznake';
   TeeMsg_Stairs    :='Zvijezde';
-  TeeMsg_Points    :='ToËke';
+  TeeMsg_Points    :='To–∏ke';
   TeeMsg_Height    :='Visina';
   TeeMsg_Hollow    :='Prazno';
-  TeeMsg_Point2D   :='2D toËka';
+  TeeMsg_Point2D   :='2D to–∏ka';
   TeeMsg_Triangle  :='Trokut';
   TeeMsg_Star      :='Zvijezda';
   TeeMsg_Circle    :='Krug';
   TeeMsg_DownTri   :='Trokut dolje';
-  TeeMsg_Cross     :='Kriû';
+  TeeMsg_Cross     :='Kri—õ';
   TeeMsg_Diamond   :='Romb';
   TeeMsg_NoLines   :='Bez linija';
   TeeMsg_Stack100  :='Red 100%';
@@ -286,11 +286,11 @@ begin
   TeeMsg_HorizLine :='Horiz. linija';
   TeeMsg_Line      :='Linija';
   TeeMsg_Cube      :='Kocka';
-  TeeMsg_DiagCross :='Dijag. kriû';
+  TeeMsg_DiagCross :='Dijag. kri—õ';
 
-  TeeMsg_CanNotFindTempPath    :='Ne mogu naÊi privremeni direktorij';
+  TeeMsg_CanNotFindTempPath    :='Ne mogu na–∂i privremeni direktorij';
   TeeMsg_CanNotCreateTempChart :='Ne mogu stvoriti privremenu datoteku';
-  TeeMsg_CanNotEmailChart      :='Ne mogu poslati TeeChart poruku. MAPI greöka: %d';
+  TeeMsg_CanNotEmailChart      :='Ne mogu poslati TeeChart poruku. MAPI gre—ôka: %d';
 
   TeeMsg_SeriesDelete :='Brisanje serije: Vrijednost indeksa %d izvan opsega (0 do %d).';
 
@@ -308,7 +308,7 @@ begin
   TeeMsg_AskLanguage  :='Jezik...';
 
   TeeMsg_Gradient     :='Preljev';
-  TeeMsg_WantToSave   :='éelite li snimiti %s?';
+  TeeMsg_WantToSave   :='–ãelite li snimiti %s?';
   TeeMsg_NativeFilter :='TeeChart datoteke';
 
   TeeMsg_Property     :='Osobina';
@@ -319,42 +319,42 @@ begin
 
   { TeeProCo }
   TeeMsg_GalleryPolar       :='Polarno';
-  TeeMsg_GalleryCandle      :='SvijeÊa';
+  TeeMsg_GalleryCandle      :='Svije–∂a';
   TeeMsg_GalleryVolume      :='Volumen';
-  TeeMsg_GallerySurface     :='Povröina';
+  TeeMsg_GallerySurface     :='Povr—ôina';
   TeeMsg_GalleryContour     :='Kontura';
   TeeMsg_GalleryBezier      :='Bezier';
-  TeeMsg_GalleryPoint3D     :='3D toËka';
+  TeeMsg_GalleryPoint3D     :='3D to–∏ka';
   TeeMsg_GalleryRadar       :='Radar';
   TeeMsg_GalleryDonut       :='Krafna';
   TeeMsg_GalleryCursor      :='Kursor';
   TeeMsg_GalleryBar3D       :='3D stupac';
-  TeeMsg_GalleryBigCandle   :='Velika svijeÊa';
-  TeeMsg_GalleryLinePoint   :='Linijska toËka';
+  TeeMsg_GalleryBigCandle   :='Velika svije–∂a';
+  TeeMsg_GalleryLinePoint   :='Linijska to–∏ka';
   TeeMsg_GalleryHistogram   :='Histogram';
   TeeMsg_GalleryWaterFall   :='Vodopad';
-  TeeMsg_GalleryWindRose    :='Ruûa vjetrova';
+  TeeMsg_GalleryWindRose    :='Ru—õa vjetrova';
   TeeMsg_GalleryClock       :='Sat';
-  TeeMsg_GalleryColorGrid   :='Mreûa u boji';
+  TeeMsg_GalleryColorGrid   :='Mre—õa u boji';
   TeeMsg_GalleryBoxPlot     :='Kutije';
   TeeMsg_GalleryHorizBoxPlot:='Horiz. kutije';
-  TeeMsg_GalleryBarJoin     :='Udruûeni stupci';
+  TeeMsg_GalleryBarJoin     :='Udru—õeni stupci';
   TeeMsg_GallerySmith       :='Potkova';
   TeeMsg_GalleryPyramid     :='Piramida';
   TeeMsg_GalleryMap         :='Mapa';
 
   TeeMsg_PolyDegreeRange    :='Stupanj polinoma mora biti izmedju 1 i 20';
-  TeeMsg_AnswerVectorIndex   :='Indeks rezultirajuÊeg vektora mora biti izmedju 1 i %d';
+  TeeMsg_AnswerVectorIndex   :='Indeks rezultiraju–∂eg vektora mora biti izmedju 1 i %d';
   TeeMsg_FittingError        :='Ne mogu aproksimirati';
-  TeeMsg_PeriodRange         :='Period mora biti veÊi ili jednak 0';
-  TeeMsg_ExpAverageWeight    :='Eksp. prosjek teûine mora biti izmeu 0 i 1';
-  TeeMsg_GalleryErrorBar     :='Traka greöke';
-  TeeMsg_GalleryError        :='Greöka';
+  TeeMsg_PeriodRange         :='Period mora biti ve–∂i ili jednak 0';
+  TeeMsg_ExpAverageWeight    :='Eksp. prosjek te—õine mora biti izme—Äu 0 i 1';
+  TeeMsg_GalleryErrorBar     :='Traka gre—ôke';
+  TeeMsg_GalleryError        :='Gre—ôka';
   TeeMsg_GalleryHighLow      :='Visoko-nisko';
   TeeMsg_FunctionMomentum    :='Moment';
   TeeMsg_FunctionMomentumDiv :='Podjela momenta';
   TeeMsg_FunctionExpAverage  :='Eksp. prosjek';
-  TeeMsg_FunctionMovingAverage:='PomiËni prosj.';
+  TeeMsg_FunctionMovingAverage:='Pomi–∏ni prosj.';
   TeeMsg_FunctionExpMovAve   :='Eksp. pom. pros.';
   TeeMsg_FunctionRSI         :='R.S.I.';
   TeeMsg_FunctionCurveFitting:='Aproks. krivuljom';
@@ -366,7 +366,7 @@ begin
   TeeMsg_FunctionBollinger   :='Djelitelj';
   TeeMsg_FunctionRMS         :='Root Mean Sq.';
   TeeMsg_FunctionMACD        :='MACD';
-  TeeMsg_FunctionStochastic  :='StohastiËki';
+  TeeMsg_FunctionStochastic  :='Stohasti–∏ki';
   TeeMsg_FunctionADX         :='ADX';
 
   TeeMsg_FunctionCount       :='Broj';
@@ -377,10 +377,10 @@ begin
   TeeMsg_GallerySamples      :='Ostalo';
   TeeMsg_GalleryStats        :='Statistike';
 
-  TeeMsg_CannotFindEditor    :='Ne mogu naÊi formular editora serije: %s';
+  TeeMsg_CannotFindEditor    :='Ne mogu na–∂i formular editora serije: %s';
 
-  TeeMsg_CannotLoadChartFromURL:='Kod greöke: %d prilikom preuzimanja grafikona sa adrese: %s';
-  TeeMsg_CannotLoadSeriesDataFromURL:='Kod greöke: %d prilikom preuzimanja podataka serija sa adrese: %s';
+  TeeMsg_CannotLoadChartFromURL:='Kod gre—ôke: %d prilikom preuzimanja grafikona sa adrese: %s';
+  TeeMsg_CannotLoadSeriesDataFromURL:='Kod gre—ôke: %d prilikom preuzimanja podataka serija sa adrese: %s';
 
   TeeMsg_ValuesDate          :='Datum';
   TeeMsg_ValuesOpen          :='Otvori';
@@ -388,11 +388,11 @@ begin
   TeeMsg_ValuesLow           :='Nisko';
   TeeMsg_ValuesClose         :='Zatvori';
   TeeMsg_ValuesOffset        :='Pomak';
-  TeeMsg_ValuesStdError      :='Std. greöka';
+  TeeMsg_ValuesStdError      :='Std. gre—ôka';
 
   TeeMsg_Grid3D              :='3D tabela';
 
-  TeeMsg_LowBezierPoints     :='Broj Bezier toËaka treba biti veÊi ili jednak 1';
+  TeeMsg_LowBezierPoints     :='Broj Bezier to–∏aka treba biti ve–∂i ili jednak 1';
 
   { TeeCommander component... }
 
@@ -403,14 +403,14 @@ begin
   TeeCommanMsg_Save     :='Snimi';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Rotacija: %d∞ Elevacija: %d∞';
+  TeeCommanMsg_Rotating :='Rotacija: %d¬∞ Elevacija: %d¬∞';
   TeeCommanMsg_Rotate   :='Rotiraj';
 
   TeeCommanMsg_Moving   :='Horiz. pomak: %d Vert. pomak: %d';
   TeeCommanMsg_Move     :='Pomakni';
 
-  TeeCommanMsg_Zooming  :='UveÊanje: %d %%';
-  TeeCommanMsg_Zoom     :='UveÊaj';
+  TeeCommanMsg_Zooming  :='Uve–∂anje: %d %%';
+  TeeCommanMsg_Zoom     :='Uve–∂aj';
 
   TeeCommanMsg_Depthing :='3D: %d %%';
   TeeCommanMsg_Depth    :='Dubina';
@@ -420,18 +420,18 @@ begin
 
   TeeCommanMsg_RotateLabel:='Pomakni %s za rotiranje';
   TeeCommanMsg_MoveLabel  :='Pomakni %s za pomicanje';
-  TeeCommanMsg_ZoomLabel  :='Pomakni %s za uveÊanje';
+  TeeCommanMsg_ZoomLabel  :='Pomakni %s za uve–∂anje';
   TeeCommanMsg_DepthLabel :='Pomakni %s za 3D promjenu';
 
-  TeeCommanMsg_NormalLabel:='Pomakni lijevu tipku za uveÊanje, desnu tipku za listanje';
+  TeeCommanMsg_NormalLabel:='Pomakni lijevu tipku za uve–∂anje, desnu tipku za listanje';
   TeeCommanMsg_NormalPieLabel:='Pomakni komad torte da bi se izdvojio';
 
   TeeCommanMsg_PieExploding :='Komad: %d Razdvojeno: %d %%';
 
-  TeeMsg_TriSurfaceLess        :='Broj toËaka mora biti veÊi ili jednak 4';
-  TeeMsg_TriSurfaceAllColinear :='Sve kolinearne toËke podataka';
-  TeeMsg_TriSurfaceSimilar     :='SliËne toËke - ne mogu izvröiti';
-  TeeMsg_GalleryTriSurface     :='Trokutasta povröina';
+  TeeMsg_TriSurfaceLess        :='Broj to–∏aka mora biti ve–∂i ili jednak 4';
+  TeeMsg_TriSurfaceAllColinear :='Sve kolinearne to–∏ke podataka';
+  TeeMsg_TriSurfaceSimilar     :='Sli–∏ne to–∏ke - ne mogu izvr—ôiti';
+  TeeMsg_GalleryTriSurface     :='Trokutasta povr—ôina';
 
   TeeMsg_AllSeries :='Sve serije';
   TeeMsg_Edit      :='Uredi';
@@ -442,7 +442,7 @@ begin
   TeeMsg_DragMarksTool :='Pomakni oznake';
   TeeMsg_AxisArrowTool :='Strelice osi';
   TeeMsg_DrawLineTool  :='Crtaj liniju';
-  TeeMsg_NearestTool   :='Najbliûa toËka';
+  TeeMsg_NearestTool   :='Najbli—õa to–∏ka';
   TeeMsg_ColorBandTool :='Boja trake';
   TeeMsg_ColorLineTool :='Boja linije';
   TeeMsg_RotateTool    :='Rotiraj';
@@ -452,7 +452,7 @@ begin
 
   TeeMsg_CantDeleteAncestor  :='Ne mogu obrisati pretka';
 
-  TeeMsg_Load             :='UËitaj...';
+  TeeMsg_Load             :='U–∏itaj...';
   TeeMsg_NoSeriesSelected :='Nije odabrana serija';
 
   { TeeChart Actions }
@@ -462,21 +462,21 @@ begin
   TeeMsg_Action3D               := '&3D';
   TeeMsg_Action3DHint           := 'Prebaci 2D / 3D';
   TeeMsg_ActionSeriesActive     := '&Aktivno';
-  TeeMsg_ActionSeriesActiveHint := 'Prikaûi / Sakrij seriju';
+  TeeMsg_ActionSeriesActiveHint := 'Prika—õi / Sakrij seriju';
   TeeMsg_ActionEditHint         := 'Uredi grafikon';
   TeeMsg_ActionEdit             := '&Uredi...';
   TeeMsg_ActionCopyHint         := 'Kopiraj na Clipboard';
   TeeMsg_ActionCopy             := '&Kopiraj';
-  TeeMsg_ActionPrintHint        := 'Prikaûi pregled grafikona';
+  TeeMsg_ActionPrintHint        := 'Prika—õi pregled grafikona';
   TeeMsg_ActionPrint            := 'Is&pis...';
-  TeeMsg_ActionAxesHint         := 'Prikaûi / Sakrij osi';
+  TeeMsg_ActionAxesHint         := 'Prika—õi / Sakrij osi';
   TeeMsg_ActionAxes             := '&Osi';
-  TeeMsg_ActionGridsHint        := 'Prikaûi / Sakrij linije';
+  TeeMsg_ActionGridsHint        := 'Prika—õi / Sakrij linije';
   TeeMsg_ActionGrids            := '&Linije';
-  TeeMsg_ActionLegendHint       := 'Prikaûi / Sakrij legendu';
+  TeeMsg_ActionLegendHint       := 'Prika—õi / Sakrij legendu';
   TeeMsg_ActionLegend           := 'Le&genda';
   TeeMsg_ActionSeriesEditHint   := 'Uredi Serije';
-  TeeMsg_ActionSeriesMarksHint  := 'Prikaûi / Sakrij oznake serija';
+  TeeMsg_ActionSeriesMarksHint  := 'Prika—õi / Sakrij oznake serija';
   TeeMsg_ActionSeriesMarks      := 'Oz&nake';
   TeeMsg_ActionSaveHint         := 'Snimi grafikon';
   TeeMsg_ActionSave             := '&Snimi...';
@@ -487,11 +487,11 @@ begin
   TeeMsg_NoHigh                 := 'Nema visokog';
   TeeMsg_NoLow                  := 'Nema niskog';
   TeeMsg_ColorRange             := 'Opseg boja';
-  TeeMsg_WireFrame              := 'éiËani prikaz';
-  TeeMsg_DotFrame               := 'ToËkasti prikaz';
-  TeeMsg_Positions              := 'Poloûaji';
+  TeeMsg_WireFrame              := '–ãi–∏ani prikaz';
+  TeeMsg_DotFrame               := 'To–∏kasti prikaz';
+  TeeMsg_Positions              := 'Polo—õaji';
   TeeMsg_NoGrid                 := 'Nema tablica';
-  TeeMsg_NoPoint                := 'Nema toËke';
+  TeeMsg_NoPoint                := 'Nema to–∏ke';
   TeeMsg_NoLine                 := 'Nema linije';
   TeeMsg_Labels                 := 'Oznake';
   TeeMsg_NoCircle               := 'Nema kruga';
@@ -511,12 +511,12 @@ begin
   TeeMsg_FunnelWithin         := 'Unutar kvote';
   TeeMsg_FunnelBelow          := 'Ispod kvote';
   TeeMsg_CalendarSeries       := 'Kalendar';
-  TeeMsg_DeltaPointSeries     := 'DeltaToËka';
-  TeeMsg_ImagePointSeries     := 'SlikaToËka';
+  TeeMsg_DeltaPointSeries     := 'DeltaTo–∏ka';
+  TeeMsg_ImagePointSeries     := 'SlikaTo–∏ka';
   TeeMsg_ImageBarSeries       := 'SlikaStupac';
-  TeeMsg_SeriesTextFieldZero  := 'Tekst serije: Indeks polja treba biti veÊi od nule.';
+  TeeMsg_SeriesTextFieldZero  := 'Tekst serije: Indeks polja treba biti ve–∂i od nule.';
 
-  TeeMsg_Origin               := 'PoËetak';
+  TeeMsg_Origin               := 'Po–∏etak';
   TeeMsg_Transparency         := 'Prozirnost';
   TeeMsg_Box                  := 'Kutija';
   TeeMsg_ExtrOut              := 'Ekstra Izlaz';
@@ -524,7 +524,7 @@ begin
   TeeMsg_PageNumber           := 'Broj strane';
   TeeMsg_TextFile             := 'Tekstualna datoteka';
 
-  TeeMsg_DragPoint            := 'Pomakni toËku';
+  TeeMsg_DragPoint            := 'Pomakni to–∏ku';
   TeeMsg_OpportunityValues    := 'Vrijednosti prilike';
   TeeMsg_QuoteValues          := 'Vrijednosti navoda';
 end;
@@ -538,7 +538,7 @@ begin
 
 'LABELS=Oznake'+NewLine+
 'DATASET=Skup podataka'+NewLine+
-'ALL RIGHTS RESERVED.=Sva prava zadrûana.'+NewLine+
+'ALL RIGHTS RESERVED.=Sva prava zadr—õana.'+NewLine+
 'APPLY=Prijmeni'+NewLine+
 'CLOSE=Zatvori'+NewLine+
 'OK=OK'+NewLine+
@@ -547,26 +547,26 @@ begin
 'TEXT=Tekst'+NewLine+
 'GRADIENT=Preljev'+NewLine+
 'SHADOW=Sjena'+NewLine+
-'POSITION=Poloûaj'+NewLine+
+'POSITION=Polo—õaj'+NewLine+
 'LEFT=Lijevo'+NewLine+
 'TOP=Gore'+NewLine+
-'CUSTOM=KorisniËki'+NewLine+
+'CUSTOM=Korisni–∏ki'+NewLine+
 'PEN=Olovka'+NewLine+
 'PATTERN=Uzorak'+NewLine+
-'SIZE=VeliËina'+NewLine+
+'SIZE=Veli–∏ina'+NewLine+
 'BEVEL=Reljefni rub'+NewLine+
 'INVERTED=Obrnuto'+NewLine+
 'INVERTED SCROLL=Obrnuto skrolanje'+NewLine+
 'BORDER=Okvir'+NewLine+
-'ORIGIN=Ishodiöte'+NewLine+
-'USE ORIGIN=Koristi ishodiöte'+NewLine+
-'AREA LINES=Linije podruËja'+NewLine+
-'AREA=PodruËje'+NewLine+
+'ORIGIN=Ishodi—ôte'+NewLine+
+'USE ORIGIN=Koristi ishodi—ôte'+NewLine+
+'AREA LINES=Linije podru–∏ja'+NewLine+
+'AREA=Podru–∏je'+NewLine+
 'COLOR=Boja'+NewLine+
 'SERIES=Serija'+NewLine+
 'SUM=Zbroj'+NewLine+
 'DAY=Dan'+NewLine+
-'QUARTER=TromjeseËje'+NewLine+
+'QUARTER=Tromjese–∏je'+NewLine+
 '(MAX)=(max)'+NewLine+
 '(MIN)=(min)'+NewLine+
 'VISIBLE=Vidljivo'+NewLine+
@@ -583,7 +583,7 @@ begin
 'PERCENT TOTAL=Ukupni postotak'+NewLine+
 'MSEC.=msec.'+NewLine+
 'SUBTRACT=Oduzmi'+NewLine+
-'MULTIPLY=Pomnoûi'+NewLine+
+'MULTIPLY=Pomno—õi'+NewLine+
 'DIVIDE=Podijeli'+NewLine+
 'STAIRS=Zvijezde'+NewLine+
 'MOMENTUM=Moment'+NewLine+
@@ -591,9 +591,9 @@ begin
 'XML=XML'+NewLine+
 'HTML TABLE=HTML Tablica'+NewLine+
 'EXCEL=Excel'+NewLine+
-'NONE=Niöta'+NewLine+
-'(NONE)=(Niöta)'+NewLine+
-'WIDTH=äirina'+NewLine+
+'NONE=Ni—ôta'+NewLine+
+'(NONE)=(Ni—ôta)'+NewLine+
+'WIDTH=–âirina'+NewLine+
 'HEIGHT=Visina'+NewLine+
 'COLOR EACH=Oboji svako'+NewLine+
 'STACK=Stog'+NewLine+
@@ -609,10 +609,10 @@ begin
 'JOIN=Unija'+NewLine+
 'AXIS INCREMENT=Prirast osi'+NewLine+
 'AXIS MAXIMUM AND MINIMUM=Minimum i maksimum osi'+NewLine+
-'% BAR WIDTH=% öirine stupca'+NewLine+
+'% BAR WIDTH=% —ôirine stupca'+NewLine+
 '% BAR OFFSET=% pomaka stupca'+NewLine+
-'BAR SIDE MARGINS=BoËne margine stupca'+NewLine+
-'AUTO MARK POSITION=Poloûaj aut. oznaka'+NewLine+
+'BAR SIDE MARGINS=Bo–∏ne margine stupca'+NewLine+
+'AUTO MARK POSITION=Polo—õaj aut. oznaka'+NewLine+
 'DARK BAR 3D SIDES=Tamne strane 3D stupca'+NewLine+
 'MONOCHROME=Crno/bijelo'+NewLine+
 'COLORS=Boje'+NewLine+
@@ -627,16 +627,16 @@ begin
 'LINES=Linije'+NewLine+
 'UPPERCASE=Velika slova'+NewLine+
 'STICK=Palica'+NewLine+
-'CANDLE WIDTH=äirina svijeÊe'+NewLine+
+'CANDLE WIDTH=–âirina svije–∂e'+NewLine+
 'BAR=Stupac'+NewLine+
 'OPEN CLOSE=Otvoreno/zatvoreno'+NewLine+
 'DRAW 3D=Crtaj 3D'+NewLine+
 'DARK 3D=Tamno 3D'+NewLine+
-'SHOW OPEN=Prikaûi otvoreno'+NewLine+
-'SHOW CLOSE=Prikaûi zatvoreno'+NewLine+
+'SHOW OPEN=Prika—õi otvoreno'+NewLine+
+'SHOW CLOSE=Prika—õi zatvoreno'+NewLine+
 'UP CLOSE=Zatvoreno gore'+NewLine+
 'DOWN CLOSE=Zatvoreno dolje'+NewLine+
-'CIRCLED=Kruûno'+NewLine+
+'CIRCLED=Kru—õno'+NewLine+
 'CIRCLE=Krug'+NewLine+
 '3 DIMENSIONS=3 dimenzije'+NewLine+
 'ROTATION=Rotacija'+NewLine+
@@ -654,14 +654,14 @@ begin
 'RANGE=Opseg'+NewLine+
 'PALETTE=Paleta'+NewLine+
 'STEPS=Koraci'+NewLine+
-'GRID=Mreûa'+NewLine+
-'GRID SIZE=VeliËina mreûe'+NewLine+
-'ALLOW DRAG=Dozvoli povlaËenje'+NewLine+
+'GRID=Mre—õa'+NewLine+
+'GRID SIZE=Veli–∏ina mre—õe'+NewLine+
+'ALLOW DRAG=Dozvoli povla–∏enje'+NewLine+
 'AUTOMATIC=Automatski'+NewLine+
 'LEVEL=Razina'+NewLine+
-'LEVELS POSITION=Poloûaji razina'+NewLine+
+'LEVELS POSITION=Polo—õaji razina'+NewLine+
 'SNAP=Prisloni'+NewLine+
-'FOLLOW MOUSE=Slijedi miöa'+NewLine+
+'FOLLOW MOUSE=Slijedi mi—ôa'+NewLine+
 'TRANSPARENT=Prozirno'+NewLine+
 'ROUND FRAME=Zaobljeni okvir'+NewLine+
 'FRAME=Okvir'+NewLine+
@@ -673,19 +673,19 @@ begin
 'DATASOURCE=Izvor podataka'+NewLine+
 'AVAILABLE=Dostupno'+NewLine+
 'SELECTED=Odabrana'+NewLine+
-'CALC=IzraËunaj'+NewLine+
+'CALC=Izra–∏unaj'+NewLine+
 'GROUP BY=Grupiraj po'+NewLine+
 'OF=od'+NewLine+
 'HOLE %=Rupa %'+NewLine+
 'RESET POSITIONS=Resetiraj poziciju'+NewLine+
-'MOUSE BUTTON=Tipke miöa'+NewLine+
-'ENABLE DRAWING=UkljuËi crtanje'+NewLine+
-'ENABLE SELECT=UkljuËi odabiranje'+NewLine+
+'MOUSE BUTTON=Tipke mi—ôa'+NewLine+
+'ENABLE DRAWING=Uklju–∏i crtanje'+NewLine+
+'ENABLE SELECT=Uklju–∏i odabiranje'+NewLine+
 'ORTHOGONAL=Pravokutno'+NewLine+
 'ANGLE=Ugao'+NewLine+
-'ZOOM TEXT=UveÊanje teksta'+NewLine+
+'ZOOM TEXT=Uve–∂anje teksta'+NewLine+
 'PERSPECTIVE=Perspektiva'+NewLine+
-'ZOOM=UveÊanje'+NewLine+
+'ZOOM=Uve–∂anje'+NewLine+
 'ELEVATION=Elevacija'+NewLine+
 'BEHIND=Iza'+NewLine+
 'AXES=Osi'+NewLine+
@@ -696,27 +696,27 @@ begin
 'CENTERED=Centrirano'+NewLine+
 'CENTER=Centar'+NewLine+
 'PATTERN COLOR EDITOR=Editor uzoraka'+NewLine+
-'START VALUE=PoËetna vrijednost'+NewLine+
+'START VALUE=Po–∏etna vrijednost'+NewLine+
 'END VALUE=Krajnja vrijednost'+NewLine+
-'COLOR MODE=Reûim boje'+NewLine+
-'LINE MODE=Reûim linije'+NewLine+
+'COLOR MODE=Re—õim boje'+NewLine+
+'LINE MODE=Re—õim linije'+NewLine+
 'HEIGHT 3D=Visina 3D'+NewLine+
 'OUTLINE=Obrub'+NewLine+
 'PRINT PREVIEW=Pretpregled ispisa'+NewLine+
 'ANIMATED=Animirano'+NewLine+
 'ALLOW=Dozvoli'+NewLine+
 'DASH=Crtica'+NewLine+
-'DOT=ToËka'+NewLine+
-'DASH DOT DOT=Crtica toËka toËka'+NewLine+
+'DOT=To–∏ka'+NewLine+
+'DASH DOT DOT=Crtica to–∏ka to–∏ka'+NewLine+
 'PALE=Blijedo'+NewLine+
-'STRONG=Snaûno'+NewLine+
-'WIDTH UNITS=Jedinice öirine'+NewLine+
-'FOOT=Podnoûje'+NewLine+
-'SUBFOOT=Pot-podnoûje'+NewLine+
+'STRONG=Sna—õno'+NewLine+
+'WIDTH UNITS=Jedinice —ôirine'+NewLine+
+'FOOT=Podno—õje'+NewLine+
+'SUBFOOT=Pot-podno—õje'+NewLine+
 'SUBTITLE=Podnaslov'+NewLine+
 'LEGEND=Legenda'+NewLine+
 'COLON=Kolona'+NewLine+
-'AXIS ORIGIN=PoËetak osi'+NewLine+
+'AXIS ORIGIN=Po–∏etak osi'+NewLine+
 'UNITS=Jedinice'+NewLine+
 'PYRAMID=Piramida'+NewLine+
 'DIAMOND=Romb'+NewLine+
@@ -725,8 +725,8 @@ begin
 'STAR=Zvijezda'+NewLine+
 'SQUARE=Kvadrat'+NewLine+
 'DOWN TRIANGLE=Trokut dolje'+NewLine+
-'SMALL DOT=Mala toËka'+NewLine+
-'LOAD=UËitaj'+NewLine+
+'SMALL DOT=Mala to–∏ka'+NewLine+
+'LOAD=U–∏itaj'+NewLine+
 'FILE=Datoteka'+NewLine+
 'RECTANGLE=Pravokutnik'+NewLine+
 'HEADER=Zaglavlje'+NewLine+
@@ -734,16 +734,16 @@ begin
 'ONE HOUR=Jedan sat'+NewLine+
 'ONE YEAR=Jedna godina'+NewLine+
 'ELLIPSE=Elipsa'+NewLine+
-'CONE=Stoûac'+NewLine+
+'CONE=Sto—õac'+NewLine+
 'ARROW=Strelica'+NewLine+
 'CYLLINDER=Valjak'+NewLine+
 'TIME=Vrijeme'+NewLine+
-'BRUSH=»etka'+NewLine+
+'BRUSH=–òetka'+NewLine+
 'LINE=Linija'+NewLine+
 'VERTICAL LINE=Vertikalna linija'+NewLine+
 'AXIS ARROWS=Strelice osi'+NewLine+
-'MARK TIPS=OznaËi vrhove'+NewLine+
-'DASH DOT=Crtica toËka'+NewLine+
+'MARK TIPS=Ozna–∏i vrhove'+NewLine+
+'DASH DOT=Crtica to–∏ka'+NewLine+
 'COLOR BAND=Obojena vrpca'+NewLine+
 'COLOR LINE=Obojena linija'+NewLine+
 'INVERT. TRIANGLE=Obrn. trokut'+NewLine+
@@ -751,9 +751,9 @@ begin
 'INVERTED PYRAMID=Obrnuta piramida'+NewLine+
 'SERIES DATASOURCE TEXT EDITOR=Tekstualni editor izvora podataka serije'+NewLine+
 'SOLID=Ispunjeno'+NewLine+
-'WIREFRAME=éiËano'+NewLine+
-'DOTFRAME=ToËkasto'+NewLine+
-'SIDE BRUSH=BoËna Ëetka'+NewLine+
+'WIREFRAME=–ãi–∏ano'+NewLine+
+'DOTFRAME=To–∏kasto'+NewLine+
+'SIDE BRUSH=Bo–∏na –∏etka'+NewLine+
 'SIDE=Strana'+NewLine+
 'SIDE ALL=Sve strane'+NewLine+
 'ROTATE=Rotiraj'+NewLine+
@@ -761,33 +761,33 @@ begin
 'CHART TOOLS GALLERY=Galerija alata grafikona'+NewLine+
 'ADD=Dodaj'+NewLine+
 'BORDER EDITOR=Editor okvira'+NewLine+
-'DRAWING MODE=Reûim crtanja'+NewLine+
+'DRAWING MODE=Re—õim crtanja'+NewLine+
 'CLOSE CIRCLE=Zatvoreni krug'+NewLine+
 'PICTURE=Slika'+NewLine+
 'NATIVE=Prirodno'+NewLine+
 'DATA=Podaci'+NewLine+
-'KEEP ASPECT RATIO=SaËuvaj proporcije'+NewLine+
+'KEEP ASPECT RATIO=Sa–∏uvaj proporcije'+NewLine+
 'COPY=Kopiraj'+NewLine+
 'SAVE=Snimi'+NewLine+
-'SEND=Poöalji'+NewLine+
-'INCLUDE SERIES DATA=UkljuËi podatke serije'+NewLine+
-'FILE SIZE=VeliËina datoteke'+NewLine+
-'INCLUDE=UkljuËi'+NewLine+
-'POINT INDEX=Indeks toËke'+NewLine+
-'POINT LABELS=Oznaka toËke'+NewLine+
-'DELIMITER=GraniËnik'+NewLine+
+'SEND=Po—ôalji'+NewLine+
+'INCLUDE SERIES DATA=Uklju–∏i podatke serije'+NewLine+
+'FILE SIZE=Veli–∏ina datoteke'+NewLine+
+'INCLUDE=Uklju–∏i'+NewLine+
+'POINT INDEX=Indeks to–∏ke'+NewLine+
+'POINT LABELS=Oznaka to–∏ke'+NewLine+
+'DELIMITER=Grani–∏nik'+NewLine+
 'DEPTH=Dubina'+NewLine+
 'COMPRESSION LEVEL=Razina kompresije'+NewLine+
 'COMPRESSION=Kompresija'+NewLine+
 'PATTERNS=Uzorci'+NewLine+
 'LABEL=Oznaka'+NewLine+
 'GROUP SLICES=Grupiraj komada'+NewLine+
-'EXPLODE BIGGEST=Izdvoji najveÊi'+NewLine+
+'EXPLODE BIGGEST=Izdvoji najve–∂i'+NewLine+
 'TOTAL ANGLE=Ukupan kut'+NewLine+
-'HORIZ. SIZE=Horiz. veliËina'+NewLine+
-'VERT. SIZE=Vert. veliËina'+NewLine+
+'HORIZ. SIZE=Horiz. veli–∏ina'+NewLine+
+'VERT. SIZE=Vert. veli–∏ina'+NewLine+
 'SHAPES=Oblici'+NewLine+
-'INFLATE MARGINS=UveÊaj margine'+NewLine+
+'INFLATE MARGINS=Uve–∂aj margine'+NewLine+
 'QUALITY=Kvaliteta'+NewLine+
 'SPEED=Brzina'+NewLine+
 '% QUALITY=% Kvalitete'+NewLine+
@@ -799,17 +799,17 @@ begin
 'LOW=Nisko'+NewLine+
 'DATABASE CHART=Grafikon baze podataka'+NewLine+
 'NON DATABASE CHART=Grafikon bez baze podataka'+NewLine+
-'HELP=PomoÊ'+NewLine+
+'HELP=Pomo–∂'+NewLine+
 'NEXT >=Naprijed >'+NewLine+
 '< BACK=< Natrag'+NewLine+
-'TEECHART WIZARD=TeeChart Ëarobnjak'+NewLine+
+'TEECHART WIZARD=TeeChart –∏arobnjak'+NewLine+
 'PERCENT=Postotak'+NewLine+
-'PIXELS=ToËke'+NewLine+
-'ERROR WIDTH=äirina greöke'+NewLine+
-'ENHANCED=Poboljöano'+NewLine+
+'PIXELS=To–∏ke'+NewLine+
+'ERROR WIDTH=–âirina gre—ôke'+NewLine+
+'ENHANCED=Pobolj—ôano'+NewLine+
 'VISIBLE WALLS=Vidljivi zidovi'+NewLine+
 'ACTIVE=Aktivno'+NewLine+
-'DELETE=Briöi'+NewLine+
+'DELETE=Bri—ôi'+NewLine+
 'ALIGNMENT=Poravnanje'+NewLine+
 'ADJUST FRAME=Prilagodi okvir'+NewLine+
 'HORIZONTAL=Horizontalno'+NewLine+
@@ -829,49 +829,49 @@ begin
 'BELOW=Ispod'+NewLine+
 'Dif. Limit=Raz. limita'+NewLine+
 'WITHIN=iz'+NewLine+
-'EXTENDED=Proöireno'+NewLine+
+'EXTENDED=Pro—ôireno'+NewLine+
 'STANDARD=Standardno'+NewLine+
 'STATS=Statistika'+NewLine+
 'FINANCIAL=Financijsko'+NewLine+
 'OTHER=Ostalo'+NewLine+
 'TEECHART GALLERY=TeeChart galerija'+NewLine+
-'CONNECTING LINES=PovezujuÊe linije'+NewLine+
+'CONNECTING LINES=Povezuju–∂e linije'+NewLine+
 'REDUCTION=Smanjenje'+NewLine+
 'LIGHT=Svjetlo'+NewLine+
 'INTENSITY=Intenzitet'+NewLine+
 'FONT OUTLINES=Obrub pisma'+NewLine+
-'SMOOTH SHADING=Glatko sjenËenje'+NewLine+
+'SMOOTH SHADING=Glatko sjen–∏enje'+NewLine+
 'AMBIENT LIGHT=Svjetlo okoline'+NewLine+
-'MOUSE ACTION=Akcija miöa'+NewLine+
+'MOUSE ACTION=Akcija mi—ôa'+NewLine+
 'CLOCKWISE=U smjeru kazaljke'+NewLine+
 'ANGLE INCREMENT=Prirast kuta'+NewLine+
 'RADIUS INCREMENT=Prirast polumjera'+NewLine+
-'PRINTER=PisaË'+NewLine+
-'SETUP=Podeöavanje'+NewLine+
+'PRINTER=Pisa–∏'+NewLine+
+'SETUP=Pode—ôavanje'+NewLine+
 'ORIENTATION=Orijentacija'+NewLine+
 'PORTRAIT=Portret'+NewLine+
 'LANDSCAPE=Krajolik'+NewLine+
 'MARGINS (%)=Margine (%)'+NewLine+
 'MARGINS=Margine'+NewLine+
 'DETAIL=Detalji'+NewLine+
-'MORE=Viöe'+NewLine+
+'MORE=Vi—ôe'+NewLine+
 'PROPORTIONAL=Proporcionalno'+NewLine+
 'VIEW MARGINS=Pogledaj margine'+NewLine+
 'RESET MARGINS=Resetiraj margine'+NewLine+
-'PRINT=Ispiöi'+NewLine+
+'PRINT=Ispi—ôi'+NewLine+
 'TEEPREVIEW EDITOR=Editor Tee predpregleda'+NewLine+
 'ALLOW MOVE=Dozvoli pomicanje'+NewLine+
-'ALLOW RESIZE=Dozvoli promjenu veliËine'+NewLine+
-'SHOW IMAGE=Prikaûi sliku'+NewLine+
+'ALLOW RESIZE=Dozvoli promjenu veli–∏ine'+NewLine+
+'SHOW IMAGE=Prika—õi sliku'+NewLine+
 'DRAG IMAGE=Pomakni sliku'+NewLine+
 'AS BITMAP=kao bitmapa'+NewLine+
-'SIZE %=VeliËina %'+NewLine+
+'SIZE %=Veli–∏ina %'+NewLine+
 'FIELDS=Polja'+NewLine+
 'SOURCE=Izvor'+NewLine+
 'SEPARATOR=Separator'+NewLine+
 'NUMBER OF HEADER LINES=Broj linija zaglavlja'+NewLine+
 'COMMA=Zarez'+NewLine+
-'EDITING=Ureivanje'+NewLine+
+'EDITING=Ure—Äivanje'+NewLine+
 'TAB=Tabulator'+NewLine+
 'SPACE=Razmak'+NewLine+
 'ROUND RECTANGLE=Zaobljeni pravokutnik'+NewLine+
@@ -881,52 +881,52 @@ begin
 'R PEN=R olovka'+NewLine+
 'C LABELS=C oznake'+NewLine+
 'R LABELS=R oznake'+NewLine+
-'MULTIPLE BAR=Viöestruki stupac'+NewLine+
-'MULTIPLE AREAS=Viöestruko podruËje'+NewLine+
+'MULTIPLE BAR=Vi—ôestruki stupac'+NewLine+
+'MULTIPLE AREAS=Vi—ôestruko podru–∏je'+NewLine+
 'STACK GROUP=Grupa stoga'+NewLine+
 'BOTH=Oba'+NewLine+
 'BACK DIAGONAL=Dijagonalno nazad'+NewLine+
 'B.DIAGONAL=Dijag. nazad'+NewLine+
-'DIAG.CROSS=Diag. kriû'+NewLine+
+'DIAG.CROSS=Diag. kri—õ'+NewLine+
 'WHISKER=Brkovi'+NewLine+
-'CROSS=Kriû'+NewLine+
-'DIAGONAL CROSS=Dijagonalni kriû'+NewLine+
+'CROSS=Kri—õ'+NewLine+
+'DIAGONAL CROSS=Dijagonalni kri—õ'+NewLine+
 'LEFT RIGHT=Lijevo desno'+NewLine+
 'RIGHT LEFT=Desno lijevo'+NewLine+
 'FROM CENTER=Iz centra'+NewLine+
 'FROM TOP LEFT=Iz gornjeg lijevog ugla'+NewLine+
 'FROM BOTTOM LEFT=Iz donjeg lijevog ugla'+NewLine+
-'SHOW WEEKDAYS=Prikaûi radne dane'+NewLine+
-'SHOW MONTHS=Prikaûi mjesece'+NewLine+
-'SHOW PREVIOUS BUTTON=Prikaûi prethodnu tipku'+NewLine+
-'SHOW NEXT BUTTON=Prikaûi sljedeÊu tipku'+NewLine+
+'SHOW WEEKDAYS=Prika—õi radne dane'+NewLine+
+'SHOW MONTHS=Prika—õi mjesece'+NewLine+
+'SHOW PREVIOUS BUTTON=Prika—õi prethodnu tipku'+NewLine+
+'SHOW NEXT BUTTON=Prika—õi sljede–∂u tipku'+NewLine+
 'TRAILING DAYS=Preostali dani'+NewLine+
-'SHOW TODAY=Prikaûi danas'+NewLine+
+'SHOW TODAY=Prika—õi danas'+NewLine+
 'TRAILING=Preostali'+NewLine+
-'LOWERED=Sniûeno'+NewLine+
-'RAISED=Poviöeno'+NewLine+
+'LOWERED=Sni—õeno'+NewLine+
+'RAISED=Povi—ôeno'+NewLine+
 'HORIZ. OFFSET=Horiz. pomak'+NewLine+
 'VERT. OFFSET=Vert. pomak'+NewLine+
 'INNER=Unutra'+NewLine+
-'LEN=Duûina'+NewLine+
+'LEN=Du—õina'+NewLine+
 'AT LABELS ONLY=Samo na oznakama'+NewLine+
 'MAXIMUM=Maksimum'+NewLine+
 'MINIMUM=Minimum'+NewLine+
 'CHANGE=Promijeni'+NewLine+
 'LOGARITHMIC=Logaritamski'+NewLine+
 'LOG BASE=Baza log.'+NewLine+
-'DESIRED INCREMENT=éeljeni prirast'+NewLine+
+'DESIRED INCREMENT=–ãeljeni prirast'+NewLine+
 '(INCREMENT)=(Prirast)'+NewLine+
-'MULTI-LINE=Viöestruko-linijski'+NewLine+
-'MULTI LINE=Viöestruka linija'+NewLine+
-'RESIZE CHART=Promijeni veliËinu grafikona'+NewLine+
+'MULTI-LINE=Vi—ôestruko-linijski'+NewLine+
+'MULTI LINE=Vi—ôestruka linija'+NewLine+
+'RESIZE CHART=Promijeni veli–∏inu grafikona'+NewLine+
 'X AND PERCENT=X i postotak'+NewLine+
 'X AND VALUE=X i vrijednost'+NewLine+
 'RIGHT PERCENT=Desni postotak'+NewLine+
 'LEFT PERCENT=Lijevi postotak'+NewLine+
 'LEFT VALUE=Lijeva vrijednost'+NewLine+
 'RIGHT VALUE=Desna vrijednost'+NewLine+
-'PLAIN=»ist'+NewLine+
+'PLAIN=–òist'+NewLine+
 'LAST VALUES=Posljednja vrijednost'+NewLine+
 'SERIES VALUES=Vrijednosti serija'+NewLine+
 'SERIES NAMES=Imena serija'+NewLine+
@@ -944,18 +944,18 @@ begin
 'WEEK=Tjedan'+NewLine+
 'WEEKDAY=Radni dan'+NewLine+
 'MARK=Oznaka'+NewLine+ 
-'ROUND FIRST=Zaokruûi prvi'+NewLine+
+'ROUND FIRST=Zaokru—õi prvi'+NewLine+
 'LABEL ON AXIS=Oznaka na osi'+NewLine+
 'COUNT=Broj'+NewLine+
 'POSITION %=Pozicija %'+NewLine+
 'START %=Start %'+NewLine+
 'END %=Kraj %'+NewLine+
 'OTHER SIDE=Druga strana'+NewLine+
-'INTER-CHAR SPACING=Razmak meu znakovima'+NewLine+
+'INTER-CHAR SPACING=Razmak me—Äu znakovima'+NewLine+
 'VERT. SPACING=Vertikalni razmak'+NewLine+
-'POSITION OFFSET %=Pomak poloûaja %'+NewLine+
-'GENERAL=OpÊenito'+NewLine+
-'MANUAL=RuËno'+NewLine+
+'POSITION OFFSET %=Pomak polo—õaja %'+NewLine+
+'GENERAL=Op–∂enito'+NewLine+
+'MANUAL=Ru–∏no'+NewLine+
 'PERSISTENT=Stalno'+NewLine+
 'PANEL=Panel'+NewLine+
 'ALIAS=Alias'+NewLine+
@@ -966,7 +966,7 @@ begin
 'FONT 3D DEPTH=Dubina 3D pisma'+NewLine+
 'NORMAL=Normalno'+NewLine+
 'TEEFONT EDITOR=Editor pisma'+NewLine+
-'CLIP POINTS=ToËke spoja'+NewLine+ //clip=spoj? toËke rezanja?
+'CLIP POINTS=To–∏ke spoja'+NewLine+ //clip=spoj? to–∏ke rezanja?
 'CLIPPED=Spojeno'+NewLine+
 '3D %=3D %'+NewLine+
 'QUANTIZE=Kvantiziraj'+NewLine+
@@ -976,7 +976,7 @@ begin
 'HORIZ. SMALL=Horiz. malo'+NewLine+
 'DIAG. SMALL=Dijag. malo'+NewLine+
 'BACK DIAG. SMALL=Dijag. obrnuto malo'+NewLine+
-'DIAG. CROSS SMALL=Dijag. kriûno malo'+NewLine+
+'DIAG. CROSS SMALL=Dijag. kri—õno malo'+NewLine+
 'MINIMUM PIXELS=Minimalno piksela'+NewLine+
 'ALLOW SCROLL=Dozvoli skrolanje'+NewLine+ 
 'SWAP=Zamijeni'+NewLine+
@@ -987,7 +987,7 @@ begin
 'CHECK BOXES=Check box-ovi'+NewLine+
 'FONT SERIES COLOR=Boja pisma serije'+NewLine+
 'LEGEND STYLE=Stil legende'+NewLine+
-'POINTS PER PAGE=ToËaka po stranici'+NewLine+
+'POINTS PER PAGE=To–∏aka po stranici'+NewLine+
 'SCALE LAST PAGE=Skaliraj zadnju stranicu'+NewLine+
 'CURRENT PAGE LEGEND=Legenda trenutne stranice'+NewLine+
 'BACKGROUND=Pozadina'+NewLine+
@@ -995,15 +995,15 @@ begin
 'STRETCH=Razvuci'+NewLine+
 'TILE=Mozaik'+NewLine+
 'BORDERS=Okviri'+NewLine+
-'CALCULATE EVERY=IzraËunaj svaki'+NewLine+
-'NUMBER OF POINTS=Broj toËaka'+NewLine+
+'CALCULATE EVERY=Izra–∏unaj svaki'+NewLine+
+'NUMBER OF POINTS=Broj to–∏aka'+NewLine+
 'RANGE OF VALUES=Raspon vrijednosti'+NewLine+
 'FIRST=Prvi'+NewLine+
 'LAST=Posljednji'+NewLine+
-'ALL POINTS=Sve toËke'+NewLine+
+'ALL POINTS=Sve to–∏ke'+NewLine+
 'DATA SOURCE=Izvor podataka'+NewLine+
 'WALLS=Zidovi'+NewLine+
-'PAGING=StraniËenje'+NewLine+
+'PAGING=Strani–∏enje'+NewLine+
 'CLONE=Duplikat'+NewLine+
 'TITLES=Naslovi'+NewLine+
 'TOOLS=Alati'+NewLine+
@@ -1014,18 +1014,18 @@ begin
 'SELECT A CHART STYLE=Izaberi stil grafikona'+NewLine+
 'SELECT A DATABASE TABLE=Izaberi tablicu baze'+NewLine+
 'TABLE=Tablica'+NewLine+
-'SELECT THE DESIRED FIELDS TO CHART=Izaberi ûeljena polja za grafikon'+NewLine+
+'SELECT THE DESIRED FIELDS TO CHART=Izaberi —õeljena polja za grafikon'+NewLine+
 'SELECT A TEXT LABELS FIELD=Izaberi polje tekstualnih oznaka'+NewLine+
-'CHOOSE THE DESIRED CHART TYPE=Izaberi ûeljeni tip grafikona'+NewLine+
+'CHOOSE THE DESIRED CHART TYPE=Izaberi —õeljeni tip grafikona'+NewLine+
 'CHART PREVIEW=Pretpregled grafikona'+NewLine+
-'SHOW LEGEND=Prikaûi legendu'+NewLine+
-'SHOW MARKS=Prikaûi oznake'+NewLine+
-'FINISH=Zavröi'+NewLine+
-'RANDOM=SluËajno'+NewLine+
+'SHOW LEGEND=Prika—õi legendu'+NewLine+
+'SHOW MARKS=Prika—õi oznake'+NewLine+
+'FINISH=Zavr—ôi'+NewLine+
+'RANDOM=Slu–∏ajno'+NewLine+
 'DRAW EVERY=Crtaj svaki'+NewLine+
 'ARROWS=Strelice'+NewLine+
-'ASCENDING=RastuÊe'+NewLine+
-'DESCENDING=OpadajuÊe'+NewLine+
+'ASCENDING=Rastu–∂e'+NewLine+
+'DESCENDING=Opadaju–∂e'+NewLine+
 'VERTICAL AXIS=Vertikalna os'+NewLine+
 'DATETIME=DatumSat'+NewLine+
 'TOP AND BOTTOM=Gornji i donji'+NewLine+
@@ -1033,7 +1033,7 @@ begin
 'PERCENTS=Postoci'+NewLine+
 'VALUES=Vrijednosti'+NewLine+
 'FORMATS=Formati'+NewLine+
-'SHOW IN LEGEND=Prikaûi u legendi'+NewLine+
+'SHOW IN LEGEND=Prika—õi u legendi'+NewLine+
 'SORT=Redoslijed'+NewLine+
 'MARKS=Oznake'+NewLine+
 'BEVEL INNER=Unutarnji reljefni rub'+NewLine+
@@ -1044,7 +1044,7 @@ begin
 'EXPORT CHART=Izvoz grafikona'+NewLine+
 'BELOW %=Ispod %'+NewLine+
 'BELOW VALUE=Ispod vrijednosti'+NewLine+
-'NEAREST POINT=Najbliûa taËka'+NewLine+
+'NEAREST POINT=Najbli—õa ta–∏ka'+NewLine+
 'DRAG MARKS=Pomakni naslove'+NewLine+
 'TEECHART PRINT PREVIEW=Pretpregled ispisa'+NewLine+
 'X VALUE=Vrijednost X'+NewLine+
@@ -1057,9 +1057,9 @@ begin
 'LEFT BOTTOM=Lijevo dole'+NewLine+
 'RIGHT TOP=Desno gore'+NewLine+
 'RIGHT BOTTOM=Desno dole'+NewLine+
-'EXACT DATE TIME=ToËan DatumSat'+NewLine+
+'EXACT DATE TIME=To–∏an DatumSat'+NewLine+
 'RECT. GRADIENT=Gradijent'+NewLine+
-'CROSS SMALL=Kriûno malo'+NewLine+
+'CROSS SMALL=Kri—õno malo'+NewLine+
 'AVG=Prosjek'+NewLine+
 'FUNCTION=Funkcija'+NewLine+
 'AUTO=Auto'+NewLine+
@@ -1076,7 +1076,7 @@ begin
 'THIRTY MINUTES=Trideset minuta'+NewLine+
 'ONE HOUR=Jedan sat'+NewLine+ //this line also stated 'TWO HOURS', I thought this was in error so I changed it to 'ONE HOUR'. FS.
 'TWO HOURS=Dva sata'+NewLine+
-'SIX HOURS=äest sati'+NewLine+
+'SIX HOURS=–âest sati'+NewLine+
 'TWELVE HOURS=Dvanaest sati'+NewLine+
 'ONE DAY=Jedan dan'+NewLine+
 'TWO DAYS=Dva dana'+NewLine+
@@ -1086,33 +1086,33 @@ begin
 'ONE MONTH=Jedan mjesec'+NewLine+
 'TWO MONTHS=Dva mjeseca'+NewLine+
 'THREE MONTHS=Tri mjeseca'+NewLine+
-'FOUR MONTHS=»etiri mjeseca'+NewLine+
-'SIX MONTHS=äest mjeseci'+NewLine+
+'FOUR MONTHS=–òetiri mjeseca'+NewLine+
+'SIX MONTHS=–âest mjeseci'+NewLine+
 'IRREGULAR=Nepravilno'+NewLine+
 'CLICKABLE=Dopustiti klik'+NewLine+
-'ROUND=Zaokruûiti'+NewLine+
+'ROUND=Zaokru—õiti'+NewLine+
 'FLAT=Ravno'+NewLine+
 'PIE=Torta'+NewLine+
 'HORIZ. BAR=Horiz. stupac'+NewLine+
 'BUBBLE=Balon'+NewLine+
 'SHAPE=Oblik'+NewLine+
-'POINT=ToËka'+NewLine+
+'POINT=To–∏ka'+NewLine+
 'FAST LINE=Brza linija'+NewLine+
-'CANDLE=SvijeÊa'+NewLine+
+'CANDLE=Svije–∂a'+NewLine+
 'VOLUME=Volumen'+NewLine+
 'HORIZ LINE=Horiz. linija'+NewLine+
-'SURFACE=Povröina'+NewLine+
+'SURFACE=Povr—ôina'+NewLine+
 'LEFT AXIS=Lijeva os'+NewLine+
 'RIGHT AXIS=Desna os'+NewLine+
 'TOP AXIS=Gornja os'+NewLine+
 'BOTTOM AXIS=Donja os'+NewLine+
 'CHANGE SERIES TITLE=Promijeni natpise serija'+NewLine+
-'DELETE %S ?=Briöi %s ?'+NewLine+
-'DESIRED %S INCREMENT=éeljeni %s priraötaj'+NewLine+
-'INCORRECT VALUE. REASON: %S=NetoËna vrednost. Razlog: %s'+NewLine+
-'FillSampleValues NumValues must be > 0=Popunjene sluËajne vrijednosti trebaju biti veÊe od 0.'+NewLine+
-'VISIT OUR WEB SITE !=Posjetite naöu Web stranicu!'+NewLine+
-'SHOW PAGE NUMBER=Prikaûi broj stranice'+NewLine+
+'DELETE %S ?=Bri—ôi %s ?'+NewLine+
+'DESIRED %S INCREMENT=–ãeljeni %s prira—ôtaj'+NewLine+
+'INCORRECT VALUE. REASON: %S=Neto–∏na vrednost. Razlog: %s'+NewLine+
+'FillSampleValues NumValues must be > 0=Popunjene slu–∏ajne vrijednosti trebaju biti ve–∂e od 0.'+NewLine+
+'VISIT OUR WEB SITE !=Posjetite na—ôu Web stranicu!'+NewLine+
+'SHOW PAGE NUMBER=Prika—õi broj stranice'+NewLine+
 'PAGE NUMBER=Broj stranice'+NewLine+
 'PAGE %D OF %D=Stranica %d od %d'+NewLine+
 'TEECHART LANGUAGES=TeeChart jezici'+NewLine+
@@ -1123,8 +1123,8 @@ begin
 'DRAW ALL=Iscrtaj sve'+NewLine+
 'TEXT FILE=Tekstualna datoteka'+NewLine+
 'IMAG. SYMBOL=Imag. simbol'+NewLine+
-'DRAG REPAINT=Iscrtavanje povlaËenja'+NewLine+
-'NO LIMIT DRAG=PovlaËenje bez ograniËenja'+NewLine+ 
+'DRAG REPAINT=Iscrtavanje povla–∏enja'+NewLine+
+'NO LIMIT DRAG=Povla–∏enje bez ograni–∏enja'+NewLine+ 
 'PERIOD=Period'+NewLine+
 'UP=Gore'+NewLine+
 'DOWN=Dolje'+NewLine+
@@ -1133,16 +1133,16 @@ begin
 'TEXT ALIGNMENT=Poravnavanje teksta'+NewLine+
 'DISTANCE=Udaljenost'+NewLine+
 'ARROW HEAD=Glava strelice'+NewLine+
-'POINTER=PokazivaË'+NewLine+
+'POINTER=Pokaziva–∏'+NewLine+
 'AVAILABLE LANGUAGES=Dostupni jezici'+NewLine+
-'CALCULATE USING=IzraËunaj koristeÊi'+NewLine+
-'EVERY NUMBER OF POINTS=Svaki broj toËaka'+NewLine+
+'CALCULATE USING=Izra–∏unaj koriste–∂i'+NewLine+
+'EVERY NUMBER OF POINTS=Svaki broj to–∏aka'+NewLine+
 'EVERY RANGE=Svaki raspon'+NewLine+
-'INCLUDE NULL VALUES=UkljuËujuÊi Null vrijednosti'+NewLine+
+'INCLUDE NULL VALUES=Uklju–∏uju–∂i Null vrijednosti'+NewLine+
 'DATE=Datum'+NewLine+
 'ENTER DATE=Unesi datum'+NewLine+
 'ENTER TIME=Unesi vrijeme'+NewLine+
-'BEVEL SIZE=VeliËina reljefnog ruba'+NewLine+
+'BEVEL SIZE=Veli–∏ina reljefnog ruba'+NewLine+
 'CYLINDER=Valjak'+NewLine+
 'DEVIATION=Odstupanje'+NewLine+
 'UPPER=Gornji'+NewLine+
@@ -1153,42 +1153,42 @@ begin
 'FILL 20%=Popuni 20%'+NewLine+
 'FILL 10%=Popuni 10%'+NewLine+
 'ZIG ZAG=Cik-Cak'+NewLine+
-'NOTHING=Niöta'+NewLine+
+'NOTHING=Ni—ôta'+NewLine+
 'LEFT TRIANGLE=Lijevi trokut'+NewLine+
 'RIGHT TRIANGLE=Desni trokut'+NewLine+
 'CONSTANT=Konstanta'+NewLine+
-'SHOW LABELS=Prikaûi oznake'+NewLine+
-'SHOW COLORS=Prikaûi boje'+NewLine+
+'SHOW LABELS=Prika—õi oznake'+NewLine+
+'SHOW COLORS=Prika—õi boje'+NewLine+
 'XYZ SERIES=Serija XYZ'+NewLine+
-'SHOW X VALUES=Prikaûi X vrijednosti'+NewLine+
-'DELETE ROW=Obriöi red'+NewLine+
+'SHOW X VALUES=Prika—õi X vrijednosti'+NewLine+
+'DELETE ROW=Obri—ôi red'+NewLine+
 'VOLUME SERIES=Volumna serija'+NewLine+
 'ACCUMULATE=Akumuliraj'+NewLine+
 'SINGLE=Jednostruko'+NewLine+
-'REMOVE CUSTOM COLORS=Ukloni korisniËke boje'+NewLine+
+'REMOVE CUSTOM COLORS=Ukloni korisni–∏ke boje'+NewLine+
 'STEP=Korak'+NewLine+
 'USE PALETTE MINIMUM=Koristi minimum palete'+NewLine+
 'AXIS MAXIMUM=Maksimum osi'+NewLine+
-'AXIS CENTER=Srediöte osi'+NewLine+
+'AXIS CENTER=Sredi—ôte osi'+NewLine+
 'AXIS MINIMUM=Minimum osi'+NewLine+
-'DAILY (NONE)=Dnevno (niöta)'+NewLine+
+'DAILY (NONE)=Dnevno (ni—ôta)'+NewLine+
 'WEEKLY=Tjedno'+NewLine+
-'MONTHLY=MjeseËno'+NewLine+
-'BI-MONTHLY=DvomjeseËno'+NewLine+
-'QUARTERLY=TromjeseËno'+NewLine+
-'YEARLY=Godiönje'+NewLine+
+'MONTHLY=Mjese–∏no'+NewLine+
+'BI-MONTHLY=Dvomjese–∏no'+NewLine+
+'QUARTERLY=Tromjese–∏no'+NewLine+
+'YEARLY=Godi—ônje'+NewLine+
 'DATETIME PERIOD=DatumSat period'+NewLine+
 'SMOOTH=Glatko'+NewLine+
 'INTERPOLATE=Interpoliraj'+NewLine+
 'START X=Start X'+NewLine+
-'NUM. POINTS=Broj toËaka'+NewLine+
+'NUM. POINTS=Broj to–∏aka'+NewLine+
 'COLOR EACH LINE=Oboji svaku liniju'+NewLine+
 'CASE SENSITIVE=Pazi na velika/mala slova'+NewLine+
 'SORT BY=Sortiraj po'+NewLine+
-'CALCULATION=IzraËun'+NewLine+
+'CALCULATION=Izra–∏un'+NewLine+
 'GROUP=Grupiraj'+NewLine+
-'DRAG STYLE=Stil povlaËenja'+NewLine+
-'WEIGHT=Teûina'+NewLine+
+'DRAG STYLE=Stil povla–∏enja'+NewLine+
+'WEIGHT=Te—õina'+NewLine+
 'EDIT LEGEND=Uredi legendu'+NewLine+
 'IGNORE NULLS=Ignoriraj Null-ove'+NewLine+
 'OFFSET=Pomak'+NewLine+
@@ -1196,19 +1196,19 @@ begin
 'LIGHT 1=Svjetlo 1'+NewLine+
 'LIGHT 2=Svjetlo 2'+NewLine+
 'DRAW STYLE=Stil crtanja'+NewLine+
-'POINTS=ToËke'+NewLine+
+'POINTS=To–∏ke'+NewLine+
 'DEFAULT BORDER=Podrazumijevani okvir'+NewLine+
 'SQUARED=Kvadratno'+NewLine+
 'SEPARATION=Razdvajanje'+NewLine+
 'ROUND BORDER=Zakrivljeni rubovi'+NewLine+
-'NUMBER OF SAMPLE VALUES=Broj sluËajnih vrijednosti'+NewLine+
+'NUMBER OF SAMPLE VALUES=Broj slu–∏ajnih vrijednosti'+NewLine+
 'DIF. LIMIT=Dif. limit'+NewLine+
 'RESIZE PIXELS TOLERANCE=Promijeni toleranciju piksela'+NewLine+
 'FULL REPAINT=Potpuno iscrtavanje'+NewLine+
-'END POINT=Krajnja toËka'+NewLine+
+'END POINT=Krajnja to–∏ka'+NewLine+
 'BAND 1=Traka 1'+NewLine+
 'BAND 2=Traka 2'+NewLine+
-'GRID 3D SERIES=Serija 3D-mreûa'+NewLine+
+'GRID 3D SERIES=Serija 3D-mre—õa'+NewLine+
 'TRANSPOSE NOW=Preuredi odmah'+NewLine+
 'PERIOD 1=Period 1'+NewLine+
 'PERIOD 2=Period 2'+NewLine+
@@ -1216,43 +1216,43 @@ begin
 'HISTOGRAM=Histogram'+NewLine+
 'EXP. LINE=Eksp. linija'+NewLine+
 'MACD=MACD'+NewLine+
-'WEIGHTED=Pridjeljene teûine'+NewLine+
-'WEIGHTED BY INDEX=Pridjeljene teûine po indeksu'+NewLine+
+'WEIGHTED=Pridjeljene te—õine'+NewLine+
+'WEIGHTED BY INDEX=Pridjeljene te—õine po indeksu'+NewLine+
 'DARK BORDER=Tamni rub'+NewLine+
 'PIE SERIES=Serija torta'+NewLine+
 'FOCUS=Fokus'+NewLine+
 'EXPLODE=Razdvoji'+NewLine+
-'BOX SIZE=VeliËina kutije'+NewLine+
+'BOX SIZE=Veli–∏ina kutije'+NewLine+
 'REVERSAL AMOUNT=Inverzna suma'+NewLine+
 'PERCENTAGE=Postotak'+NewLine+
-'COMPLETE R.M.S.=»itav R.M.S.'+NewLine+
+'COMPLETE R.M.S.=–òitav R.M.S.'+NewLine+
 'BUTTON=Tipka'+NewLine+
 'ALL=Sve'+NewLine+
 'START AT MIN. VALUE=Start od min. vrijednosti'+NewLine+
-'EXECUTE !=Izvröi !'+NewLine+
+'EXECUTE !=Izvr—ôi !'+NewLine+
 'WEB URL=Web URL'+NewLine+
 'FACTOR=Faktor'+NewLine+
-'SELF STACK=Naslaûi se'+NewLine+
-'SIDE LINES=BoËne linije'+NewLine+
-'CHART FROM TEMPLATE (*.TEE FILE)=Grafikon po predloöku (*.TEE datoteka)'+NewLine+
-'OPEN TEECHART TEMPLATE FILE FROM=Otvori TeeChart datoteku predloöka iz'+NewLine+
+'SELF STACK=Nasla—õi se'+NewLine+
+'SIDE LINES=Bo–∏ne linije'+NewLine+
+'CHART FROM TEMPLATE (*.TEE FILE)=Grafikon po predlo—ôku (*.TEE datoteka)'+NewLine+
+'OPEN TEECHART TEMPLATE FILE FROM=Otvori TeeChart datoteku predlo—ôka iz'+NewLine+
 'EXPORT DIALOG=Dijalog izvoza'+NewLine+
 'BINARY=Binarno'+NewLine+
-'POINT COLORS=Boje toËaka'+NewLine+
+'POINT COLORS=Boje to–∏aka'+NewLine+
 'OUTLINE GRADIENT=Preljev obruba'+NewLine+
 'CLOSE LOCATION VALUE=Vrijednost bliske lokacije'+NewLine+
 'COMMODITY CHANNEL INDEX=Indeks robnog kanala'+NewLine+
-'CROSS POINTS=ToËke kriûanja'+NewLine+
-'ON BALANCE VOLUME=Na koliËinu bilance'+NewLine+
+'CROSS POINTS=To–∏ke kri—õanja'+NewLine+
+'ON BALANCE VOLUME=Na koli–∏inu bilance'+NewLine+
 'SMOOTHING=Ravnomjernost'+NewLine+ //?
 'TREND=Trend'+NewLine+
-'VOLUME OSCILLATOR=Oscilator koliËine'+NewLine+
+'VOLUME OSCILLATOR=Oscilator koli–∏ine'+NewLine+
 'BALANCE=Bilanca'+NewLine+
 'RADIAL OFFSET=Radijalni pomak'+NewLine+
 'RADIAL=Radijalno'+NewLine+
 'COVER=Pokrij'+NewLine+
-'ARROW WIDTH=äirina strelice'+NewLine+
-'ARROW HEIGHT=Duûina strelice'+NewLine+
+'ARROW WIDTH=–âirina strelice'+NewLine+
+'ARROW HEIGHT=Du—õina strelice'+NewLine+
 'DEFAULT COLOR=Podrazum. boja'+NewLine+
 'VALUE SOURCE=Izvor vrijednosti'
 ;

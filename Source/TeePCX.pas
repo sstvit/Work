@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TeeChart PCX format related functions      }
 {   Copyright (c) 2000-2021 by Steema Software }
 {   Portions Copyright (c) Davie Reed,         }

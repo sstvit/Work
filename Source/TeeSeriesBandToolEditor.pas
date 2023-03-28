@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TSeriesBandTool and Editor Dialog          }
 {   Copyright (c) 2003-2021 by Steema Software }
 {   and Martin Kaul (mkaul@leuze.de)           }

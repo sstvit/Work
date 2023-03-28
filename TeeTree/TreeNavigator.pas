@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TTree Component Library.                   }
 {   Page Navigator Component.                  }
 {   Copyright (c) 1998-2018 by Steema Software }

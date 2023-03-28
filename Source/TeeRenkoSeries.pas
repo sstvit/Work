@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TeeChart Pro Charting Library              }
 {  Renko Financial Series                     }
 {  Copyright (c) 2007-2021 by Marjan Slatinek }
@@ -16,7 +16,7 @@ unit TeeRenkoSeries;
 // which is equivalent to the box size that are always equal in size.
 //
 // Renko charts are always based on the closing prices.
-// Renko bricks are drawn after comparing, that day�s close
+// Renko bricks are drawn after comparing, that day’s close
 // with the previous brick (high or low). A "box size" which determines
 // the minimum price change to show is specified.
 

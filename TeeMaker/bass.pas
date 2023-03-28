@@ -1,4 +1,4 @@
-{
+﻿{
   BASS 2.3 Audio Library, (c) 1999-2007 Ian Luck.
   Please report bugs/suggestions/etc... to bass@un4seen.com
 

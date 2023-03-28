@@ -1,4 +1,4 @@
-unit TeeEqualizerEdit;
+﻿unit TeeEqualizerEdit;
 
 interface
 

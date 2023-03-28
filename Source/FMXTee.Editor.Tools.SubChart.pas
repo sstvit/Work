@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.SubChart;
+﻿unit FMXTee.Editor.Tools.SubChart;
 {$I TeeDefs.inc}
 
 interface

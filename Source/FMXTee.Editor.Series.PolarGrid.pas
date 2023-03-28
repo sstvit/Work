@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.PolarGrid;
+﻿unit FMXTee.Editor.Series.PolarGrid;
 
 interface
 

@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro Charting Library              }
 { IsoSurface (Surface+Color Banding) Series  }
 { Copyright (c) 2006-2021 by Steema Software }

@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {  TeeTree --> QuickReports                    }
 {  Copyright (c) 1996-2018 by Steema Software  }
 {  All Rights Reserved                         }

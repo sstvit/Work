@@ -1,4 +1,4 @@
-unit FMXTee.Editor.General;
+﻿unit FMXTee.Editor.General;
 
 interface
 

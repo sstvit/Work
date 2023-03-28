@@ -1,4 +1,4 @@
-unit TeeLoadError;
+﻿unit TeeLoadError;
 {$I TeeDefs.inc}
 
 interface

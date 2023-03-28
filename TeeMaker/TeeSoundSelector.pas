@@ -1,4 +1,4 @@
-unit TeeSoundSelector;
+﻿unit TeeSoundSelector;
 {$I TeeDefs.inc}
 
 interface

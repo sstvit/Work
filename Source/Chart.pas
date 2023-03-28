@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 {   TCustomChart & TChart Components         }
 { Copyright (c) 1995-2021 by Steema Software }
 {    All Rights Reserved                     }
@@ -1583,7 +1583,7 @@ Procedure UnRegisterTeeTools({$IFNDEF BCB}const{$ENDIF} ATools:Array of TTeeCust
 Procedure RegisterTeeAnimations({$IFNDEF BCB}const{$ENDIF} AAnimations:Array of TTeeCustomAnimationClass);
 Procedure UnRegisterTeeAnimations({$IFNDEF BCB}const{$ENDIF} AAnimations:Array of TTeeCustomAnimationClass);
 
-{ Returns the name of a Series in it�s "gallery" style:
+{ Returns the name of a Series in itґs "gallery" style:
    TLineSeries returns "Line"
    TPieSeries returns "Pie"
    etc.

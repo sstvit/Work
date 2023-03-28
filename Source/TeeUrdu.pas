@@ -1,4 +1,4 @@
-unit TeeUrdu;
+Ôªøunit TeeUrdu;
 {$I TeeDefs.inc}
 
 interface
@@ -28,7 +28,7 @@ uses
 Procedure TeeUrduConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 by Steema Software';
+  TeeMsg_Copyright          :='¬© 1995-2021 by Steema Software';
   TeeMsg_LegendFirstValue   :='Pehli Legend Value zero se bari huni chahiye = > 0'; 
   TeeMsg_LegendColorWidth   :='Legend Color width 0% se bari huni chahiye =  > 0%' ;
   TeeMsg_SeriesSetDataSource:='ParentChart Nahein hai jo Datasource ko validate kare';
@@ -883,7 +883,7 @@ begin
 'X=X'+NewLine+
 'Z=Z'+NewLine+
 'DEPTH=Gherahi'+NewLine+
-'IRREGULAR=Irregul‰r'+NewLine+
+'IRREGULAR=Irregul–¥r'+NewLine+
 'GRID=Jalli'+NewLine+
 'VALUE=Value'+NewLine+
 'ALLOW DRAG=Kheenchne ki ijaazat'+NewLine+
@@ -1475,7 +1475,7 @@ begin
 'MAXIMUM=Ziada se ziada'+NewLine+
 'MINIMUM=Kam se kam'+NewLine+
 'CHANGE=Tabdeel'+NewLine+
-'LOGARITHMIC=LogarÌthmic'+NewLine+
+'LOGARITHMIC=Logar–Ωthmic'+NewLine+
 'LOG BASE=Log base'+NewLine+
 'DESIRED INCREMENT=Passendedah izaafa'+NewLine+
 '(INCREMENT)=(Izaafa)'+NewLine+
@@ -1675,7 +1675,7 @@ begin
 'VISIT OUR WEB SITE !=Hamaari web site pe tashreef layiyee !'+NewLine+
 'SHOW PAGE NUMBER=Saffah number dikhao'+NewLine+
 'PAGE NUMBER=Safah number'+NewLine+
-'PAGE %D OF %D=P·ge %d ki %d'+NewLine+
+'PAGE %D OF %D=P–±ge %d ki %d'+NewLine+
 'TEECHART LANGUAGES=TeeChart ki zubannein '+NewLine+
 'CHOOSE A LANGUAGE=Zubban Muntakhib karo '+NewLine+
 'SELECT ALL=Sara select karo '+NewLine+

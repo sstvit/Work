@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TeeChart LiveBindings DBLink               }
 {  Copyright (c) 2012 by Steema Software      }
 {  All Rights Reserved                        }

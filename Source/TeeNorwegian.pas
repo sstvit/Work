@@ -1,4 +1,4 @@
-unit TeeNorwegian;
+ï»¿unit TeeNorwegian;
 {$I TeeDefs.inc}
 
 interface
@@ -30,19 +30,19 @@ uses
 procedure TeeNorwegianConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 Steema Software';
-  TeeMsg_LegendFirstValue   :='Første Legende verdi må være > 0';
-  TeeMsg_LegendColorWidth   :='Legende, farget rektagelbredde må være > 0%';
-  TeeMsg_SeriesSetDataSource:='Ingen ParentDiagram til å godkjenne DataKilden';
+  TeeMsg_Copyright          :='Â© 1995-2021 Steema Software';
+  TeeMsg_LegendFirstValue   :='FÑˆrste Legende verdi mÐµ vÐ¶re > 0';
+  TeeMsg_LegendColorWidth   :='Legende, farget rektagelbredde mÐµ vÐ¶re > 0%';
+  TeeMsg_SeriesSetDataSource:='Ingen ParentDiagram til Ðµ godkjenne DataKilden';
   TeeMsg_SeriesInvDataSource:='Ingen gyldig DataKilde: %s';
-  TeeMsg_AxisLogDateTime    :='DatoTid akse kan ikke være logaritmisk';
-  TeeMsg_AxisLogNotPositive :='Logaritmisk akse, Min og Maks verdi må være >= 0';
-  TeeMsg_AxisLabelSep       :='Label atskillelse % må være større enn 0';
-  TeeMsg_AxisIncrementNeg   :='Akse økning må være >= 0';
-  TeeMsg_AxisMinMax         :='Akse minimum verdi må være <= maksimum';
-  TeeMsg_AxisMaxMin         :='Akse maksimum verdi må være >= minimum';
-  TeeMsg_AxisLogBase        :='Akse Logaritme Base må være >= 2';
-  TeeMsg_MaxPointsPerPage   :='MaksPunkterPerSide må være >= 0';
+  TeeMsg_AxisLogDateTime    :='DatoTid akse kan ikke vÐ¶re logaritmisk';
+  TeeMsg_AxisLogNotPositive :='Logaritmisk akse, Min og Maks verdi mÐµ vÐ¶re >= 0';
+  TeeMsg_AxisLabelSep       :='Label atskillelse % mÐµ vÐ¶re stÑˆrre enn 0';
+  TeeMsg_AxisIncrementNeg   :='Akse Ñˆkning mÐµ vÐ¶re >= 0';
+  TeeMsg_AxisMinMax         :='Akse minimum verdi mÐµ vÐ¶re <= maksimum';
+  TeeMsg_AxisMaxMin         :='Akse maksimum verdi mÐµ vÐ¶re >= minimum';
+  TeeMsg_AxisLogBase        :='Akse Logaritme Base mÐµ vÐ¶re >= 2';
+  TeeMsg_MaxPointsPerPage   :='MaksPunkterPerSide mÐµ vÐ¶re >= 0';
   TeeMsg_CircularSeries     :='Sammenhengende serie avhengighet er ikke tillat';
 
   TeeMsg_DefaultPercentOf   :='%s av %s';
@@ -52,7 +52,7 @@ begin
   TeeMsg_DefLogValueFormat  :='#.0 "x10" E+0';
   TeeMsg_AxisTitle          :='Akse Tittel';
   TeeMsg_AxisLabels         :='AkseLabler';
-  TeeMsg_RefreshInterval    :='Oppdaterings intervallet må være mellom 0 og 60';
+  TeeMsg_RefreshInterval    :='Oppdaterings intervallet mÐµ vÐ¶re mellom 0 og 60';
   TeeMsg_SeriesParentNoSelf :='Serier.ParentDiagram er ikke meg selv!';
   TeeMsg_GalleryLine        :='Linje';
   TeeMsg_GalleryPoint       :='Punkt';
@@ -61,7 +61,7 @@ begin
   TeeMsg_GalleryHorizBar    :='Hor. Bar';
   TeeMsg_Stack              :='Stabel';
   TeeMsg_GalleryPie         :='Sektor';
-  TeeMsg_GalleryCircled     :='Sirkulær';
+  TeeMsg_GalleryCircled     :='SirkulÐ¶r';
   TeeMsg_GalleryFastLine    :='Fast Linje';
   TeeMsg_GalleryHorizLine   :='Hor. Linje';
 
@@ -113,7 +113,7 @@ begin
   TeeMsg_TopAxis            :='Topp Akse';
   TeeMsg_BottomAxis         :='Bunn Akse';
   TeeMsg_LeftAxis           :='Venstre Akse';
-  TeeMsg_RightAxis          :='Høyre Akse';
+  TeeMsg_RightAxis          :='HÑˆyre Akse';
 
   TeeMsg_SureToDelete       :='Slett %s ?';
   TeeMsg_DateTimeFormat     :='DatoTid For&mat:';
@@ -121,12 +121,12 @@ begin
   TeeMsg_ValuesFormat       :='Verdi For&mat:';
   TeeMsg_Maximum            :='Maksimum';
   TeeMsg_Minimum            :='Minimum';
-  TeeMsg_DesiredIncrement   :='Ønsket %s Økning';
+  TeeMsg_DesiredIncrement   :='Ð¨nsket %s Ð¨kning';
 
   TeeMsg_IncorrectMaxMinValue:='Ugyldig verdi. Begrunnelse: %s';
   TeeMsg_EnterDateTime      :='Angi [Antall Dager] [tt:mm:ss]';
 
-  TeeMsg_SureToApply        :='Tilføy endringer ?';
+  TeeMsg_SureToApply        :='TilfÑˆy endringer ?';
   TeeMsg_SelectedSeries     :='(Valgte Serier)';
   TeeMsg_RefreshData        :='Genoppf&risk Data';
 
@@ -136,7 +136,7 @@ begin
   TeeMsg_FunctionSubtract   :='Subtrahere';
   TeeMsg_FunctionMultiply   :='Multiplisere';
   TeeMsg_FunctionDivide     :='Dividere';
-  TeeMsg_FunctionHigh       :='Høy';
+  TeeMsg_FunctionHigh       :='HÑˆy';
   TeeMsg_FunctionLow        :='Lav';
   TeeMsg_FunctionAverage    :='Gjennomsnitt';
 
@@ -151,7 +151,7 @@ begin
 
   TeeMsg_DefaultFontName    :=TeeMsg_DefaultEngFontName;
 
-  TeeMsg_CheckPointerSize   :='Pointer størrelse må være større enn null';
+  TeeMsg_CheckPointerSize   :='Pointer stÑˆrrelse mÐµ vÐ¶re stÑˆrre enn null';
   TeeMsg_About              :='O&m TeeChart...';
 
   tcAdditional              :='Ekstra';
@@ -166,14 +166,14 @@ begin
 
   TeeMsg_Summary            :='Sammendrag';
 
-  TeeMsg_FunctionPeriod     :='Funksjons Periode må være >= 0';
+  TeeMsg_FunctionPeriod     :='Funksjons Periode mÐµ vÐ¶re >= 0';
 
   TeeMsg_WizardTab          :='Business';
 
   TeeMsg_ClearImage         :='&Rens';
   TeeMsg_BrowseImage        :='Se gjen&nom...';
 
-  TeeMsg_WizardSureToClose  :='Er du sikker på at du vil lukke TeeChart Wizard ?';
+  TeeMsg_WizardSureToClose  :='Er du sikker pÐµ at du vil lukke TeeChart Wizard ?';
   TeeMsg_FieldNotFound      :='Feltet %s eksisterer ikke';
 
   TeeMsg_DepthAxis          :='Akse dybde';
@@ -195,9 +195,9 @@ begin
   TeeMsg_Title              :='Tittel';
   TeeMsg_Foot               :='Bunn';
   TeeMsg_Period             :='Periode';
-  TeeMsg_PeriodRange        :='Periode område';
+  TeeMsg_PeriodRange        :='Periode omrÐµde';
   TeeMsg_CalcPeriod         :='Beregn %s hver:';
-  TeeMsg_SmallDotsPen       :='Små punkter';
+  TeeMsg_SmallDotsPen       :='SmÐµ punkter';
 
   TeeMsg_InvalidTeeFile     :='Ugyldig Diagram i *.'+TeeMsg_TeeExtension+' filen';
   TeeMsg_WrongTeeFileFormat :='Feil *.'+TeeMsg_TeeExtension+' fil-format';
@@ -218,8 +218,8 @@ begin
   TeeMsg_PageOfPages            :='Side %d av %d';
   TeeMsg_FileSize               :='%d bytes';
 
-  TeeMsg_First  :='Første';
-  TeeMsg_Prior  :='Foregående';
+  TeeMsg_First  :='FÑˆrste';
+  TeeMsg_Prior  :='ForegÐµende';
   TeeMsg_Next   :='Neste';
   TeeMsg_Last   :='Siste';
   TeeMsg_Insert :='Sett inn';
@@ -246,7 +246,7 @@ begin
   TeeMsg_Marks     :='Merker';
   TeeMsg_Stairs    :='Trapper';
   TeeMsg_Points    :='Punkter';
-  TeeMsg_Height    :='Høyde';
+  TeeMsg_Height    :='HÑˆyde';
   TeeMsg_Hollow    :='Hul';
   TeeMsg_Point2D   :='2D Punkter';
   TeeMsg_Triangle  :='Trekant';
@@ -262,7 +262,7 @@ begin
   TeeMsg_InvPyramid:='Inv. Pyramide';
   TeeMsg_Sides     :='Sider';
   TeeMsg_SideAll   :='Sidestil Alle';
-  TeeMsg_Patterns  :='Mønstre';
+  TeeMsg_Patterns  :='MÑˆnstre';
   TeeMsg_Exploded  :='Utfold';
   TeeMsg_Shadow    :='Skygge';
   TeeMsg_SemiPie   :='Semi-sektor';
@@ -279,7 +279,7 @@ begin
 
   TeeMsg_SeriesDelete :='Slett Serier: VerdiIndeks %d utenfor lovlig grense (0 til %d).';
 
-  TeeMsg_AskLanguage  :='&Språk...';
+  TeeMsg_AskLanguage  :='&SprÐµk...';
 
   { TeeProCo }
   TeeMsg_GalleryPolar       :='Polar';
@@ -291,7 +291,7 @@ begin
   TeeMsg_GalleryPoint3D     :='Punkter 3D';
   TeeMsg_GalleryRadar       :='Radar';
   TeeMsg_GalleryDonut       :='Smultring';
-  TeeMsg_GalleryCursor      :='Markør';
+  TeeMsg_GalleryCursor      :='MarkÑˆr';
   TeeMsg_GalleryBar3D       :='Bar 3D';
   TeeMsg_GalleryBigCandle   :='Stort Lys';
   TeeMsg_GalleryLinePoint   :='Linje Punkter';
@@ -307,14 +307,14 @@ begin
   TeeMsg_GalleryPyramid     :='Pyramide';
   TeeMsg_GalleryMap         :='Kart';
 
-  TeeMsg_PolyDegreeRange    :='Eksponentene i polynomet må være mellom 1 og 20';
-  TeeMsg_AnswerVectorIndex   :='Svar Vektor indeks må være mellom 1 og %d';
+  TeeMsg_PolyDegreeRange    :='Eksponentene i polynomet mÐµ vÐ¶re mellom 1 og 20';
+  TeeMsg_AnswerVectorIndex   :='Svar Vektor indeks mÐµ vÐ¶re mellom 1 og %d';
   TeeMsg_FittingError        :='Feil ved tilpassning';
-  TeeMsg_PeriodRange         :='Perioden må være >= 0';
-  TeeMsg_ExpAverageWeight    :='ExpGennomsnitt vekt må være mellom 0 og 1';
+  TeeMsg_PeriodRange         :='Perioden mÐµ vÐ¶re >= 0';
+  TeeMsg_ExpAverageWeight    :='ExpGennomsnitt vekt mÐµ vÐ¶re mellom 0 og 1';
   TeeMsg_GalleryErrorBar     :='Feil Bar';
   TeeMsg_GalleryError        :='Feil';
-  TeeMsg_GalleryHighLow      :='Høy-Lav';
+  TeeMsg_GalleryHighLow      :='HÑˆy-Lav';
   TeeMsg_FunctionMomentum    :='Momentum';
   TeeMsg_FunctionMomentumDiv :='Momentum Div';
   TeeMsg_FunctionExpAverage  :='Exp. Gjenms.';
@@ -334,7 +334,7 @@ begin
   TeeMsg_FunctionADX         :='ADX';
 
   TeeMsg_FunctionCount       :='Teller';
-  TeeMsg_LoadChart           :='Åpne TeeChart...';
+  TeeMsg_LoadChart           :='Ð•pne TeeChart...';
   TeeMsg_SaveChart           :='Lagre TeeChart...';
   TeeMsg_TeeFiles            :='TeeChart Pro filer';
 
@@ -350,8 +350,8 @@ begin
   TeeMsg_Test                :='Test...';
 
   TeeMsg_ValuesDate          :='Dato';
-  TeeMsg_ValuesOpen          :='Åpne';
-  TeeMsg_ValuesHigh          :='Høy';
+  TeeMsg_ValuesOpen          :='Ð•pne';
+  TeeMsg_ValuesHigh          :='HÑˆy';
   TeeMsg_ValuesLow           :='Lav';
   TeeMsg_ValuesClose         :='Lukk';
   TeeMsg_ValuesOffset        :='Forskyvning';
@@ -359,7 +359,7 @@ begin
 
   TeeMsg_Grid3D              :='Grid 3D';
 
-  TeeMsg_LowBezierPoints     :='Antall Bezier punkter må være > 1';
+  TeeMsg_LowBezierPoints     :='Antall Bezier punkter mÐµ vÐ¶re > 1';
 
   { TeeCommander component... }
 
@@ -370,8 +370,8 @@ begin
   TeeCommanMsg_Save     :='Lagre';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Rotasjon: %d° Elevasjon: %d°';
-  TeeCommanMsg_Rotate   :='Rotèr';
+  TeeCommanMsg_Rotating :='Rotasjon: %dÂ° Elevasjon: %dÂ°';
+  TeeCommanMsg_Rotate   :='RotÐ¸r';
 
   TeeCommanMsg_Moving   :='Hor. utgangspkt.: %d Vert. utgangspkt.: %d';
   TeeCommanMsg_Move     :='Flytt';
@@ -385,19 +385,19 @@ begin
   TeeCommanMsg_Chart    :='Diagram';
   TeeCommanMsg_Panel    :='Panel';
 
-  TeeCommanMsg_RotateLabel:='Trekk i %s for å Rotere';
-  TeeCommanMsg_MoveLabel  :='Trekk i %s for å Flytte';
-  TeeCommanMsg_ZoomLabel  :='Trekk i %s for å Zoome';
-  TeeCommanMsg_DepthLabel :='Trekk i %s for å endre 3D størrelsen';
+  TeeCommanMsg_RotateLabel:='Trekk i %s for Ðµ Rotere';
+  TeeCommanMsg_MoveLabel  :='Trekk i %s for Ðµ Flytte';
+  TeeCommanMsg_ZoomLabel  :='Trekk i %s for Ðµ Zoome';
+  TeeCommanMsg_DepthLabel :='Trekk i %s for Ðµ endre 3D stÑˆrrelsen';
 
-  TeeCommanMsg_NormalLabel:='Trekk i venstre knapp for å Zoome, høyre for å Scrolle';
-  TeeCommanMsg_NormalPieLabel:='Trekk i et sektor element for å utvide det';
+  TeeCommanMsg_NormalLabel:='Trekk i venstre knapp for Ðµ Zoome, hÑˆyre for Ðµ Scrolle';
+  TeeCommanMsg_NormalPieLabel:='Trekk i et sektor element for Ðµ utvide det';
 
   TeeCommanMsg_PieExploding :='Element: %d Utvidet: %d %%';
 
-  TeeMsg_TriSurfaceLess:='Antallet punkter må være >= 4';
-  TeeMsg_TriSurfaceAllColinear:='Alle colinære data punkter';
-  TeeMsg_TriSurfaceSimilar:='Identiske punkter - Kan ikke utføre';
+  TeeMsg_TriSurfaceLess:='Antallet punkter mÐµ vÐ¶re >= 4';
+  TeeMsg_TriSurfaceAllColinear:='Alle colinÐ¶re data punkter';
+  TeeMsg_TriSurfaceSimilar:='Identiske punkter - Kan ikke utfÑˆre';
   TeeMsg_GalleryTriSurface:='Trekant overfl.';
 
   TeeMsg_AllSeries :='Alle Serier';
@@ -405,12 +405,12 @@ begin
 
   TeeMsg_GalleryFinancial    :='Finansiell';
 
-  TeeMsg_CursorTool    :='Markør';
+  TeeMsg_CursorTool    :='MarkÑˆr';
   TeeMsg_DragMarksTool :='Trekk merker';
   TeeMsg_AxisArrowTool :='Akse-pil';
   TeeMsg_DrawLineTool  :='Tegn Linje';
-  TeeMsg_NearestTool   :='Nærmeste Punkt';
-  TeeMsg_ColorBandTool :='Båndfarge';
+  TeeMsg_NearestTool   :='NÐ¶rmeste Punkt';
+  TeeMsg_ColorBandTool :='BÐµndfarge';
   TeeMsg_ColorLineTool :='Linjefarge';
   TeeMsg_RotateTool    :='Roter';
   TeeMsg_ImageTool     :='Bilde';
@@ -448,13 +448,13 @@ begin
   TeeMsg_ActionSave             :='&Skjul...';
 
   TeeMsg_CandleBar              :='Bar';
-  TeeMsg_CandleNoOpen           :='Ingen Åpne';
+  TeeMsg_CandleNoOpen           :='Ingen Ð•pne';
   TeeMsg_CandleNoClose          :='Ingen Lukket';
   TeeMsg_NoLines                :='Ingen Linjer';
-  TeeMsg_NoHigh                 :='Ingen Høy';
+  TeeMsg_NoHigh                 :='Ingen HÑˆy';
   TeeMsg_NoLow                  :='Ingen Lav';
-  TeeMsg_ColorRange             :='Fargeområde';
-  TeeMsg_WireFrame              :='Tråd ramme';
+  TeeMsg_ColorRange             :='FargeomrÐµde';
+  TeeMsg_WireFrame              :='TrÐµd ramme';
   TeeMsg_DotFrame               :='Prikk ramme';
   TeeMsg_Positions              :='Posisjoner';
   TeeMsg_NoGrid                 :='Ingen Grid';
@@ -497,9 +497,9 @@ begin
   TeeMsg_PDFFilter        :='PDF filer (*.pdf)|*.pdf';
   TeeMsg_AsPS             :='som PostScript';
   TeeMsg_PSFilter         :='PostScript filer (*.eps)|*.eps';
-  TeeMsg_GalleryHorizArea :='Horisontal'#13'Område';
+  TeeMsg_GalleryHorizArea :='Horisontal'#13'OmrÐµde';
   TeeMsg_SelfStack        :='Selv Stable';
-  TeeMsg_DarkPen          :='Mørk Grense';
+  TeeMsg_DarkPen          :='MÑˆrk Grense';
   TeeMsg_SelectFolder     :='Velg mappe for database';
   TeeMsg_BDEAlias         :='&Alias:';
   TeeMsg_ADOConnection    :='&Kobling:';
@@ -512,7 +512,7 @@ begin
   TeeMsg_FunctionCompress     :='Kompresjon';
   TeeMsg_ExtraLegendTool      :='Ekstra Legende';
   TeeMsg_FunctionCLV          :='Lukk Plass'#13'Verdi';
-  TeeMsg_FunctionOBV          :='På Balanse'#13'Volum';
+  TeeMsg_FunctionOBV          :='PÐµ Balanse'#13'Volum';
   TeeMsg_FunctionCCI          :='Vare'#13'Kanal Indeks';
   TeeMsg_FunctionPVO          :='Volum'#13'Oscilloskop';
   TeeMsg_SeriesAnimTool       :='Serie Animasjon';
@@ -521,14 +521,14 @@ begin
   TeeMsg_Down                 :='Ned';
   TeeMsg_GanttTool            :='Gantt Trekke';
   TeeMsg_XMLFile              :='XML fil';
-  TeeMsg_GridBandTool         :='Grid-bånd verktøy';
+  TeeMsg_GridBandTool         :='Grid-bÐµnd verktÑˆy';
   TeeMsg_FunctionPerf         :='Ytelse';
   TeeMsg_GalleryGauge         :='Instrument';
   TeeMsg_GalleryGauges        :='Instrumenter';
   TeeMsg_ValuesVectorEndZ     :='EndeZ';
   TeeMsg_GalleryVector3D      :='Vektor 3D';
   TeeMsg_Gallery3D            :='3D';
-  TeeMsg_GalleryTower         :='Tårn';
+  TeeMsg_GalleryTower         :='TÐµrn';
   TeeMsg_SingleColor          :='Ensfarget';
   TeeMsg_Cover                :='Omslag';
   TeeMsg_Cone                 :='Kjegle';
@@ -550,8 +550,8 @@ begin
 'VISIBLE=Synlig'+NewLine+
 'TOP BOTTOM=Topp Bunn'+NewLine+
 'BOTTOM TOP=Bunn Topp'+NewLine+
-'LEFT RIGHT=Venstre Høyre'+NewLine+
-'RIGHT LEFT=Høyre Venstre'+NewLine+
+'LEFT RIGHT=Venstre HÑˆyre'+NewLine+
+'RIGHT LEFT=HÑˆyre Venstre'+NewLine+
 'FROM CENTER=Fra midten'+NewLine+
 'FROM TOP LEFT=Fra Topp Venstre'+NewLine+
 'FROM BOTTOM LEFT=Fra Bunn Venstre'+NewLine+
@@ -581,14 +581,14 @@ begin
 'CUSTOM=Brukervalg'+NewLine+
 'LEFT TOP=Venstre topp'+NewLine+
 'LEFT BOTTOM=Venstre bunn'+NewLine+
-'RIGHT TOP=Høyre topp'+NewLine+
-'RIGHT BOTTOM=Høyre bunn'+NewLine+
+'RIGHT TOP=HÑˆyre topp'+NewLine+
+'RIGHT BOTTOM=HÑˆyre bunn'+NewLine+
 'MULTIPLE AREAS=Flere Arealer'+NewLine+
 'NONE=Ingen'+NewLine+
 'STACKED=Stablet'+NewLine+
 'STACKED 100%=Stablet 100%'+NewLine+
 'AREA=Areal'+NewLine+
-'PATTERN=Mønster'+NewLine+
+'PATTERN=MÑˆnster'+NewLine+
 'STAIRS=Trapper'+NewLine+
 'SOLID=Solid'+NewLine+
 'CLEAR=Klar'+NewLine+
@@ -598,7 +598,7 @@ begin
 'B.DIAGONAL=B.Diagonal'+NewLine+
 'CROSS=Kryss'+NewLine+
 'DIAG.CROSS=Diag.Kryss'+NewLine+
-'AREA LINES=Område Linjer'+NewLine+
+'AREA LINES=OmrÐµde Linjer'+NewLine+
 'BORDER=Grense'+NewLine+
 'INVERTED=Invertert'+NewLine+
 'INVERTED SCROLL=Invertert Scroll'+NewLine+
@@ -606,13 +606,13 @@ begin
 'ORIGIN=Origo'+NewLine+
 'USE ORIGIN=Bruk Origo'+NewLine+
 'WIDTH=Bredde'+NewLine+
-'HEIGHT=Høyde'+NewLine+
+'HEIGHT=HÑˆyde'+NewLine+
 'AXIS=Akse'+NewLine+
 'LENGTH=Lengde'+NewLine+
 'SCROLL=Scroll'+NewLine+
 'BOTH=Begge'+NewLine+
-'AXIS INCREMENT=Akse økning'+NewLine+
-'INCREMENT=Økning'+NewLine+
+'AXIS INCREMENT=Akse Ñˆkning'+NewLine+
+'INCREMENT=Ð¨kning'+NewLine+
 'STANDARD=Standard'+NewLine+
 'ONE MILLISECOND=Et Millisekund'+NewLine+
 'ONE SECOND=Et Sekund'+NewLine+
@@ -633,19 +633,19 @@ begin
 'TWO DAYS=To Dager'+NewLine+
 'THREE DAYS=Tre Dager'+NewLine+
 'ONE WEEK=En Uke'+NewLine+
-'HALF MONTH=Halv Måned'+NewLine+
-'ONE MONTH=En Måned'+NewLine+
-'TWO MONTHS=To Måneder'+NewLine+
-'THREE MONTHS=Tre Måneder'+NewLine+
-'FOUR MONTHS=Fire Måneder'+NewLine+
-'SIX MONTHS=Seks Måneder'+NewLine+
-'ONE YEAR=Et År'+NewLine+
+'HALF MONTH=Halv MÐµned'+NewLine+
+'ONE MONTH=En MÐµned'+NewLine+
+'TWO MONTHS=To MÐµneder'+NewLine+
+'THREE MONTHS=Tre MÐµneder'+NewLine+
+'FOUR MONTHS=Fire MÐµneder'+NewLine+
+'SIX MONTHS=Seks MÐµneder'+NewLine+
+'ONE YEAR=Et Ð•r'+NewLine+
 'EXACT DATE TIME=Ekstraher Dato Tid'+NewLine+
 'AXIS MAXIMUM AND MINIMUM=Akse Maximum og Minimum'+NewLine+
 'VALUE=Verdi'+NewLine+
 'TIME=Tid'+NewLine+
 'LEFT AXIS=Venstre Akse'+NewLine+
-'RIGHT AXIS=Høyre Akse'+NewLine+
+'RIGHT AXIS=HÑˆyre Akse'+NewLine+
 'TOP AXIS=Topp Akse'+NewLine+
 'BOTTOM AXIS=Bunn Akse'+NewLine+
 '% BAR WIDTH=% Bar Bredde'+NewLine+
@@ -659,10 +659,10 @@ begin
 'ARROW=Pil'+NewLine+
 'RECT. GRADIENT=Rekt. Hellingsgrad'+NewLine+
 'CONE=Kjegle'+NewLine+
-'DARK BAR 3D SIDES=Mørk Bar 3D Sider'+NewLine+
+'DARK BAR 3D SIDES=MÑˆrk Bar 3D Sider'+NewLine+
 'BAR SIDE MARGINS=Bar Side Marginer'+NewLine+
 'AUTO MARK POSITION=Auto Merk Posisjon'+NewLine+
-'JOIN=Slå sammen'+NewLine+
+'JOIN=SlÐµ sammen'+NewLine+
 'DATASET=Datasett'+NewLine+
 'APPLY=Bruk'+NewLine+
 'SOURCE=Kilde'+NewLine+
@@ -677,7 +677,7 @@ begin
 '16M (32 BIT)=16M (32 bit)'+NewLine+
 'MEDIAN=Median'+NewLine+
 'WHISKER=Uterigger'+NewLine+
-'PATTERN COLOR EDITOR=Mønster Farge Editor'+NewLine+
+'PATTERN COLOR EDITOR=MÑˆnster Farge Editor'+NewLine+
 'IMAGE=Bilde'+NewLine+
 'BACK DIAGONAL=Diagonal tilbake'+NewLine+
 'DIAGONAL CROSS=Diagonal Kryss'+NewLine+
@@ -696,30 +696,30 @@ begin
 'DAYS=Dager'+NewLine+
 'WEEKDAYS=Ukedager'+NewLine+
 'TODAY=I dag'+NewLine+
-'SUNDAY=Søndag'+NewLine+
+'SUNDAY=SÑˆndag'+NewLine+
 'TRAILING=Bak'+NewLine+
-'MONTHS=Måneder'+NewLine+
+'MONTHS=MÐµneder'+NewLine+
 'LINES=Linjer'+NewLine+
 'SHOW WEEKDAYS=Vis Ukedager'+NewLine+
 'UPPERCASE=STORE BOKSTAVER'+NewLine+
-'TRAILING DAYS=Påølgende dager'+NewLine+
+'TRAILING DAYS=PÐµÑˆlgende dager'+NewLine+
 'SHOW TODAY=Vis i dag'+NewLine+
-'SHOW MONTHS=Vis Måneder'+NewLine+
+'SHOW MONTHS=Vis MÐµneder'+NewLine+
 'CANDLE WIDTH=Lys Bredde'+NewLine+
 'STICK=Stav'+NewLine+
 'BAR=Bar'+NewLine+
-'OPEN CLOSE=Åpne Lukke'+NewLine+
+'OPEN CLOSE=Ð•pne Lukke'+NewLine+
 'UP CLOSE=Opp Lukk'+NewLine+
 'DOWN CLOSE=Ned Lukk'+NewLine+
-'SHOW OPEN=Vis Åpen'+NewLine+
+'SHOW OPEN=Vis Ð•pen'+NewLine+
 'SHOW CLOSE=Vis Lukket'+NewLine+
 'DRAW 3D=Tegn 3D'+NewLine+
-'DARK 3D=Mørk 3D'+NewLine+
+'DARK 3D=MÑˆrk 3D'+NewLine+
 'EDITING=Rediger'+NewLine+
 'CHART=Diagram'+NewLine+
 'SERIES=Serier'+NewLine+
 'DATA=Data'+NewLine+
-'TOOLS=Verktøy'+NewLine+
+'TOOLS=VerktÑˆy'+NewLine+
 'EXPORT=Eksport'+NewLine+
 'PRINT=Skriv ut'+NewLine+
 'GENERAL=Generelt'+NewLine+
@@ -761,7 +761,7 @@ begin
 'TRANSPARENT=Gjennomsiktig'+NewLine+
 'HORIZ. ALIGNMENT=Hor. oppstilling'+NewLine+
 'CENTER=Senter'+NewLine+
-'RIGHT=Høyre'+NewLine+
+'RIGHT=HÑˆyre'+NewLine+
 'ROUND RECTANGLE=Avrund Rektangel'+NewLine+
 'ALIGNMENT=Oppstilling'+NewLine+
 'BOTTOM=Bunn'+NewLine+
@@ -769,11 +769,11 @@ begin
 'PIXELS=Pixels'+NewLine+
 'AXIS ORIGIN=Akse origo'+NewLine+
 'ROTATION=Rotasjon'+NewLine+
-'CIRCLED=Sirkulær'+NewLine+
+'CIRCLED=SirkulÐ¶r'+NewLine+
 '3 DIMENSIONS=3 Dimensjoner'+NewLine+
 'RADIUS=Radius'+NewLine+
-'ANGLE INCREMENT=Vinkel Økning'+NewLine+
-'RADIUS INCREMENT=Radius Økning'+NewLine+
+'ANGLE INCREMENT=Vinkel Ð¨kning'+NewLine+
+'RADIUS INCREMENT=Radius Ð¨kning'+NewLine+
 'CLOSE CIRCLE=Lukk Sirkel'+NewLine+
 'PEN=Penn'+NewLine+
 'LABELS=Label'+NewLine+
@@ -790,11 +790,11 @@ begin
 'DRAW BEHIND=Tegn Bak'+NewLine+
 'COLOR MODE=Farge Modus'+NewLine+
 'STEPS=Trinn'+NewLine+
-'RANGE=Område'+NewLine+
+'RANGE=OmrÐµde'+NewLine+
 'PALETTE=Palett'+NewLine+
 'PALE=Blek'+NewLine+
 'STRONG=Sterk'+NewLine+
-'GRID SIZE=Grid-størrelse'+NewLine+
+'GRID SIZE=Grid-stÑˆrrelse'+NewLine+
 'X=X'+NewLine+
 'Z=Z'+NewLine+
 'DEPTH=Dybde'+NewLine+
@@ -802,15 +802,15 @@ begin
 'GRID=Grid'+NewLine+
 'ALLOW DRAG=Tillat Trekk'+NewLine+
 'VERTICAL POSITION=Vertikal Posisjon'+NewLine+
-'LEVELS POSITION=Nivå posisjon'+NewLine+
-'LEVELS=Nivåer'+NewLine+
+'LEVELS POSITION=NivÐµ posisjon'+NewLine+
+'LEVELS=NivÐµer'+NewLine+
 'NUMBER=Nummer'+NewLine+
-'LEVEL=Nivå'+NewLine+
+'LEVEL=NivÐµ'+NewLine+
 'AUTOMATIC=Automatisk'+NewLine+
 'SNAP=Snap'+NewLine+
-'FOLLOW MOUSE=Følg mus'+NewLine+
+'FOLLOW MOUSE=FÑˆlg mus'+NewLine+
 'STACK=Stabel'+NewLine+
-'HEIGHT 3D=Høyde 3D'+NewLine+
+'HEIGHT 3D=HÑˆyde 3D'+NewLine+
 'LINE MODE=Linje-Modus'+NewLine+
 'OVERLAP=Overlapp'+NewLine+
 'STACK 100%=Stable 100%'+NewLine+
@@ -823,16 +823,16 @@ begin
 'OF=av'+NewLine+
 'SUM=Sum'+NewLine+
 'COUNT=Antall'+NewLine+
-'HIGH=Høy'+NewLine+
+'HIGH=HÑˆy'+NewLine+
 'LOW=Lav'+NewLine+
 'AVG=Gjennomsnitt'+NewLine+
 'HOUR=Time'+NewLine+
 'DAY=Dag'+NewLine+
 'WEEK=Uke'+NewLine+
 'WEEKDAY=Ukedag'+NewLine+
-'MONTH=Måned'+NewLine+
+'MONTH=MÐµned'+NewLine+
 'QUARTER=Kvartal'+NewLine+
-'YEAR=År'+NewLine+
+'YEAR=Ð•r'+NewLine+
 'HOLE %=Hull %'+NewLine+
 'RESET POSITIONS=Tilbakestill posisjoner'+NewLine+
 'MOUSE BUTTON=Museknapp'+NewLine+
@@ -842,7 +842,7 @@ begin
 'ERROR WIDTH=Feil Bredde'+NewLine+
 'WIDTH UNITS=Breddeenhet'+NewLine+
 'PERCENT=Prosent'+NewLine+
-'LEFT AND RIGHT=Venstre og Høyre'+NewLine+
+'LEFT AND RIGHT=Venstre og HÑˆyre'+NewLine+
 'TOP AND BOTTOM=Topp og Bunn'+NewLine+
 'BORDER EDITOR=Kant Editor'+NewLine+
 'DASH=Strek'+NewLine+
@@ -853,7 +853,7 @@ begin
 'ALL POINTS=Alle punkter'+NewLine+
 'NUMBER OF POINTS=Antall punkter'+NewLine+
 'RANGE OF VALUES=Rekke av verdier'+NewLine+
-'FIRST=Først'+NewLine+
+'FIRST=FÑˆrst'+NewLine+
 'LAST=Sist'+NewLine+
 'TEEPREVIEW EDITOR=TeePreview Editor'+NewLine+
 'ALLOW MOVE=Tillat flytning'+NewLine+
@@ -873,21 +873,21 @@ begin
 'ANGLE=Vinkel'+NewLine+
 'ORTHOGONAL=Rettvinklet'+NewLine+
 'ZOOM TEXT=Zoom Tekst'+NewLine+
-'SCALES=Målestokk'+NewLine+
+'SCALES=MÐµlestokk'+NewLine+
 'TICKS=Tikk'+NewLine+
-'MINOR=Små'+NewLine+
+'MINOR=SmÐµ'+NewLine+
 'MAXIMUM=Maksimum'+NewLine+
 'MINIMUM=Minimum'+NewLine+
 '(MAX)=(maks)'+NewLine+
 '(MIN)=(min)'+NewLine+
-'DESIRED INCREMENT=Ønsket Økning'+NewLine+
-'(INCREMENT)=(økning)'+NewLine+
+'DESIRED INCREMENT=Ð¨nsket Ð¨kning'+NewLine+
+'(INCREMENT)=(Ñˆkning)'+NewLine+
 'LOG BASE=Log. Base'+NewLine+
 'LOGARITHMIC=Logaritmisk'+NewLine+
 'MIN. SEPARATION %=Min. Separasjon %'+NewLine+
 'MULTI-LINE=Multi-linje'+NewLine+
-'LABEL ON AXIS=Labler på aksene'+NewLine+
-'ROUND FIRST=Rund Først'+NewLine+
+'LABEL ON AXIS=Labler pÐµ aksene'+NewLine+
+'ROUND FIRST=Rund FÑˆrst'+NewLine+
 'MARK=Merke'+NewLine+
 'LABELS FORMAT=Label Format'+NewLine+
 'EXPONENTIAL=Eksponensielt'+NewLine+
@@ -902,7 +902,7 @@ begin
 'OTHER SIDE=Motsatt side'+NewLine+
 'AXES=Akse'+NewLine+
 'BEHIND=Bakvei'+NewLine+
-'CLIP POINTS=Skjæremerker'+NewLine+
+'CLIP POINTS=SkjÐ¶remerker'+NewLine+
 'PRINT PREVIEW=Vis Utskrift'+NewLine+
 'MINIMUM PIXELS=Minimum pixels'+NewLine+
 'ALLOW=Tillat'+NewLine+
@@ -918,7 +918,7 @@ begin
 'LIGHT=Lys'+NewLine+
 'Y=Y'+NewLine+
 'INTENSITY=Intensitet'+NewLine+
-'BEVEL=Skråkant'+NewLine+
+'BEVEL=SkrÐµkant'+NewLine+
 'FRAME=Ramme'+NewLine+
 'ROUND FRAME=Runde Rammer'+NewLine+
 'LOWERED=Senket'+NewLine+
@@ -932,9 +932,9 @@ begin
 'LAST VALUES=Siste Verdier'+NewLine+
 'PLAIN=Plain'+NewLine+
 'LEFT VALUE=Venstre Verdi'+NewLine+
-'RIGHT VALUE=Høyre Verdi'+NewLine+
+'RIGHT VALUE=HÑˆyre Verdi'+NewLine+
 'LEFT PERCENT=Venstre Prosent'+NewLine+
-'RIGHT PERCENT=Høyre Prosent'+NewLine+
+'RIGHT PERCENT=HÑˆyre Prosent'+NewLine+
 'X VALUE=X Verdi'+NewLine+
 'X AND VALUE=X og Verdi'+NewLine+
 'X AND PERCENT=X og Prosent'+NewLine+
@@ -943,7 +943,7 @@ begin
 'FONT SERIES COLOR=Font Serie Farge'+NewLine+
 'POSITION OFFSET %=Posisjon forskyvning %'+NewLine+
 'MARGIN=Margin'+NewLine+
-'RESIZE CHART=Endre størrelse på Diagram'+NewLine+
+'RESIZE CHART=Endre stÑˆrrelse pÐµ Diagram'+NewLine+
 'CONTINUOUS=Kontinuerlig'+NewLine+
 'POINTS PER PAGE=Punkter pr. side'+NewLine+
 'SCALE LAST PAGE=Skaler siste side'+NewLine+
@@ -954,12 +954,12 @@ begin
 'BACK IMAGE=Bakgrunnsbilde'+NewLine+
 'STRETCH=Strekke'+NewLine+
 'TILE=Flis'+NewLine+
-'BEVEL INNER=Skråkant Invendig'+NewLine+
-'BEVEL OUTER=Skråkant Utvendig'+NewLine+
+'BEVEL INNER=SkrÐµkant Invendig'+NewLine+
+'BEVEL OUTER=SkrÐµkant Utvendig'+NewLine+
 'MARKS=Merker'+NewLine+
 'DATA SOURCE=Datakilde'+NewLine+
 'SORT=Sortering'+NewLine+
-'CURSOR=Markør'+NewLine+
+'CURSOR=MarkÑˆr'+NewLine+
 'SHOW IN LEGEND=Vis i legende'+NewLine+
 'FORMATS=Formater'+NewLine+
 'VALUES=Verdier'+NewLine+
@@ -998,7 +998,7 @@ begin
 'BELOW=Under'+NewLine+
 'CONNECTING LINES=Forbindelseslinjer'+NewLine+
 'BROWSE=Se gjennom'+NewLine+
-'TILED=Flise-mønster'+NewLine+
+'TILED=Flise-mÑˆnster'+NewLine+
 'INFLATE MARGINS=Fyll Marginer opp'+NewLine+
 'SQUARE=Firkant'#13
 
@@ -1011,21 +1011,21 @@ begin
 'SMALL DOT=Liten Prikk'+NewLine+
 'GLOBAL=Global'+NewLine+
 'SHAPES=Former'+NewLine+
-'BRUSH=Børste'+NewLine+
+'BRUSH=BÑˆrste'+NewLine+
 'DELAY=Forsinkelse'+NewLine+
 'MSEC.=msek.'+NewLine+
 'MOUSE ACTION=Mus-aksjon'+NewLine+
 'MOVE=Flytt'+NewLine+
 'CLICK=Klikk'+NewLine+
 'DRAW LINE=Tegn Linje'+NewLine+
-'EXPLODE BIGGEST=Ekspander største'+NewLine+
+'EXPLODE BIGGEST=Ekspander stÑˆrste'+NewLine+
 'TOTAL ANGLE=Total vinkel'+NewLine+
 'GROUP SLICES=Sektor-gruppe'+NewLine+
 'BELOW %=Under %'+NewLine+
 'BELOW VALUE=Under Verdi'+NewLine+
 'OTHER=Annen'+NewLine+
-'PATTERNS=Mønster'+NewLine+
-'SIZE %=Størrelse %'+NewLine+
+'PATTERNS=MÑˆnster'+NewLine+
+'SIZE %=StÑˆrrelse %'+NewLine+
 'SERIES DATASOURCE TEXT EDITOR=Serier Datakilde Tekst Editor'+NewLine+
 'FIELDS=Felter'+NewLine+
 'NUMBER OF HEADER LINES=Antall linjer i Overskrift'+NewLine+
@@ -1045,12 +1045,12 @@ begin
 'SIDE=Side'+NewLine+
 'SIDE ALL=Sidestil Alle'+NewLine+
 'DRAWING MODE=Tegningsmodus'+NewLine+
-'WIREFRAME=Trådramme'+NewLine+
+'WIREFRAME=TrÐµdramme'+NewLine+
 'DOTFRAME=Punktramme'+NewLine+
 'SMOOTH PALETTE=Jevn palett'+NewLine+
-'SIDE BRUSH=Side Børste'+NewLine+
+'SIDE BRUSH=Side BÑˆrste'+NewLine+
 'ALL RIGHTS RESERVED.=Alle rettigheter forbeholdes'+NewLine+
-'VISIT OUR WEB SITE !=Besøk vår Web side !'+NewLine+
+'VISIT OUR WEB SITE !=BesÑˆk vÐµr Web side !'+NewLine+
 'TEECHART WIZARD=TeeChart Wizard'+NewLine+
 'SELECT A CHART STYLE=Velg Diagram stil'+NewLine+
 'DATABASE CHART=Database Diagram'+NewLine+
@@ -1060,11 +1060,11 @@ begin
 'TABLE=Tabell'+NewLine+
 'BORLAND DATABASE ENGINE=Borland Database Engine'+NewLine+
 'MICROSOFT ADO=Microsoft ADO'+NewLine+
-'SELECT THE DESIRED FIELDS TO CHART=Velg ønskede felter for diagrammet'+NewLine+
+'SELECT THE DESIRED FIELDS TO CHART=Velg Ñˆnskede felter for diagrammet'+NewLine+
 'SELECT A TEXT LABELS FIELD=Velg et tekst-label felt'+NewLine+
-'CHOOSE THE DESIRED CHART TYPE=Velg ønsket diagram type'+NewLine+
+'CHOOSE THE DESIRED CHART TYPE=Velg Ñˆnsket diagram type'+NewLine+
 '2D=2D'+NewLine+
-'CHART PREVIEW=Diagram Forhåndsvisning'+NewLine+
+'CHART PREVIEW=Diagram ForhÐµndsvisning'+NewLine+
 'SHOW LEGEND=Vis Legende'+NewLine+
 'SHOW MARKS=Vis Merker'+NewLine+
 '< BACK=< Tilbake'+NewLine+
@@ -1073,7 +1073,7 @@ begin
 'NATIVE=Original'+NewLine+
 'KEEP ASPECT RATIO=Bevar forholdet'+NewLine+
 'INCLUDE SERIES DATA=Inkluder Serie data'+NewLine+
-'FILE SIZE=Filstørrelse'+NewLine+
+'FILE SIZE=FilstÑˆrrelse'+NewLine+
 'DELIMITER=Adskiller'+NewLine+
 'XML=XML'+NewLine+
 'HTML TABLE=HTML Tabell'+NewLine+
@@ -1096,7 +1096,7 @@ begin
 'MACD=MACD'+NewLine+
 'MOMENTUM=Momentum'+NewLine+
 'MOMENTUM DIV=Momentum Div'+NewLine+
-'MOVING AVRG.=Tilføy'+NewLine+
+'MOVING AVRG.=TilfÑˆy'+NewLine+
 'MULTIPLY=Multipliser'+NewLine+
 'R.S.I.=R.S.I.'+NewLine+
 'ROOT MEAN SQ.=Root Mean Sq.'+NewLine+
@@ -1110,7 +1110,7 @@ begin
 'COMPRESSION=Kompresjon'+NewLine+
 'LZW=LZW'+NewLine+
 'RLE=RLE'+NewLine+
-'NEAREST=Nærmeste'+NewLine+
+'NEAREST=NÐ¶rmeste'+NewLine+
 'FLOYD STEINBERG=Floyd Steinberg'+NewLine+
 'STUCKI=Stucki'+NewLine+
 'SIERRA=Sierra'+NewLine+
@@ -1119,27 +1119,27 @@ begin
 'BURKES=Burkes'+NewLine+
 'WINDOWS 20=Windows 20'+NewLine+
 'WINDOWS 256=Windows 256'+NewLine+
-'WINDOWS GRAY=Windows Grå'+NewLine+
-'GRAY SCALE=Grå Skala'+NewLine+
+'WINDOWS GRAY=Windows GrÐµ'+NewLine+
+'GRAY SCALE=GrÐµ Skala'+NewLine+
 'NETSCAPE=Netscape'+NewLine+
 'QUANTIZE=Kvantisere'+NewLine+
 'QUANTIZE 256=Kvantisere 256'+NewLine+
 '% QUALITY=% Kvalitet'+NewLine+
-'PERFORMANCE=Oppførsel'+NewLine+
+'PERFORMANCE=OppfÑˆrsel'+NewLine+
 'QUALITY=Kvalitet'+NewLine+
 'SPEED=Hastighet'+NewLine+
 'COMPRESSION LEVEL=Kompressjonsgrad'+NewLine+
-'CHART TOOLS GALLERY=Diagram Verktøy Galleri'+NewLine+
+'CHART TOOLS GALLERY=Diagram VerktÑˆy Galleri'+NewLine+
 'ANNOTATION=Kommentar'+NewLine+
 'AXIS ARROWS=Akse Piler'+NewLine+
-'COLOR BAND=Båndfarge'+NewLine+
+'COLOR BAND=BÐµndfarge'+NewLine+
 'COLOR LINE=Linjefarge'+NewLine+
 'DRAG MARKS=Trekk merker'+NewLine+
 'MARK TIPS=Merk Tips'+NewLine+
-'NEAREST POINT=Nærmeste Punkt'+NewLine+
+'NEAREST POINT=NÐ¶rmeste Punkt'+NewLine+
 'ROTATE=Roter'+NewLine+
 
-'BEVEL SIZE=Skråkant'+NewLine+
+'BEVEL SIZE=SkrÐµkant'+NewLine+
 'DELETE ROW=Fjern rad'+NewLine+
 'VOLUME SERIES=Volum serie'+NewLine+
 'SINGLE=Singel'+NewLine+
@@ -1150,27 +1150,27 @@ begin
 'AXIS MINIMUM=Akse minimum'+NewLine+
 'DAILY (NONE)=Daglig (ingen)'+NewLine+
 'WEEKLY=Ukentlig'+NewLine+
-'MONTHLY=Månedlig'+NewLine+
-'BI-MONTHLY=Annenhver måned'+NewLine+
+'MONTHLY=MÐµnedlig'+NewLine+
+'BI-MONTHLY=Annenhver mÐµned'+NewLine+
 'QUARTERLY=Kvartalvis'+NewLine+
-'YEARLY=Årlig'+NewLine+
+'YEARLY=Ð•rlig'+NewLine+
 'DATETIME PERIOD=DatoTid periode'+NewLine+
 'CASE SENSITIVE=Case sensitiv'+NewLine+
 'DRAG STYLE=Dra stil'+NewLine+
 'SQUARED=Kvadrerat'+NewLine+
 'GRID 3D SERIES=Grid 3d serie'+NewLine+
-'DARK BORDER=Mørk grense'+NewLine+
+'DARK BORDER=MÑˆrk grense'+NewLine+
 'PIE SERIES=Sektor serie'+NewLine+
 'FOCUS=Fokus'+NewLine+
 'EXPLODE=Eksplodere'+NewLine+
 'FACTOR=Faktor'+NewLine+
 'CHART FROM TEMPLATE (*.TEE FILE)=Diagram fra mal (*.tee fil)'+NewLine+
-'OPEN TEECHART TEMPLATE FILE FROM=Åpne TeeChart mal fra'+NewLine+
-'BINARY=Binær'+NewLine+
+'OPEN TEECHART TEMPLATE FILE FROM=Ð•pne TeeChart mal fra'+NewLine+
+'BINARY=BinÐ¶r'+NewLine+
 'VOLUME OSCILLATOR=Volum oscilloskop'+NewLine+
 'PIE SLICES=Sektor element'+NewLine+
 'ARROW WIDTH=Pil-bredde'+NewLine+
-'ARROW HEIGHT=Pil-høyde'+NewLine+
+'ARROW HEIGHT=Pil-hÑˆyde'+NewLine+
 'DEFAULT COLOR=Standard farge'+NewLine+
 'PERIOD=Periode'+NewLine+
 'UP=Opp'+NewLine+
@@ -1182,13 +1182,13 @@ begin
 'ARROW HEAD=Pil-hode'+NewLine+
 'POINTER=Peker'+NewLine+
 'DRAG=Trekke'+NewLine+
-'HANDPOINT=Håndpunkt'+NewLine+
+'HANDPOINT=HÐµndpunkt'+NewLine+
 'HOURGLASS=Timeglass'+NewLine+
-'AVAILABLE LANGUAGES=Tilgjengelige språk'+NewLine+
-'CHOOSE A LANGUAGE=Velg språk'+NewLine+
+'AVAILABLE LANGUAGES=Tilgjengelige sprÐµk'+NewLine+
+'CHOOSE A LANGUAGE=Velg sprÐµk'+NewLine+
 'CALCULATE USING=Beregn ved bruk av'+NewLine+
 'EVERY NUMBER OF POINTS=Alle antall punkter'+NewLine+
-'EVERY RANGE=Alle områder'+NewLine+
+'EVERY RANGE=Alle omrÐµder'+NewLine+
 'INCLUDE NULL VALUES=Inkluder null verdier'+NewLine+
 'ENTER DATE=Tast inn dato'+NewLine+
 'ENTER TIME=Tast inn tid'+NewLine+
@@ -1197,7 +1197,7 @@ begin
 'LOWER=Under'+NewLine+
 'NOTHING=Ingenting'+NewLine+
 'LEFT TRIANGLE=Venstre trekant'+NewLine+
-'RIGHT TRIANGLE=Høyre trekant'+NewLine+
+'RIGHT TRIANGLE=HÑˆyre trekant'+NewLine+
 'SHOW PREVIOUS BUTTON=Vis forrige knapp'+NewLine+
 'SHOW NEXT BUTTON=Vis neste knapp'+NewLine+
 'CONSTANT=Konstant'+NewLine+
@@ -1207,14 +1207,14 @@ begin
 'SHOW X VALUES=Vis X verdier'+NewLine+
 'ACCUMULATE=Akkumuler'+NewLine+
 'STEP=Trinn'+NewLine+
-'DRAG REPAINT=Dra, tegn på nytt'+NewLine+
+'DRAG REPAINT=Dra, tegn pÐµ nytt'+NewLine+
 'NO LIMIT DRAG=Ingen begrensning dra'+NewLine+
 'SMOOTH=Glatt'+NewLine+
 'INTERPOLATE=Interpolere'+NewLine+
 'START X=Start X'+NewLine+
 'NUM. POINTS=Antall punkter'+NewLine+
 'COLOR EACH LINE=Fargelegg den enkelte linje'+NewLine+
-'SORT BY=Sorter på'+NewLine+
+'SORT BY=Sorter pÐµ'+NewLine+
 '(NONE)=(ingen)'+NewLine+
 'CALCULATION=Beregning'+NewLine+
 'GROUP=Gruppere'+NewLine+
@@ -1236,24 +1236,24 @@ begin
 'ROUND BORDER=Rund grense'+NewLine+
 'NUMBER OF SAMPLE VALUES=Antall utvalgte verdier'+NewLine+
 'RESIZE PIXELS TOLERANCE=Endre piksel toleranse'+NewLine+
-'FULL REPAINT=Tegn alt på nytt'+NewLine+
+'FULL REPAINT=Tegn alt pÐµ nytt'+NewLine+
 'END POINT=Endepunkt'+NewLine+
-'BAND 1=Bånd 1'+NewLine+
-'BAND 2=Bånd 2'+NewLine+
-'TRANSPOSE NOW=Endre nå'+NewLine+
+'BAND 1=BÐµnd 1'+NewLine+
+'BAND 2=BÐµnd 2'+NewLine+
+'TRANSPOSE NOW=Endre nÐµ'+NewLine+
 'PERIOD 1=Periode 1'+NewLine+
 'PERIOD 2=Periode 2'+NewLine+
 'PERIOD 3=Periode 3'+NewLine+
 'HISTOGRAM=Histogram'+NewLine+
 'EXP. LINE=Exp. linje'+NewLine+
 'WEIGHTED=Vektet'+NewLine+
-'WEIGHTED BY INDEX=Vektet basert på indeks'+NewLine+
-'BOX SIZE=Boks-størrelse'+NewLine+
-'REVERSAL AMOUNT=Reversert beløp'+NewLine+
+'WEIGHTED BY INDEX=Vektet basert pÐµ indeks'+NewLine+
+'BOX SIZE=Boks-stÑˆrrelse'+NewLine+
+'REVERSAL AMOUNT=Reversert belÑˆp'+NewLine+
 'PERCENTAGE=Prosent'+NewLine+
 'COMPLETE R.M.S.=Komplett r.m.s.'+NewLine+
 'BUTTON=Knapp'+NewLine+
-'START AT MIN. VALUE=Start på min. verdi'+NewLine+
+'START AT MIN. VALUE=Start pÐµ min. verdi'+NewLine+
 'EXECUTE !=Start !'+NewLine+
 'IMAG. SYMBOL=Figur-symbol'+NewLine+
 'SELF STACK=Selv stable'+NewLine+
@@ -1308,34 +1308,34 @@ begin
 '0X0=0X0'+NewLine+
 'BANNER=BANNER'+NewLine+
 'SCROLL DELAY=SCROLL-FORSINKELSE'+NewLine+
-'BLINK DELAY ON=BLINK-FORSINKELSE PÅ'+NewLine+
+'BLINK DELAY ON=BLINK-FORSINKELSE PÐ•'+NewLine+
 'BLINK DELAY OFF=BLINK-FORSINKELSE AV'+NewLine+
 'SCROLL DIRECTION=SCROLL-RETNING'+NewLine+
 'BLINK=BLINK'+NewLine+
-'RIGHT TO LEFT=HØYRE MOT VENSTRE'+NewLine+
-'LEFT TO RIGHT=VENSTRE MOT HØYRE'+NewLine+
-'SLANT CUBE=SKRÅ KUBE'+NewLine+
+'RIGHT TO LEFT=HÐ¨YRE MOT VENSTRE'+NewLine+
+'LEFT TO RIGHT=VENSTRE MOT HÐ¨YRE'+NewLine+
+'SLANT CUBE=SKRÐ• KUBE'+NewLine+
 'INVERT. ARROW=INVERT. PIL'+NewLine+
 'INVERT. CONE=INVERT. KJEGLE'+NewLine+
 'TICK LINES=TICK LINJER'+NewLine+
 'RELATIVE GRADIENT=RELATIV GRADIENT'+NewLine+
 '% BAR DEPTH=% BAR DYBDE'+NewLine+
 'LOCATION=PLASSERING'+NewLine+
-'MARKS ON BAR=MERKER PÅ BAR'+NewLine+
+'MARKS ON BAR=MERKER PÐ• BAR'+NewLine+
 'DPI=DPI'+NewLine+
-'PREVIEW=FORHÅNDSVISNING'+NewLine+
-'PATTERN EDITOR=MØNSTER EDITOR'+NewLine+
+'PREVIEW=FORHÐ•NDSVISNING'+NewLine+
+'PATTERN EDITOR=MÐ¨NSTER EDITOR'+NewLine+
 'METAL=METALL'+NewLine+
 'WOOD=TRE'+NewLine+
 'STONE=STEIN'+NewLine+
 'CLOUDS=SKYER'+NewLine+
 'GRASS=GRESS'+NewLine+
-'SNOW=SNØ'+NewLine+
+'SNOW=SNÐ¨'+NewLine+
 'HEXAGON=HEXAGON'+NewLine+
 'VISUAL=VISUELL'+NewLine+
-'HIGH-LOW=HØY-LAV'+NewLine+
+'HIGH-LOW=HÐ¨Y-LAV'+NewLine+
 'COLOR STYLE=FARGESTIL'+NewLine+
-'RELATIVE TO OPEN=RELATIV TIL ÅPEN'+NewLine+
+'RELATIVE TO OPEN=RELATIV TIL Ð•PEN'+NewLine+
 'RELATIVE TO PREVIOUS CLOSE=RELATIV TIL TIDLIGERE LUKKET'+NewLine+
 'CANDLE DEPTH=STEARINLYS DYBDE'+NewLine+
 'ANIMATIONS=ANIMASJONER'+NewLine+
@@ -1353,22 +1353,22 @@ begin
 'COLOR PALETTE=FARGEPALETT'+NewLine+
 'VIEW 3D=VIS 3D'+NewLine+
 'SCALE=SKALER'+NewLine+
-'MARKERS=MARKØRER'+NewLine+
-'GREEN LINE=GRØNN LINJE'+NewLine+
-'RED LINE=RØDE LINJE'+NewLine+
+'MARKERS=MARKÐ¨RER'+NewLine+
+'GREEN LINE=GRÐ¨NN LINJE'+NewLine+
+'RED LINE=RÐ¨DE LINJE'+NewLine+
 'CURRENT=GJELDENDE'+NewLine+
 'LCD=LCD'+NewLine+
 'DIGITAL FONT=DIGITAL FONT'+NewLine+
 'OUTER=YTRE'+NewLine+
-'VALUE AREA=VERDIOMRÅDE'+NewLine+
+'VALUE AREA=VERDIOMRÐ•DE'+NewLine+
 'MAX. INDICATOR=MAX. INDIKATOR'+NewLine+
-'HAND=HÅND'+NewLine+
-'MINOR TICKS=SMÅ MERKER'+NewLine+
+'HAND=HÐ•ND'+NewLine+
+'MINOR TICKS=SMÐ• MERKER'+NewLine+
 'EMAX=EMAX'+NewLine+
 'EFORMAT=EFORMAT'+NewLine+
-'HAND DISTANCE=HÅND AVSTAND'+NewLine+
-'HAND OFFSET=HÅND OFFSET'+NewLine+
-'LABELS INSIDE=ETIKETTER PÅ INNSIDEN'+NewLine+
+'HAND DISTANCE=HÐ•ND AVSTAND'+NewLine+
+'HAND OFFSET=HÐ•ND OFFSET'+NewLine+
+'LABELS INSIDE=ETIKETTER PÐ• INNSIDEN'+NewLine+
 'ROTATE LABELS=ROTERE ETIKETTER'+NewLine+
 'FACEBRUSH=FACE-PENSEL'+NewLine+
 'DISPLAY ROTATION ANGLE=VIS ROTASJONSVINKEL'+NewLine+
@@ -1383,12 +1383,12 @@ begin
 'UP TO VALUE=OPP TIL VERDI'+NewLine+
 'EMPTY=TOM'+NewLine+
 'DENSITY=TETTHET'+NewLine+
-'AT SEGMENTS=PÅ SEGMENTER'+NewLine+
-'FONT COLOR LEVEL=FONT FARGE-NIVÅ'+NewLine+
+'AT SEGMENTS=PÐ• SEGMENTER'+NewLine+
+'FONT COLOR LEVEL=FONT FARGE-NIVÐ•'+NewLine+
 'ANTI OVERLAP=ANTI OVERLAPPE'+NewLine+
-'AT BOTTOM=PÅ BUNNEN'+NewLine+
+'AT BOTTOM=PÐ• BUNNEN'+NewLine+
 'MOUSE=MUS'+NewLine+
-'SCOPE SIZE=OMFANG STØRRELSE'+NewLine+
+'SCOPE SIZE=OMFANG STÐ¨RRELSE'+NewLine+
 'SCOPE STYLE=OMFANG STIL'+NewLine+
 'SCOPE=OMFANG'+NewLine+
 'SCOPE ONLY=OMFANG KUN'+NewLine+
@@ -1401,8 +1401,8 @@ begin
 'POLYNOMY=POLYNOMISK'+NewLine+
 'DEGREE=GRAD'+NewLine+
 'COMMON PROPERTIES=FELLES EGENSKAPER'+NewLine+
-'TARGET=MÅL'+NewLine+
-'TRIGGER=UTLØSER'+NewLine+
+'TARGET=MÐ•L'+NewLine+
+'TRIGGER=UTLÐ¨SER'+NewLine+
 'CUSTOMLEGENDTOOLEDITOR=CUSTOMLEGENDTOOLEDITOR'+NewLine+
 'COL COUNT=KOL ANTALL'+NewLine+
 'ROW COUNT=RAD ANTALL'+NewLine+
@@ -1417,10 +1417,10 @@ begin
 'VERT. PARALLEL=VERT. PARALLELL'+NewLine+
 'EXCEL FILE=EXCEL-FIL'+NewLine+
 'WORKSHEET=REGNEARK'+NewLine+
-'VALUES RANGE=VERDIOMRÅDE'+NewLine+
+'VALUES RANGE=VERDIOMRÐ•DE'+NewLine+
 'FROM=FRA'+NewLine+
-'LABELS RANGE=ETIKETT- OMRÅDE'+NewLine+
-'SIZEBY=GI STØRRELSE MED'+NewLine+
+'LABELS RANGE=ETIKETT- OMRÐ•DE'+NewLine+
+'SIZEBY=GI STÐ¨RRELSE MED'+NewLine+
 'INITIAL DELAY=INITIAL FORSINKELSE'+NewLine+
 'FADE=FADE'+NewLine+
 'RESET=TILBAKESTILLE'+NewLine+
@@ -1429,7 +1429,7 @@ begin
 'FIBONACCI STYLE=FIBONACCI STIL'+NewLine+
 'ARCS=BUER'+NewLine+
 'FANS=VIFTER'+NewLine+
-'RETRACEMENT=TILBAKEFØRE'+NewLine+
+'RETRACEMENT=TILBAKEFÐ¨RE'+NewLine+
 'TRENDLINE=TRENDLINJE'+NewLine+
 'REMOVE=FJERN'+NewLine+
 'EVALUE=EVALUER'+NewLine+
@@ -1441,7 +1441,7 @@ begin
 'COMPILE=KOMPILERE'+NewLine+
 'C:\TMP\=C:\TMP\'+NewLine+
 'E:\PROGRAM FILES\FLEX_SDK_3\BIN=E:\PROGRAMFILER\FLEX_SDK_3\BIN'+NewLine+
-'PREVIEW AFTER COMPILE=FORHÅNDSVISNING ETTER KOMPILERING'+NewLine+
+'PREVIEW AFTER COMPILE=FORHÐ•NDSVISNING ETTER KOMPILERING'+NewLine+
 'DELETE TEMPORARY FILES AFTER COMPILATION=SLETT MIDLERTIDIGE FILER ETTER KOMPILERING'+NewLine+
 'EMBEDDED IMAGES=INKLUDERTE BILDER'+NewLine+
 'NUMERIC FORMAT=NUMERISK FORMAT'+NewLine+
@@ -1461,13 +1461,13 @@ begin
 'ZOOM ON UP LEFT DRAG=ZOOM VED OPP/VENSTRE DRA'+NewLine+
 'HISTORICAL UNZOOM=TILBAKESTILL HISTORISK ZOOM'+NewLine+
 'ALL FONTS=ALLE FONTER'+NewLine+
-'AMOUNT=BELØP'+NewLine+
+'AMOUNT=BELÐ¨P'+NewLine+
 'SPOT=FLEKK'+NewLine+
 'FIXED POSITION=FAST POSISJON'+NewLine+
 'SET DIRECTION=SETT RETNING'+NewLine+
 'DIFFUSE=DIFFUS'+NewLine+
 'SPECULAR=SPEILENDE'+NewLine+
-'CUT OFF=SKJÆRE BORT'+NewLine+
+'CUT OFF=SKJÐ–RE BORT'+NewLine+
 'EXPONENT=EKSPONENT'+NewLine+
 'TILT=HELLE'+NewLine+
 'ANTI-ALIAS LINES=ANTI-ALIAS LINJER'+NewLine+
@@ -1487,8 +1487,8 @@ begin
 'AUTO HIDE=AUTO SKJUL'+NewLine+
 'PASPARTOU=PASPARTOUT'+NewLine+
 'GOLD=GULL'+NewLine+
-'SILVER=SØLV'+NewLine+
-'CHERRY=KIRSEBÆR'+NewLine+
+'SILVER=SÐ¨LV'+NewLine+
+'CHERRY=KIRSEBÐ–R'+NewLine+
 'MODERN=MODERNE'+NewLine+
 'PINE=FURU'+NewLine+
 'CHANGE COLOR=ENDRE FARGE'+NewLine+
@@ -1498,7 +1498,7 @@ begin
 'GALLERY=GALLERI'+NewLine+
 'LEGEND EVERY=LEGENDE FOR HVER'+NewLine+
 'CUSTOM PALETTES=TILPASSE PALETTER'+NewLine+
-'INVERTED GRAY=INVERTERT GRÅ'+NewLine+
+'INVERTED GRAY=INVERTERT GRÐ•'+NewLine+
 'RAINBOW=REGNBUE'+NewLine+
 'VICTORIAN=VICTORIAN'+NewLine+
 'PASTELS=PASTELLER'+NewLine+
@@ -1508,18 +1508,18 @@ begin
 'WIN. VISTA=WIN. VISTA'+NewLine+
 'OPERA=OPERA'+NewLine+
 'WARM=VARM'+NewLine+
-'COOL=KJØLIG'+NewLine+
+'COOL=KJÐ¨LIG'+NewLine+
 'BLACKISBACK=BLACKISBACK'+NewLine+
 'FAST BRUSH=HURTIG PENSEL'+NewLine+
 'HIDE CELLS=SKJUL CELLER'+NewLine+
-'BANDS PEN=BÅND PENN'+NewLine+
-'BUY=KJØP'+NewLine+
+'BANDS PEN=BÐ•ND PENN'+NewLine+
+'BUY=KJÐ¨P'+NewLine+
 'SELL=SELG'+NewLine+
 'AXIS INSIDE=AKSE INNSIDE'+NewLine+
 'ACTIVE CENTER=AKTIVT SENTER'+NewLine+
 'HIGHLIGHT=MARKERE'+NewLine+
 'TEECHART LIGHTING=TEECHART BELYSNING'+NewLine+
-'LINEAR=LINEÆR'+NewLine+
+'LINEAR=LINEÐ–R'+NewLine+
 'SPOTLIGHT=SPOTLIGHT'+NewLine+
 'LINK=LINK'+NewLine+
 'URL=URL'+NewLine+
@@ -1527,23 +1527,23 @@ begin
 'HTTP://WWW.STEEMA.COM=HTTP://WWW.STEEMA.COM'+NewLine+
 'MOUSE WHEEL ZOOM=MUSEHJUL ZOOM'+NewLine+
 'ZOOM %=ZOOM%'+NewLine+
-'POINT SIZE=PUNKTSTØRRELSE'+NewLine+
+'POINT SIZE=PUNKTSTÐ¨RRELSE'+NewLine+
 'SHAPE INDEX=FORM INDEKS'+NewLine+
 'CLOSED=LUKKET'+NewLine+
 'PERCENT FONT=PROSENT FONT'+NewLine+
-'PERCENT SIZE=PROSENT STØRRELSE'+NewLine+
+'PERCENT SIZE=PROSENT STÐ¨RRELSE'+NewLine+
 'HIDE DELAY=SKJUL FORSINKELSE'+NewLine+
 'TMONEYFLOWFUNCEDITOR=TMONEYFLOWFUNCEDITOR'+NewLine+
 'FUNCTION STYLE=FUNKSJONS STIL'+NewLine+
 'VOLUME=VOLUM'+NewLine+
 'MOUSE CURSOR EDITOR=MUSEPEKER EDITOR'+NewLine+
 'DESIGN TIME OPTIONS=DESIGN OPSJONER'+NewLine+
-'LANGUAGE=SPRÅK'+NewLine+
+'LANGUAGE=SPRÐ•K'+NewLine+
 'CHART GALLERY=DIAGRAM-GALLERI'+NewLine+
 'CHART EDITOR=DIAGRAM-EDITOR'+NewLine+
 'NEW CHART=NYTT DIAGRAM'+NewLine+
 'MODE=MODUS'+NewLine+
-'REMEMBER SIZE=HUSK STØRRELSE'+NewLine+
+'REMEMBER SIZE=HUSK STÐ¨RRELSE'+NewLine+
 'REMEMBER POSITION=HUSK POSISJON'+NewLine+
 'TREE MODE=TRE-MODUS'+NewLine+
 'RESET POSITION=TILBAKESTILL POSISJON'+NewLine+
@@ -1584,11 +1584,11 @@ begin
 'THUMB 2=THUMB 2'+NewLine+
 'THUMB 3=THUMB 3'+NewLine+
 'THUMB 4=THUMB 4'+NewLine+
-'HANDLES=HÅNDTAK'+NewLine+
-'ALLOW RESIZE CHART=TILLAT ENDRE DIAGRAM STØRRELSE'+NewLine+
+'HANDLES=HÐ•NDTAK'+NewLine+
+'ALLOW RESIZE CHART=TILLAT ENDRE DIAGRAM STÐ¨RRELSE'+NewLine+
 'LOOP=LOOP'+NewLine+
-'ONE WAY=EN MÅTE'+NewLine+
-'CIRCULAR=SIRKULÆR'+NewLine+
+'ONE WAY=EN MÐ•TE'+NewLine+
+'CIRCULAR=SIRKULÐ–R'+NewLine+
 'DRAW BEHIND SERIES=TEGNE BAK SERIE'+NewLine+
 'BOUNDS=GRENSER'+NewLine+
 'STATS=STATISTIKK'+NewLine+
@@ -1619,8 +1619,8 @@ begin
 'THEME=TEMA'+NewLine+
 'NESTE >=NESTE >'+NewLine+
 'EMBOSS EDITOR=RELIEFF EDITOR'+NewLine+
-'BLUR=SLØRET'+NewLine+
-'TEXT QUOTES=ANFØRSELSTEGN'+NewLine+
+'BLUR=SLÐ¨RET'+NewLine+
+'TEXT QUOTES=ANFÐ¨RSELSTEGN'+NewLine+
 'ENCODING=KODING'+NewLine+
 'XML ENCODING=XML KODING'+NewLine+
 'ASCII=ASCII'+NewLine+
@@ -1643,8 +1643,8 @@ begin
 'ALLIGATOR=ALLIGATOR'+NewLine+
 'ATR=ATR'+NewLine+
 'AWESOME OSCILLATOR=AWESOME OSCILLATOR'+NewLine+
-'CORRELACIóN=KORRELASJON'+NewLine+
-'DELMæNGDE=DELMENGDE'+NewLine+
+'CORRELACIÑƒN=KORRELASJON'+NewLine+
+'DELMÐ¶NGDE=DELMENGDE'+NewLine+
 'DIVISJON=DIVISJON'+NewLine+
 'DOWNSAMPLING=DOWNSAMPLING'+NewLine+
 'EXP. GJENMS.=EXP. GJENMS.'+NewLine+
@@ -1661,8 +1661,8 @@ begin
 'LUKK PLASS VERDI=LUKK PLASS VERDI'+NewLine+
 'MEDIANA=MEDIANA'+NewLine+
 'MODO=MODO'+NewLine+
-'MONEY FLOW=PENGE-STRØM'+NewLine+
-'På BALANSE VOLUM=PÅ BALANSE VOLUM'+NewLine+
+'MONEY FLOW=PENGE-STRÐ¨M'+NewLine+
+'PÐµ BALANSE VOLUM=PÐ• BALANSE VOLUM'+NewLine+
 'PERCENTAGE CHANGE=PROSENTVIS ENDRING'+NewLine+
 'PERIMETER=OMKRETS'+NewLine+
 'RVI=RVI'+NewLine+
@@ -1671,13 +1671,13 @@ begin
 'SLOPE=HELNING'+NewLine+
 'SMOOTHED MOVING AVERAGE=GLATTET GLIDENDE GJENNOMSNITT'+NewLine+
 'TELLER=TELLER'+NewLine+
-'VARE KANAL INDEKS=VÅRE KANAL INDEKS'+NewLine+
+'VARE KANAL INDEKS=VÐ•RE KANAL INDEKS'+NewLine+
 'VARIANCE=VARIANCE'+NewLine+
 'YTELSE=YTELSE'+NewLine+
 '(ALLE)=(ALLE)'+NewLine+
 'ANDRE=ANDRE'+NewLine+
 'FINANSIELL=FINANSIELL'+NewLine+
-'MåLERE=MÅLERE'+NewLine+
+'MÐµLERE=MÐ•LERE'+NewLine+
 'MAPS=KART'+NewLine+
 'STATISTIKK=STATISTIKK'+NewLine+
 'DIAGONAL UP=DIAGONAL OPP'+NewLine+
@@ -1688,14 +1688,14 @@ begin
 'CARIBE SUN=CARIB SOL'+NewLine+
 'CLEAR DAY=KLAR DAG'+NewLine+
 'DESERT=DESERT'+NewLine+
-'FARM=GÅRD'+NewLine+
+'FARM=GÐ•RD'+NewLine+
 'FUNKY=FUNKY'+NewLine+
 'GOLF=GOLF'+NewLine+
 'HOT=HET'+NewLine+
 'NIGHT=NATT'+NewLine+
 'PASTEL=PASTELL'+NewLine+
-'SEA=SJØ'+NewLine+
-'SEA 2=SJØ 2'+NewLine+
+'SEA=SJÐ¨'+NewLine+
+'SEA 2=SJÐ¨ 2'+NewLine+
 'SUNSET=SOLNEDGANG'+NewLine+
 'TROPICAL=TROPISK'+NewLine+
 'TERNARY STYLE=TREFOLDIG STIL'+NewLine+
@@ -1715,13 +1715,13 @@ begin
 'HIDE TRIANGLES=SKJUL TREKANTER'+NewLine+
 'FILE NAME=FILNAVN'+NewLine+
 'FRAME: 0=RAMME: 0'+NewLine+
-'IMAGE TOOL=BILDE VERKTØY'+NewLine+
+'IMAGE TOOL=BILDE VERKTÐ¨Y'+NewLine+
 'WALL=VEGG'+NewLine+
 'MSEC PER FRAME=MSEK PR. BILDE'+NewLine+
 'LABEL2=LABEL2'+NewLine+
-'SIN COMPRESIóN=SIN COMPRESION'+NewLine+
-'HIGHEST=HØYESTE'+NewLine+
-'VERY HIGH=SVÆRT HØY'+NewLine+
+'SIN COMPRESIÑƒN=SIN COMPRESION'+NewLine+
+'HIGHEST=HÐ¨YESTE'+NewLine+
+'VERY HIGH=SVÐ–RT HÐ¨Y'+NewLine+
 'MEDIUM=MEDIUM'+NewLine+
 'RECORD=POST'+NewLine+
 'LFRAME=LFRAME'+NewLine+
@@ -1730,7 +1730,7 @@ begin
 'BRUSH BACK CLEAR=BRUSH BACK CLEAR'+NewLine+
 'VRMLOPTIONS=VRMLOPTIONS'+NewLine+
 'WWW.WEB3D.ORG=WWW.WEB3D.ORG'+NewLine+
-'RUN VIEWER=KJØRE SEER'+NewLine+
+'RUN VIEWER=KJÐ¨RE SEER'+NewLine+
 'MIRROR ANGLES=SPEIL VINKLER'+NewLine+
 'MIRRORED=SPEILET'+NewLine+
 'MAP=KART'+NewLine+
@@ -1743,9 +1743,9 @@ begin
 'EUROPE 15=EUROPA 15'+NewLine+
 'EUROPE 27=EUROPA 27'+NewLine+
 'SPAIN=SPANIA'+NewLine+
-'MIDDLE EAST=MIDTØSTEN'+NewLine+
+'MIDDLE EAST=MIDTÐ¨STEN'+NewLine+
 'NORTH AMERICA=NORD-AMERIKA'+NewLine+
-'SOUTH AMERICA=SØR-AMERIKA'+NewLine+
+'SOUTH AMERICA=SÐ¨R-AMERIKA'+NewLine+
 'USA=USA'+NewLine+
 'USA HAWAII ALASKA=USA HAWAII ALASKA'+NewLine+
 'WPF 3D=WPF 3D'+NewLine+

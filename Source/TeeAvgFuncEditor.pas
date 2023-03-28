@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro Charting Library              }
 { Average Function editor                    }
 { Copyright (c) 2002-2021 by Steema Software }

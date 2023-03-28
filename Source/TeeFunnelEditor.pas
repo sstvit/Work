@@ -1,4 +1,4 @@
-{************************************************************}
+﻿{************************************************************}
 {                                                            }
 { Purpose  : The Editor dialog for Funnel or Pipeline Series }
 { Author   : Marjan Slatinek, marjan@steema.com              }

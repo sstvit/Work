@@ -1,4 +1,4 @@
-{$I TeeDefs.inc}
+Ôªø{$I TeeDefs.inc}
 unit TeeIcelandic;
 
 interface
@@ -28,7 +28,7 @@ uses
 
 procedure TeeIcelandicConstants;
 begin
-  TeeMsg_Copyright          :='© 1995-2021 by Steema Software';
+  TeeMsg_Copyright          :='¬© 1995-2021 by Steema Software';
   TeeMsg_LegendFirstValue   :='First Legend Value must be > 0';
   TeeMsg_LegendColorWidth   :='Legend Color Width must be > 0%';
   TeeMsg_SeriesSetDataSource:='No ParentChart to validate DataSource';
@@ -382,7 +382,7 @@ begin
   TeeCommanMsg_Save     :='Save';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Rotation: %d∞ Elevation: %d∞';
+  TeeCommanMsg_Rotating :='Rotation: %d¬∞ Elevation: %d¬∞';
   TeeCommanMsg_Rotate   :='Rotate';
 
   TeeCommanMsg_Moving   :='Horiz.Offset: %d Vert.Offset: %d';
@@ -554,7 +554,7 @@ begin
 'LEFT BOTTOM=Left bottom'+NewLine+
 'RIGHT TOP=Right top'+NewLine+
 'RIGHT BOTTOM=Right bottom'+NewLine+
-'MULTIPLE AREAS=Mehrere Fl‰chen'+NewLine+
+'MULTIPLE AREAS=Mehrere Fl–¥chen'+NewLine+
 'NONE=None'+NewLine+
 'STACKED=Stacked'+NewLine+
 'STACKED 100%=Stacked 100%'+NewLine+
@@ -693,8 +693,8 @@ begin
 'OPEN CLOSE=Open Close'+NewLine+
 'UP CLOSE=Farbe Steigend'+NewLine+
 'DOWN CLOSE=Farbe Fallend'+NewLine+
-'SHOW OPEN=Erˆffnung'+NewLine+
-'SHOW CLOSE=Schluﬂ'+NewLine+
+'SHOW OPEN=Er—Üffnung'+NewLine+
+'SHOW CLOSE=Schlu–Ø'+NewLine+
 'DRAW 3D=3D'+NewLine+
 'DARK 3D=3D Dunkel'+NewLine+
 'EDITING=Bearbeiten'+NewLine+
@@ -711,13 +711,13 @@ begin
 'PAGING=Seite'+NewLine+
 'WALLS=Wand'+NewLine+
 '3D=3D'+NewLine+
-'ADD=Hinzuf¸gen'+NewLine+
+'ADD=Hinzuf—ågen'+NewLine+
 'DELETE=Entfernen'+NewLine+
 'TITLE=Name'+NewLine+
 'CLONE=Dublizieren'+NewLine+
-'CHANGE=ƒndern'+NewLine+
+'CHANGE=–îndern'+NewLine+
 'HELP=Hilfe'+NewLine+
-'CLOSE=Schlieﬂen'+NewLine+
+'CLOSE=Schlie–Øen'+NewLine+
 'IMAGE=Bild'+NewLine+
 'TEECHART PRINT PREVIEW=TeeChart Druckansicht'+NewLine+
 'PRINTER=Drucker'+NewLine+
@@ -729,7 +729,7 @@ begin
 'DETAIL=Detail'+NewLine+
 'MORE=Mehr'+NewLine+
 'NORMAL=Normal'+NewLine+
-'RESET MARGINS=Zur¸cksetzen'+NewLine+
+'RESET MARGINS=Zur—åcksetzen'+NewLine+
 'VIEW MARGINS=Rand anzeigen'+NewLine+
 'PROPORTIONAL=Proportional'+NewLine+
 'TEECHART PRINT PREVIEW=TeeChart Druckansicht'+NewLine+
@@ -741,7 +741,7 @@ begin
 'INVERT. TRIANGLE=Kopfst. Dreieck'+NewLine+
 'LINE=Linie'+NewLine+
 'DIAMOND=Diamant'+NewLine+
-'CUBE=W¸rfel'+NewLine+
+'CUBE=W—årfel'+NewLine+
 'DIAGONAL CROSS=Diagonal Kreuz'+NewLine+
 'STAR=Stern'+NewLine+
 'TRANSPARENT=Transparent'+NewLine+
@@ -785,13 +785,13 @@ begin
 'STEPS=Schritte'+NewLine+
 'RANGE=Bereich'+NewLine+
 'PALETTE=Palette'+NewLine+
-'PALE=Blaﬂ'+NewLine+
+'PALE=Bla–Ø'+NewLine+
 'STRONG=Stark'+NewLine+
-'GRID SIZE=Gittergrˆﬂe'+NewLine+
+'GRID SIZE=Gittergr—Ü–Øe'+NewLine+
 'X=X'+NewLine+
 'Z=Z'+NewLine+
 'DEPTH=Tiefe'+NewLine+
-'IRREGULAR=Irregul‰r'+NewLine+
+'IRREGULAR=Irregul–¥r'+NewLine+
 'GRID=Gitter'+NewLine+
 'VALUE=Wert'+NewLine+
 'ALLOW DRAG=Ziehen erlauben'+NewLine+
@@ -806,7 +806,7 @@ begin
 'SNAP=Snap'+NewLine+
 'FOLLOW MOUSE=Maus folgen'+NewLine+
 'STACK=Stapel'+NewLine+
-'HEIGHT 3D=3D Hˆhe'+NewLine+
+'HEIGHT 3D=3D H—Ühe'+NewLine+
 'LINE MODE=Linien Modus'+NewLine+
 'STAIRS=Stufen'+NewLine+
 'NONE=None'+NewLine+
@@ -816,7 +816,7 @@ begin
 'CLICKABLE=Mausclick'+NewLine+
 'LABELS=Labels'+NewLine+
 'AVAILABLE=Vorhanden'+NewLine+
-'SELECTED=Ausgew‰hlt'+NewLine+
+'SELECTED=Ausgew–¥hlt'+NewLine+
 'DATASOURCE=Datenquelle'+NewLine+
 'GROUP BY=Group by'+NewLine+
 'CALC=Calc'+NewLine+
@@ -834,11 +834,11 @@ begin
 'QUARTER=Quarter'+NewLine+
 'YEAR=Year'+NewLine+
 'HOLE %=Loch %'+NewLine+
-'RESET POSITIONS=Positionen r¸cksetzen'+NewLine+
+'RESET POSITIONS=Positionen r—åcksetzen'+NewLine+
 'MOUSE BUTTON=Maustaste'+NewLine+
 'ENABLE DRAWING=Zeichnung erlauben'+NewLine+
 'ENABLE SELECT=Auswahl erlauben'+NewLine+
-'ENHANCED=Erhˆht'+NewLine+
+'ENHANCED=Erh—Üht'+NewLine+
 'ERROR WIDTH=Fehler T Breite'+NewLine+
 'WIDTH UNITS=T Breite'+NewLine+
 'PERCENT=Prozent'+NewLine+
@@ -865,8 +865,8 @@ begin
 'AS BITMAP=Als Bitmap'+NewLine+
 'SHOW IMAGE=Grafik anzeigen'+NewLine+
 'DEFAULT=Voreinstellung'+NewLine+
-'MARGINS=Abst‰nde'+NewLine+
-'SIZE=Grˆﬂe'+NewLine+
+'MARGINS=Abst–¥nde'+NewLine+
+'SIZE=Gr—Ü–Øe'+NewLine+
 '3D %=3D %'+NewLine+
 'ZOOM=Zoom'+NewLine+
 'ROTATION=Rotation'+NewLine+
@@ -899,8 +899,8 @@ begin
 'LABELS FORMAT=Beschrift.- Format'+NewLine+
 'EXPONENTIAL=Exponential'+NewLine+
 'DEFAULT ALIGNMENT=Voreinstellung Abstand'+NewLine+
-'LEN=L‰nge'+NewLine+
-'LENGTH=L‰nge'+NewLine+
+'LEN=L–¥nge'+NewLine+
+'LENGTH=L–¥nge'+NewLine+
 'AXIS=Achsgrenzen'+NewLine+
 'INNER=Inner'+NewLine+
 'GRID=Gitternetz'+NewLine+
@@ -929,12 +929,12 @@ begin
 'SHININESS=Beleuchtung'+NewLine+
 'FONT 3D DEPTH=3D Schrift-Tiefe'+NewLine+
 'ACTIVE=Aktiv'+NewLine+
-'FONT OUTLINES=Umriﬂ Schrift'+NewLine+
-'SMOOTH SHADING=Flieﬂender Schatten'+NewLine+
+'FONT OUTLINES=Umri–Ø Schrift'+NewLine+
+'SMOOTH SHADING=Flie–Øender Schatten'+NewLine+
 'LIGHT=Licht'+NewLine+
 'Y=Y'+NewLine+
-'INTENSITY=Intensit‰t'+NewLine+
-'BEVEL=Schr‰ge'+NewLine+
+'INTENSITY=Intensit–¥t'+NewLine+
+'BEVEL=Schr–¥ge'+NewLine+
 'FRAME=Rahmen'+NewLine+
 'ROUND FRAME=Runder Rahmen'+NewLine+
 'LOWERED=Hinter'+NewLine+
@@ -963,7 +963,7 @@ begin
 'FONT SERIES COLOR=Chart-Farbe'+NewLine+
 'POSITION OFFSET %=Abstand Oben %'+NewLine+
 'MARGIN=Rand'+NewLine+
-'RESIZE CHART=Originalgrˆﬂe'+NewLine+
+'RESIZE CHART=Originalgr—Ü–Øe'+NewLine+
 'CUSTOM=Benutzerdef.'+NewLine+
 'WIDTH UNITS=Einheit'+NewLine+
 'CONTINUOUS=Fortlaufend'+NewLine+
@@ -975,12 +975,12 @@ begin
 'BORDERS=Rand'+NewLine+
 'BACK IMAGE=Hintergrund'+NewLine+
 'STRETCH=Dehnen'+NewLine+
-'TILE=Ausf¸llen'+NewLine+
+'TILE=Ausf—ållen'+NewLine+
 'CENTER=Mittig'+NewLine+
 'BEVEL INNER=Innen'+NewLine+
 'LOWERED=Hinten'+NewLine+
 'RAISED=Vorn'+NewLine+
-'BEVEL OUTER=Auﬂen'+NewLine+
+'BEVEL OUTER=Au–Øen'+NewLine+
 'MARKS=Marks'+NewLine+
 'DATA SOURCE=Datei'+NewLine+
 'SORT=Sortieren'+NewLine+
@@ -1015,28 +1015,28 @@ begin
 'FUNCTION=Funktion'+NewLine+
 'NEW=Neu'+NewLine+
 'EDIT=Bearbeiten'+NewLine+
-'DELETE=Lˆschung'+NewLine+
-'PERSISTENT=St‰ndig'+NewLine+
+'DELETE=L—Üschung'+NewLine+
+'PERSISTENT=St–¥ndig'+NewLine+
 'ADJUST FRAME=Rahmen fest'+NewLine+
 'SUBTITLE=Untertitel'+NewLine+
-'SUBFOOT=Fuﬂzeile'+NewLine+
-'FOOT=2. Fuﬂzeile'+NewLine+
-'DELETE=Lˆschen'+NewLine+
-'VISIBLE WALLS=W‰nde Anzeigen'+NewLine+
+'SUBFOOT=Fu–Øzeile'+NewLine+
+'FOOT=2. Fu–Øzeile'+NewLine+
+'DELETE=L—Üschen'+NewLine+
+'VISIBLE WALLS=W–¥nde Anzeigen'+NewLine+
 'BACK=Hinten'+NewLine+
 'DIF. LIMIT=Dif. Limit'+NewLine+
 'LINES=Trennlinien'+NewLine+
-'ABOVE=‹ber'+NewLine+
+'ABOVE=–¨ber'+NewLine+
 'WITHIN=Innerhalb'+NewLine+
 'BELOW=Unter'+NewLine+
-'CONNECTING LINES=Verkn¸pfungslinien'+NewLine+
+'CONNECTING LINES=Verkn—åpfungslinien'+NewLine+
 'SERIES=Konstant'+NewLine+
 'PALE=Pale'+NewLine+
 'STRONG=Strong'+NewLine+
 'HIGH=Oben'+NewLine+
 'LOW=Unten'+NewLine+
 'BROWSE=Suchen in'+NewLine+
-'TILED=Ausgef¸llt'+NewLine+
+'TILED=Ausgef—ållt'+NewLine+
 'INFLATE MARGINS=Randabstand'+NewLine+
 'SQUARE=Quadrat'+NewLine+
 'DOWN TRIANGLE=Kopfst. Dreieck'+NewLine+
@@ -1048,7 +1048,7 @@ begin
 'BRUSH=Brush'+NewLine+
 'BORDER=Border'+NewLine+
 'COLOR=Color'+NewLine+
-'DELAY=Verzˆgerung'+NewLine+
+'DELAY=Verz—Ügerung'+NewLine+
 'MSEC.=msec.'+NewLine+
 'MOUSE ACTION=Mausaktion'+NewLine+
 'MOVE=Bewegen'+NewLine+
@@ -1060,17 +1060,17 @@ begin
 'DOT=Dash'+NewLine+
 'DASH DOT=Dot'+NewLine+
 'DASH DOT DOT=Dash Dot'+NewLine+
-'EXPLODE BIGGEST=Grˆﬂter Extra'+NewLine+
+'EXPLODE BIGGEST=Gr—Ü–Øter Extra'+NewLine+
 'TOTAL ANGLE=Gesamtwinkel'+NewLine+
 'GROUP SLICES=Gruppierung'+NewLine+
 'BELOW %=Below %'+NewLine+
 'BELOW VALUE=Below Value'+NewLine+
 'OTHER=Other'+NewLine+
 'PATTERNS=Muster'+NewLine+
-'CLOSE CIRCLE=Schlieﬂen'+NewLine+
+'CLOSE CIRCLE=Schlie–Øen'+NewLine+
 'VISIBLE=Zeigen'+NewLine+
-'CLOCKWISE=Uhrw‰rts'+NewLine+
-'SIZE %=Grˆﬂe %'+NewLine+
+'CLOCKWISE=Uhrw–¥rts'+NewLine+
+'SIZE %=Gr—Ü–Øe %'+NewLine+
 'PATTERN=Hintergrund'+NewLine+
 'DEFAULT=Vorher'+NewLine+
 'SERIES DATASOURCE TEXT EDITOR=DatenquellenText Editor'+NewLine+
@@ -1089,7 +1089,7 @@ begin
 'R PEN=R Stift'+NewLine+
 'STACK GROUP=Stapel gruppieren'+NewLine+
 'USE ORIGIN=Ursprung'+NewLine+
-'MULTIPLE BAR=Mehrere S‰ulen'+NewLine+
+'MULTIPLE BAR=Mehrere S–¥ulen'+NewLine+
 'SIDE=Nebeneinander'+NewLine+
 'STACKED 100%=Stacked 100%'+NewLine+
 'SIDE ALL=Alle Nebeneinander'+NewLine+
@@ -1098,12 +1098,12 @@ begin
 'SOLID=Voll'+NewLine+
 'WIREFRAME=Gitternetz'+NewLine+
 'DOTFRAME=Punktnetz'+NewLine+
-'SMOOTH PALETTE=Weicher ‹bergang'+NewLine+
+'SMOOTH PALETTE=Weicher –¨bergang'+NewLine+
 'SIDE BRUSH=Seitenmuster'+NewLine+
 'ALL RIGHTS RESERVED.=All Rights Reserved.'+NewLine+
 'VISIT OUR WEB SITE !=Visit our Web site !'+NewLine+
 'TEECHART WIZARD=TeeChart Wizard'+NewLine+
-'SELECT A CHART STYLE=Chart Stil ausw‰hlen'+NewLine+
+'SELECT A CHART STYLE=Chart Stil ausw–¥hlen'+NewLine+
 'DATABASE CHART=Datenbank-Chart'+NewLine+
 'NON DATABASE CHART=Kein Datenbank-Chart'+NewLine+
 'SELECT A DATABASE TABLE=Select a Database Table'+NewLine+
@@ -1120,7 +1120,7 @@ begin
 'SHOW LEGEND=Show Legend'+NewLine+
 'SHOW MARKS=Show Marks'+NewLine+
 '< BACK=< Vorheriger'+NewLine+
-'SELECT A CHART STYLE=Chart Stil ausw‰hlen'+NewLine+
+'SELECT A CHART STYLE=Chart Stil ausw–¥hlen'+NewLine+
 'NON DATABASE CHART=Kein Datenbank-Chart'+NewLine+
 'SELECT A DATABASE TABLE=Select a Database Table'+NewLine+
 'BORLAND DATABASE ENGINE=Borland Database Engine'+NewLine+
@@ -1130,9 +1130,9 @@ begin
 'EXPORT CHART=Chart Exportieren'+NewLine+
 'PICTURE=Bild'+NewLine+
 'NATIVE=TeeFile'+NewLine+
-'KEEP ASPECT RATIO=Verh‰ltnis beibehalten'+NewLine+
+'KEEP ASPECT RATIO=Verh–¥ltnis beibehalten'+NewLine+
 'INCLUDE SERIES DATA=Inklusive Reihendaten'+NewLine+
-'FILE SIZE=File-Grˆﬂe'+NewLine+
+'FILE SIZE=File-Gr—Ü–Øe'+NewLine+
 'DELIMITER=Abgrenzung'+NewLine+
 'XML=XML'+NewLine+
 'HTML TABLE=HTML Table'+NewLine+
@@ -1146,7 +1146,7 @@ begin
 'COPY=Kopieren'+NewLine+
 'SAVE=Speichern'+NewLine+
 'SEND=Senden'+NewLine+
-'KEEP ASPECT RATIO=Verh‰ltnis beibehalten'+NewLine+
+'KEEP ASPECT RATIO=Verh–¥ltnis beibehalten'+NewLine+
 'INCLUDE SERIES DATA=Inklusive Reihendaten'+NewLine+
 'FUNCTIONS=Funktionen'+NewLine+
 'ADD=Addieren'+NewLine+
@@ -1169,7 +1169,7 @@ begin
 'STD.DEVIATION=Subtrahieren'+NewLine+
 'STOCHASTIC=Tief'+NewLine+
 'SUBTRACT=Wurzel Mean Sq.'+NewLine+
-'APPLY=Hinzuf¸gen'+NewLine+
+'APPLY=Hinzuf—ågen'+NewLine+
 'SOURCE SERIES=Quellreihe'+NewLine+
 'TEECHART GALLERY=TeeChart Gallerie'+NewLine+
 'FUNCTIONS=Funktion'+NewLine+
@@ -1193,10 +1193,10 @@ begin
 'NETSCAPE=Netscape'+NewLine+
 'QUANTIZE=Quantize'+NewLine+
 'QUANTIZE 256=Quantize 256'+NewLine+
-'% QUALITY=% Qualit‰t'+NewLine+
+'% QUALITY=% Qualit–¥t'+NewLine+
 'GRAY SCALE=Graustufe'+NewLine+
 'PERFORMANCE=Erscheinung'+NewLine+
-'QUALITY=Qualit‰t'+NewLine+
+'QUALITY=Qualit–¥t'+NewLine+
 'SPEED=Schnell'+NewLine+
 'COMPRESSION LEVEL=Kompressionsgrad'+NewLine+
 'CHART TOOLS GALLERY=Chart Tools Gallerie'+NewLine+
@@ -1209,13 +1209,13 @@ begin
 'DRAW LINE=Farbige Linie'+NewLine+
 'IMAGE=Linie zeichnen'+NewLine+
 'MARK TIPS=Markiere Tips'+NewLine+
-'NEAREST POINT=N‰chster Punkt'+NewLine+
+'NEAREST POINT=N–¥chster Punkt'+NewLine+
 'ROTATE=Zieh Marks'+NewLine+
 'CHART TOOLS GALLERY=Chart Tools Gallerie'+NewLine+
 'BRUSH=Schraffur'+NewLine+
 'DRAWING MODE=Zeichenmodus'+NewLine+
 'WIREFRAME=Drahtnetz'+NewLine+
-'SMOOTH PALETTE=Farbfluﬂ'+NewLine+
+'SMOOTH PALETTE=Farbflu–Ø'+NewLine+
 'SIDE BRUSH=Schraffur Seiten'+NewLine+
 'YES=Ja'
 ;

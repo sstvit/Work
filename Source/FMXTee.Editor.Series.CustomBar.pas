@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.CustomBar;
+﻿unit FMXTee.Editor.Series.CustomBar;
 
 interface
 

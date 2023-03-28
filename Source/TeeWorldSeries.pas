@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TWorldSeries GIS / Mapping Charts          }
 {   Copyright (c) 2007-2021 by Steema Software }
 {**********************************************}
@@ -1963,7 +1963,7 @@ const
       wmJapan         : FilterShapes('TeeJapan'); // Prefectures
       wmChina         : FilterShapes('TeeChina',False); // Prefectures
      wmChinaProvinces : FilterShapes('TeeChinaProv',False); // Provinces
-      wmFrance        : FilterShapes('TeeFrance'); // D�partements
+      wmFrance        : FilterShapes('TeeFrance'); // Dйpartements
       wmGermany       : FilterShapes('TeeGermany',False); // Kreise (Districts)
 
     end;

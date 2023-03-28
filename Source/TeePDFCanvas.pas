@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro PDF Canvas and Exporting      }
 { Copyright (c) 2002-2021 by Marjan Slatinek }
 {   and Steema Software                      }

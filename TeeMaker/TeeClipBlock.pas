@@ -1,4 +1,4 @@
-unit TeeClipBlock;
+﻿unit TeeClipBlock;
 {$I TeeDefs.inc}
 
 interface

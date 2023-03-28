@@ -1,4 +1,4 @@
-// TeeChart Pro Hindi translated by Nirali Shah
+ï»¿// TeeChart Pro Hindi translated by Nirali Shah
 unit TeeHindi;
 {$I TeeDefs.inc}
 
@@ -32,7 +32,7 @@ uses
 Procedure TeeHindiConstants;
 begin
 // TeeConst
-  TeeMsg_Test:='Pariksha…';
+  TeeMsg_Test:='Parikshaâ€¦';
   TeeMsg_LegendFirstValue:='First Legend Value must be > 0';
   TeeMsg_LegendColorWidth:='Legend Color Width must be > 0%';
   TeeMsg_SeriesSetDataSource:='No ParentChart to validate DataSource';
@@ -84,7 +84,7 @@ begin
   TeeMsg_EditChart:='E&dit Chart...';
   TeeMsg_PrintPreview:='&Print Preview...';
   TeeMsg_ExportChart:='E&xport Chart...';
-  TeeMsg_CustomAxes:='Custom Aksho…';
+  TeeMsg_CustomAxes:='Custom Akshoâ€¦';
   TeeMsg_InvalidEditorClass:='%s: Amanya Sampadak Class: %s';
   TeeMsg_MissingEditorClass:='%s: Sampadak Samvad nahi he';
   TeeMsg_GalleryArrow:='Teer';
@@ -185,7 +185,7 @@ begin
   TeeMsg_Chart3DCategoryDesc:='Chart 3D properties and events';
   TeeMsg_CustomAxesEditor:='Custom';
   TeeMsg_Series:='Shreni';
-  TeeMsg_SeriesList:='Shreni…';
+  TeeMsg_SeriesList:='Shreniâ€¦';
   TeeMsg_PageOfPages:='Page %d of %d';
   TeeMsg_FileSize:='%d bytes';
   TeeMsg_First:='Pehla';
@@ -362,7 +362,7 @@ begin
   TeeMsg_XAMLFilter:='XAML files (*.xaml)|*.xaml';
   TeeMsg_SelectTmpFolder:='Select temporary folder';
   TeeMsg_PathAdobeFlexCompiler:='Select folder with Adobe Flex mxmlc.exe compiler';
-  TeePolarDegreeSymbol        :='°';
+  TeePolarDegreeSymbol        :='Â°';
   TeeMsg_NewChart:='Naya Chart';
   TeeMsg_RenameChart:='Chart Ka Naam Badle';
   TeeMsg_ChartName:='Chart Ka Naam:';
@@ -435,7 +435,8 @@ begin
   TeeMsg_GalleryClock:='Ghadi';
   TeeMsg_GalleryColorGrid:='ColorGrid';
   TeeMsg_GalleryBoxPlot:='BoxPlot';
-  TeeMsg_GalleryHorizBoxPlot:='Horizontal BoxPlot';  TeeMsg_GalleryBarJoin:='Bar Join';
+  TeeMsg_GalleryHorizBoxPlot:='Horizontal BoxPlot';
+  TeeMsg_GalleryBarJoin:='Bar Join';
   TeeMsg_GallerySmith:='Smith';
   TeeMsg_GalleryPyramid:='Pyramid';
   TeeMsg_GalleryMap:='Naksha';
@@ -448,14 +449,19 @@ begin
   TeeMsg_GalleryError:='Truti';
   TeeMsg_GalleryHighLow:='Uchh-Nichh';
   TeeMsg_FunctionMomentum:='Momentum';
-  TeeMsg_FunctionMomentumDiv:='Momentum Division';  TeeMsg_FunctionExpAverage:='Exponential Average';  TeeMsg_FunctionMovingAverage:='Moving Avrg.';
+  TeeMsg_FunctionMomentumDiv:='Momentum Division';
+  TeeMsg_FunctionExpAverage:='Exponential Average';
+  TeeMsg_FunctionMovingAverage:='Moving Avrg.';
   TeeMsg_FunctionExpMovAve:='Exp.Mov.Avrg.';
   TeeMsg_FunctionRSI:='R.S.I.';
   TeeMsg_FunctionCurveFitting:='Curve Fitting';
   TeeMsg_FunctionTrend:='Trend';
-  TeeMsg_FunctionExpTrend:='Exponential Trend';  TeeMsg_FunctionLogTrend:='Logarithmic Trend';  TeeMsg_FunctionCumulative:='Sanchayi';
+  TeeMsg_FunctionExpTrend:='Exponential Trend';
+  TeeMsg_FunctionLogTrend:='Logarithmic Trend';
+  TeeMsg_FunctionCumulative:='Sanchayi';
   TeeMsg_FunctionStdDeviation:='Std.Deviation';
-  TeeMsg_FunctionBollinger:='Bollinger bands';  TeeMsg_FunctionRMS:='Root Mean Sq.';
+  TeeMsg_FunctionBollinger:='Bollinger bands';
+  TeeMsg_FunctionRMS:='Root Mean Sq.';
   TeeMsg_FunctionMACD:='MACD';
   TeeMsg_FunctionStochastic:='Stochastic';
   TeeMsg_FunctionADX:='ADX';
@@ -482,7 +488,7 @@ begin
   TeeCommanMsg_Copy:='Nakal';
   TeeCommanMsg_Save:='Bachao';
   TeeCommanMsg_3D:='3D';
-  TeeCommanMsg_Rotating:='Rotation: %d° Elevation: %d°';
+  TeeCommanMsg_Rotating:='Rotation: %dÂ° Elevation: %dÂ°';
   TeeCommanMsg_Rotate:='Ghurnan Karo';
   TeeCommanMsg_Moving:='Sapaat Antarlamb: %d Lamb Antarlamb: %d';
   TeeCommanMsg_Move:='Hilana';
@@ -540,7 +546,7 @@ begin
   TeeMsg_ActionSeriesMarksHint:='Show / Hide Series Marks';
   TeeMsg_ActionSeriesMarks:='&Anko';
   TeeMsg_ActionSaveHint:='Save Chart';
-  TeeMsg_ActionSave:='&Bachao…';
+  TeeMsg_ActionSave:='&Bachaoâ€¦';
   TeeMsg_CandleBar:='Dand';
   TeeMsg_CandleNoOpen:='No Open';
   TeeMsg_CandleNoClose:='No Close';
@@ -636,7 +642,7 @@ begin
   TeeMsg_VideoTool:='Video creator';
   TeeMsg_VideoToolDesc:='Creates an AVI video with Chart images';
   TeeMsg_VideoPlayerTool:='Video player';
-  TeeMsg_MenuRename:='&Naya Naam Do…';
+  TeeMsg_MenuRename:='&Naya Naam Doâ€¦';
   TeeMsg_MenuEdit:='&Sampadan Karo...';
   TeeMsg_MenuViewToolbar:='&View Toolbar';
   TeeMsg_RenamePage:='Chart Page Ka Naam Badle';
@@ -1702,7 +1708,7 @@ begin
 'CANDLE DEPTH=Mombatti ki Gahrayi'+NewLine+
 'ANIMATIONS=Animations'+NewLine+
 'VIEW=Dekho'+NewLine+
-'SéRIES1=Shreni1'+NewLine+
+'SÐ¹RIES1=Shreni1'+NewLine+
 'SHOW VISUALS=Drishyo ko Dikhao'+NewLine+
 'VIEW SERIES GROUPS=Shreni Samuho ko Dekho'+NewLine+
 'MARKERS=Markers'+NewLine+
@@ -2599,7 +2605,7 @@ begin
 'SELECT SOUND=SELECT SOUND'+NewLine+
 'LOAD..=LOAD..'+NewLine+
 'ABOUT TEECHART PRO V2013.09.131217=ABOUT TEECHART PRO V2013.09.131217'+NewLine+
-'© 1995-2013 BY STEEMA SOFTWARE=© 1995-2013 BY STEEMA SOFTWARE'+NewLine+
+'Â© 1995-2013 BY STEEMA SOFTWARE=Â© 1995-2013 BY STEEMA SOFTWARE'+NewLine+
 'TEECHART PRO V2013.09.131217=TEECHART PRO V2013.09.131217'+NewLine+
 'CLICK TO DOWNLOAD=CLICK TO DOWNLOAD'+NewLine+
 'TIMELINE=TIMELINE'+NewLine+
@@ -2787,7 +2793,7 @@ begin
 'DISABLED=Nishkriya He'+NewLine+
 'SMITH=SMITH'+NewLine+
 'ABOUT TEECHART PRO V2015.16.150901=ABOUT TEECHART PRO V2015.16.150901'+NewLine+
-'© 1995-2015 BY STEEMA SOFTWARE=© 1995-2015 BY STEEMA SOFTWARE'+NewLine+
+'Â© 1995-2015 BY STEEMA SOFTWARE=Â© 1995-2015 BY STEEMA SOFTWARE'+NewLine+
 'TEECHART PRO V2015.16.150901=TEECHART PRO V2015.16.150901'+NewLine+
 '0.25=0.25'+NewLine+
 '0.5=0.5'+NewLine+
@@ -2995,7 +3001,7 @@ begin
 'HIDE=Chippana'+NewLine+
 'WEB CHARTS GALLERY=WEB CHARTS GALLERY'+NewLine+
 'SELECTED:=Pasand Kiya Hua:'+NewLine+
-'MICROSOFT® EXCEL=MICROSOFT® EXCEL'+NewLine+
+'MICROSOFTÂ® EXCEL=MICROSOFTÂ® EXCEL'+NewLine+
 'SERIE1=Shreni1'+NewLine+
 'TEECHART PRO GALLERY=TEECHART PRO GALLERY'+NewLine+
 'TREND EXP.=TREND EXP.'+NewLine+

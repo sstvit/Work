@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TeeChart and TeeTree Direct2D Canvas       }
 {                                              }
 {   Copyright (c) 2010-2021 by Steema Software }

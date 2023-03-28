@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Bar.Stack;
+﻿unit FMXTee.Editor.Series.Bar.Stack;
 
 interface
 

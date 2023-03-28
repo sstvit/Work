@@ -1,4 +1,4 @@
-unit TeeTransformAnimationEditor;
+﻿unit TeeTransformAnimationEditor;
 {$I TeeDefs.inc}
 
 interface

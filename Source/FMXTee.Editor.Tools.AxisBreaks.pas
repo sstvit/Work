@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.AxisBreaks;
+﻿unit FMXTee.Editor.Tools.AxisBreaks;
 
 interface
 

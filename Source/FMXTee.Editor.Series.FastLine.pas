@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.FastLine;
+﻿unit FMXTee.Editor.Series.FastLine;
 
 interface
 

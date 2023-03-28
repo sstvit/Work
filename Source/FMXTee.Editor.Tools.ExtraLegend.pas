@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.ExtraLegend;
+﻿unit FMXTee.Editor.Tools.ExtraLegend;
 
 interface
 

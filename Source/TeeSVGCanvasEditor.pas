@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro SVG Canvas and Exporting      }
 { SVG : Scalable Vector Graphics             }
 { www.w3.org/Graphics/SVG                    }

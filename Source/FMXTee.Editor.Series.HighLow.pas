@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.HighLow;
+﻿unit FMXTee.Editor.Series.HighLow;
 
 interface
 

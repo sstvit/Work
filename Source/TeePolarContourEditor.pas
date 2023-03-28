@@ -1,4 +1,4 @@
-unit TeePolarContourEditor;
+﻿unit TeePolarContourEditor;
 {$I TeeDefs.inc}
 
 interface

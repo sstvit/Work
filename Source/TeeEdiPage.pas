@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {  TCustomChart (or derived) Paging dialog     }
 {  TChartPageNavigator Components              }
 {  Copyright (c) 1996-2021 by Steema Software  }

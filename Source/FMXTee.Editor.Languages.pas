@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Languages;
+﻿unit FMXTee.Editor.Languages;
 
 interface
 

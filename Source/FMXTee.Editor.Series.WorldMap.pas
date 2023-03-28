@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.WorldMap;
+﻿unit FMXTee.Editor.Series.WorldMap;
 
 interface
 

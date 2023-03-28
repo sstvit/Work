@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.GridTranspose;
+﻿unit FMXTee.Editor.Tools.GridTranspose;
 
 interface
 

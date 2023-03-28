@@ -1,4 +1,4 @@
-unit TeeChartBlock3DEditor;
+﻿unit TeeChartBlock3DEditor;
 {$I TeeDefs.inc}
 
 interface

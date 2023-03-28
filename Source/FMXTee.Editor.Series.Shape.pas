@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Shape;
+﻿unit FMXTee.Editor.Series.Shape;
 
 interface
 

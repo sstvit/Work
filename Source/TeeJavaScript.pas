@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart exporting to Javascript HTML5     }
 { Copyright (c) 2012-2021 by Steema Software }
 {         All Rights Reserved                }

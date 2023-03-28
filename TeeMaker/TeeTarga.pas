@@ -1,4 +1,4 @@
-// Targa unit developed by Davie Reed, davie@smatters.com
+﻿// Targa unit developed by Davie Reed, davie@smatters.com
 // Adapted by Steema Software
 
 unit TeeTarga;

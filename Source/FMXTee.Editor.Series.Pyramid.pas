@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Pyramid;
+﻿unit FMXTee.Editor.Series.Pyramid;
 
 interface
 

@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Gradient;
+﻿unit FMXTee.Editor.Gradient;
 
 interface
 

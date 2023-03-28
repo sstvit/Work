@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 {    TeeChart Pro Block Classes              }
 { Copyright (c) 2007-2021 by Steema Software }
 {       All Rights Reserved                  }

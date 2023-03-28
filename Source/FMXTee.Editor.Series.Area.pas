@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Area;
+﻿unit FMXTee.Editor.Series.Area;
 
 interface
 

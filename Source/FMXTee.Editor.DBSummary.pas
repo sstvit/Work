@@ -1,4 +1,4 @@
-unit FMXTee.Editor.DBSummary;
+﻿unit FMXTee.Editor.DBSummary;
 
 interface
 

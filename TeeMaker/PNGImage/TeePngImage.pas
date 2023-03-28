@@ -1,4 +1,4 @@
-{Portable Network Graphics Delphi 1.564      (31 July 2006)   }
+Ôªø{Portable Network Graphics Delphi 1.564      (31 July 2006)   }
 
 {This is a full, open sourced implementation of png in Delphi }
 {It has native support for most of png features including the }
@@ -75,7 +75,7 @@
                Thanks !!
 
   Version 1.5
-  2005-06-29 - Fixed a lot of bugs using tips from mails that I¥ve
+  2005-06-29 - Fixed a lot of bugs using tips from mails that I“ëve
 	       being receiving for some time
                  BUG 1 - Loosing palette when assigning to TBitmap. fixed
                  BUG 2 - SetPixels and GetPixels worked only with
@@ -180,7 +180,7 @@
                New translation for Brazilian Portuguese.
                Bugs fixed.
 
- IMPORTANT: As always I¥m looking for bugs on the library. If
+ IMPORTANT: As always I“ëm looking for bugs on the library. If
             anyone has found one, please send me an email and
             I will fix asap. Thanks for all the help and ideas
             I'm receiving so far.}
@@ -2821,7 +2821,7 @@ begin
   until Col >= ImageWidth;
 end;
 
-{Copy Ìmages with palette using bit depths 1, 4 or 8}
+{Copy –Ωmages with palette using bit depths 1, 4 or 8}
 procedure TChunkIDAT.CopyInterlacedPalette148(const Pass: Byte;
   Src, Dest, Trans{$IFDEF Store16bits}, Extra{$ENDIF}: PAnsiChar);
 const
@@ -2855,7 +2855,7 @@ begin
   until Col >= ImageWidth;
 end;
 
-{Copy Ìmages with palette using bit depth 2}
+{Copy –Ωmages with palette using bit depth 2}
 procedure TChunkIDAT.CopyInterlacedPalette2(const Pass: Byte; Src, Dest,
   Trans{$IFDEF Store16bits}, Extra{$ENDIF}: PAnsiChar);
 var
@@ -2884,7 +2884,7 @@ begin
   until Col >= ImageWidth;
 end;
 
-{Copy Ìmages with grayscale using bit depth 2}
+{Copy –Ωmages with grayscale using bit depth 2}
 procedure TChunkIDAT.CopyInterlacedGray2(const Pass: Byte;
   Src, Dest, Trans{$IFDEF Store16bits}, Extra{$ENDIF}: PAnsiChar);
 var
@@ -2913,7 +2913,7 @@ begin
   until Col >= ImageWidth;
 end;
 
-{Copy Ìmages with palette using 2 bytes for each pixel}
+{Copy –Ωmages with palette using 2 bytes for each pixel}
 procedure TChunkIDAT.CopyInterlacedGrayscale16(const Pass: Byte;
   Src, Dest, Trans{$IFDEF Store16bits}, Extra{$ENDIF}: PAnsiChar);
 var
@@ -4819,7 +4819,7 @@ begin
         FOR i := 0 TO W - 1 DO
         begin
           if Stretch then i2 := trunc(i / FactorX) else i2 := i;
-          {Optmize when we don¥t have transparency}
+          {Optmize when we don“ët have transparency}
           if (AlphaSource[i2] <> 0) then
             if (AlphaSource[i2] = 255) then
               ImageData[i] := pRGBQuad(@ImageSource[i2 * 3])^

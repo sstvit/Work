@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Data Import Component             }
 { Copyright (c) 2013-2021 by Steema Software }
 { All Rights Reserved                        }

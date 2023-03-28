@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro - TChartListBox class         }
 {                                            }
 { Copyright (c) 2011-2021 by Steema Software }

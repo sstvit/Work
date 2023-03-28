@@ -1,4 +1,4 @@
-unit TeeTriangulate;
+﻿unit TeeTriangulate;
 {$I TeeDefs.inc}
 
 // Adapted from Andre Bester's algorithm (anb@iafrica.com)

@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.GridBand;
+﻿unit FMXTee.Editor.Tools.GridBand;
 
 interface
 

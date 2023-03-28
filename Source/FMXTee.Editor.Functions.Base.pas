@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Functions.Base;
+﻿unit FMXTee.Editor.Functions.Base;
 
 interface
 

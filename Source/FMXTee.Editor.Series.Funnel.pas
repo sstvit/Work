@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Funnel;
+﻿unit FMXTee.Editor.Series.Funnel;
 
 interface
 

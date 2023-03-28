@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.ScrollPager;
+﻿unit FMXTee.Editor.Tools.ScrollPager;
 
 interface
 

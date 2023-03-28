@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart OHLC Compression Function         }
 { Copyright (c) 2000-2021 by Steema Software }
 {    All Rights Reserved                     }

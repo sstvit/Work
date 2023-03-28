@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Gantt;
+﻿unit FMXTee.Editor.Series.Gantt;
 
 interface
 

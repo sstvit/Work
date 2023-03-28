@@ -1,4 +1,4 @@
-unit TeeActionGallery;
+﻿unit TeeActionGallery;
 {$I TeeDefs.inc}
 
 interface

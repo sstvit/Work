@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Equalizer;
+﻿unit FMXTee.Editor.Series.Equalizer;
 
 interface
 

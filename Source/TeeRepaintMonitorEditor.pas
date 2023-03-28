@@ -1,4 +1,4 @@
-unit TeeRepaintMonitorEditor;
+﻿unit TeeRepaintMonitorEditor;
 {$I TeeDefs.inc}
 
 interface

@@ -1,4 +1,4 @@
-unit TeeMalaysian;
+ï»¿unit TeeMalaysian;
 {$I TeeDefs.inc}
 
 interface
@@ -29,7 +29,7 @@ uses
 Procedure TeeMalaysianConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 oleh Steema Software';
+  TeeMsg_Copyright          :='Â© 1995-2021 oleh Steema Software';
   TeeMsg_LegendFirstValue   :='Nilai Petunjuk Pertama mestilah > 0';
   TeeMsg_LegendColorWidth   :='Lebar Warna Petunjuk mestilah > 0%';
   TeeMsg_SeriesSetDataSource:='Tiada CartaUtama untuk disahkan Sumber Data';
@@ -381,7 +381,7 @@ begin
   TeeCommanMsg_Save     :='Simpan';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Putaran: %d° Elevasi: %d°';
+  TeeCommanMsg_Rotating :='Putaran: %dÂ° Elevasi: %dÂ°';
   TeeCommanMsg_Rotate   :='Putar';
 
   TeeCommanMsg_Moving   :='Ofset Mendatar: %d Ofset Menegak: %d';

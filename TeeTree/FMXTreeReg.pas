@@ -1,4 +1,4 @@
-{*******************************************}
+﻿{*******************************************}
 {  TeeTree library for Firemonkey           }
 {  Component Registration Unit              }
 {      TTree                                }

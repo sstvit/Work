@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TSARFunction                               }
 {   Financial indicator Stop and Reversal      }
 {   Copyright (c) 2006-2021 by Steema Software }

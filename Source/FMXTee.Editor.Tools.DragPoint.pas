@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.DragPoint;
+﻿unit FMXTee.Editor.Tools.DragPoint;
 
 interface
 

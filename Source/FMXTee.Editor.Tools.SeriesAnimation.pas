@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.SeriesAnimation;
+﻿unit FMXTee.Editor.Tools.SeriesAnimation;
 
 interface
 

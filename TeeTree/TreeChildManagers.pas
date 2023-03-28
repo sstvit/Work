@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TTree Component Library                    }
 {   Several "Child Align Manager" components.  }
 {   Copyright (c) 2001-2018 by Steema Software }

@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { HTML5 Canvas Export                        }
 { Copyright (c) 2012-2021 by Steema Software }
 {        All Rights Reserved                 }

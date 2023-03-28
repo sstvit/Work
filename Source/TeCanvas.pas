@@ -1,4 +1,4 @@
-{**********************************************}
+ï»¿{**********************************************}
 {   TeeChart and TeeTree TCanvas3D component   }
 {                                              }
 {   Copyright (c) 1999-2021 by Steema Software }
@@ -15709,7 +15709,7 @@ Begin
 
   if (GetDefaultFontName='Arial') and // Do not localize
      (SysLocale.PriLangID=LANG_JAPANESE) then
-       GetDefaultFontName:='‚l‚r ‚oƒSƒVƒbƒN';
+       GetDefaultFontName:='â€šlâ€šr â€šoÑ“SÑ“VÑ“bÑ“N';
   {$ENDIF}
 
   {$ENDIF}

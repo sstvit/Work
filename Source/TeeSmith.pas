@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TeeChart Delphi Component Library          }
 {   TSmithSeries Component                     }
 {                                              }

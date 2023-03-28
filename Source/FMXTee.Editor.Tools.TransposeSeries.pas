@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.TransposeSeries;
+﻿unit FMXTee.Editor.Tools.TransposeSeries;
 
 interface
 

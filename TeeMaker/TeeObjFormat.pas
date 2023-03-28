@@ -1,4 +1,4 @@
-unit TeeObjFormat;
+﻿unit TeeObjFormat;
 {$I TeeDefs.inc}
 
 {$IFDEF D12}

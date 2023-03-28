@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Pro;
+﻿unit FMXTee.Editor.Pro;
 {$I TeeDefs.inc}
 
 // Adding this unit to a FireMonkey project will make use of all TeeChart Pro

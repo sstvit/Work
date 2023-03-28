@@ -1,4 +1,4 @@
-{**********************************************}
+Ôªø{**********************************************}
 {   TTree Component Library.                   }
 {   String constants.                          }
 {   Copyright (c) 1998-2018 by Steema Software }
@@ -161,7 +161,7 @@ begin
   TreeMsg_Browse         := '&Browse Back Image...';
   TreeMsg_Clear          := 'C&lear Back Image';
 
-  TeeMsg_TreeCopyright    := '© 1998-2018 by Steema Software';
+  TeeMsg_TreeCopyright    := '¬© 1998-2018 by Steema Software';
   TeeMsg_TreePrintPreview := '&Print Preview...';
   TeeMsg_TreeExportChart  := 'E&xport Tree...';
   TeeMsg_TreeAbout        := '&About TeeTree...';
@@ -256,22 +256,22 @@ begin
   TreeMsg_Browse         := '&Abrir Imagen...';
   TreeMsg_Clear          := '&Quitar Imagen';
 
-  TeeMsg_TreeCopyright    := '© 1998-2018 por Steema Software';
+  TeeMsg_TreeCopyright    := '¬© 1998-2018 por Steema Software';
   TeeMsg_TreePrintPreview := '&Vista Preliminar...';
   TeeMsg_TreeExportChart  := 'E&xportar Tree...';
   TeeMsg_TreeAbout        := '&Acerca de TeeTree...';
   TeeMsg_TreeLoad         := '&Abrir TeeTree...';
   TeeMsg_TreeFiles        := 'Archivos TeeTree v'+TeeTree_MajorVersion+' (*.ttr)|*.ttr';
   TeeMsg_TreeEdit         := 'E&ditar Tree...';
-  TeeMsg_TreeSureDelete   := 'øSeguro que deseas eliminar los nodos?';
-  TreeMsg_Connection      := 'ConexiÛn';
-  TreeMsg_CannotSetShape  := 'Usa la propiedad Tree. La propiedad Shapes es de sÛlo lectura.';
+  TeeMsg_TreeSureDelete   := '—óSeguro que deseas eliminar los nodos?';
+  TreeMsg_Connection      := 'Conexi—Én';
+  TreeMsg_CannotSetShape  := 'Usa la propiedad Tree. La propiedad Shapes es de s—Élo lectura.';
   TreeMsg_Editing         := 'Editando %s';
 
   TreeMsg_Child           := 'Hijo';
-  TreeMsg_Root            := 'RaÌz';
+  TreeMsg_Root            := 'Ra–Ωz';
   TreeMsg_ExportTree      := 'Exportar Tree';
-  TreeMsg_SureToNew       := 'øSeguro que desea borrar el diagrama? Cuidado: No se puede deshacer el borrado.';
+  TreeMsg_SureToNew       := '—óSeguro que desea borrar el diagrama? Cuidado: No se puede deshacer el borrado.';
   TreeMsg_SearchNode      := 'Buscar nodos con...';
   TreeMsg_NodeText        := 'Texto:';
   TreeMsg_ClickTwoShapes  := 'Cliquea dos nodos para conectarlos. Pulsa ESCAPE para cancelar.';
@@ -281,9 +281,9 @@ begin
   TreeMsg_EditingMode     := 'Editando nodo: ';
 
   { DBTree }
-  TreeMsg_DBCodeNeeded := 'Los campos CÛdigo, Padre y Texto deben ser seleccionados.';
+  TreeMsg_DBCodeNeeded := 'Los campos C—Édigo, Padre y Texto deben ser seleccionados.';
   TreeMsg_DBTextNeeded := 'Los campos Texto deben ser seleccionados.';
-  TreeMsg_SureToCancel := 'øSeguro que deseas cancelar los cambios?';
+  TreeMsg_SureToCancel := '—óSeguro que deseas cancelar los cambios?';
   TreeMsg_MasterNeed   := 'Los campos Master deben ser seleccionados';
   TreeMsg_DetailNeed   := 'Los campos Detalle deben ser seleccionados';
 
@@ -310,20 +310,20 @@ begin
   TeeTree_tabFlow        :='Diagramas';
   TeeTree_tabElectric    :='Electricas';
   TeeTree_tabOther       :='Otras';
-  TeeTree_tabTransit     :='Tr·fico';
+  TeeTree_tabTransit     :='Tr–±fico';
 
   TreeMsg_EditorTips   := 'Ayuda del editor TeeTree:'+#13+#13+
-   'Cliquea un nodo con botÛn DERECHO para mostrar el men˙ del nodo.'+#13+
-   'DOBLE click un nodo con botÛn IZQUIERDO para editar el nodo.'+#13+#13+
-   'SelecciÛn de nodos:'+#13+
+   'Cliquea un nodo con bot—Én DERECHO para mostrar el men—ä del nodo.'+#13+
+   'DOBLE click un nodo con bot—Én IZQUIERDO para editar el nodo.'+#13+#13+
+   'Selecci—Én de nodos:'+#13+
    'CLIQUEA un nodo para seleccionarlo.'+#13+
-   ' Pulsa la tecla MAYU (shift) y cliquea nodos para selecciÛn m˙ltiple.'+#13+
+   ' Pulsa la tecla MAYU (shift) y cliquea nodos para selecci—Én m—ältiple.'+#13+
    ' Pulsa la tecla CONTROL (ctrl) y cliquea un nodo para seleccionar tambien sus hijos.'+#13+#13+
-   'Desplaza el ratÛn con botÛn DERECHO en el panel para desplazamiento.'+#13+
-   'Con botÛn IZQUIERDO dibuja un rect·ngulo para seleccionar los nodos que hay dentro.'+#13+#13+
+   'Desplaza el rat—Én con bot—Én DERECHO en el panel para desplazamiento.'+#13+
+   'Con bot—Én IZQUIERDO dibuja un rect–±ngulo para seleccionar los nodos que hay dentro.'+#13+#13+
    'Usa las teclas de flechas con CONTROL y MAYU (shift) para mover / redimensionar.'+#13+
    'Pulsa la tecla SUPRIMIR para borrar los nodos seleccionados.'+#13+#13+
-   'Cliquea una conexiÛn para seleccionarla.';
+   'Cliquea una conexi—Én para seleccionarla.';
 
   TreeMsg_Caps            :='MAYU';
   TreeMsg_Num             :='NUM';
@@ -331,7 +331,7 @@ begin
 
   TreeMsg_ImportTextFile  :='Importar nodos desde archivo de texto';
   TreeMsg_Point:='Punto';
-  TreeMsg_TreeNil := 'La propiedad Tree est· vacia.';
+  TreeMsg_TreeNil := 'La propiedad Tree est–± vacia.';
 end;
 
 begin
@@ -344,8 +344,8 @@ begin
     'FLOWCHART=Diagramas'#13+
     'INSERT=Insertar'#13+
     'NODES=Nodos'#13+
-    'DESIGN=DiseÒo'#13+
-    'PREVIEW=NavegaciÛn'#13+
+    'DESIGN=Dise—Åo'#13+
+    'PREVIEW=Navegaci—Én'#13+
     'ABOUT TEETREE=Acerca de TeeTree'#13+
     'EDITOR TIPS=Uso del Editor'#13+
     'TEETREE WEB SITE=Sitio web de TeeTree'#13+
@@ -353,13 +353,13 @@ begin
     'PRUNE NODES=Desconectar nodos'#13+
     'CLIP TEXT=Ocultar texto'#13+
     'SHADOW COLOR=Color de Sombra'#13+
-    'NEW CHILD=AÒadir hijo'#13+
-    'NEW BROTHER=AÒadir hermano'#13+
-    'NEW ROOT=AÒadir nodo raiz'#13+
-    'NEW PARENT=AÒadir padre'#13+
+    'NEW CHILD=A—Åadir hijo'#13+
+    'NEW BROTHER=A—Åadir hermano'#13+
+    'NEW ROOT=A—Åadir nodo raiz'#13+
+    'NEW PARENT=A—Åadir padre'#13+
     'CONNECTIONS=Conexiones'#13+
-    'IMAGES=Im·genes'#13+
-    'CROSS BOXES=Casillas expansiÛn'#13+
+    'IMAGES=Im–±genes'#13+
+    'CROSS BOXES=Casillas expansi—Én'#13+
     'EDITOR TABS=Pantallas editor'#13+
     'SHAPE TABS=Formas de nodos'#13+
     'RULERS=Guias'#13+
@@ -377,31 +377,31 @@ begin
     'ZOOM IN=Acercar'#13+
     'ZOOM OUT=Alejar'#13+
     'CONNECT NODES=Conectar nodos'#13+
-    'ADD CHILD=AÒadir hijo'#13+
-    'ADD BROTHER=AÒadir hermano'#13+
+    'ADD CHILD=A—Åadir hijo'#13+
+    'ADD BROTHER=A—Åadir hermano'#13+
     'PRUNE=Desconectar'#13+
     'BRING TO FRONT=Mover al frente'#13+
     'SEND TO BACK=Mover al fondo'#13+
-    'ADD NEW ROOT=AÒadir nuevo nodo raiz'#13+
+    'ADD NEW ROOT=A—Åadir nuevo nodo raiz'#13+
     'SHOW NAMES=Ver Nombres'#13+
     'ALIGN TO LEFT=Alinear a la izquierda'#13+
-    'AUTO SCROLL=Desplaz. Autom·tico'#13+
-    'BORDER STYLE=Estilo l·piz'#13+
-    'BORDER COLOR=Color l·piz'#13+
-    'BORDER WIDTH=Ancho l·piz'#13+
-    'DESIGN MODE=Modo DiseÒo'#13+
+    'AUTO SCROLL=Desplaz. Autom–±tico'#13+
+    'BORDER STYLE=Estilo l–±piz'#13+
+    'BORDER COLOR=Color l–±piz'#13+
+    'BORDER WIDTH=Ancho l–±piz'#13+
+    'DESIGN MODE=Modo Dise—Åo'#13+
     'BUFFERED DISPLAY=Sin parpadeo'#13+
     'PRINT PANEL=Imprimir Panel'#13+
     'ZOOM FROM CENTER=Zoom desde centro'#13+
     'CROSS BOX=Casillas'#13+
-    'SIGN PEN=L·piz signo'#13+
+    'SIGN PEN=L–±piz signo'#13+
     'MODE=Modo'#13+
     'STRETCHED=Ajustado'#13+
     'ALIGN=Alinear'#13+
-    'MOUSE=RatÛn'#13+
+    'MOUSE=Rat—Én'#13+
     'ALLOW ZOOM=Permitir Zoom'#13+
     'HOTTRACK=Seguimiento'#13+
-    'MOUSE WHEEL=Rueda del ratÛn'#13+
+    'MOUSE WHEEL=Rueda del rat—Én'#13+
     'SELECT NODES=Seleccionar nodos'#13+
     'SCROLL VERT.=Desplaz. Vert.'#13+
     'SCROLL HORIZ.=Desplaz. Horiz.'#13+
@@ -410,7 +410,7 @@ begin
     'UNFOCUSED COLOR=Color sin foco'#13+
     'UNFOCUSED BORDER=Borde sin foco'#13+
     'ALLOW DELETE=Permite borrar'#13+
-    'SINGLE SELECTION=SelecciÛn ˙nica'#13+
+    'SINGLE SELECTION=Selecci—Én —änica'#13+
     'SCROLL BARS=Barras Desplaz.'#13+
     'GRID VISIBLE=Ver Rejilla'#13+
     'SNAP TO GRID=Ajuste a rejilla'#13+
@@ -425,17 +425,17 @@ begin
     'CROSS-BOX=Casilla'#13+
     'HORIZONTAL ALIGNMENT=Alinear Horiz.'#13+
     'DEFAULT IMAGE=Imagen defecto'#13+
-    'HORIZONTAL SIZE=TamaÒo Horiz.'#13+
-    'VERTICAL SIZE=TamaÒo Vert.'#13+
+    'HORIZONTAL SIZE=Tama—Åo Horiz.'#13+
+    'VERTICAL SIZE=Tama—Åo Vert.'#13+
     'MOVE HORIZ=Mover horiz.'#13+
     'MOVE VERT=Mover vert.'#13+
-    'EDIT CONNECTION=Editar ConexiÛn'#13+
-    'DELETE CONNECTION=Borrar ConexiÛn'#13+
-    'ADD NEW POINT=AÒadir Punto'#13+
+    'EDIT CONNECTION=Editar Conexi—Én'#13+
+    'DELETE CONNECTION=Borrar Conexi—Én'#13+
+    'ADD NEW POINT=A—Åadir Punto'#13+
     'DELETE POINT=Eliminar Punto'#13+
     'FIXED=Fijo'#13+
-    'ELECTRIC=ElÈctricas'#13+
-    'DURATION=DuraciÛn'#13+
+    'ELECTRIC=El–πctricas'#13+
+    'DURATION=Duraci—Én'#13+
     'ENABLED=Activado'#13+
     'NODE=Nodo'#13+
     'PLAY=Reproducir'#13+
@@ -443,17 +443,17 @@ begin
     'STOP=Parar'#13+
     'LOOP=Bucle'#13+
     'ANIMATIONS=Animaciones'#13+
-    'ADD ANIMATION=AÒadir animaciÛn'#13+
+    'ADD ANIMATION=A—Åadir animaci—Én'#13+
     'NEXT FRAME=Siguiente fotograma'#13+
     'COPY AS PICTURE=Copiar como imagen'#13+
-    'NEW DATABASE TREE=Nuevo ·rbol desde Base de Datos'#13+
-    'ANIMATION=AnimaciÛn'#13+
+    'NEW DATABASE TREE=Nuevo –±rbol desde Base de Datos'#13+
+    'ANIMATION=Animaci—Én'#13+
     'SPACING=Espaciado'#13+
-    'SIZE TO GRID=TamaÒo a rejilla'#13+
+    'SIZE TO GRID=Tama—Åo a rejilla'#13+
     'CLIP=Ocultar'#13+
-    'POLYGON=PolÌgono'#13+
+    'POLYGON=Pol–Ωgono'#13+
     'POLYLINE=Poli-linea'#13+
-    'TRANSIT=Tr·fico'#13+
+    'TRANSIT=Tr–±fico'#13+
     'BUILD=ver';
 end;
 
@@ -464,22 +464,22 @@ begin
   TreeMsg_Browse         := '&Abrir Imagen...';
   TreeMsg_Clear          := '&Quitar Imagen';
 
-  TeeMsg_TreeCopyright    := '© 1998-2018 por Steema Software';
+  TeeMsg_TreeCopyright    := '¬© 1998-2018 por Steema Software';
   TeeMsg_TreePrintPreview := '&Vista Preliminar...';
   TeeMsg_TreeExportChart  := 'E&xportar Tree...';
   TeeMsg_TreeAbout        := '&Acerca de TeeTree...';
   TeeMsg_TreeLoad         := '&Abrir TeeTree...';
   TeeMsg_TreeFiles        := 'Archivos TeeTree v'+TeeTree_MajorVersion+' (*.ttr)|*.ttr';
   TeeMsg_TreeEdit         := 'E&ditar Tree...';
-  TeeMsg_TreeSureDelete   := 'øSeguro que deseas eliminar los nodos?';
-  TreeMsg_Connection      := 'ConexiÛn';
-  TreeMsg_CannotSetShape  := 'Usa la propiedad Tree. La propiedad Shapes es de sÛlo lectura.';
+  TeeMsg_TreeSureDelete   := '—óSeguro que deseas eliminar los nodos?';
+  TreeMsg_Connection      := 'Conexi—Én';
+  TreeMsg_CannotSetShape  := 'Usa la propiedad Tree. La propiedad Shapes es de s—Élo lectura.';
   TreeMsg_Editing         := 'Editando %s';
 
   TreeMsg_Child           := 'Hijo';
-  TreeMsg_Root            := 'RaÌz';
+  TreeMsg_Root            := 'Ra–Ωz';
   TreeMsg_ExportTree      := 'Exportar Tree';
-  TreeMsg_SureToNew       := 'øSeguro que desea borrar el diagrama? Cuidado: No se puede deshacer el borrado.';
+  TreeMsg_SureToNew       := '—óSeguro que desea borrar el diagrama? Cuidado: No se puede deshacer el borrado.';
   TreeMsg_SearchNode      := 'Buscar nodos con...';
   TreeMsg_NodeText        := 'Texto:';
   TreeMsg_ClickTwoShapes  := 'Cliquea dos nodos para conectarlos. Pulsa ESCAPE para cancelar.';
@@ -489,9 +489,9 @@ begin
   TreeMsg_EditingMode     := 'Editando nodo: ';
 
   { DBTree }
-  TreeMsg_DBCodeNeeded := 'Los campos CÛdigo, Padre y Texto deben ser seleccionados.';
+  TreeMsg_DBCodeNeeded := 'Los campos C—Édigo, Padre y Texto deben ser seleccionados.';
   TreeMsg_DBTextNeeded := 'Los campos Texto deben ser seleccionados.';
-  TreeMsg_SureToCancel := 'øSeguro que deseas cancelar los cambios?';
+  TreeMsg_SureToCancel := '—óSeguro que deseas cancelar los cambios?';
   TreeMsg_MasterNeed   := 'Los campos Master deben ser seleccionados';
   TreeMsg_DetailNeed   := 'Los campos Detalle deben ser seleccionados';
 
@@ -518,20 +518,20 @@ begin
   TeeTree_tabFlow        :='Diagramas';
   TeeTree_tabElectric    :='Electricas';
   TeeTree_tabOther       :='Otras';
-  TeeTree_tabTransit     :='Tr·fico';
+  TeeTree_tabTransit     :='Tr–±fico';
 
   TreeMsg_EditorTips   := 'Ayuda del editor TeeTree:'+#13+#13+
-   'Cliquea un nodo con botÛn DERECHO para mostrar el men˙ del nodo.'+#13+
-   'DOBLE click un nodo con botÛn IZQUIERDO para editar el nodo.'+#13+#13+
-   'SelecciÛn de nodos:'+#13+
+   'Cliquea un nodo con bot—Én DERECHO para mostrar el men—ä del nodo.'+#13+
+   'DOBLE click un nodo con bot—Én IZQUIERDO para editar el nodo.'+#13+#13+
+   'Selecci—Én de nodos:'+#13+
    'CLIQUEA un nodo para seleccionarlo.'+#13+
-   ' Pulsa la tecla MAYU (shift) y cliquea nodos para selecciÛn m˙ltiple.'+#13+
+   ' Pulsa la tecla MAYU (shift) y cliquea nodos para selecci—Én m—ältiple.'+#13+
    ' Pulsa la tecla CONTROL (ctrl) y cliquea un nodo para seleccionar tambien sus hijos.'+#13+#13+
-   'Desplaza el ratÛn con botÛn DERECHO en el panel para desplazamiento.'+#13+
-   'Con botÛn IZQUIERDO dibuja un rect·ngulo para seleccionar los nodos que hay dentro.'+#13+#13+
+   'Desplaza el rat—Én con bot—Én DERECHO en el panel para desplazamiento.'+#13+
+   'Con bot—Én IZQUIERDO dibuja un rect–±ngulo para seleccionar los nodos que hay dentro.'+#13+#13+
    'Usa las teclas de flechas con CONTROL y MAYU (shift) para mover / redimensionar.'+#13+
    'Pulsa la tecla SUPRIMIR para borrar los nodos seleccionados.'+#13+#13+
-   'Cliquea una conexiÛn para seleccionarla.';
+   'Cliquea una conexi—Én para seleccionarla.';
 
   TreeMsg_Caps            :='MAYU';
   TreeMsg_Num             :='NUM';
@@ -539,7 +539,7 @@ begin
 
   TreeMsg_ImportTextFile  :='Importar nodos desde archivo de texto';
   TreeMsg_Point:='Punto';
-  TreeMsg_TreeNil := 'La propiedad Tree est· vacia.';
+  TreeMsg_TreeNil := 'La propiedad Tree est–± vacia.';
 end;
 
 begin
@@ -552,8 +552,8 @@ begin
     'FLOWCHART=Diagramas'#13+
     'INSERT=Insertar'#13+
     'NODES=Nodos'#13+
-    'DESIGN=DiseÒo'#13+
-    'PREVIEW=NavegaciÛn'#13+
+    'DESIGN=Dise—Åo'#13+
+    'PREVIEW=Navegaci—Én'#13+
     'ABOUT TEETREE=Acerca de TeeTree'#13+
     'EDITOR TIPS=Uso del Editor'#13+
     'TEETREE WEB SITE=Sitio web de TeeTree'#13+
@@ -561,13 +561,13 @@ begin
     'PRUNE NODES=Desconectar nodos'#13+
     'CLIP TEXT=Ocultar texto'#13+
     'SHADOW COLOR=Color de Sombra'#13+
-    'NEW CHILD=AÒadir hijo'#13+
-    'NEW BROTHER=AÒadir hermano'#13+
-    'NEW ROOT=AÒadir nodo raiz'#13+
-    'NEW PARENT=AÒadir padre'#13+
+    'NEW CHILD=A—Åadir hijo'#13+
+    'NEW BROTHER=A—Åadir hermano'#13+
+    'NEW ROOT=A—Åadir nodo raiz'#13+
+    'NEW PARENT=A—Åadir padre'#13+
     'CONNECTIONS=Conexiones'#13+
-    'IMAGES=Im·genes'#13+
-    'CROSS BOXES=Casillas expansiÛn'#13+
+    'IMAGES=Im–±genes'#13+
+    'CROSS BOXES=Casillas expansi—Én'#13+
     'EDITOR TABS=Pantallas editor'#13+
     'SHAPE TABS=Formas de nodos'#13+
     'RULERS=Guias'#13+
@@ -585,31 +585,31 @@ begin
     'ZOOM IN=Acercar'#13+
     'ZOOM OUT=Alejar'#13+
     'CONNECT NODES=Conectar nodos'#13+
-    'ADD CHILD=AÒadir hijo'#13+
-    'ADD BROTHER=AÒadir hermano'#13+
+    'ADD CHILD=A—Åadir hijo'#13+
+    'ADD BROTHER=A—Åadir hermano'#13+
     'PRUNE=Desconectar'#13+
     'BRING TO FRONT=Mover al frente'#13+
     'SEND TO BACK=Mover al fondo'#13+
-    'ADD NEW ROOT=AÒadir nuevo nodo raiz'#13+
+    'ADD NEW ROOT=A—Åadir nuevo nodo raiz'#13+
     'SHOW NAMES=Ver Nombres'#13+
     'ALIGN TO LEFT=Alinear a la izquierda'#13+
-    'AUTO SCROLL=Desplaz. Autom·tico'#13+
-    'BORDER STYLE=Estilo l·piz'#13+
-    'BORDER COLOR=Color l·piz'#13+
-    'BORDER WIDTH=Ancho l·piz'#13+
-    'DESIGN MODE=Modo DiseÒo'#13+
+    'AUTO SCROLL=Desplaz. Autom–±tico'#13+
+    'BORDER STYLE=Estilo l–±piz'#13+
+    'BORDER COLOR=Color l–±piz'#13+
+    'BORDER WIDTH=Ancho l–±piz'#13+
+    'DESIGN MODE=Modo Dise—Åo'#13+
     'BUFFERED DISPLAY=Sin parpadeo'#13+
     'PRINT PANEL=Imprimir Panel'#13+
     'ZOOM FROM CENTER=Zoom desde centro'#13+
     'CROSS BOX=Casillas'#13+
-    'SIGN PEN=L·piz signo'#13+
+    'SIGN PEN=L–±piz signo'#13+
     'MODE=Modo'#13+
     'STRETCHED=Ajustado'#13+
     'ALIGN=Alinear'#13+
-    'MOUSE=RatÛn'#13+
+    'MOUSE=Rat—Én'#13+
     'ALLOW ZOOM=Permitir Zoom'#13+
     'HOTTRACK=Seguimiento'#13+
-    'MOUSE WHEEL=Rueda del ratÛn'#13+
+    'MOUSE WHEEL=Rueda del rat—Én'#13+
     'SELECT NODES=Seleccionar nodos'#13+
     'SCROLL VERT.=Desplaz. Vert.'#13+
     'SCROLL HORIZ.=Desplaz. Horiz.'#13+
@@ -618,7 +618,7 @@ begin
     'UNFOCUSED COLOR=Color sin foco'#13+
     'UNFOCUSED BORDER=Borde sin foco'#13+
     'ALLOW DELETE=Permite borrar'#13+
-    'SINGLE SELECTION=SelecciÛn ˙nica'#13+
+    'SINGLE SELECTION=Selecci—Én —änica'#13+
     'SCROLL BARS=Barras Desplaz.'#13+
     'GRID VISIBLE=Ver Rejilla'#13+
     'SNAP TO GRID=Ajuste a rejilla'#13+
@@ -633,16 +633,16 @@ begin
     'CROSS-BOX=Casilla'#13+
     'HORIZONTAL ALIGNMENT=Alinear Horiz.'#13+
     'DEFAULT IMAGE=Imagen defecto'#13+
-    'HORIZONTAL SIZE=TamaÒo Horiz.'#13+
-    'VERTICAL SIZE=TamaÒo Vert.'#13+
+    'HORIZONTAL SIZE=Tama—Åo Horiz.'#13+
+    'VERTICAL SIZE=Tama—Åo Vert.'#13+
     'MOVE HORIZ=Mover horiz.'#13+
     'MOVE VERT=Mover vert.'#13+
-    'EDIT CONNECTION=Editar ConexiÛn'#13+
-    'DELETE CONNECTION=Borrar ConexiÛn'#13+
-    'ADD NEW POINT=AÒadir Punto'#13+
+    'EDIT CONNECTION=Editar Conexi—Én'#13+
+    'DELETE CONNECTION=Borrar Conexi—Én'#13+
+    'ADD NEW POINT=A—Åadir Punto'#13+
     'DELETE POINT=Eliminar Punto'#13+
     'FIXED=Fijo'#13+
-    'ELECTRIC=ElÈctricas';
+    'ELECTRIC=El–πctricas';
 end;
 
 Procedure TreeSetCatalan;
@@ -652,34 +652,34 @@ begin
   TreeMsg_Browse         := '&Obrir Imatge...';
   TreeMsg_Clear          := '&Treure Imatge';
 
-  TeeMsg_TreeCopyright    := '© 1998-2018 per Steema Software';
+  TeeMsg_TreeCopyright    := '¬© 1998-2018 per Steema Software';
   TeeMsg_TreePrintPreview := '&Vista Preliminar...';
   TeeMsg_TreeExportChart  := 'E&xportar Tree...';
-  TeeMsg_TreeAbout        := '&ReferËncia de TeeTree...';
+  TeeMsg_TreeAbout        := '&Refer–∏ncia de TeeTree...';
   TeeMsg_TreeLoad         := '&Obrir TeeTree...';
   TeeMsg_TreeFiles        := 'Arxius TeeTree v'+TeeTree_MajorVersion+' (*.ttr)|*.ttr';
   TeeMsg_TreeEdit         := 'E&ditar Tree...';
-  TeeMsg_TreeSureDelete   := 'øSegur que desitjes eliminar els nodes?';
-  TreeMsg_Connection      := 'ConexiÛ';
-  TreeMsg_CannotSetShape  := 'Utilitza la propietat Tree. La propietat Shapes es de nomÈs lectura.';
+  TeeMsg_TreeSureDelete   := '—óSegur que desitjes eliminar els nodes?';
+  TreeMsg_Connection      := 'Conexi—É';
+  TreeMsg_CannotSetShape  := 'Utilitza la propietat Tree. La propietat Shapes es de nom–πs lectura.';
   TreeMsg_Editing         := 'Editant %s';
 
   TreeMsg_Child           := 'Fill';
   TreeMsg_Root            := 'Arrel';
   TreeMsg_ExportTree      := 'Exportar Tree';
-  TreeMsg_SureToNew       := 'øSegur que desitjes borrar el diagrama? Compte: No es pot desfer el borrat.';
+  TreeMsg_SureToNew       := '—óSegur que desitjes borrar el diagrama? Compte: No es pot desfer el borrat.';
   TreeMsg_SearchNode      := 'Buscar nodes amb...';
   TreeMsg_NodeText        := 'Texte:';
   TreeMsg_ClickTwoShapes  := 'Fes clic a dos nodes per conectar-los. Pulsa ESCAPE per cancelar.';
 
-  TreeMsg_About           := 'ReferËncia de %s...';
+  TreeMsg_About           := 'Refer–∏ncia de %s...';
 
   TreeMsg_EditingMode     := 'Editant node: ';
 
   { DBTree }
-  TreeMsg_DBCodeNeeded := 'Els camps CÛdi, Pare y Texte tenen que ser seleccionats.';
+  TreeMsg_DBCodeNeeded := 'Els camps C—Édi, Pare y Texte tenen que ser seleccionats.';
   TreeMsg_DBTextNeeded := 'Els camps Texte tenen que ser seleccionats.';
-  TreeMsg_SureToCancel := 'øSegur que desitjes cancelar els canvis?';
+  TreeMsg_SureToCancel := '—óSegur que desitjes cancelar els canvis?';
   TreeMsg_MasterNeed   := 'Els camps Master tenen que ser seleccionats';
   TreeMsg_DetailNeed   := 'Els camps Detall tenen que ser seleccionats';
 
@@ -693,9 +693,9 @@ begin
   TreeMsg_DBFieldNotFound := 'El camp %s no es trova a la taula %s';
   TeeMsg_TreeDBRefresh    := 'Refrescar Taula';
   TeeMsg_TreeDBWizard     := 'Asistent de Base de Dades...';
-  TreeMsg_OneTextField    := 'Al menys un camp de Texte tÈ que ser seleccionat.';
-  TreeMsg_OneDetailField  := 'Al menys un camp de Detalle tÈ que ser seleccionat.';
-  TreeMsg_OneParentField  := 'El camp Pare tÈ que ser seleccionat.';
+  TreeMsg_OneTextField    := 'Al menys un camp de Texte t–π que ser seleccionat.';
+  TreeMsg_OneDetailField  := 'Al menys un camp de Detalle t–π que ser seleccionat.';
+  TreeMsg_OneParentField  := 'El camp Pare t–π que ser seleccionat.';
 
   TreeMsg_Finish       := '&Finalitzar';
   TreeMsg_Next         := '&Seguent >';
@@ -706,20 +706,20 @@ begin
   TeeTree_tabFlow        :='Diagrames';
   TeeTree_tabElectric    :='Electriques';
   TeeTree_tabOther       :='Altres';
-  TeeTree_tabTransit     :='Tr‡nsit';
+  TeeTree_tabTransit     :='Tr–∞nsit';
 
   TreeMsg_EditorTips   := 'Ajuda de l''editor TeeTree:'+#13+#13+
-   'Fes Clic a un node amb botÛ DRET per mostrar el men˙ del node.'+#13+
-   'DOBLE clic a un node amb botÛn ESQUERRA per editar el node.'+#13+#13+
-   'SelecciÛ de nodes:'+#13+
+   'Fes Clic a un node amb bot—É DRET per mostrar el men—ä del node.'+#13+
+   'DOBLE clic a un node amb bot—Én ESQUERRA per editar el node.'+#13+#13+
+   'Selecci—É de nodes:'+#13+
    'CLIC a un node per seleccionar-lo.'+#13+
-   ' Pulsa la tecla MAJU (shift) i clic a nodes per selecciÛ m˙ltiple.'+#13+
-   ' Pulsa la tecla CONTROL (ctrl) i clic a un node per seleccionar tambÈ els seus fills.'+#13+#13+
-   'DesplaÁa el ratolÌ amb botÛ DRET en el panel per desplaÁament.'+#13+
-   'Amb botÛ ESQUERRA dibuixa un rect‡ngle per seleccionar els nodes que hi ha dins.'+#13+#13+
+   ' Pulsa la tecla MAJU (shift) i clic a nodes per selecci—É m—ältiple.'+#13+
+   ' Pulsa la tecla CONTROL (ctrl) i clic a un node per seleccionar tamb–π els seus fills.'+#13+#13+
+   'Despla–∑a el ratol–Ω amb bot—É DRET en el panel per despla–∑ament.'+#13+
+   'Amb bot—É ESQUERRA dibuixa un rect–∞ngle per seleccionar els nodes que hi ha dins.'+#13+#13+
    'Usa les tecles de fletxes amb CONTROL i MAJU (shift) per moure / redimensionar.'+#13+
    'Pulsa la tecla SUPRIMIR per borrar els nodes seleccionats.'+#13+#13+
-   'Clic a una conexiÛ per seleccionar-la.';
+   'Clic a una conexi—É per seleccionar-la.';
 
   TreeMsg_Caps            :='MAJU';
   TreeMsg_Num             :='NUM';
@@ -727,7 +727,7 @@ begin
 
   TreeMsg_ImportTextFile  :='Importar nodes des d''arxiu de texte';
   TreeMsg_Point:='Punt';
-  TreeMsg_TreeNil := 'La propiedat Tree est‡ buida.';
+  TreeMsg_TreeNil := 'La propiedat Tree est–∞ buida.';
 end;
 
 begin
@@ -742,28 +742,28 @@ begin
     'INSERT=Insertar'#13+
     'NODES=Nodes'#13+
     'DESIGN=Diseny'#13+
-    'PREVIEW=NavegaciÛ'#13+
-    'ABOUT TEETREE=ReferËncia de TeeTree'#13+
-    'EDITOR TIPS=⁄s de l''Editor'#13+
+    'PREVIEW=Navegaci—É'#13+
+    'ABOUT TEETREE=Refer–∏ncia de TeeTree'#13+
+    'EDITOR TIPS=–™s de l''Editor'#13+
     'TEETREE WEB SITE=Lloc web de TeeTree'#13+
     'LINK NODES=Unir nodes'#13+
     'PRUNE NODES=Desconectar nodes'#13+
     'CLIP TEXT=Ocultar texte'#13+
     'SHADOW COLOR=Color d''Ombra'#13+
     'NEW CHILD=Afegir fill'#13+
-    'NEW BROTHER=Afegir germ‡'#13+
+    'NEW BROTHER=Afegir germ–∞'#13+
     'NEW ROOT=Afegir node arrel'#13+
     'NEW PARENT=Afegir pare'#13+
     'CONNECTIONS=Conexions'#13+
-    'IMAGES=Im‡tges'#13+
-    'CROSS BOXES=Caixes d''expansiÛ'#13+
+    'IMAGES=Im–∞tges'#13+
+    'CROSS BOXES=Caixes d''expansi—É'#13+
     'EDITOR TABS=Pantalles editor'#13+
     'SHAPE TABS=Formes de nodes'#13+
     'RULERS=Guies'#13+
     'TOOLBAR=Barra d''eines'#13+
     'FONT TOOLBAR=Barra font'#13+
     'BORDER TOOLBAR=Barra format'#13+
-    'NODE TREE=¿rbre de nodes'#13+
+    'NODE TREE=–êrbre de nodes'#13+
     'CUT=Tallar'#13+
     'PASTE=Enganxar'#13+
     'SEARCH=Buscar nodes'#13+
@@ -775,40 +775,40 @@ begin
     'ZOOM OUT=Allunyar'#13+
     'CONNECT NODES=Conectar nodes'#13+
     'ADD CHILD=Afegir fill'#13+
-    'ADD BROTHER=Afegir germ‡'#13+
+    'ADD BROTHER=Afegir germ–∞'#13+
     'PRUNE=Desconectar'#13+
     'BRING TO FRONT=Moure al front'#13+
     'SEND TO BACK=Moure enrera'#13+
     'ADD NEW ROOT=Afegir nou node arrel'#13+
     'SHOW NAMES=Veure Noms'#13+
     'ALIGN TO LEFT=Alinear a l''esquerra'#13+
-    'AUTO SCROLL=DesplaÁ. Autom‡tic'#13+
-    'BORDER STYLE=Estil ll‡pis'#13+
-    'BORDER COLOR=Color ll‡pis'#13+
-    'BORDER WIDTH=Ample ll‡pis'#13+
+    'AUTO SCROLL=Despla–∑. Autom–∞tic'#13+
+    'BORDER STYLE=Estil ll–∞pis'#13+
+    'BORDER COLOR=Color ll–∞pis'#13+
+    'BORDER WIDTH=Ample ll–∞pis'#13+
     'DESIGN MODE=Modus Diseny'#13+
     'BUFFERED DISPLAY=Sense parpalleixar'#13+
     'PRINT PANEL=Imprimir Panel'#13+
     'ZOOM FROM CENTER=Zoom des d''el centre'#13+
     'CROSS BOX=Caixes'#13+
-    'SIGN PEN=Ll‡pis signe'#13+
+    'SIGN PEN=Ll–∞pis signe'#13+
     'MODE=Modus'#13+
     'STRETCHED=Ajustat'#13+
     'ALIGN=Alinear'#13+
-    'MOUSE=RatolÌ'#13+
+    'MOUSE=Ratol–Ω'#13+
     'ALLOW ZOOM=Permetre Zoom'#13+
     'HOTTRACK=Seguiment'#13+
-    'MOUSE WHEEL=Roda del ratolÌ'#13+
+    'MOUSE WHEEL=Roda del ratol–Ω'#13+
     'SELECT NODES=Seleccionar nodes'#13+
-    'SCROLL VERT.=DesplaÁ. Vert.'#13+
-    'SCROLL HORIZ.=DesplaÁ. Horiz.'#13+
+    'SCROLL VERT.=Despla–∑. Vert.'#13+
+    'SCROLL HORIZ.=Despla–∑. Horiz.'#13+
     'TEXT COLOR=Color Texte'#13+
-    'SCROLL TO VIEW=ForÁar visible'#13+
+    'SCROLL TO VIEW=For–∑ar visible'#13+
     'UNFOCUSED COLOR=Color sense focus'#13+
     'UNFOCUSED BORDER=Canto sense focus'#13+
     'ALLOW DELETE=Permetre borrar'#13+
-    'SINGLE SELECTION=SelecciÛ ˙nica'#13+
-    'SCROLL BARS=Barras DesplaÁ.'#13+
+    'SINGLE SELECTION=Selecci—É —änica'#13+
+    'SCROLL BARS=Barras Despla–∑.'#13+
     'GRID VISIBLE=Veure graella'#13+
     'SNAP TO GRID=Ajust a graella'#13+
     'SHOW RULERS=Veure guies'#13+
@@ -826,8 +826,8 @@ begin
     'VERTICAL SIZE=Tamany Vert.'#13+
     'MOVE HORIZ=Moure horiz.'#13+
     'MOVE VERT=Moure vert.'#13+
-    'EDIT CONNECTION=Editar ConexiÛ'#13+
-    'DELETE CONNECTION=Borrar ConexiÛ'#13+
+    'EDIT CONNECTION=Editar Conexi—É'#13+
+    'DELETE CONNECTION=Borrar Conexi—É'#13+
     'ADD NEW POINT=Afegir Punt'#13+
     'DELETE POINT=Eliminar Punt'#13+
     'FIXED=Fixe'
@@ -865,82 +865,82 @@ Procedure TreeSetSwedish;
 
   Procedure SetSwedishConstants;
   begin
-    TreeMsg_Browse         := '&Bl‰ddra tillbaka bild...';
-    TreeMsg_Clear          := 'Tˆm bakgrundsbild';
+    TreeMsg_Browse         := '&Bl–¥ddra tillbaka bild...';
+    TreeMsg_Clear          := 'T—Üm bakgrundsbild';
 
     TeeMsg_TreeCopyright    := '(c) 1998-2018 av Steema Software';
-    TeeMsg_TreePrintPreview := 'Fˆrhandsgranska...';
-    TeeMsg_TreeExportChart  := 'Exportera tr‰d...';
+    TeeMsg_TreePrintPreview := 'F—Ürhandsgranska...';
+    TeeMsg_TreeExportChart  := 'Exportera tr–¥d...';
     TeeMsg_TreeAbout        := 'Om TeeTree...';
-    TeeMsg_TreeLoad         := 'Ladda tr‰d...';
+    TeeMsg_TreeLoad         := 'Ladda tr–¥d...';
     TeeMsg_TreeFiles        := 'TeeTree v'+TeeTree_MajorVersion+' filer (*.ttr)|*.ttr';
-    TeeMsg_TreeEdit         := 'Editera Tr‰d...';
-    TeeMsg_TreeSureDelete   := 'S‰kert att du vill du radera Noder?';
+    TeeMsg_TreeEdit         := 'Editera Tr–¥d...';
+    TeeMsg_TreeSureDelete   := 'S–¥kert att du vill du radera Noder?';
     TreeMsg_Connection      := 'Koppling';
-    TreeMsg_CannotSetShape  := 'Anv‰nd tr‰d egenskap. Form egenskap ‰r endast l‰sbar';
+    TreeMsg_CannotSetShape  := 'Anv–¥nd tr–¥d egenskap. Form egenskap –¥r endast l–¥sbar';
     TreeMsg_Editing         := 'Redigerar %s';
 
     TreeMsg_Child           := 'Barn';
     TreeMsg_Root            := 'Rot';
-    TreeMsg_ExportTree      := 'Exportera Tr‰d';
-    TreeMsg_SureToNew       := 'S‰ker pÂ att du vill radera aktuellt tr‰d? Varning: Handling kan inte Ângras';
-    TreeMsg_SearchNode      := 'Sˆk noder med...';
+    TreeMsg_ExportTree      := 'Exportera Tr–¥d';
+    TreeMsg_SureToNew       := 'S–¥ker p–µ att du vill radera aktuellt tr–¥d? Varning: Handling kan inte –µngras';
+    TreeMsg_SearchNode      := 'S—Ük noder med...';
     TreeMsg_NodeText        := 'Text:';
-    TreeMsg_ClickTwoShapes  := 'Klicka pÂ tvÂ noder fˆr att koppla ihop dem. Tryck ESC fˆr att upph‰va.';
+    TreeMsg_ClickTwoShapes  := 'Klicka p–µ tv–µ noder f—Ür att koppla ihop dem. Tryck ESC f—Ür att upph–¥va.';
 
     TreeMsg_About           := 'Om %s...';
 
     TreeMsg_EditingMode     := 'Redigerar Mode: ';
 
     { DBTree }
-    TreeMsg_DBCodeNeeded := 'Kod, Fˆr‰lder och Text f‰lt ska vara valda';
-    TreeMsg_DBTextNeeded := 'Text f‰lt ska vara valt';
-    TreeMsg_SureToCancel := 'S‰ker pÂ att upph‰va ‰ndringar?';
-    TreeMsg_MasterNeed   := 'Huvudf‰lt ska vara valt';
-    TreeMsg_DetailNeed   := 'Detalj f‰lt ska vara valt';
+    TreeMsg_DBCodeNeeded := 'Kod, F—Ür–¥lder och Text f–¥lt ska vara valda';
+    TreeMsg_DBTextNeeded := 'Text f–¥lt ska vara valt';
+    TreeMsg_SureToCancel := 'S–¥ker p–µ att upph–¥va –¥ndringar?';
+    TreeMsg_MasterNeed   := 'Huvudf–¥lt ska vara valt';
+    TreeMsg_DetailNeed   := 'Detalj f–¥lt ska vara valt';
 
-    TreeMsg_GroupField   := 'Grupp f‰lt:';
-    TreeMsg_ParentField  := '&Fˆr‰lder f‰lt:';
-    TreeMsg_MasterFields := 'Huvud f‰lt:';
-    TreeMsg_TextFields   := 'Text f‰lt:';
+    TreeMsg_GroupField   := 'Grupp f–¥lt:';
+    TreeMsg_ParentField  := '&F—Ür–¥lder f–¥lt:';
+    TreeMsg_MasterFields := 'Huvud f–¥lt:';
+    TreeMsg_TextFields   := 'Text f–¥lt:';
     TreeMsg_MasterDataset:= 'Huvud Dataset:';
     TreeMsg_DataSet      := 'Dataset:';
 
-    TreeMsg_DBFieldNotFound := 'F‰lt %s kunde inte hittas i tabell %s';
+    TreeMsg_DBFieldNotFound := 'F–¥lt %s kunde inte hittas i tabell %s';
     TeeMsg_TreeDBRefresh    := 'Uppdatera DataSet';
-    TeeMsg_TreeDBWizard     := 'Databas RÂdgivare...';
-    TreeMsg_OneTextField    := 'Minst ett text f‰lt ska vara valt.';
-    TreeMsg_OneDetailField  := 'Minst ett detaljf‰lt ska vara valt.';
-    TreeMsg_OneParentField  := 'Fˆr‰ldra f‰lt ska vara valt.';
+    TeeMsg_TreeDBWizard     := 'Databas R–µdgivare...';
+    TreeMsg_OneTextField    := 'Minst ett text f–¥lt ska vara valt.';
+    TreeMsg_OneDetailField  := 'Minst ett detaljf–¥lt ska vara valt.';
+    TreeMsg_OneParentField  := 'F—Ür–¥ldra f–¥lt ska vara valt.';
 
     TreeMsg_Finish       := '&Avsluta';
-    TreeMsg_Next         := '&N‰sta >';
+    TreeMsg_Next         := '&N–¥sta >';
 
-    TreeMsg_TreeEditor     := 'Tr‰d Editor';
+    TreeMsg_TreeEditor     := 'Tr–¥d Editor';
 
     { Shape tabs }
-    TeeTree_tabFlow        :='Flˆdesschema';
+    TeeTree_tabFlow        :='Fl—Üdesschema';
     TeeTree_tabElectric    :='Elektrisk';
     TeeTree_tabOther       :='Annan';
     TeeTree_tabUML         :='UML';
 
     TreeMsg_EditorTips   := 'TeeTree Redigerings Tips:'+#13+#13+
-     'H÷GER klicka en form eller koppling fˆr att visa POPUP MENY'+#13+
-     'DUBBEL klicka en form med VƒNSTER mus knapp fˆr att REDIGERA den'+#13+#13+
+     'H–¶GER klicka en form eller koppling f—Ür att visa POPUP MENY'+#13+
+     'DUBBEL klicka en form med V–îNSTER mus knapp f—Ür att REDIGERA den'+#13+#13+
      'Form val:'+#13+
-     'VƒLJ en form genom att KLICKA pÂ den'+#13+
-     'Tryck SHIFT och klicka pÂ en form fˆr att VƒLJA FLERA ‰n en'+#13+
-     'Tryck CTRL och klicka en form fˆr att v‰lja BARN ocksÂ'+#13+#13+
-     'H÷GER klicka pÂ panelen och DRAG musen fˆr att skrolla'+#13+
-     'Med VƒNSTER musknapp, v‰lj en rektangel fˆr att v‰lja'+#13+#13+
-     'Anv‰nd piltangenter och CTRL och SHIFT fˆr att flytta/‰ndra storlek pÂ form'+#13+
-     'Tryck DELETE fˆr att RADERA valda former'+#13+#13+
-     'Klicka pÂ en Koppling fˆr att VƒLJA den ';
+     'V–îLJ en form genom att KLICKA p–µ den'+#13+
+     'Tryck SHIFT och klicka p–µ en form f—Ür att V–îLJA FLERA –¥n en'+#13+
+     'Tryck CTRL och klicka en form f—Ür att v–¥lja BARN ocks–µ'+#13+#13+
+     'H–¶GER klicka p–µ panelen och DRAG musen f—Ür att skrolla'+#13+
+     'Med V–îNSTER musknapp, v–¥lj en rektangel f—Ür att v–¥lja'+#13+#13+
+     'Anv–¥nd piltangenter och CTRL och SHIFT f—Ür att flytta/–¥ndra storlek p–µ form'+#13+
+     'Tryck DELETE f—Ür att RADERA valda former'+#13+#13+
+     'Klicka p–µ en Koppling f—Ür att V–îLJA den ';
 
     TreeMsg_Caps :='CAPS';
     TreeMsg_Num  :='NUM';
     TreeMsg_SCR  :='SCR';
-    TreeMsg_ImportTextFile:='Importera Tr‰d noder frÂm en textfil';
+    TreeMsg_ImportTextFile:='Importera Tr–¥d noder fr–µm en textfil';
     TreeMsg_Point:='Punkt';
 
     TreeMsg_TreeNil := 'Tree property should be assigned.';
@@ -954,22 +954,22 @@ begin
   with TeeSwedishLanguage do
   if IndexOfName('FLOWCHART')=-1 then
     Text:=Text+#13+
-    'FLOWCHART=FlˆdesSchema'#13+
+    'FLOWCHART=Fl—ÜdesSchema'#13+
     'INSERT=Infoga'#13+
     'NODES=Noder'#13+
     'DESIGN=Design'#13+
-    'PREVIEW=Fˆrhandsgranska'#13+
+    'PREVIEW=F—Ürhandsgranska'#13+
     'ABOUT TEETREE=Om TeeTree'#13+
     'EDITOR TIPS=Editor tips'#13+
     'TEETREE WEB SITE=TeeTree Web plats'#13+
     'LINK NODES=Linka noder'#13+
-    'PRUNE NODES=Avl‰gsna noder'#13+
+    'PRUNE NODES=Avl–¥gsna noder'#13+
     'CLIP TEXT=Klipp text'#13+
-    'SHADOW COLOR=Skuggf‰rg'#13+
+    'SHADOW COLOR=Skuggf–¥rg'#13+
     'NEW CHILD=Nytt barn'#13+
     'NEW BROTHER=Ny broder'#13+
     'NEW ROOT=Ny Rot'#13+
-    'NEW PARENT=Ny fˆr‰lder'#13+
+    'NEW PARENT=Ny f—Ür–¥lder'#13+
     'CONNECTIONS=Kopplingar'#13+
     'IMAGES=Bilder'#13+
     'CROSS BOXES=Kryss boxar'#13+
@@ -979,50 +979,50 @@ begin
     'TOOLBAR=Verktygs list'#13+
     'FONT TOOLBAR=Font list'#13+
     'BORDER TOOLBAR=Kant list'#13+
-    'NODE TREE=Nodtr‰d'#13+
+    'NODE TREE=Nodtr–¥d'#13+
     'CUT=Klipp ut'#13+
     'PASTE=Klistra in'#13+
-    'SEARCH=Sˆk'#13+
+    'SEARCH=S—Ük'#13+
     'ALIGN TO GRID=Anpassa till grid'#13+
     'IMPORT=Importera'#13+
-    'NEW TREE=Nytt tr‰d'#13+
-    'PRINT TREE=Skriv ut tr‰d'#13+
+    'NEW TREE=Nytt tr–¥d'#13+
+    'PRINT TREE=Skriv ut tr–¥d'#13+
     'ZOOM IN=Zomma in'#13+
     'ZOOM OUT=Zomma ut'#13+
     'CONNECT NODES=Koppla ihop noder'#13+
     'ADD CHILD=Addera barn'#13+
     'ADD BROTHER=Addera broder'#13+
-    'PRUNE=Besk‰r'#13+
-    'BRING TO FRONT=Flytta l‰ngst fram'#13+
+    'PRUNE=Besk–¥r'#13+
+    'BRING TO FRONT=Flytta l–¥ngst fram'#13+
     'SEND TO BACK=Skicka till bakom'#13+
     'ADD NEW ROOT=Addera ny rot'#13+
     'SHOW NAMES=Visa namn'#13+
-    'ALIGN TO LEFT=Anpassa till v‰nster'#13+
+    'ALIGN TO LEFT=Anpassa till v–¥nster'#13+
     'AUTO SCROLL=Automatisk skroll'#13+
     'BORDER STYLE=Kant stil'#13+
-    'BORDER COLOR=Kant f‰rg'#13+
+    'BORDER COLOR=Kant f–¥rg'#13+
     'BORDER WIDTH=Kant bredd'#13+
-    'DESIGN MODE=Design l‰ge'#13+
-    'BUFFERED DISPLAY=Buffrad sk‰rm'#13+
+    'DESIGN MODE=Design l–¥ge'#13+
+    'BUFFERED DISPLAY=Buffrad sk–¥rm'#13+
     'PRINT PANEL=Skrivare panel'#13+
-    'ZOOM FROM CENTER=Zooma frÂn centrum'#13+
+    'ZOOM FROM CENTER=Zooma fr–µn centrum'#13+
     'CROSS BOX=Kryss box'#13+
     'SIGN PEN=Signerings penna'#13+
-    'MODE=L‰ge'#13+
-    'STRETCHED=Utstr‰ckt'#13+
+    'MODE=L–¥ge'#13+
+    'STRETCHED=Utstr–¥ckt'#13+
     'ALIGN=Passa'#13+
     'MOUSE=Mus'#13+
-    'ALLOW ZOOM=TillÂt zooom'#13+
-    'HOTTRACK=Hett spÂr'#13+
+    'ALLOW ZOOM=Till–µt zooom'#13+
+    'HOTTRACK=Hett sp–µr'#13+
     'MOUSE WHEEL=Mus hjul'#13+
-    'SELECT NODES=V‰lj noder'#13+
+    'SELECT NODES=V–¥lj noder'#13+
     'SCROLL VERT.=Skrolla Vert.'#13+
     'SCROLL HORIZ.=Skrolla Horiz.'#13+
-    'TEXT COLOR=Text f‰rg'#13+
-    'SCROLL TO VIEW=Skrolla fˆr att visa'#13+
-    'UNFOCUSED COLOR=Ofokuserad f‰rg'#13+
+    'TEXT COLOR=Text f–¥rg'#13+
+    'SCROLL TO VIEW=Skrolla f—Ür att visa'#13+
+    'UNFOCUSED COLOR=Ofokuserad f–¥rg'#13+
     'UNFOCUSED BORDER=Ofokuserad kant'#13+
-    'ALLOW DELETE=TillÂt radera'#13+
+    'ALLOW DELETE=Till–µt radera'#13+
     'SINGLE SELECTION=Enkel val'#13+
     'SCROLL BARS=Skroll lister.'#13+
     'GRID VISIBLE=Synligt grid'#13+
@@ -1030,14 +1030,14 @@ begin
     'SHOW RULERS=Visa linjaler'#13+
     'INTERCHAR SPACING=Mellanslag steg'#13+
     'VERT. ALIGN= Passa Vert.'#13+
-    'ARROW FROM=Pil frÂn'#13+
+    'ARROW FROM=Pil fr–µn'#13+
     'ARROW TO=Pil till'#13+
     'SIDES=Sidor'#13+
     'CURVE=Kurva'#13+
     'CHILDREN CONNECTIONS=Barn kopplingar'#13+
     'CROSS-BOX=Kryss box'#13+
     'HORIZONTAL ALIGNMENT=Passa Horiz.'#13+
-    'DEFAULT IMAGE=Fˆrvald bild'#13+
+    'DEFAULT IMAGE=F—Ürvald bild'#13+
     'HORIZONTAL SIZE=Horizontell storlek.'#13+
     'VERTICAL SIZE=Vertikal storlek.'#13+
     'MOVE HORIZ=Flytta horizontellt.'#13+
@@ -1090,55 +1090,55 @@ Procedure TreeSetPolish;
 
   Procedure SetPolishConstants;
   begin
-    TreeMsg_Browse         := '&Przeglπdaj obrazki t≥a...';
-    TreeMsg_Clear          := '&UsuÒ obrazek t≥a';
+    TreeMsg_Browse         := '&Przegl‚Ññdaj obrazki t—ña...';
+    TreeMsg_Clear          := '&Usu—Å obrazek t—ña';
 
-    TeeMsg_TreeCopyright    := '© 1998-2018 by Steema Software';
-    TeeMsg_TreePrintPreview := '&Podg≥πd wydruku...';
+    TeeMsg_TreeCopyright    := '¬© 1998-2018 by Steema Software';
+    TeeMsg_TreePrintPreview := '&Podg—ñ‚Ññd wydruku...';
     TeeMsg_TreeExportChart  := 'Ek&sport drzewka...';
     TeeMsg_TreeAbout        := '&O TeeTree...';
     TeeMsg_TreeLoad         := '&Wczytaj drzewko...';
     TeeMsg_TreeFiles        := 'Pliki TeeTree v'+TeeTree_MajorVersion+' (*.ttr)|*.ttr';
     TeeMsg_TreeEdit         := '&Edycja drzewka...';
-    TeeMsg_TreeSureDelete   := 'Na pewno skasowaÊ wÍz≥y?';
-    TreeMsg_Connection      := 'Po≥πczenie';
-    TreeMsg_CannotSetShape  := 'Uøyj w≥aúciwoúci drzewka. W≥aúciwoúÊ Kszta≥t jest tylko do odczytu';
+    TeeMsg_TreeSureDelete   := 'Na pewno skasowa–∂ w–∫z—ñy?';
+    TreeMsg_Connection      := 'Po—ñ‚Ññczenie';
+    TreeMsg_CannotSetShape  := 'U—óyj w—ña—öciwo—öci drzewka. W—ña—öciwo—ö–∂ Kszta—ñt jest tylko do odczytu';
     TreeMsg_Editing         := 'Edycja %s';
 
     TreeMsg_Child           := 'Potomek';
-    TreeMsg_Root            := 'KorzeÒ';
+    TreeMsg_Root            := 'Korze—Å';
     TreeMsg_ExportTree      := 'Eksport drzewka';
-    TreeMsg_SureToNew       := 'Na pewno wyczyúciÊ drzewko? Uwaga: Operacja jest nieodwracalna';
-    TreeMsg_SearchNode      := 'Przeszukuj wÍz≥y z...';
+    TreeMsg_SureToNew       := 'Na pewno wyczy—öci–∂ drzewko? Uwaga: Operacja jest nieodwracalna';
+    TreeMsg_SearchNode      := 'Przeszukuj w–∫z—ñy z...';
     TreeMsg_NodeText        := 'Tekst:';
-    TreeMsg_ClickTwoShapes  := 'Kliknij dwa wÍz≥y aby je po≥πczyÊ. Wciúnij ESC aby anulowaÊ.';
+    TreeMsg_ClickTwoShapes  := 'Kliknij dwa w–∫z—ñy aby je po—ñ‚Ññczy–∂. Wci—önij ESC aby anulowa–∂.';
 
     TreeMsg_About           := 'O %s...';
 
-    TreeMsg_EditingMode     := 'Edytowany wÍze≥: ';
+    TreeMsg_EditingMode     := 'Edytowany w–∫ze—ñ: ';
 
     { DBTree }
-    TreeMsg_DBCodeNeeded := 'Wymagane jest zaznaczenie pÛl Code, Parent i Text';
+    TreeMsg_DBCodeNeeded := 'Wymagane jest zaznaczenie p—Él Code, Parent i Text';
     TreeMsg_DBTextNeeded := 'Wymagane jest zaznaczenie pola Text';
-    TreeMsg_SureToCancel := 'Na pewno anulowaÊ zmiany?';
+    TreeMsg_SureToCancel := 'Na pewno anulowa–∂ zmiany?';
     TreeMsg_MasterNeed   := 'Wymagane jest zaznaczenie pola Master';
     TreeMsg_DetailNeed   := 'Wymagane jest zaznaczenie pola Detail';
 
-    TreeMsg_GroupField   := 'Pole &grupujπce:';
+    TreeMsg_GroupField   := 'Pole &grupuj‚Ññce:';
     TreeMsg_ParentField  := 'Pole &przodka:';
-    TreeMsg_MasterFields := 'Pola g≥Ûwne:';
+    TreeMsg_MasterFields := 'Pola g—ñ—Éwne:';
     TreeMsg_TextFields   := 'Pole &tekstowe:';
-    TreeMsg_MasterDataset:= 'Dane g≥Ûwne:';
+    TreeMsg_MasterDataset:= 'Dane g—ñ—Éwne:';
     TreeMsg_DataSet      := '&Dane:';
 
     TreeMsg_DBFieldNotFound := 'Pola %s nie znaleziono w tablicy %s';
-    TeeMsg_TreeDBRefresh    := 'Odúwieø dane';
+    TeeMsg_TreeDBRefresh    := 'Od—öwie—ó dane';
     TeeMsg_TreeDBWizard     := 'Kreator bazy danych...';
-    TreeMsg_OneTextField    := 'Powinno byÊ zaznaczone przynajmniej jedno pole tekstowe .';
-    TreeMsg_OneDetailField  := 'Powinno byÊ zaznaczone przynajmniej jedno pole szczegÛ≥ow.';
-    TreeMsg_OneParentField  := 'Powinno byÊ zaznaczone pole przodka.';
+    TreeMsg_OneTextField    := 'Powinno by–∂ zaznaczone przynajmniej jedno pole tekstowe .';
+    TreeMsg_OneDetailField  := 'Powinno by–∂ zaznaczone przynajmniej jedno pole szczeg—É—ñow.';
+    TreeMsg_OneParentField  := 'Powinno by–∂ zaznaczone pole przodka.';
 
-    TreeMsg_Finish       := '&ZakoÒcz';
+    TreeMsg_Finish       := '&Zako—Åcz';
     TreeMsg_Next         := '&Dalej >';
 
     TreeMsg_TreeEditor     := 'Edytor drzewa';
@@ -1150,22 +1150,22 @@ Procedure TreeSetPolish;
     TeeTree_tabUML         :='UML';
 
     TreeMsg_EditorTips   := 'Porady dla edytora TeeTree:'+#13+#13+
-     'Kliknij prawym klawiszem myszy na kszta≥cie aby zobaczyÊ listÍ moøliwoúci'+#13+
-     'Kliknij dwukrotnie na kszta≥cie aby przejúÊ w tryb edycji'+#13+#13+
-     'WybÛr kszta≥tu:'+#13+
-     'Kliknij na kszta≥t aby go zaznaczyÊ'+#13+
-     ' Aby zaznaczyÊ kilka kszta≥tÛw kliknij na nie przy wciúniÍtym klawiszu SHIFT'+#13+
-     ' Aby zaznaczyÊ takøe potomkÛw kszta≥tu klikaj na kszta≥ty przy wciúniÍtym klawiszu CTRL'+#13+#13+
-     'Przesuwanie myszki nad panelem z wciúniÍtym prawym klawiszem powoduje przesuwanie widoku'+#13+
-     'Aby zaznaczyÊ wiele kszta≥tÛw wciúnij lewy klawisz i umiúÊ zaznaczane kszta≥ty w rysowanym prostokπcie'+#13+#13+
-     'Przy pomocy strza≥ek na klawiaturze i klawiszy CTRL i SHIFT moøesz przesuwaÊ i zmieniaÊ rozmiar kszta≥tÛw'+#13+
-     'Klawisz DELETE usuwa kszta≥ty'+#13+#13+
-     'Kliknij po≥πczenie aby je wybraÊ';
+     'Kliknij prawym klawiszem myszy na kszta—ñcie aby zobaczy–∂ list–∫ mo—óliwo—öci'+#13+
+     'Kliknij dwukrotnie na kszta—ñcie aby przej—ö–∂ w tryb edycji'+#13+#13+
+     'Wyb—Ér kszta—ñtu:'+#13+
+     'Kliknij na kszta—ñt aby go zaznaczy–∂'+#13+
+     ' Aby zaznaczy–∂ kilka kszta—ñt—Éw kliknij na nie przy wci—öni–∫tym klawiszu SHIFT'+#13+
+     ' Aby zaznaczy–∂ tak—óe potomk—Éw kszta—ñtu klikaj na kszta—ñty przy wci—öni–∫tym klawiszu CTRL'+#13+#13+
+     'Przesuwanie myszki nad panelem z wci—öni–∫tym prawym klawiszem powoduje przesuwanie widoku'+#13+
+     'Aby zaznaczy–∂ wiele kszta—ñt—Éw wci—önij lewy klawisz i umi—ö–∂ zaznaczane kszta—ñty w rysowanym prostok‚Ññcie'+#13+#13+
+     'Przy pomocy strza—ñek na klawiaturze i klawiszy CTRL i SHIFT mo—óesz przesuwa–∂ i zmienia–∂ rozmiar kszta—ñt—Éw'+#13+
+     'Klawisz DELETE usuwa kszta—ñty'+#13+#13+
+     'Kliknij po—ñ‚Ññczenie aby je wybra–∂';
 
     TreeMsg_Caps :='CAPS';
     TreeMsg_Num  :='NUM';
     TreeMsg_SCR  :='SCR';
-    TreeMsg_ImportTextFile:='Importuj ga≥Ízie drzewa z pliku tekstowego';
+    TreeMsg_ImportTextFile:='Importuj ga—ñ–∫zie drzewa z pliku tekstowego';
     TreeMsg_Point:='Punkt';
     TreeMsg_TreeNil := 'Tree property should be assigned.';
   end;

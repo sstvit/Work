@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.Selector;
+﻿unit FMXTee.Editor.Tools.Selector;
 
 interface
 

@@ -1,4 +1,4 @@
-{*************************************************}
+﻿{*************************************************}
 {   TeeChart and TeeTree TeeUnicode component     }
 {                                                 }
 {   Copyright (c) 2006-2021 by Steema Software SL }

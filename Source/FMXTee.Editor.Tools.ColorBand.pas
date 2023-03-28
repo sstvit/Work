@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.ColorBand;
+﻿unit FMXTee.Editor.Tools.ColorBand;
 
 interface
 

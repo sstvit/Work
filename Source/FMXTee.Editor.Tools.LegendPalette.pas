@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.LegendPalette;
+﻿unit FMXTee.Editor.Tools.LegendPalette;
 
 interface
 

@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro VML Canvas and Exporting      }
 { VML : Vector Markup Language               }
 { Copyright (c) 2001-2021 by Steema Software }

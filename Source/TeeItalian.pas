@@ -1,4 +1,4 @@
-unit TeeItalian;
+Ôªøunit TeeItalian;
 {$I TeeDefs.inc}
 
 interface
@@ -30,12 +30,12 @@ uses
 Procedure TeeItalianConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 by Steema Software';
+  TeeMsg_Copyright          :='¬© 1995-2021 by Steema Software';
   TeeMsg_LegendFirstValue   :='Il primo valore della legenda deve essere > 0';
   TeeMsg_LegendColorWidth   :='La larghezza di colore della legenda deve essere > 0%';
   TeeMsg_SeriesSetDataSource:='Nessun grafico per convalidare l''origine dati';
   TeeMsg_SeriesInvDataSource:='Nessuna origine dati valida: %s';
-  TeeMsg_AxisLogDateTime    :='L''asse dei tempi non puÚ essere logaritmico';
+  TeeMsg_AxisLogDateTime    :='L''asse dei tempi non pu—Ç essere logaritmico';
   TeeMsg_AxisLogNotPositive :='I valori minimo e massimo degli assi logaritmici devono essere >= 0';
   TeeMsg_AxisLabelSep       :='La separazione % delle etichette deve essere > 0';
   TeeMsg_AxisIncrementNeg   :='L''incremento degli assi deve essere  >= 0';
@@ -53,7 +53,7 @@ begin
   TeeMsg_AxisTitle          :='Titolo degli assi';
   TeeMsg_AxisLabels         :='Etichette degli assi';
   TeeMsg_RefreshInterval    :='L''intervallo d''aggiornamento deve essere compreso fra 0 e 60';
-  TeeMsg_SeriesParentNoSelf :='Series.ParentChart non Ë me stesso!';
+  TeeMsg_SeriesParentNoSelf :='Series.ParentChart non –∏ me stesso!';
   TeeMsg_GalleryLine        :='Linea';
   TeeMsg_GalleryPoint       :='Punto';
   TeeMsg_GalleryArea        :='Area';
@@ -176,7 +176,7 @@ begin
   TeeMsg_WizardSureToClose  :='Vuoi chiudere l''assistente di TeeChart?';
   TeeMsg_FieldNotFound      :='Il campo %s non esiste';
 
-  TeeMsg_DepthAxis          :='Asse profondit‡';
+  TeeMsg_DepthAxis          :='Asse profondit–∞';
   TeeMsg_PieOther           :='Altro';
   TeeMsg_ShapeGallery1      :='abc';
   TeeMsg_ShapeGallery2      :='123';
@@ -187,13 +187,13 @@ begin
   TeeMsg_ValuesAngle        :='Angolo';
   TeeMsg_ValuesGanttStart   :='Inizio';
   TeeMsg_ValuesGanttEnd     :='Fine';
-  TeeMsg_ValuesGanttNextTask:='ProssimaAttivit‡';
+  TeeMsg_ValuesGanttNextTask:='ProssimaAttivit–∞';
   TeeMsg_ValuesBubbleRadius :='Raggio';
   TeeMsg_ValuesArrowEndX    :='X fine';
   TeeMsg_ValuesArrowEndY    :='Y fine';
   TeeMsg_Legend             :='Legenda';
   TeeMsg_Title              :='Titolo';
-  TeeMsg_Foot               :='PiË di pagina';
+  TeeMsg_Foot               :='Pi–∏ di pagina';
   TeeMsg_Period             :='Periodo';
   TeeMsg_PeriodRange        :='Estensione del periodo';
   TeeMsg_CalcPeriod         :='Calcola %s ogni:';
@@ -204,13 +204,13 @@ begin
   TeeMsg_EmptyTeeFile       :='File *.'+TeeMsg_TeeExtension+' vuoto';
 
   TeeMsg_ChartAxesCategoryName   := 'Assi del grafico';
-  TeeMsg_ChartAxesCategoryDesc   := 'Propriet‡ ed eventi degli assi del grafico';
+  TeeMsg_ChartAxesCategoryDesc   := 'Propriet–∞ ed eventi degli assi del grafico';
   TeeMsg_ChartWallsCategoryName  := 'Pareti del grafico';
-  TeeMsg_ChartWallsCategoryDesc  := 'Propriet‡ ed eventi delle pareti del grafico';
+  TeeMsg_ChartWallsCategoryDesc  := 'Propriet–∞ ed eventi delle pareti del grafico';
   TeeMsg_ChartTitlesCategoryName := 'Titoli del grafico';
-  TeeMsg_ChartTitlesCategoryDesc := 'Propriet‡ ed eventi dei titoli del grafico';
+  TeeMsg_ChartTitlesCategoryDesc := 'Propriet–∞ ed eventi dei titoli del grafico';
   TeeMsg_Chart3DCategoryName     := 'Grafico 3D';
-  TeeMsg_Chart3DCategoryDesc     := 'Propriet‡ ed eventi del grafico 3D';
+  TeeMsg_Chart3DCategoryDesc     := 'Propriet–∞ ed eventi del grafico 3D';
 
   TeeMsg_CustomAxesEditor       :='Personalizzato ';
   TeeMsg_Series                 :='Serie';
@@ -237,7 +237,7 @@ begin
   TeeMsg_BMPFilter    :='Bitmap (*.bmp)|*.bmp';
   TeeMsg_AsEMF        :='Come &Metafile';
   TeeMsg_EMFFilter    :='Enhanced Metafiles (*.emf)|*.emf|Metafiles (*.wmf)|*.wmf';
-  TeeMsg_ExportPanelNotSet := 'Nel formato d''esportazione non È impostata la propriet· del pannello';
+  TeeMsg_ExportPanelNotSet := 'Nel formato d''esportazione non –π impostata la propriet–± del pannello';
 
   TeeMsg_Normal    :='Normale';
   TeeMsg_NoBorder  :='Nessun bordo';
@@ -248,7 +248,7 @@ begin
   TeeMsg_Stairs    :='Gradini';
   TeeMsg_Points    :='Punti';
   TeeMsg_Height    :='Altezza';
-  TeeMsg_Hollow    :='Cavit‡';
+  TeeMsg_Hollow    :='Cavit–∞';
   TeeMsg_Point2D   :='Punti 2D';
   TeeMsg_Triangle  :='Triangolo';
   TeeMsg_Star      :='Stella';
@@ -278,7 +278,7 @@ begin
   TeeMsg_CanNotCreateTempChart :='Impossibile creare il file Temp';
   TeeMsg_CanNotEmailChart      :='Impossibile inviare il grafico per email. Errore Mapi: %d';
 
-  TeeMsg_SeriesDelete :='Eliminazione valore serie: l''indice del valore %d Ë fuori dai limiti (da 0 a %d).';
+  TeeMsg_SeriesDelete :='Eliminazione valore serie: l''indice del valore %d –∏ fuori dai limiti (da 0 a %d).';
 
   TeeMsg_AsJPEG        :='come &JPEG';
   TeeMsg_JPEGFilter    :='JPEG file (*.jpg)|*.jpg';
@@ -380,7 +380,7 @@ begin
   TeeCommanMsg_Save     :='Salva';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Rotazione: %d∞ Elevazione: %d∞';
+  TeeCommanMsg_Rotating :='Rotazione: %d¬∞ Elevazione: %d¬∞';
   TeeCommanMsg_Rotate   :='Ruota';
 
   TeeCommanMsg_Moving   :='Spostam. orizz.: %d Spostam. vert.: %d';
@@ -390,7 +390,7 @@ begin
   TeeCommanMsg_Zoom     :='Zoom';
 
   TeeCommanMsg_Depthing :='3D: %d %%';
-  TeeCommanMsg_Depth    :='Profondit‡';
+  TeeCommanMsg_Depth    :='Profondit–∞';
 
   TeeCommanMsg_Chart    :='Grafico';
   TeeCommanMsg_Panel    :='Pannello';
@@ -419,7 +419,7 @@ begin
   TeeMsg_DragMarksTool :='Trascina contrassegni';
   TeeMsg_AxisArrowTool :='Frecce assi';
   TeeMsg_DrawLineTool  :='Disegna linee';
-  TeeMsg_NearestTool   :='Punti pi˘ vicini';
+  TeeMsg_NearestTool   :='Punti pi—â vicini';
   TeeMsg_ColorBandTool :='Bande di colore';
   TeeMsg_ColorLineTool :='Linee di colore';
   TeeMsg_RotateTool    :='Ruota';
@@ -501,7 +501,7 @@ begin
   TeeMsg_PageNumber           := 'Numero pagina';
 
   TeeMsg_DragPoint            := 'Trascina punti';
-  TeeMsg_OpportunityValues    := 'Valori opportunit‡';
+  TeeMsg_OpportunityValues    := 'Valori opportunit–∞';
   TeeMsg_QuoteValues          := 'Valori quota';
 
   {$IFDEF TEEOCX}
@@ -513,7 +513,7 @@ begin
   TeeMsg_ActiveXVerbHelp     := '&Guida...';
   TeeMsg_ActiveXVerbAbout    := '&Informazioni su TeeChart...';
   TeeMsg_ActiveXError        := 'TeeChart: codice errore: %d scaricando: %s';
-  TeeMsg_DatasourceError     := 'L''origine dei dati non Ë una serie o un recordset';
+  TeeMsg_DatasourceError     := 'L''origine dei dati non –∏ una serie o un recordset';
   TeeMsg_SeriesTextSrcError  := 'Tipo serie non valido';
   TeeMsg_AxisTextSrcError    := 'Tipo asse non valido';
   TeeMsg_DelSeriesDatasource := 'Vuoi eliminare %s?';
@@ -549,7 +549,7 @@ begin
   TeeMsg_SeriesAnimTool       :='Animazione serie';
   TeeMsg_GalleryPointFigure   :='Point & Figure';
   TeeMsg_Up                   :='Su';
-  TeeMsg_Down                 :='Gi˙';
+  TeeMsg_Down                 :='Gi—ä';
   TeeMsg_GanttTool            :='Trascinamento Gantt';
   TeeMsg_XMLFile              :='File XML';
   TeeMsg_GridBandTool         :='Banda griglia';
@@ -798,7 +798,7 @@ begin
 'ROUND RECTANGLE=Rettangolo smussato'+NewLine+
 'ALIGNMENT=Allineamento'+NewLine+
 'BOTTOM=Basso'+NewLine+
-'UNITS=Unit·'+NewLine+
+'UNITS=Unit–±'+NewLine+
 'PIXELS=Pixels'+NewLine+
 'AXIS ORIGIN=Origine degli assi'+NewLine+
 'ROTATION=Rotazione'+NewLine+
@@ -830,7 +830,7 @@ begin
 'GRID SIZE=Dimensione griglia'+NewLine+
 'X=X'+NewLine+
 'Z=Z'+NewLine+
-'DEPTH=Profondit‡'+NewLine+
+'DEPTH=Profondit–∞'+NewLine+
 'IRREGULAR=Irregolare'+NewLine+
 'GRID=Griglia'+NewLine+
 'ALLOW DRAG=Permetti trascinamento'+NewLine+
@@ -873,7 +873,7 @@ begin
 'ENABLE SELECT=Abilita selezione'+NewLine+
 'ENHANCED=Migliorato'+NewLine+
 'ERROR WIDTH=Ampiezza errore'+NewLine+
-'WIDTH UNITS=Unit‡ larghezza'+NewLine+
+'WIDTH UNITS=Unit–∞ larghezza'+NewLine+
 'PERCENT=Percentuale'+NewLine+
 'LEFT AND RIGHT=Sinistro e destro'+NewLine+
 'TOP AND BOTTOM=Alto e basso'+NewLine+
@@ -944,13 +944,13 @@ begin
 'TEEOPENGL EDITOR=Editor OpenGL'+NewLine+
 'AMBIENT LIGHT=Luce ambiente'+NewLine+
 'SHININESS=Brillantezza'+NewLine+
-'FONT 3D DEPTH=Profondit‡ 3D caratteri'+NewLine+
+'FONT 3D DEPTH=Profondit–∞ 3D caratteri'+NewLine+
 'ACTIVE=Attivo'+NewLine+
 'FONT OUTLINES=Contorno caratteri'+NewLine+
 'SMOOTH SHADING=Ombreggiatura sfumata'+NewLine+
 'LIGHT=Luce'+NewLine+
 'Y=Y'+NewLine+
-'INTENSITY=Intensit‡'+NewLine+
+'INTENSITY=Intensit–∞'+NewLine+
 'BEVEL=Smusso'+NewLine+
 'FRAME=Cornice'+NewLine+
 'ROUND FRAME=Cornice arrotondata'+NewLine+
@@ -1021,8 +1021,8 @@ begin
 'PERSISTENT=Persistente'+NewLine+
 'ADJUST FRAME=Aggiusta cornice'+NewLine+
 'SUBTITLE=Sottotitolo'+NewLine+
-'SUBFOOT=Sub piË di pagina'+NewLine+
-'FOOT=PiÈ di pagina'+NewLine+
+'SUBFOOT=Sub pi–∏ di pagina'+NewLine+
+'FOOT=Pi–π di pagina'+NewLine+
 'VISIBLE WALLS=Pareti visibili'+NewLine+
 'BACK=Dietro'+NewLine+
 'DIF. LIMIT=Limite differenza'+NewLine+
@@ -1073,7 +1073,7 @@ begin
 'MULTIPLE BAR=Barre multiple'+NewLine+
 'SIDE=Affiancati'+NewLine+
 'SIDE ALL=Tutti affiancati'+NewLine+
-'DRAWING MODE=Modalit‡ disegno'+NewLine+
+'DRAWING MODE=Modalit–∞ disegno'+NewLine+
 'WIREFRAME=Cornice a filo'+NewLine+
 'DOTFRAME=Cornice a punti'+NewLine+
 'SMOOTH PALETTE=Palette sfumata'+NewLine+
@@ -1139,7 +1139,7 @@ begin
 'COMPRESSION=Compressione'+NewLine+
 'LZW=LZW'+NewLine+
 'RLE=RLE'+NewLine+
-'NEAREST=Pi˙ vicino'+NewLine+
+'NEAREST=Pi—ä vicino'+NewLine+
 'FLOYD STEINBERG=Floyd Steinberg'+NewLine+
 'STUCKI=Stucki'+NewLine+
 'SIERRA=Sierra'+NewLine+
@@ -1153,10 +1153,10 @@ begin
 'NETSCAPE=Netscape'+NewLine+
 'QUANTIZE=Quantize'+NewLine+
 'QUANTIZE 256=Quantize 256'+NewLine+
-'% QUALITY=% qualit·'+NewLine+
+'% QUALITY=% qualit–±'+NewLine+
 'PERFORMANCE=Prestazioni'+NewLine+
-'QUALITY=Qualit‡'+NewLine+
-'SPEED=Velocit‡'+NewLine+
+'QUALITY=Qualit–∞'+NewLine+
+'SPEED=Velocit–∞'+NewLine+
 'COMPRESSION LEVEL=Livello compressione'+NewLine+
 'CHART TOOLS GALLERY=Galleria strumenti grafico'+NewLine+
 'ANNOTATION=Annotazione'+NewLine+
@@ -1165,9 +1165,9 @@ begin
 'COLOR LINE=Linea di colore'+NewLine+
 'DRAG MARKS=Trascina contrassegni'+NewLine+
 'MARK TIPS=Suggerimenti'+NewLine+
-'NEAREST POINT=Punto pi˘ vicino'+NewLine+
+'NEAREST POINT=Punto pi—â vicino'+NewLine+
 'ROTATE=Ruota'+NewLine+
-'YES=SÏ'+NewLine+
+'YES=S–º'+NewLine+
 'SHOW PAGE NUMBER=Mostra il numero di pagina'+NewLine+
 'PAGE NUMBER=Numero di pagina'+NewLine+
 'PAGE %D OF %D=Pagina %d di %d'+NewLine+
@@ -1176,7 +1176,7 @@ begin
 'SELECT ALL=Seleziona tutte'+NewLine+
 'DRAW ALL=Disegna tutto'+NewLine+
 'TEXT FILE=File di testo'+NewLine+
-'IMAG. SYMBOL=SÌmbolo immagine'+NewLine+
+'IMAG. SYMBOL=S–Ωmbolo immagine'+NewLine+
 'DRAG REPAINT=Aggiorna durante il trascinamento'+NewLine+
 'NO LIMIT DRAG=Trascinamento senza limiti'+NewLine+
 
@@ -1223,7 +1223,7 @@ begin
   begin
     TeeItalianLanguage.Text:=TeeItalianLanguage.Text+
 'UP=Su'+NewLine+
-'DOWN=Gi˘'+NewLine+
+'DOWN=Gi—â'+NewLine+
 'TEETH=Denti'+NewLine+
 'JAW=Fauci'+NewLine+
 'LIPS=Labbra'+NewLine+
@@ -1279,7 +1279,7 @@ begin
 'INVERT. CONE=Cono rovesciato'+NewLine+
 'TICK LINES=Linee segno di gradazione'+NewLine+
 'RELATIVE GRADIENT=Sfumatura relativa'+NewLine+
-'% BAR DEPTH=% profondit‡ barra'+NewLine+
+'% BAR DEPTH=% profondit–∞ barra'+NewLine+
 'LOCATION=Posizione'+NewLine+
 'MARKS ON BAR=Contrassegni su barra'+NewLine+
 'DPI=DPI'+NewLine+
@@ -1304,7 +1304,7 @@ begin
 'COLOR STYLE=Stile colore'+NewLine+
 'RELATIVE TO OPEN=Relativo all''apertura'+NewLine+
 'RELATIVE TO PREVIOUS CLOSE=Relativo alla chiusura precedente'+NewLine+
-'CANDLE DEPTH=Profondit‡ candela'+NewLine+
+'CANDLE DEPTH=Profondit–∞ candela'+NewLine+
 'CONSTANT=Costante'+NewLine+
 'ANIMATIONS=Animazioni'+NewLine+
 'VIEW=Vista'+NewLine+
@@ -1358,7 +1358,7 @@ begin
 'INDEX=Indice'+NewLine+
 'UP TO VALUE=Fino al valore'+NewLine+
 'EMPTY=Vuoto'+NewLine+
-'DENSITY=Densit‡'+NewLine+
+'DENSITY=Densit–∞'+NewLine+
 'AT SEGMENTS=Ai segmenti'+NewLine+
 'FONT COLOR LEVEL=Livello colore carattere'+NewLine+
 'ANTI OVERLAP=Anti-sovrapposizione'+NewLine+
@@ -1376,7 +1376,7 @@ begin
 'DISPLAY=Display'+NewLine+
 'POLYNOMY=Polinomio'+NewLine+
 'DEGREE=Grado'+NewLine+
-'COMMON PROPERTIES=Propriet‡ comuni'+NewLine+
+'COMMON PROPERTIES=Propriet–∞ comuni'+NewLine+
 'TARGET=Destinazione'+NewLine+
 'TRIGGER=Evento'+NewLine+
 'START X=X di partenza'+NewLine+
@@ -1452,7 +1452,7 @@ begin
 'LIGHT 0=Luce 0'+NewLine+
 'LIGHT 1=Luce 1'+NewLine+
 'LIGHT 2=Luce 2'+NewLine+
-'AMOUNT=Quantit‡'+NewLine+
+'AMOUNT=Quantit–∞'+NewLine+
 'SPOT=Faretto'+NewLine+
 'FIXED POSITION=Posizione fissa'+NewLine+
 'SET DIRECTION=Imposta direzione'+NewLine+
@@ -1553,14 +1553,14 @@ begin
 'NEW CHART=Nuovo grafico'+NewLine+
 'REMEMBER SIZE=Ricorda dimensione'+NewLine+
 'REMEMBER POSITION=Ricorda posizione'+NewLine+
-'TREE MODE=Modalit‡ treeview'+NewLine+
+'TREE MODE=Modalit–∞ treeview'+NewLine+
 'RESET POSITION=Ripristina posizione'+NewLine+
 'DEFAULT THEME=Tema predefinito'+NewLine+
 'TEECHART DEFAULT=Predefinito Teechart'+NewLine+
 'AFFARI=Affari'+NewLine+
 'BLUES=Blues'+NewLine+
 'FAKTA=FAKTA'+NewLine+
-'TILFÊLDIG=TILFÊLDIG'+NewLine+
+'TILF–∂LDIG=TILF–∂LDIG'+NewLine+
 'NODES=Nodi'+NewLine+
 'LINE STYLE=Stile linea'+NewLine+
 'SPACING=Spaziatura'+NewLine+
@@ -1570,7 +1570,7 @@ begin
 'ENABLED BUTTON=Pulsante abilitato'+NewLine+
 'DISABLED BUTTON=Pulsante disabilitato'+NewLine+
 'MULTIPLE PIES=Torte multiple'+NewLine+
-'GRADIENT BRIGHT=Luminosit‡ sfumatura'+NewLine+
+'GRADIENT BRIGHT=Luminosit–∞ sfumatura'+NewLine+
 'BEVEL PERCENTAGE=Percentuale smusso'+NewLine+
 'EDGE STYLE=Stile bordo'+NewLine+
 '3D GRADIENT=Sfumatura 3D'+NewLine+
@@ -1581,7 +1581,7 @@ begin
 'VERTICAL CENTER CALLOUT=Callout centrato verticalmente'+NewLine+
 'BASE LINE=Linea di base'+NewLine+
 'BOX SIZE=Dimensione riquadro'+NewLine+
-'REVERSAL AMOUNT=Quantit‡ inversione'+NewLine+
+'REVERSAL AMOUNT=Quantit–∞ inversione'+NewLine+
 'PERCENTAGE=Percentuale'+NewLine+
 'COMPLETE R.M.S.=Radice quadratica media completa'+NewLine+
 'STACKING=In pila'+NewLine+
@@ -1636,7 +1636,7 @@ begin
 'PROSSIMO >=Prossimo >='+NewLine+
 'EMBOSS EDITOR=Editor rilievo'+NewLine+
 'BLUR=Blur'+NewLine+
-'EXPORT DIALOG=Propriet‡ esportazione'+NewLine+
+'EXPORT DIALOG=Propriet–∞ esportazione'+NewLine+
 'POINT COLORS=Colori punto'+NewLine+
 'TEXT QUOTES=Virgolette testo'+NewLine+
 'ENCODING=Codifica'+NewLine+
@@ -1677,7 +1677,7 @@ begin
 'MAPS=Carte geografiche'+NewLine+
 'RADIAL=Radiale'+NewLine+
 'DIAGONAL UP=Diagonale su'+NewLine+
-'DIAGONAL DOWN=Diagonale gi˘'+NewLine+
+'DIAGONAL DOWN=Diagonale gi—â'+NewLine+
 'DIRECTIONS=Direzioni'+NewLine+
 'SUBGRADIENT=Sub-sfumatura'+NewLine+
 'ACE=Ace'+NewLine+
@@ -1751,7 +1751,7 @@ begin
 'WPF 3D=WPF 3D'+NewLine+
 'XML DATA=Dati XML'+NewLine+
 'VALUE SOURCE=Origine valore'+NewLine+
-'LOAD MODE=Modalit‡ caricamento'+NewLine+
+'LOAD MODE=Modalit–∞ caricamento'+NewLine+
 'APPEND=Aggiungi'+NewLine
   end;
 end;

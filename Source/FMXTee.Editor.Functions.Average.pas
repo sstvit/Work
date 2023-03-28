@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Functions.Average;
+﻿unit FMXTee.Editor.Functions.Average;
 
 interface
 

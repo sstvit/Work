@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {      TeeChart Pro OpenGL Component           }
 {   Copyright (c) 1998-2021 by Steema Software }
 {         All Rights Reserved                  }

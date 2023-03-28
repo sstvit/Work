@@ -1,4 +1,4 @@
-{**************************************
+﻿{**************************************
      opengl interface unit for kylix
      version 0.1
      created by pinxue

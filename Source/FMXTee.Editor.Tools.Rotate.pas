@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.Rotate;
+﻿unit FMXTee.Editor.Tools.Rotate;
 
 interface
 

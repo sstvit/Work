@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 {    TFramedBorder and TCircularFrame        }
 { For TCircularGauge, TPieSeries, etc        }
 { Copyright (c) 1995-2021 by Steema Software }

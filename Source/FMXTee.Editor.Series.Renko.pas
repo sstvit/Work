@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Renko;
+﻿unit FMXTee.Editor.Series.Renko;
 
 interface
 

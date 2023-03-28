@@ -1,4 +1,4 @@
-unit TeeActionAnimation;
+﻿unit TeeActionAnimation;
 {$I TeeDefs.inc}
 
 interface

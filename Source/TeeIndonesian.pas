@@ -1,4 +1,4 @@
-unit TeeIndonesian;
+Ôªøunit TeeIndonesian;
 {$I TeeDefs.inc}
 
 interface
@@ -30,7 +30,7 @@ uses
 Procedure TeeIndonesianConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 by Steema Software';
+  TeeMsg_Copyright          :='¬© 1995-2021 by Steema Software';
 
   TeeMsg_Test               :='Test...';
   TeeMsg_LegendFirstValue   :='Nilai Legenda Pertama harus lebih besar dari 0';
@@ -392,7 +392,7 @@ begin
   TeeCommanMsg_Save     :='Simpan';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Rotasi: %d∞ Derajat Ketinggian: %d∞';
+  TeeCommanMsg_Rotating :='Rotasi: %d¬∞ Derajat Ketinggian: %d¬∞';
   TeeCommanMsg_Rotate   :='Putar';
 
   TeeCommanMsg_Moving   :='PergeseranHoriz.: %d PergeseranVert.: %d';
@@ -725,7 +725,7 @@ begin
 'BEHIND=Belakang'+NewLine+
 'AXES=Sumbu'+NewLine+
 'SCALES=Skala'+NewLine+
-'TITLE=TÌtel'+NewLine+
+'TITLE=T–Ωtel'+NewLine+
 'TICKS=Detik'+NewLine+
 'MINOR=Minor'+NewLine+
 'CENTERED=Diketengahkan'+NewLine+
@@ -753,7 +753,7 @@ begin
 'COLON=Titik dua'+NewLine+
 'AXIS ORIGIN=Sumbu Asal'+NewLine+
 'UNITS=Satuan'+NewLine+
-'PYRAMID=Pir·mida'+NewLine+
+'PYRAMID=Pir–±mida'+NewLine+
 'DIAMOND=Berlian'+NewLine+
 'CUBE=Kubus'+NewLine+
 'TRIANGLE=Segitiga'+NewLine+
@@ -793,7 +793,7 @@ begin
 'SIDE ALL=Semua Sisi'+NewLine+
 'ROTATE=Putar'+NewLine+
 'SMOOTH PALETTE=Palet Halus'+NewLine+
-'CHART TOOLS GALLERY=GalerÌa de Herramientas'+NewLine+
+'CHART TOOLS GALLERY=Galer–Ωa de Herramientas'+NewLine+
 'ADD=Buat'+NewLine+
 'BORDER EDITOR=Batas Pengeditan'+NewLine+
 'DRAWING MODE=Mode Penggambaran'+NewLine+
@@ -801,7 +801,7 @@ begin
 'PICTURE=Gambar'+NewLine+
 'NATIVE=Nativo'+NewLine+
 'DATA=Data'+NewLine+
-'KEEP ASPECT RATIO=Mantener proporciÛn'+NewLine+
+'KEEP ASPECT RATIO=Mantener proporci—Én'+NewLine+
 'COPY=Salin'+NewLine+
 'SAVE=Simpan'+NewLine+
 'SEND=Kirim'+NewLine+
@@ -817,12 +817,12 @@ begin
 'PATTERNS=Pola'+NewLine+
 'LABEL=Label'+NewLine+
 'GROUP SLICES=Agrupar porciones'+NewLine+
-'EXPLODE BIGGEST=Separar PorciÛn'+NewLine+
+'EXPLODE BIGGEST=Separar Porci—Én'+NewLine+
 'TOTAL ANGLE=Total Sudut'+NewLine+
 'HORIZ. SIZE=Ukuran Horizontal'+NewLine+
 'VERT. SIZE=Ukuran Vertikal'+NewLine+
 'SHAPES=Bentuk'+NewLine+
-'INFLATE MARGINS=Ampliar M·rgenes'+NewLine+
+'INFLATE MARGINS=Ampliar M–±rgenes'+NewLine+
 'QUALITY=Kualitas'+NewLine+
 'SPEED=Kecepatan'+NewLine+
 '% QUALITY=% Kualitas'+NewLine+
@@ -862,22 +862,22 @@ begin
 'SOURCE SERIES=Rentetan Sumber'+NewLine+
 'ABOVE=Atas'+NewLine+
 'BELOW=Bawah'+NewLine+
-'Dif. Limit=LÌmite Dif.'+NewLine+
+'Dif. Limit=L–Ωmite Dif.'+NewLine+
 'WITHIN=Dalam'+NewLine+
 'EXTENDED=Perpanjangan'+NewLine+
 'STANDARD=Standar'+NewLine+
-'STATS=EstadÌstica'+NewLine+
+'STATS=Estad–Ωstica'+NewLine+
 'FINANCIAL=Keuangan'+NewLine+
 'OTHER=Lain-Lain'+NewLine+
-'TEECHART GALLERY=GalerÌa de Gr·ficos TeeChart'+NewLine+
-'CONNECTING LINES=LÌneas de ConexiÛn'+NewLine+
+'TEECHART GALLERY=Galer–Ωa de Gr–±ficos TeeChart'+NewLine+
+'CONNECTING LINES=L–Ωneas de Conexi—Én'+NewLine+
 'REDUCTION=Penurunan'+NewLine+
 'LIGHT=Cahaya'+NewLine+
 'INTENSITY=Intensitas'+NewLine+
 'FONT OUTLINES=Borde Fuentes'+NewLine+
 'SMOOTH SHADING=Bayangan Halus'+NewLine+
 'AMBIENT LIGHT=Luz Ambiente'+NewLine+
-'MOUSE ACTION=AcciÛn del RatÛn'+NewLine+
+'MOUSE ACTION=Acci—Én del Rat—Én'+NewLine+
 'CLOCKWISE=Segun horario'+NewLine+
 'ANGLE INCREMENT=penambahan Sudut'+NewLine+
 'RADIUS INCREMENT=Penambahan Radius'+NewLine+
@@ -891,10 +891,10 @@ begin
 'DETAIL=Detil'+NewLine+
 'MORE=Lagi'+NewLine+
 'PROPORTIONAL=Sebanding'+NewLine+
-'VIEW MARGINS=Ver M·rgenes'+NewLine+
-'RESET MARGINS=M·rg. Defecto'+NewLine+
+'VIEW MARGINS=Ver M–±rgenes'+NewLine+
+'RESET MARGINS=M–±rg. Defecto'+NewLine+
 'PRINT=Cetak'+NewLine+
-'TEEPREVIEW EDITOR=Editor ImpresiÛn Preliminar'+NewLine+
+'TEEPREVIEW EDITOR=Editor Impresi—Én Preliminar'+NewLine+
 'ALLOW MOVE=Perpindahan Diijinkan'+NewLine+
 'ALLOW RESIZE=Permitir Redimensionar'+NewLine+
 'SHOW IMAGE=Tampilkan Gambar'+NewLine+
@@ -904,20 +904,20 @@ begin
 'FIELDS=Campos'+NewLine+
 'SOURCE=Sumber'+NewLine+
 'SEPARATOR=Separador'+NewLine+
-'NUMBER OF HEADER LINES=LÌneas de cabecera'+NewLine+
+'NUMBER OF HEADER LINES=L–Ωneas de cabecera'+NewLine+
 'COMMA=Koma'+NewLine+
 'EDITING=Pengeditan'+NewLine+
-'TAB=TabulaciÛn'+NewLine+
+'TAB=Tabulaci—Én'+NewLine+
 'SPACE=Espacio'+NewLine+
-'ROUND RECTANGLE=Rect·ng. Redondeado'+NewLine+
+'ROUND RECTANGLE=Rect–±ng. Redondeado'+NewLine+
 'BOTTOM=Bawah'+NewLine+
 'RIGHT=Kanan'+NewLine+
-'C PEN=L·piz C'+NewLine+
-'R PEN=L·piz R'+NewLine+
+'C PEN=L–±piz C'+NewLine+
+'R PEN=L–±piz R'+NewLine+
 'C LABELS=Label C'+NewLine+
 'R LABELS=Label R'+NewLine+
-'MULTIPLE BAR=Barras M˙ltiples'+NewLine+
-'MULTIPLE AREAS=Areas M˙ltiples'+NewLine+
+'MULTIPLE BAR=Barras M—ältiples'+NewLine+
+'MULTIPLE AREAS=Areas M—ältiples'+NewLine+
 'STACK GROUP=Grupo de Apilado'+NewLine+
 'BOTH=Keduanya'+NewLine+
 'BACK DIAGONAL=Diagonal Invertida'+NewLine+
@@ -935,25 +935,25 @@ begin
 'SHOW MONTHS=Tampilkan Bulan'+NewLine+
 'SHOW PREVIOUS BUTTON=Tampilkan Tombol Sebelumnya'+NewLine+
 'SHOW NEXT BUTTON=Tampilkan Tombol Selanjutnya'+NewLine+
-'TRAILING DAYS=Ver otros DÌas'+NewLine+
+'TRAILING DAYS=Ver otros D–Ωas'+NewLine+
 'SHOW TODAY=Tampilkan Hari ini'+NewLine+
-'TRAILING=Otros DÌas'+NewLine+
+'TRAILING=Otros D–Ωas'+NewLine+
 'LOWERED=Penurunan'+NewLine+
 'RAISED=Kenaikan'+NewLine+
 'HORIZ. OFFSET=Pergeseran Horisontal'+NewLine+
 'VERT. OFFSET=Pergeseran Vertikal'+NewLine+
 'INNER=Seb. dalam'+NewLine+
 'LEN=Long.'+NewLine+
-'AT LABELS ONLY=SÛlo en etiquetas'+NewLine+
+'AT LABELS ONLY=S—Élo en etiquetas'+NewLine+
 'MAXIMUM=Maksimum'+NewLine+
-'MINIMUM=MÌnimum'+NewLine+
+'MINIMUM=M–Ωnimum'+NewLine+
 'CHANGE=Perubahan'+NewLine+
-'LOGARITHMIC=LogarÌtma'+NewLine+
+'LOGARITHMIC=Logar–Ωtma'+NewLine+
 'LOG BASE=Basis Log.'+NewLine+
 'DESIRED INCREMENT=Incremento'+NewLine+
 '(INCREMENT)=(Incremento)'+NewLine+
-'MULTI-LINE=Multi-LÌnea'+NewLine+
-'MULTI LINE=MultilÌnea'+NewLine+
+'MULTI-LINE=Multi-L–Ωnea'+NewLine+
+'MULTI LINE=Multil–Ωnea'+NewLine+
 'RESIZE CHART=Grafik Kenaikan'+NewLine+
 'X AND PERCENT=X Dan Persentase'+NewLine+
 'X AND VALUE=X Dan Nilai'+NewLine+
@@ -973,7 +973,7 @@ begin
 'DEFAULT ALIGNMENT=Penjajaran default'+NewLine+
 'EXPONENTIAL=Exponen'+NewLine+
 'LABELS FORMAT=Format Label'+NewLine+
-'MIN. SEPARATION %=Min. SeparaciÛn %'+NewLine+
+'MIN. SEPARATION %=Min. Separaci—Én %'+NewLine+
 'YEAR=Tahun'+NewLine+
 'MONTH=Bulan'+NewLine+
 'WEEK=Mingguan'+NewLine+
@@ -1013,38 +1013,38 @@ begin
 'QUANTIZE=Cuantifica'+NewLine+
 'QUANTIZE 256=Cuantifica 256'+NewLine+
 'DITHER=Sibuk'+NewLine+
-'VERTICAL SMALL=Vertical PequeÒo'+NewLine+
-'HORIZ. SMALL=Horizontal PequeÒo'+NewLine+
-'DIAG. SMALL=Diagonal PequeÒo'+NewLine+
+'VERTICAL SMALL=Vertical Peque—Åo'+NewLine+
+'HORIZ. SMALL=Horizontal Peque—Åo'+NewLine+
+'DIAG. SMALL=Diagonal Peque—Åo'+NewLine+
 'BACK DIAG. SMALL=Diagonal Invert. Peq.'+NewLine+
 'DIAG. CROSS SMALL=Cruz Diagonal Peq.'+NewLine+
-'MINIMUM PIXELS=MÌnimos pixels'+NewLine+
+'MINIMUM PIXELS=M–Ωnimos pixels'+NewLine+
 'ALLOW SCROLL=Permitir Desplaz.'+NewLine+
 'SWAP=Menukar'+NewLine+
 'GRADIENT EDITOR=Editor de Gradiente'+NewLine+
 'TEXT STYLE=Mode tulisan'+NewLine+
-'DIVIDING LINES=LÌneas de DivisiÛn'+NewLine+
-'SYMBOLS=SÌmbol'+NewLine+
+'DIVIDING LINES=L–Ωneas de Divisi—Én'+NewLine+
+'SYMBOLS=S–Ωmbol'+NewLine+
 'CHECK BOXES=Cek box'+NewLine+
 'FONT SERIES COLOR=Color de Series'+NewLine+
 'LEGEND STYLE=Mode Legenda'+NewLine+
-'POINTS PER PAGE=Puntos por p·gina'+NewLine+
+'POINTS PER PAGE=Puntos por p–±gina'+NewLine+
 'SCALE LAST PAGE=Skala halaman terakhir'+NewLine+
-'CURRENT PAGE LEGEND=Leyenda con p·gina actual'+NewLine+
+'CURRENT PAGE LEGEND=Leyenda con p–±gina actual'+NewLine+
 'BACKGROUND=Bakground'+NewLine+
 'BACK IMAGE=Imagen fondo'+NewLine+
 'STRETCH=Melebarkan'+NewLine+
 'TILE=Mosaico'+NewLine+
 'BORDERS=Batas'+NewLine+
 'CALCULATE EVERY=Setiap perhitungan'+NewLine+
-'NUMBER OF POINTS=N˙mero de puntos'+NewLine+
+'NUMBER OF POINTS=N—ämero de puntos'+NewLine+
 'RANGE OF VALUES=Batasan dari nilai'+NewLine+
 'FIRST=Pertama'+NewLine+
 'LAST=Terakhir'+NewLine+
 'ALL POINTS=Todos los puntos'+NewLine+
 'DATA SOURCE=Origen de Datos'+NewLine+
 'WALLS=Pared'+NewLine+
-'PAGING=P·gina'+NewLine+
+'PAGING=P–±gina'+NewLine+
 'CLONE=Duplicar'+NewLine+
 'TITLES=Judul'+NewLine+
 'TOOLS=Alat bantu'+NewLine+
@@ -1058,7 +1058,7 @@ begin
 'SELECT THE DESIRED FIELDS TO CHART=Seleccione los campos a graficar'+NewLine+
 'SELECT A TEXT LABELS FIELD=Campo de etiquetas'+NewLine+
 'CHOOSE THE DESIRED CHART TYPE=Seleccione el tipo deseado'+NewLine+
-'CHART PREVIEW=VisiÛn Preliminar'+NewLine+
+'CHART PREVIEW=Visi—Én Preliminar'+NewLine+
 'SHOW LEGEND=Tamp. Legenda'+NewLine+
 'SHOW MARKS=Tamp. Penandaan'+NewLine+
 'FINISH=Selesai'+NewLine+
@@ -1087,7 +1087,7 @@ begin
 'BELOW VALUE=Nilai Akhir'+NewLine+
 'NEAREST POINT=Punto cercano'+NewLine+
 'DRAG MARKS=Mover Marcas'+NewLine+
-'TEECHART PRINT PREVIEW=ImpresiÛn Preliminar'+NewLine+
+'TEECHART PRINT PREVIEW=Impresi—Én Preliminar'+NewLine+
 'X VALUE=Nilai X'+NewLine+
 'X AND Y VALUES=Milai X dan Y'+NewLine+
 'SHININESS=Brillo'+NewLine+
@@ -1100,7 +1100,7 @@ begin
 'RIGHT BOTTOM=Kanan Bawah'+NewLine+
 'EXACT DATE TIME=Tanggal/Waktu Sebenarnya'+NewLine+
 'RECT. GRADIENT=Gradiente'+NewLine+
-'CROSS SMALL=Cruz pequeÒa'+NewLine+
+'CROSS SMALL=Cruz peque—Åa'+NewLine+
 'AVG=Media'+NewLine+
 'FUNCTION=Fungsi'+NewLine+
 'AUTO=Auto'+NewLine+
@@ -1162,7 +1162,7 @@ begin
 'MOVE DOWN=Pindah Kebawah'+NewLine+
 'DRAW ALL=Semua digambar'+NewLine+
 'TEXT FILE=File Tulisan'+NewLine+
-'IMAG. SYMBOL=SÌmbol Gambar'+NewLine+
+'IMAG. SYMBOL=S–Ωmbol Gambar'+NewLine+
 'DRAG REPAINT=Mencat kembali pergeseran'+NewLine+
 'NO LIMIT DRAG=Pergeseran tanpa batas'+NewLine+
 
@@ -1559,9 +1559,9 @@ begin
 'BISNIS=Bisnis'+NewLine+
 'BLUES=Biru'+NewLine+
 'FAKTY=Fakty'+NewLine+
-'ÉâÉìÉ_ÉÄ=ÉâÉìÉ_ÉÄ'+NewLine+
-'ÉIÉYÉâ=ÉIÉYÉâ'+NewLine+
-'ÉOÉåÅ[ÉXÉPÅ[Éã=ÉOÉåÅ[ÉXÉPÅ[Éã'+NewLine+
+'—ì‚Ä∞—ì‚Äú—ì_—ì–Ç=—ì‚Ä∞—ì‚Äú—ì_—ì–Ç'+NewLine+
+'—ìI—ìY—ì‚Ä∞=—ìI—ìY—ì‚Ä∞'+NewLine+
+'—ìO—ì–ä–É[—ìX—ìP–É[—ì‚Äπ=—ìO—ì–ä–É[—ìX—ìP–É[—ì‚Äπ'+NewLine+
 'NODES=ode'+NewLine+
 'LINE STYLE=Corak Garis'+NewLine+
 'SPACING=Spasi'+NewLine+
@@ -1659,28 +1659,28 @@ begin
 'UNDERLINE=Garis Bawah'+NewLine+
 'OUTLINE GRADIENT=Gradasi garis'+NewLine+
 'BEST=Terbaik'+NewLine+
-'ïîï™èWçá=ïîï™èWçá'+NewLine+
+'‚Ä¢‚Äù‚Ä¢–Ñ–èW–å‚Ä°=‚Ä¢‚Äù‚Ä¢–Ñ–èW–å‚Ä°'+NewLine+
 'ACCELERATOR DECELERATOR=Akselerator Deselerator'+NewLine+
-'ƒËÒÔÂÒ≥ˇ=ƒËÒÔÂÒ≥ˇ'+NewLine+
+'–î–∏—Å–ø–µ—Ä—Å—ñ—è=–î–∏—Å–ø–µ—Ä—Å—ñ—è'+NewLine+
 'AKAR PANGKAT DUA=Akar Pangkat Dua'+NewLine+
 'ALLIGATOR=Buaya'+NewLine+
 'ATR=ATR'+NewLine+
 'AWESOME OSCILLATOR=Oskilator Bagus'+NewLine+
 'CUMULASI=Kumulasi'+NewLine+
 'DALAM KESETIMBANGAN VOLUME=Dalam Kesetimbangan Volume'+NewLine+
-' ÓÂÎˇˆ≥ˇ= ÓÂÎˇˆ≥ˇ'+NewLine+
+'–ö–æ—Ä–µ–ª—è—Ü—ñ—è=–ö–æ—Ä–µ–ª—è—Ü—ñ—è'+NewLine+
 'EXP. RATA-RATA=EXP. Rata-Rata'+NewLine+
 'EXP.PERPINDAHAN.RATA-RATA.=EXP.PErpindahan. Rata-Rata'+NewLine+
 'EXP.TREND=EXP.Tren'+NewLine+
-'ÉÇÅ[ÉH=ÉÇÅ[ÉH'+NewLine+
-'ÉÅÉFÉBÉAÉì=ÉÅÉFÉBÉAÉì'+NewLine+
+'—ì‚Äö–É[—ìH=—ì‚Äö–É[—ìH'+NewLine+
+'—ì–É—ìF—ìB—ìA—ì‚Äú=—ì–É—ìF—ìB—ìA—ì‚Äú'+NewLine+
 'FITTING KURVA=Fitting Kurva'+NewLine+
-'ÉQÉXÉGÉOÉâÉÄ=ÉQÉXÉGÉOÉâÉÄ'+NewLine+
+'—ìQ—ìX—ìG—ìO—ì‚Ä∞—ì–Ç=—ìQ—ìX—ìG—ìO—ì‚Ä∞—ì–Ç'+NewLine+
 'GANDAKAN=Gandakan'+NewLine+
 'GATOR OSCILLATOR=Oskilator Gator'+NewLine+
-'œÂËÏÂÚ=œÂËÏÂÚ'+NewLine+
+'–ü–µ—Ä–∏–º–µ—Ç—Ä=–ü–µ—Ä–∏–º–µ—Ç—Ä'+NewLine+
 'KOMODITAS INDEX SALURAN=Komoditas indeks Saluran'+NewLine+
-'KOMPRESJA PRÛBKOWANIA=KOMPRESJA PRÛBKOWANIA'+NewLine+
+'KOMPRESJA PR—ÉBKOWANIA=KOMPRESJA PR—ÉBKOWANIA'+NewLine+
 'KURTOSIS=Kurtosis'+NewLine+
 'LOKASI PENUTUPAN NILAI=Lokasi Penutupan Nilai'+NewLine+
 'MONEY FLOW=Aliran Uang'+NewLine+
@@ -1699,7 +1699,7 @@ begin
 'TAMBAH=Tambah'+NewLine+
 'TITIK SILANG=Titik Silang'+NewLine+
 '(SEMUA)=(Semua)'+NewLine+
-'É}ÉBÉV=É}ÉBÉV'+NewLine+
+'—ì}—ìB—ìV=—ì}—ìB—ìV'+NewLine+
 'KATUP-KATUP=Katup-Katup'+NewLine+
 'LAINNYA=Lainnya'+NewLine+
 'LEBIH LANJUT=Lebih Lanjut'+NewLine+
@@ -1746,7 +1746,7 @@ begin
 'WALL=Tembok'+NewLine+
 'MSEC PER FRAME=Frameper Milidetik'+NewLine+
 'LABEL2=Label2'+NewLine+
-'îÒà≥èK=îÒà≥èK'+NewLine+
+'‚Äù—Å‚Ç¨—ñ–èK=‚Äù—Å‚Ç¨—ñ–èK'+NewLine+
 'HIGHEST=Tertinggi'+NewLine+
 'VERY HIGH=Sangat Tinggi'+NewLine+
 'MEDIUM=Menengah'+NewLine+

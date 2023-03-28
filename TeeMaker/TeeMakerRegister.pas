@@ -1,4 +1,4 @@
-unit TeeMakerRegister;
+﻿unit TeeMakerRegister;
 {$I TeeDefs.inc}
 
 interface

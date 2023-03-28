@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.Arrow;
+﻿unit FMXTee.Editor.Tools.Arrow;
 
 interface
 

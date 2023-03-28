@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Contour;
+﻿unit FMXTee.Editor.Series.Contour;
 
 interface
 

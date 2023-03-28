@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TeeChart Pro Charting Library              }
 {  Copyright (c) 1995-2021 by Steema Software }
 {  All Rights Reserved                        }
@@ -4801,7 +4801,7 @@ begin
   begin
     Degrees:=Trunc(Value);
 
-    result:=TeeStr(Degrees)+'�';
+    result:=TeeStr(Degrees)+'°';
 
     FloatSeconds:=(Value-Degrees)*3600;
     Minutes:=Trunc(FloatSeconds*OneDiv60);

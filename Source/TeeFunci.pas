@@ -1,4 +1,4 @@
-{****************************************************}
+﻿{****************************************************}
 { TeeChart Functions                                 }
 { Copyright (c) 1996-2021 by Steema Software         }
 { TModeTeeFunction Copyright 2000-2021 by Tom Deprez }

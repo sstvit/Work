@@ -1,4 +1,4 @@
-unit TeeNumberAnimation;
+﻿unit TeeNumberAnimation;
 {$I TeeDefs.inc}
 
 interface

@@ -1,4 +1,4 @@
-unit TeeBlockReplacer;
+﻿unit TeeBlockReplacer;
 {$I TeeDefs.inc}
 
 interface

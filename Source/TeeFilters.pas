@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TeeChart and TeeTree Image Filters         }
 {                                              }
 {   Copyright (c) 2006-2021 by Steema Software }

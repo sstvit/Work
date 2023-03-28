@@ -1,4 +1,4 @@
-{ Davie Reed, January 1999 }
+﻿{ Davie Reed, January 1999 }
 { E-Mail:  davie@smatters.com }
 { Modified by Steema Software 2000-2021 }
 

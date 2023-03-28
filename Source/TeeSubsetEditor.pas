@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro Charting Library              }
 { TSubsetTeeFunction editor dialog.          }
 {                                            }

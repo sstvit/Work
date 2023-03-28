@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TVideoTool component and editor dialog.    }
 {   TVideoPlayerTool component.                }
 {                                              }

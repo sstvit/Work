@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Brush;
+﻿unit FMXTee.Editor.Brush;
 
 interface
 

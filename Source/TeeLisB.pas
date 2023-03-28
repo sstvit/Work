@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Pro - TChartListBox class         }
 { Component Registration Unit                }
 {                                            }

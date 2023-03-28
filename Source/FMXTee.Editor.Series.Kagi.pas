@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.Kagi;
+﻿unit FMXTee.Editor.Series.Kagi;
 
 interface
 

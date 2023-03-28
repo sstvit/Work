@@ -1,4 +1,4 @@
-{*******************************************************}
+﻿{*******************************************************}
 {  TeeChart PNG Graphic Format                          }
 {  Copyright (c) 2000-2021 by Steema Software           }
 {  All Rights Reserved                                  }

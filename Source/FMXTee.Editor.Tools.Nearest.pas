@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.Nearest;
+﻿unit FMXTee.Editor.Tools.Nearest;
 
 interface
 

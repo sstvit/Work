@@ -1,4 +1,4 @@
-unit FMXTee.Tools.Gallery;
+﻿unit FMXTee.Tools.Gallery;
 
 interface
 

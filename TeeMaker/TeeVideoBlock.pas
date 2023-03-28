@@ -1,4 +1,4 @@
-unit TeeVideoBlock;
+﻿unit TeeVideoBlock;
 {$I TeeDefs.inc}
 
 interface

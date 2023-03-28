@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TeeChart Storage functions                 }
 {  Copyright (c) 1997-2021 by Steema Software }
 {  All rights reserved                        }

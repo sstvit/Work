@@ -1,4 +1,4 @@
-unit TeeSelectProperty;
+﻿unit TeeSelectProperty;
 {$I TeeDefs.inc}
 
 interface

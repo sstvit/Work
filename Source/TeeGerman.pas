@@ -1,4 +1,4 @@
-unit TeeGerman;
+﻿unit TeeGerman;
 {$I TeeDefs.inc}
 
 // with additions by r.krause@geosens.de, 22.06.07
@@ -32,20 +32,20 @@ uses
 Procedure TeeGermanConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 by Steema Software';
+  TeeMsg_Copyright          :='В© 1995-2021 by Steema Software';
   TeeMsg_LegendFirstValue   :='Erster Legenden Wert muss > 0 sein';
   TeeMsg_LegendColorWidth   :='Symbolbreite muss zwischen 0 und 100 liegen';
   TeeMsg_SeriesSetDataSource:='Kein ParentChart um Datenquelle zu erlauben';
-  TeeMsg_SeriesInvDataSource:='Keine gültige Datenquelle: %s';
+  TeeMsg_SeriesInvDataSource:='Keine gГјltige Datenquelle: %s';
   TeeMsg_AxisLogDateTime    :='Datum/Uhrzeit-Achse kann nicht logarithmisch sein ';
   TeeMsg_AxisLogNotPositive :='Logarithmus-Achs Min und Max Werte sollten >= 0 sein';
-  TeeMsg_AxisLabelSep       :='Label-Abstand % muss größer als 0 sein';
+  TeeMsg_AxisLabelSep       :='Label-Abstand % muss grГ¶Гџer als 0 sein';
   TeeMsg_AxisIncrementNeg   :='Achs-Inkrement muss >= 0 sein';
   TeeMsg_AxisMinMax         :='Kleinster Achswert muss <= Maximum sein';
-  TeeMsg_AxisMaxMin         :='Größter Achswert muss >= Minimum sein';
+  TeeMsg_AxisMaxMin         :='GrГ¶Гџter Achswert muss >= Minimum sein';
   TeeMsg_AxisLogBase        :='Achs-Logarithmusbase sollte >= 2 sein';
   TeeMsg_MaxPointsPerPage   :='Maximale Werteanzahl pro Seite muss >= 0 sein';
-  TeeMsg_CircularSeries     :='Zirkelbezüge sind nicht erlaubt';
+  TeeMsg_CircularSeries     :='ZirkelbezГјge sind nicht erlaubt';
 
   TeeMsg_DefaultPercentOf   :='%s von %s';
   TeeMsg_DefaultPercentOf2  :='%s'+NewLine+'of %s';
@@ -58,8 +58,8 @@ begin
   TeeMsg_SeriesParentNoSelf :='Series.ParentChart bin ich nicht selbst!';
   TeeMsg_GalleryLine        :='Linie';
   TeeMsg_GalleryPoint       :='Punkt';
-  TeeMsg_GalleryArea        :='Fläche';
-  TeeMsg_GalleryBar         :='Säule';
+  TeeMsg_GalleryArea        :='FlГ¤che';
+  TeeMsg_GalleryBar         :='SГ¤ule';
   TeeMsg_GalleryHorizBar    :='Balken';
   TeeMsg_Stack              :='Stapel';
   TeeMsg_GalleryPie         :='Kreis';
@@ -73,8 +73,8 @@ begin
   TeeMsg_PieSample4         :='Monitore';
   TeeMsg_PieSample5         :='Lampen';
   TeeMsg_PieSample6         :='Tastaturen';
-  TeeMsg_PieSample7         :='Fahrräder';
-  TeeMsg_PieSample8         :='Stühle';
+  TeeMsg_PieSample7         :='FahrrГ¤der';
+  TeeMsg_PieSample8         :='StГјhle';
 
   TeeMsg_GalleryLogoFont    :='Courier New';
   TeeMsg_Editing            :='Bearbeiten %s';
@@ -88,13 +88,13 @@ begin
   TeeMsg_ExportChart        :='Chart e&xportieren...';
   TeeMsg_CustomAxes         :='Benuterdefinierte Achsen...';
 
-  TeeMsg_InvalidEditorClass :='%s: Ungültige Editorklasse: %s';
+  TeeMsg_InvalidEditorClass :='%s: UngГјltige Editorklasse: %s';
   TeeMsg_MissingEditorClass :='%s: hat keinen Editor Dialog';
 
   TeeMsg_GalleryArrow       :='Pfeil';
 
   TeeMsg_ExpFinish          :='&Ende';
-  TeeMsg_ExpNext            :='&Nächster >';
+  TeeMsg_ExpNext            :='&NГ¤chster >';
 
   TeeMsg_GalleryGantt       :='Gantt';
 
@@ -107,9 +107,9 @@ begin
   TeeMsg_GanttSample7       :='Fertigung.';
   TeeMsg_GanttSample8       :='Nachbesserung';
   TeeMsg_GanttSample9       :='Neuerscheinung';
-  TeeMsg_GanttSample10      :='Bankgeschäft';
+  TeeMsg_GanttSample10      :='BankgeschГ¤ft';
 
-  TeeMsg_ChangeSeriesTitle  :='Reihenname ändern';
+  TeeMsg_ChangeSeriesTitle  :='Reihenname Г¤ndern';
   TeeMsg_NewSeriesTitle     :='Neuer Reihenname:';
   TeeMsg_DateTime           :='Datum/Uhrzeit';
   TeeMsg_TopAxis            :='Obere Achse';
@@ -123,13 +123,13 @@ begin
   TeeMsg_ValuesFormat       :='Werte For&mat:';
   TeeMsg_Maximum            :='Maximum';
   TeeMsg_Minimum            :='Minimum';
-  TeeMsg_DesiredIncrement   :='Gewünschtes %s Inkrement';
+  TeeMsg_DesiredIncrement   :='GewГјnschtes %s Inkrement';
 
   TeeMsg_IncorrectMaxMinValue:='Ungenauer Wert. Ursache: %s';
   TeeMsg_EnterDateTime      :='Eingabe [Anzahl der Tage] '+TeeMsg_HHNNSS;
 
-  TeeMsg_SureToApply        :='Änderung Ausführen?';
-  TeeMsg_SelectedSeries     :='(Gewählte Reihen)';
+  TeeMsg_SureToApply        :='Г„nderung AusfГјhren?';
+  TeeMsg_SelectedSeries     :='(GewГ¤hlte Reihen)';
   TeeMsg_RefreshData        :='&Aktualisiere Daten';
 
   TeeMsg_DefaultFontSize    :='8';
@@ -153,10 +153,10 @@ begin
 
   TeeMsg_DefaultFontName    :=TeeMsg_DefaultEngFontName;
 
-  TeeMsg_CheckPointerSize   :='Zeigergröße muss größer als Null sein';
-  TeeMsg_About              :='&Über TeeChart...';
+  TeeMsg_CheckPointerSize   :='ZeigergrГ¶Гџe muss grГ¶Гџer als Null sein';
+  TeeMsg_About              :='&Гњber TeeChart...';
 
-  tcAdditional              :='Zusätzlich';
+  tcAdditional              :='ZusГ¤tzlich';
   tcDControls               :='Data Datenkontrolle';
   tcQReport                 :='QReport';
 
@@ -170,13 +170,13 @@ begin
 
   TeeMsg_FunctionPeriod     :='Funktionsperiode sollte >= 0 sein';
 
-  TeeMsg_WizardTab          :='Geschäftlich';
+  TeeMsg_WizardTab          :='GeschГ¤ftlich';
   TeeMsg_TeeChartWizard     :='TeeChart Assistent';
 
-  TeeMsg_ClearImage         :='&Löschen';
+  TeeMsg_ClearImage         :='&LГ¶schen';
   TeeMsg_BrowseImage        :='&Suchen in...';
 
-  TeeMsg_WizardSureToClose  :='Sind Sie sicher, dass Sie TeeChart Wizard verlassen möchten?';
+  TeeMsg_WizardSureToClose  :='Sind Sie sicher, dass Sie TeeChart Wizard verlassen mГ¶chten?';
   TeeMsg_FieldNotFound      :='Feld %s existiert nicht';
 
   TeeMsg_DepthAxis          :='Tiefenachse';
@@ -186,29 +186,29 @@ begin
   TeeMsg_ValuesX            :='X';
   TeeMsg_ValuesY            :='Y';
   TeeMsg_ValuesPie          :='Pie';
-  TeeMsg_ValuesBar          :='Säule';
+  TeeMsg_ValuesBar          :='SГ¤ule';
   TeeMsg_ValuesAngle        :='Winkel';
   TeeMsg_ValuesGanttStart   :='Start';
   TeeMsg_ValuesGanttEnd     :='Ende';
-  TeeMsg_ValuesGanttNextTask:='Nächste Arbeit';
+  TeeMsg_ValuesGanttNextTask:='NГ¤chste Arbeit';
   TeeMsg_ValuesBubbleRadius :='Radius';
   TeeMsg_ValuesArrowEndX    :='EndeX';
   TeeMsg_ValuesArrowEndY    :='EndeY';
   TeeMsg_Legend             :='Legende';
   TeeMsg_Title              :='Titel';
-  TeeMsg_Foot               :='Fußzeile';
+  TeeMsg_Foot               :='FuГџzeile';
   TeeMsg_Period             :='Periode';
   TeeMsg_PeriodRange        :='Periodenbereich';
   TeeMsg_CalcPeriod         :='Berechne %s alle:';
   TeeMsg_SmallDotsPen       :='Kleine Punkte';
 
-  TeeMsg_InvalidTeeFile     :='Ungültiger Chart in *.'+TeeMsg_TeeExtension+' File';
+  TeeMsg_InvalidTeeFile     :='UngГјltiger Chart in *.'+TeeMsg_TeeExtension+' File';
   TeeMsg_WrongTeeFileFormat :='Falsches *.'+TeeMsg_TeeExtension+' file Format';
   TeeMsg_EmptyTeeFile       :='Leerer *.'+TeeMsg_TeeExtension+' file';
 
   TeeMsg_ChartAxesCategoryName   :='Chart Achse';
   TeeMsg_ChartAxesCategoryDesc   :='Chart Axes Eigenschaften und Ereignisse';
-  TeeMsg_ChartWallsCategoryName  :='Chart Wände';
+  TeeMsg_ChartWallsCategoryName  :='Chart WГ¤nde';
   TeeMsg_ChartWallsCategoryDesc  :='Chart Walls Eigenschaften und Ereignisse';
   TeeMsg_ChartTitlesCategoryName :='Chart Titel';
   TeeMsg_ChartTitlesCategoryDesc :='Chart Titles Eigenschaften und Ereignisse';
@@ -224,13 +224,13 @@ begin
 
   TeeMsg_First  :='Erster';
   TeeMsg_Prior  :='Vorheriger';
-  TeeMsg_Next   :='Nächster';
+  TeeMsg_Next   :='NГ¤chster';
   TeeMsg_Last   :='Letzter';
-  TeeMsg_Insert :='Einfügen';
-  TeeMsg_Delete :='Löschen';
+  TeeMsg_Insert :='EinfГјgen';
+  TeeMsg_Delete :='LГ¶schen';
   TeeMsg_Edit   :='Edit';
   TeeMsg_Post   :='Setzen';
-  TeeMsg_Cancel :='Löschen';
+  TeeMsg_Cancel :='LГ¶schen';
 
   TeeMsg_All    :='(alle)';
   TeeMsg_Index  :='Index';
@@ -239,18 +239,18 @@ begin
   TeeMsg_AsBMP        :='als &Bitmap';
   TeeMsg_BMPFilter    :='Bitmaps (*.bmp)|*.bmp';
   TeeMsg_AsEMF        :='als &Metafile';
-  TeeMsg_EMFFilter    :='Erhöhte Metafiles (*.emf)|*.emf|Metafiles (*.wmf)|*.wmf';
+  TeeMsg_EMFFilter    :='ErhГ¶hte Metafiles (*.emf)|*.emf|Metafiles (*.wmf)|*.wmf';
   TeeMsg_ExportPanelNotSet :='Eigenschaft Untergrund ist nicht in Export-Format gesetzt';
 
   TeeMsg_Normal    :='Normal';
   TeeMsg_NoBorder  :='Keine Grenze';
   TeeMsg_Dotted    :='Gepunktet';
   TeeMsg_Colors    :='Farben';
-  TeeMsg_Filled    :='Gefüllt';
+  TeeMsg_Filled    :='GefГјllt';
   TeeMsg_Marks     :='Marks';
   TeeMsg_Stairs    :='Treppen';
   TeeMsg_Points    :='Punkte';
-  TeeMsg_Height    :='Höhe';
+  TeeMsg_Height    :='HГ¶he';
   TeeMsg_Hollow    :='Hohl';
   TeeMsg_Point2D   :='Punkt 2D';
   TeeMsg_Triangle  :='Dreieck';
@@ -274,14 +274,14 @@ begin
   TeeMsg_VertLine  :='Vert.Linie';
   TeeMsg_HorizLine :='Horiz.Linie';
   TeeMsg_Line      :='Linie';
-  TeeMsg_Cube      :='Würfel';
+  TeeMsg_Cube      :='WГјrfel';
   TeeMsg_DiagCross :='Diag.Kreuz';
 
   TeeMsg_CanNotFindTempPath    :='Kann Temp-Ordner nicht finden';
   TeeMsg_CanNotCreateTempChart :='Kann kein Temp-File erstellen';
   TeeMsg_CanNotEmailChart      :='Kann TeeChart nicht versenden. Mapi Fehler: %d';
 
-  TeeMsg_SeriesDelete :='Reihen Löschen: WerteIndex %d außerhalb der Grenzen (0 bis %d).';
+  TeeMsg_SeriesDelete :='Reihen LГ¶schen: WerteIndex %d auГџerhalb der Grenzen (0 bis %d).';
 
   TeeMsg_AsJPEG        :='als &JPEG';
   TeeMsg_JPEGFilter    :='JPEG-Dateien (*.jpg)|*.jpg';
@@ -300,15 +300,15 @@ begin
   TeeMsg_GalleryPolar       :='Polar';
   TeeMsg_GalleryCandle      :='Kurs';
   TeeMsg_GalleryVolume      :='Band';
-  TeeMsg_GallerySurface     :='Oberfläche';
+  TeeMsg_GallerySurface     :='OberflГ¤che';
   TeeMsg_GalleryContour     :='Kontur';
   TeeMsg_GalleryBezier      :='Bezier';
   TeeMsg_GalleryPoint3D     :='Punkt 3D';
   TeeMsg_GalleryRadar       :='Netz';
   TeeMsg_GalleryDonut       :='Ring';
   TeeMsg_GalleryCursor      :='Cursor';
-  TeeMsg_GalleryBar3D       :='Säule 3D';
-  TeeMsg_GalleryBigCandle   :='Großer Kurs';
+  TeeMsg_GalleryBar3D       :='SГ¤ule 3D';
+  TeeMsg_GalleryBigCandle   :='GroГџer Kurs';
   TeeMsg_GalleryLinePoint   :='Linie Punkt';
   TeeMsg_GalleryHistogram   :='Histogramm';
   TeeMsg_GalleryWaterFall   :='Wasserfall';
@@ -317,7 +317,7 @@ begin
   TeeMsg_GalleryColorGrid   :='Farbgitter';
   TeeMsg_GalleryBoxPlot     :='BoxPlot';
   TeeMsg_GalleryHorizBoxPlot:='Horiz.BoxPlot';
-  TeeMsg_GalleryBarJoin     :='Säulen Verb.';
+  TeeMsg_GalleryBarJoin     :='SГ¤ulen Verb.';
   TeeMsg_GallerySmith       :='Schmidt';
   TeeMsg_GalleryPyramid     :='Pyramide';
   TeeMsg_GalleryMap         :='Plan';
@@ -325,7 +325,7 @@ begin
 
   TeeMsg_PolyDegreeRange    :='Polynomial-Grad muss zwischen 1 and 20 liegen';
   TeeMsg_AnswerVectorIndex   :='Antwort Vektor Index muss zwischen 1 und %d liegen';
-  TeeMsg_FittingError        :='Verknüpfung kann nicht verarbeitet werden';
+  TeeMsg_FittingError        :='VerknГјpfung kann nicht verarbeitet werden';
   TeeMsg_PeriodRange         :='Periodenbereich muss >= 0 sein';
   TeeMsg_ExpAverageWeight    :='Exp. Durchschnitt muss zwischen 0 und 1 liegen';
   TeeMsg_GalleryErrorBar     :='Fehler Balken';
@@ -349,8 +349,8 @@ begin
   TeeMsg_FunctionStochastic  :='Stochastik';
   TeeMsg_FunctionADX         :='ADX';
 
-  TeeMsg_FunctionCount       :='Zählen';
-  TeeMsg_LoadChart           :='TeeChart Öffnen...';
+  TeeMsg_FunctionCount       :='ZГ¤hlen';
+  TeeMsg_LoadChart           :='TeeChart Г–ffnen...';
   TeeMsg_SaveChart           :='TeeChart Speichern...';
   TeeMsg_TeeFiles            :='TeeChart Pro Dateien';
 
@@ -366,10 +366,10 @@ begin
   TeeMsg_Test                :='Test...';
 
   TeeMsg_ValuesDate          :='Datum';
-  TeeMsg_ValuesOpen          :='Öffnen';
+  TeeMsg_ValuesOpen          :='Г–ffnen';
   TeeMsg_ValuesHigh          :='Hoch';
   TeeMsg_ValuesLow           :='Tief';
-  TeeMsg_ValuesClose         :='Schließen';
+  TeeMsg_ValuesClose         :='SchlieГџen';
   TeeMsg_ValuesOffset        :='Abweichung';
   TeeMsg_ValuesStdError      :='StdFehler';
 
@@ -386,7 +386,7 @@ begin
   TeeCommanMsg_Save     :='Speichern';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Rotation: %d° Blickwinkel: %d°';
+  TeeCommanMsg_Rotating :='Rotation: %dВ° Blickwinkel: %dВ°';
   TeeCommanMsg_Rotate   :='Drehen';
 
   TeeCommanMsg_Moving   :='Horiz.Grenze: %d Vert.Grenze: %d';
@@ -404,16 +404,16 @@ begin
   TeeCommanMsg_RotateLabel:='Zieh %s zum Drehen';
   TeeCommanMsg_MoveLabel  :='Zieh %s zum Verschieben';
   TeeCommanMsg_ZoomLabel  :='Zieh %s zum Zoom';
-  TeeCommanMsg_DepthLabel :='Zieh %s für Vorheriges 3D';
+  TeeCommanMsg_DepthLabel :='Zieh %s fГјr Vorheriges 3D';
 
-  TeeCommanMsg_NormalLabel:='Zieh linke Taste für Zoom, rechte Taste für Scroll';
-  TeeCommanMsg_NormalPieLabel:='Zieh Kreisausschnitt zur Vergrößerung';
+  TeeCommanMsg_NormalLabel:='Zieh linke Taste fГјr Zoom, rechte Taste fГјr Scroll';
+  TeeCommanMsg_NormalPieLabel:='Zieh Kreisausschnitt zur VergrГ¶Гџerung';
 
   TeeCommanMsg_PieExploding :='Scheibe: %d Explodiert: %d %%';
 
   TeeMsg_TriSurfaceLess:='Anzahl der Punkte muss >= 4 sein';
   TeeMsg_TriSurfaceAllColinear:='Alle kolineare Datenpunkte';
-  TeeMsg_TriSurfaceSimilar:='Ähnliche Punkte - kann nicht ausführen';
+  TeeMsg_TriSurfaceSimilar:='Г„hnliche Punkte - kann nicht ausfГјhren';
   TeeMsg_GalleryTriSurface:='Dreieckige Oberfl.';
 
   TeeMsg_AllSeries :='Alle Reihen';
@@ -425,17 +425,17 @@ begin
   TeeMsg_DragMarksTool :='Zieh-Marker';
   TeeMsg_AxisArrowTool :='Achspfeile';
   TeeMsg_DrawLineTool  :='Linie zeichnen';
-  TeeMsg_NearestTool   :='Nächster Punkt';
+  TeeMsg_NearestTool   :='NГ¤chster Punkt';
   TeeMsg_ColorBandTool :='Farbbreite';
   TeeMsg_ColorLineTool :='Farbige Linie';
   TeeMsg_RotateTool    :='Drehen';
   TeeMsg_ImageTool     :='Bild';
   TeeMsg_MarksTipTool  :='Tip-Marker';
 
-  TeeMsg_CantDeleteAncestor  :='Kann Vorgänger nicht löschen';
+  TeeMsg_CantDeleteAncestor  :='Kann VorgГ¤nger nicht lГ¶schen';
 
   TeeMsg_Load            :='Laden...';
-  TeeMsg_NoSeriesSelected:='Keine Reihe ausgewählt';
+  TeeMsg_NoSeriesSelected:='Keine Reihe ausgewГ¤hlt';
 
   { TeeChart Actions }
   TeeMsg_CategoryChartActions  :='Chart';
@@ -463,8 +463,8 @@ begin
   TeeMsg_ActionSaveHint         :='Chart speichern';
   TeeMsg_ActionSave             :='&Speichern...';
 
-  TeeMsg_CandleBar              :='Säule';
-  TeeMsg_CandleNoOpen           :='Keine Eröf.';
+  TeeMsg_CandleBar              :='SГ¤ule';
+  TeeMsg_CandleNoOpen           :='Keine ErГ¶f.';
   TeeMsg_CandleNoClose          :='Kein Schluss';
   TeeMsg_NoLines                :='Keine Linie';
   TeeMsg_NoHigh                 :='Keine Hoch';
@@ -490,14 +490,14 @@ begin
   TeeMsg_FunnelSegment        :='Segment ';
   TeeMsg_FunnelSeries         :='Trichter';
   TeeMsg_FunnelPercent        :='0.00%';
-  TeeMsg_FunnelExceed         :='Überschreitet Quote';
+  TeeMsg_FunnelExceed         :='Гњberschreitet Quote';
   TeeMsg_FunnelWithin         :=' innerhalb Quote';
   TeeMsg_FunnelBelow          :=' oder unter der Quote';
   TeeMsg_CalendarSeries       :='Kalender';
   TeeMsg_DeltaPointSeries     :='DeltaPunkt';
   TeeMsg_ImagePointSeries     :='Bildpunkt';
-  TeeMsg_ImageBarSeries       :='Bildersäule';
-  TeeMsg_SeriesTextFieldZero  :='Reihentext: Feldindex sollte größer als Null sein.';
+  TeeMsg_ImageBarSeries       :='BildersГ¤ule';
+  TeeMsg_SeriesTextFieldZero  :='Reihentext: Feldindex sollte grГ¶Гџer als Null sein.';
 
   TeeMsg_Origin               :='Ursprung';
   TeeMsg_Transparency         :='Transparenz';
@@ -511,8 +511,8 @@ begin
   TeeMsg_OpportunityValues    := 'OpportunityValues';
   TeeMsg_QuoteValues          := 'QuoteValues';
 
-  TeeMsg_Gradient             := 'Übergang';
-  TeeMsg_WantToSave           := 'Möchten Sie %s speichern?';
+  TeeMsg_Gradient             := 'Гњbergang';
+  TeeMsg_WantToSave           := 'MГ¶chten Sie %s speichern?';
   TeeMsg_DragPoint            := 'Punkte ziehen';
 
   TeeMsg_Property            :='Eigenschaft';
@@ -528,14 +528,14 @@ begin
   TeeMsg_ActiveXVerbExport   := 'E&xportieren...';
   TeeMsg_ActiveXVerbImport   := '&Importieren...';
   TeeMsg_ActiveXVerbHelp     := '&Hilfe...';
-  TeeMsg_ActiveXVerbAbout    := '&Über TeeChart...';
+  TeeMsg_ActiveXVerbAbout    := '&Гњber TeeChart...';
   TeeMsg_ActiveXError        := 'TeeChart: Fehlercode: %d Herunterladen: %s';
   TeeMsg_DatasourceError     := 'TeeChart Datenquelle ist keine Reihe oder RecordSet';
-  TeeMsg_SeriesTextSrcError  := 'Ungültiger Reihentyp';
-  TeeMsg_AxisTextSrcError    := 'Ungültiger Achsentyp';
-  TeeMsg_DelSeriesDatasource := 'Sind Sie sicher, dass Sie %s löschen wollen?';
+  TeeMsg_SeriesTextSrcError  := 'UngГјltiger Reihentyp';
+  TeeMsg_AxisTextSrcError    := 'UngГјltiger Achsentyp';
+  TeeMsg_DelSeriesDatasource := 'Sind Sie sicher, dass Sie %s lГ¶schen wollen?';
   TeeMsg_OCXNoPrinter        := 'Kein Standarddrucker installiert.';
-  TeeMsg_ActiveXPictureNotValid:='Bild ungültig';
+  TeeMsg_ActiveXPictureNotValid:='Bild ungГјltig';
   {$ENDIF}
 
   TeeMsg_FunctionCustom   :='y = f(x)';
@@ -546,13 +546,13 @@ begin
   TeeMsg_GalleryHorizArea :='Horizontaler'+NewLine+'Bereich';
   TeeMsg_SelfStack        :='Gleiche aufeinander gestapelt';
   TeeMsg_DarkPen          :='Dunkler Rand';
-  TeeMsg_SelectFolder     :='Datenbankordner wählen';
+  TeeMsg_SelectFolder     :='Datenbankordner wГ¤hlen';
   TeeMsg_BDEAlias         :='&Alias:';
   TeeMsg_ADOConnection    :='&Verbindung:';
 
   TeeMsg_Apply            :='&Anwenden';
-  TeeMsg_AddNewGroup      :='Gruppe hizufügen';
-  TeeMsg_ChangeGroupName  :='Gruppenamen ändern';
+  TeeMsg_AddNewGroup      :='Gruppe hizufГјgen';
+  TeeMsg_ChangeGroupName  :='Gruppenamen Г¤ndern';
   TeeMsg_GroupName        :='Gruppenname:';
   TeeMsg_FunctionMedian   :='Median';
   TeeMsg_FunctionMode     :='Modus';
@@ -560,7 +560,7 @@ begin
   TeeMsg_DepthTopAxis     :='Tiefe oben';
 
   // TeeProCo
-  TeeMsg_FunctionSmooth       :='glätten';
+  TeeMsg_FunctionSmooth       :='glГ¤tten';
   TeeMsg_FunctionCross        :='Kreuzungspunkte';
   TeeMsg_GridTranspose        :='3D Gitter transponieren';
   TeeMsg_FunctionCompress     :='Kompression';
@@ -577,8 +577,8 @@ begin
   TeeMsg_XMLFile              :='XML-Datei';
   TeeMsg_GridBandTool         :='Gitter Band';
   TeeMsg_FunctionPerf         :='Performance';
-  TeeMsg_GalleryGauge         :='Maß';
-  TeeMsg_GalleryGauges        :='Maße';
+  TeeMsg_GalleryGauge         :='MaГџ';
+  TeeMsg_GalleryGauges        :='MaГџe';
   TeeMsg_ValuesVectorEndZ     :='EndZ';
   TeeMsg_GalleryVector3D      :='Vektor 3D';
   TeeMsg_Gallery3D            :='3D';
@@ -592,7 +592,7 @@ begin
   TeeMsg_Outline              :='Umriss';
 
   TeeMsg_Stop                 :='Stop';
-  TeeMsg_Execute              :='Ausführen !';
+  TeeMsg_Execute              :='AusfГјhren !';
   TeeMsg_Themes               :='Themes';
   TeeMsg_LightTool            :='2D Beleuchtung';
   TeeMsg_Current              :='aktuell';
@@ -601,7 +601,7 @@ begin
   TeeMsg_GalleryBubble3D      :='3D-Blasen';
   TeeMsg_GalleryHorizHistogram:='Horizontales'+NewLine+'Histogram';
   TeeMsg_FunctionPerimeter    :='Durchmesser';
-  TeeMsg_SurfaceNearestTool   :='Flächennächster';
+  TeeMsg_SurfaceNearestTool   :='FlГ¤chennГ¤chster';
   TeeMsg_AxisScrollTool       :='Achsen scrollen';
   TeeMsg_RectangleTool        :='Rechteck';
   TeeMsg_GalleryPolarBar      :='Polar';
@@ -612,9 +612,9 @@ begin
 
   TeeMsg_Options              :='&Optionen...';
 
-  TeeMsg_AntiAlias            :='Antialias (Glätten)';
+  TeeMsg_AntiAlias            :='Antialias (GlГ¤tten)';
 
-  TeeMsg_HueLumSat            :='Ton,Bel.,Sätt.';
+  TeeMsg_HueLumSat            :='Ton,Bel.,SГ¤tt.';
 end;
 
 Procedure TeeCreateGerman;
@@ -647,8 +647,8 @@ begin
 'INTER-CHAR SPACING=Zwischenraum'+NewLine+
 'FONT=Schrift'+NewLine+
 'SHADOW=Schatten'+NewLine+
-'HORIZ. SIZE=horiz. Größe'+NewLine+
-'VERT. SIZE=vert. Größe'+NewLine+
+'HORIZ. SIZE=horiz. GrГ¶Гџe'+NewLine+
+'VERT. SIZE=vert. GrГ¶Гџe'+NewLine+
 'COLOR=Farbe'+NewLine+
 'OUTLINE=Umriss'+NewLine+
 'OPTIONS=Optionen'+NewLine+
@@ -662,15 +662,15 @@ begin
 'LEFT BOTTOM=Links unten'+NewLine+
 'RIGHT TOP=Rechts oben'+NewLine+
 'RIGHT BOTTOM=Rechts unten'+NewLine+
-'MULTIPLE AREAS=Mehrere Flächen'+NewLine+
+'MULTIPLE AREAS=Mehrere FlГ¤chen'+NewLine+
 'NONE=Kein'+NewLine+
 'STACKED=Stapel'+NewLine+
 'STACKED 100%=Stapel 100%'+NewLine+
-'AREA=Fläche'+NewLine+
+'AREA=FlГ¤che'+NewLine+
 'PATTERN=Muster'+NewLine+
 'STAIRS=Gestuft'+NewLine+
-'SOLID=Ausgefüllt'+NewLine+
-'CLEAR=Löschen'+NewLine+
+'SOLID=AusgefГјllt'+NewLine+
+'CLEAR=LГ¶schen'+NewLine+
 'HORIZONTAL=Horizontal'+NewLine+
 'VERTICAL=Vertikal'+NewLine+
 'DIAGONAL=Diagonal'+NewLine+
@@ -678,16 +678,16 @@ begin
 'CROSS=Kreuz'+NewLine+
 'DIAG.CROSS=Diag.Kreuz'+NewLine+
 'AREA LINES=Trennlinie'+NewLine+
-'BORDER=Ränder'+NewLine+
+'BORDER=RГ¤nder'+NewLine+
 'INVERTED=invers'+NewLine+
 'INVERTED SCROLL=Scroll umkehren'+NewLine+
 'COLOR EACH=jede farbig'+NewLine+
 'ORIGIN=Ursprung'+NewLine+
 'USE ORIGIN=Urspr. anwenden'+NewLine+
 'WIDTH=Breite'+NewLine+
-'HEIGHT=Höhe'+NewLine+
+'HEIGHT=HГ¶he'+NewLine+
 'AXIS=Achse'+NewLine+
-'LENGTH=Länge'+NewLine+
+'LENGTH=LГ¤nge'+NewLine+
 'SCROLL=Scroll'+NewLine+
 'BOTH=Beide'+NewLine+
 'AXIS INCREMENT=Skalierung'+NewLine+
@@ -695,19 +695,19 @@ begin
 'STANDARD=Standard'+NewLine+
 'ONE MILLISECOND=Eine Millisekunde'+NewLine+
 'ONE SECOND=Eine Sekunde'+NewLine+
-'FIVE SECONDS=Fünf Sekunden'+NewLine+
+'FIVE SECONDS=FГјnf Sekunden'+NewLine+
 'TEN SECONDS=Zehn Sekunden'+NewLine+
-'FIFTEEN SECONDS=Fünfzehn Sekunden'+NewLine+
-'THIRTY SECONDS=Dreißig Sekunden'+NewLine+
+'FIFTEEN SECONDS=FГјnfzehn Sekunden'+NewLine+
+'THIRTY SECONDS=DreiГџig Sekunden'+NewLine+
 'ONE MINUTE=Eine Minute'+NewLine+
-'FIVE MINUTES=Fünf Minuten'+NewLine+
+'FIVE MINUTES=FГјnf Minuten'+NewLine+
 'TEN MINUTES=Zehn Minuten'+NewLine+
-'FIFTEEN MINUTES=Fünfzehn Minuten'+NewLine+
-'THIRTY MINUTES=Dreißig Minuten'+NewLine+
+'FIFTEEN MINUTES=FГјnfzehn Minuten'+NewLine+
+'THIRTY MINUTES=DreiГџig Minuten'+NewLine+
 'ONE HOUR=Eine Stunde'+NewLine+
 'TWO HOURS=Zwei Stunden'+NewLine+
 'SIX HOURS=Sechs Stunden'+NewLine+
-'TWELVE HOURS=Zwölf Stunden'+NewLine+
+'TWELVE HOURS=ZwГ¶lf Stunden'+NewLine+
 'ONE DAY=Ein Tag'+NewLine+
 'TWO DAYS=Zwei Tage'+NewLine+
 'THREE DAYS=Drei Tage'+NewLine+
@@ -727,9 +727,9 @@ begin
 'RIGHT AXIS=rechte Achse'+NewLine+
 'TOP AXIS=obere Achse'+NewLine+
 'BOTTOM AXIS=untere Achse'+NewLine+
-'% BAR WIDTH=% Säulenbreite'+NewLine+
+'% BAR WIDTH=% SГ¤ulenbreite'+NewLine+
 'STYLE=Stil'+NewLine+
-'% BAR OFFSET=% Säulenoffset'+NewLine+
+'% BAR OFFSET=% SГ¤ulenoffset'+NewLine+
 'RECTANGLE=Rechteck'+NewLine+
 'PYRAMID=Pyramide'+NewLine+
 'INVERT. PYRAMID=kopfst. Pyramid'+NewLine+
@@ -739,7 +739,7 @@ begin
 'RECT. GRADIENT=Rechteck m. Verlauf'+NewLine+
 'CONE=Kegel'+NewLine+
 'DARK BAR 3D SIDES=3D Balken Schatten'+NewLine+
-'BAR SIDE MARGINS=Randabstand der Säulen'+NewLine+
+'BAR SIDE MARGINS=Randabstand der SГ¤ulen'+NewLine+
 'AUTO MARK POSITION=Auto Mark Position'+NewLine+
 'JOIN=verbinden'+NewLine+
 'DATASET=Datensatz'+NewLine+
@@ -758,13 +758,13 @@ begin
 'WHISKER=Abweichung'+NewLine+
 'PATTERN COLOR EDITOR=Farbmuster Editor'+NewLine+
 'IMAGE=Bild'+NewLine+
-'BACK DIAGONAL=Diagonal Rück'+NewLine+
+'BACK DIAGONAL=Diagonal RГјck'+NewLine+
 'DIAGONAL CROSS=Gitter Diagonal'+NewLine+
-'FILL 80%=80% gefüllt'+NewLine+
-'FILL 60%=60% gefüllt'+NewLine+
-'FILL 40%=40% gefüllt'+NewLine+
-'FILL 20%=20% gefüllt'+NewLine+
-'FILL 10%=10% gefüllt'+NewLine+
+'FILL 80%=80% gefГјllt'+NewLine+
+'FILL 60%=60% gefГјllt'+NewLine+
+'FILL 40%=40% gefГјllt'+NewLine+
+'FILL 20%=20% gefГјllt'+NewLine+
+'FILL 10%=10% gefГјllt'+NewLine+
 'ZIG ZAG=Zick zack'+NewLine+
 'VERTICAL SMALL=Vertikal klein'+NewLine+
 'HORIZ. SMALL=Horiz. klein'+NewLine+
@@ -776,21 +776,21 @@ begin
 'WEEKDAYS=Wochentage'+NewLine+
 'TODAY=Heute'+NewLine+
 'SUNDAY=Sonntag'+NewLine+
-'TRAILING=Überhang'+NewLine+
+'TRAILING=Гњberhang'+NewLine+
 'MONTHS=Monate'+NewLine+
 'LINES=Linien'+NewLine+
 'SHOW WEEKDAYS=Wochentage'+NewLine+
-'UPPERCASE=Großgeschrieben'+NewLine+
-'TRAILING DAYS=Überhangtage'+NewLine+
+'UPPERCASE=GroГџgeschrieben'+NewLine+
+'TRAILING DAYS=Гњberhangtage'+NewLine+
 'SHOW TODAY=Aktueller Tag'+NewLine+
 'SHOW MONTHS=Monate'+NewLine+
 'CANDLE WIDTH=Kerzen Breite'+NewLine+
 'STICK=Stab'+NewLine+
-'BAR=Säule'+NewLine+
+'BAR=SГ¤ule'+NewLine+
 'OPEN CLOSE=Offen Zu'+NewLine+
 'UP CLOSE=Farbe Steigend'+NewLine+
 'DOWN CLOSE=Farbe Fallend'+NewLine+
-'SHOW OPEN=Eröffnung'+NewLine+
+'SHOW OPEN=ErГ¶ffnung'+NewLine+
 'SHOW CLOSE=Schluss'+NewLine+
 'DRAW 3D=3D'+NewLine+
 'DARK 3D=3D Schatten'+NewLine+
@@ -808,13 +808,13 @@ begin
 'PAGING=Seite'+NewLine+
 'WALLS=Wand'+NewLine+
 '3D=3D'+NewLine+
-'ADD=Hinzufügen'+NewLine+
+'ADD=HinzufГјgen'+NewLine+
 'DELETE=Entfernen'+NewLine+
 'TITLE=Titel'+NewLine+
 'CLONE=Duplizieren'+NewLine+
-'CHANGE=ändern'+NewLine+
+'CHANGE=Г¤ndern'+NewLine+
 'HELP=Hilfe'+NewLine+
-'CLOSE=schließen'+NewLine+
+'CLOSE=schlieГџen'+NewLine+
 'TEECHART PRINT PREVIEW=TeeChart Druckansicht'+NewLine+
 'PRINTER=Drucker'+NewLine+
 'SETUP=Eigenscha.'+NewLine+
@@ -825,8 +825,8 @@ begin
 'DETAIL=Detail'+NewLine+
 'MORE=Mehr'+NewLine+
 'NORMAL=Normal'+NewLine+
-'RESET MARGINS=Ränder zurücksetzen'+NewLine+
-'VIEW MARGINS=Ränder anzeigen'+NewLine+
+'RESET MARGINS=RГ¤nder zurГјcksetzen'+NewLine+
+'VIEW MARGINS=RГ¤nder anzeigen'+NewLine+
 'PROPORTIONAL=proportional'+NewLine+
 'CIRCLE=Kreis'+NewLine+
 'VERTICAL LINE=vert. Linie'+NewLine+
@@ -835,7 +835,7 @@ begin
 'INVERT. TRIANGLE=kopfst. Dreieck'+NewLine+
 'LINE=Linie'+NewLine+
 'DIAMOND=Diamant'+NewLine+
-'CUBE=Würfel'+NewLine+
+'CUBE=WГјrfel'+NewLine+
 'STAR=Stern'+NewLine+
 'TRANSPARENT=transparent'+NewLine+
 'HORIZ. ALIGNMENT=horiz. Ausrichtung'+NewLine+
@@ -848,7 +848,7 @@ begin
 'PIXELS=Pixel'+NewLine+
 'AXIS ORIGIN=Achsenursprung'+NewLine+
 'ROTATION=Drehung'+NewLine+
-'CIRCLED=kreisförmig'+NewLine+
+'CIRCLED=kreisfГ¶rmig'+NewLine+
 '3 DIMENSIONS=3 Dimensionen'+NewLine+
 'RADIUS=Radius'+NewLine+
 'ANGLE INCREMENT=Schrittweite Winkel'+NewLine+
@@ -871,13 +871,13 @@ begin
 'STEPS=Schritte'+NewLine+
 'RANGE=Bereich'+NewLine+
 'PALETTE=Palette'+NewLine+
-'PALE=Blaß'+NewLine+
+'PALE=BlaГџ'+NewLine+
 'STRONG=Stark'+NewLine+
-'GRID SIZE=Gittergröße'+NewLine+
+'GRID SIZE=GittergrГ¶Гџe'+NewLine+
 'X=X'+NewLine+
 'Z=Z'+NewLine+
 'DEPTH=Tiefe'+NewLine+
-'IRREGULAR=Irregulär'+NewLine+
+'IRREGULAR=IrregulГ¤r'+NewLine+
 'GRID=Gitter'+NewLine+
 'ALLOW DRAG=Ziehen erlauben'+NewLine+
 'VERTICAL POSITION=Vertikale Position'+NewLine+
@@ -889,13 +889,13 @@ begin
 'SNAP=Snap'+NewLine+
 'FOLLOW MOUSE=Maus folgen'+NewLine+
 'STACK=Stapel'+NewLine+
-'HEIGHT 3D=3D Höhe'+NewLine+
+'HEIGHT 3D=3D HГ¶he'+NewLine+
 'LINE MODE=Linienmodus'+NewLine+
-'OVERLAP=Überlappen'+NewLine+
+'OVERLAP=Гњberlappen'+NewLine+
 'STACK 100%=Stapel 100%'+NewLine+
 'CLICKABLE=anklickbar'+NewLine+
 'AVAILABLE=Vorhanden'+NewLine+
-'SELECTED=Ausgewählt'+NewLine+
+'SELECTED=AusgewГ¤hlt'+NewLine+
 'DATASOURCE=Datenquelle'+NewLine+
 'GROUP BY=Gruppierung'+NewLine+
 'CALC=berechnen'+NewLine+
@@ -913,11 +913,11 @@ begin
 'QUARTER=Quartal'+NewLine+
 'YEAR=Jahr'+NewLine+
 'HOLE %=Loch %'+NewLine+
-'RESET POSITIONS=Positionen rücksetzen'+NewLine+
+'RESET POSITIONS=Positionen rГјcksetzen'+NewLine+
 'MOUSE BUTTON=Maustaste'+NewLine+
 'ENABLE DRAWING=zeichnen erlauben'+NewLine+
-'ENABLE SELECT=auswählen erlauben'+NewLine+
-'ENHANCED=Erhöht'+NewLine+
+'ENABLE SELECT=auswГ¤hlen erlauben'+NewLine+
+'ENHANCED=ErhГ¶ht'+NewLine+
 'ERROR WIDTH=Fehler T Breite'+NewLine+
 'WIDTH UNITS=Einheit'+NewLine+
 'PERCENT=Prozent'+NewLine+
@@ -932,12 +932,12 @@ begin
 'LAST=Letzter'+NewLine+
 'TEEPREVIEW EDITOR=Vorschau-Editor'+NewLine+
 'ALLOW MOVE=bewegen erlauben'+NewLine+
-'ALLOW RESIZE=Größe ändern erlauben'+NewLine+
+'ALLOW RESIZE=GrГ¶Гџe Г¤ndern erlauben'+NewLine+
 'DRAG IMAGE=Grafik ziehen'+NewLine+
 'AS BITMAP=als Bitmap'+NewLine+
 'SHOW IMAGE=Grafik anzeigen'+NewLine+
-'MARGINS=Abstände'+NewLine+
-'SIZE=Größe'+NewLine+
+'MARGINS=AbstГ¤nde'+NewLine+
+'SIZE=GrГ¶Гџe'+NewLine+
 '3D %=3D %'+NewLine+
 'ZOOM=Zoom'+NewLine+
 'ELEVATION=Blickwinkel'+NewLine+
@@ -967,7 +967,7 @@ begin
 'LABELS FORMAT=Beschriftungsformat'+NewLine+
 'EXPONENTIAL=Exponentiell'+NewLine+
 'DEFAULT ALIGNMENT=Voreinstellung Abstand'+NewLine+
-'LEN=Länge'+NewLine+
+'LEN=LГ¤nge'+NewLine+
 'INNER=Innen'+NewLine+
 'AT LABELS ONLY=Nur zu Beschriftung'+NewLine+
 'CENTERED=mittig'+NewLine+
@@ -989,15 +989,15 @@ begin
 'FONT 3D DEPTH=3DSchrifttiefe'+NewLine+
 'ACTIVE=Aktiv'+NewLine+
 'FONT OUTLINES=Umriss Schrift'+NewLine+
-'SMOOTH SHADING=Schatten glätten'+NewLine+
+'SMOOTH SHADING=Schatten glГ¤tten'+NewLine+
 'LIGHT=Licht'+NewLine+
 'Y=Y'+NewLine+
-'INTENSITY=Intensität'+NewLine+
+'INTENSITY=IntensitГ¤t'+NewLine+
 'BEVEL=Rahmen'+NewLine+
 'FRAME=Rahmen'+NewLine+
 'ROUND FRAME=Runder Rahmen'+NewLine+
 'LOWERED=Versenkt'+NewLine+
-'RAISED=Erhöht'+NewLine+
+'RAISED=ErhГ¶ht'+NewLine+
 'POSITION=Ausrichtung'+NewLine+
 'SYMBOLS=Symbole'+NewLine+
 'TEXT STYLE=Textstil'+NewLine+
@@ -1021,7 +1021,7 @@ begin
 'FONT SERIES COLOR=Chart-Farbe'+NewLine+
 'POSITION OFFSET %=Abstand Oben %'+NewLine+
 'MARGIN=Rand'+NewLine+
-'RESIZE CHART=Originalgröße'+NewLine+
+'RESIZE CHART=OriginalgrГ¶Гџe'+NewLine+
 'CONTINUOUS=fortlaufend'+NewLine+
 'POINTS PER PAGE=Werte pro Seite'+NewLine+
 'SCALE LAST PAGE=Letzte Seite einteilen'+NewLine+
@@ -1029,12 +1029,12 @@ begin
 'NO PAGES=keine Seiten'+NewLine+
 'PANEL EDITOR=Hintergrundeditor'+NewLine+
 'BACKGROUND=Hintergrund'+NewLine+
-'BORDERS=Ränder'+NewLine+
+'BORDERS=RГ¤nder'+NewLine+
 'BACK IMAGE=Hintergrundbild'+NewLine+
 'STRETCH=dehnen'+NewLine+
 'TILE=kacheln'+NewLine+
 'BEVEL INNER=Innenrahmen'+NewLine+
-'BEVEL OUTER=Außenrahmen'+NewLine+
+'BEVEL OUTER=AuГџenrahmen'+NewLine+
 'MARKS=Marker'+NewLine+
 'DATA SOURCE=Datenquelle'+NewLine+
 'SORT=sortieren'+NewLine+
@@ -1073,13 +1073,13 @@ begin
 'PERSISTENT=persistent'+NewLine+
 'ADJUST FRAME=Rahmen anpassen'+NewLine+
 'SUBTITLE=Untertitel'+NewLine+
-'SUBFOOT=2. Fußzeile'+NewLine+
-'SUBFOOTER=2. Fußzeile'+NewLine+
-'FOOT=Fußzeile'+NewLine+
-'VISIBLE WALLS=Wände anzeigen'+NewLine+
+'SUBFOOT=2. FuГџzeile'+NewLine+
+'SUBFOOTER=2. FuГџzeile'+NewLine+
+'FOOT=FuГџzeile'+NewLine+
+'VISIBLE WALLS=WГ¤nde anzeigen'+NewLine+
 'BACK=Hintergrund'+NewLine+
 'DIF. LIMIT=Dif. Limit'+NewLine+
-'ABOVE=über'+NewLine+
+'ABOVE=Гјber'+NewLine+
 'WITHIN=innerhalb'+NewLine+
 'BELOW=unter'+NewLine+
 'CONNECTING LINES=Verbindungslinien'+NewLine+
@@ -1092,7 +1092,7 @@ begin
 'GLOBAL=global'+NewLine+
 'SHAPES=Formen'+NewLine+
 'BRUSH=Pinsel'+NewLine+
-'DELAY=Verzögerung'+NewLine+
+'DELAY=VerzГ¶gerung'+NewLine+
 'HIDE DELAY=Ausblenden nach'+NewLine+
 'MSEC.=msec.'+NewLine+
 'MOUSE ACTION=Mausaktion'+NewLine+
@@ -1103,14 +1103,14 @@ begin
 'DOT=Punkt'+NewLine+
 'DASH DOT=Strich Punkt'+NewLine+
 'DASH DOT DOT=Strich Punkt Punkt'+NewLine+
-'EXPLODE BIGGEST=Größter Extra'+NewLine+
+'EXPLODE BIGGEST=GrГ¶Гџter Extra'+NewLine+
 'TOTAL ANGLE=Gesamtwinkel'+NewLine+
 'GROUP SLICES=Gruppierung'+NewLine+
 'BELOW %=Unter %'+NewLine+
 'BELOW VALUE=Unter Wert'+NewLine+
 'OTHER=Andere(r)'+NewLine+
 'PATTERNS=Muster'+NewLine+
-'SIZE %=Größe %'+NewLine+
+'SIZE %=GrГ¶Гџe %'+NewLine+
 'SERIES DATASOURCE TEXT EDITOR=Datenquellen-Texteditor'+NewLine+
 'FIELDS=Felder'+NewLine+
 'NUMBER OF HEADER LINES=Anzahl der Titelzeilen'+NewLine+
@@ -1126,28 +1126,28 @@ begin
 'C PEN=C Stift'+NewLine+
 'R PEN=R Stift'+NewLine+
 'STACK GROUP=Stapel gruppieren'+NewLine+
-'MULTIPLE BAR=mehrere Säulen'+NewLine+
+'MULTIPLE BAR=mehrere SГ¤ulen'+NewLine+
 'SIDE=nebeneinander'+NewLine+
 'SIDE ALL=alle nebeneinander'+NewLine+
 'DRAWING MODE=Zeichnungsmodus'+NewLine+
 'WIREFRAME=Gitternetz'+NewLine+
 'DOTFRAME=Punktnetz'+NewLine+
-'SMOOTH PALETTE=weicher Übergang'+NewLine+
+'SMOOTH PALETTE=weicher Гњbergang'+NewLine+
 'SIDE BRUSH=Seitenmuster'+NewLine+
 'ALL RIGHTS RESERVED.=All Rights Reserved.'+NewLine+
 'VISIT OUR WEB SITE !=Besuchen Sie uns im Web!'+NewLine+
 'TEECHART WIZARD=TeeChart Wizard'+NewLine+
-'SELECT A CHART STYLE=Chartstil auswählen'+NewLine+
+'SELECT A CHART STYLE=Chartstil auswГ¤hlen'+NewLine+
 'DATABASE CHART=Datenbank-Chart'+NewLine+
 'NON DATABASE CHART=Kein Datenbank-Chart'+NewLine+
-'SELECT A DATABASE TABLE=Datenbanktabelle auswählen'+NewLine+
+'SELECT A DATABASE TABLE=Datenbanktabelle auswГ¤hlen'+NewLine+
 'ALIAS=Alias'+NewLine+
 'TABLE=Tabelle'+NewLine+
 'BORLAND DATABASE ENGINE=Borland Database Engine'+NewLine+
 'MICROSOFT ADO=Microsoft ADO'+NewLine+
-'SELECT THE DESIRED FIELDS TO CHART=Gewünschte Felder für Chart auswählen'+NewLine+
-'SELECT A TEXT LABELS FIELD=Text-Beschriftungsfeld auswählen'+NewLine+
-'CHOOSE THE DESIRED CHART TYPE=Gewünschten Charttyp auswählen'+NewLine+
+'SELECT THE DESIRED FIELDS TO CHART=GewГјnschte Felder fГјr Chart auswГ¤hlen'+NewLine+
+'SELECT A TEXT LABELS FIELD=Text-Beschriftungsfeld auswГ¤hlen'+NewLine+
+'CHOOSE THE DESIRED CHART TYPE=GewГјnschten Charttyp auswГ¤hlen'+NewLine+
 '2D=2D'+NewLine+
 'CHART PREVIEW=Chartvorschau'+NewLine+
 'SHOW LEGEND=Legende anzeigen'+NewLine+
@@ -1156,15 +1156,15 @@ begin
 'EXPORT CHART=Chart exportieren'+NewLine+
 'PICTURE=Bild'+NewLine+
 'NATIVE=TeeDatei'+NewLine+
-'KEEP ASPECT RATIO=Verhältnis beibehalten'+NewLine+
+'KEEP ASPECT RATIO=VerhГ¤ltnis beibehalten'+NewLine+
 'INCLUDE SERIES DATA=Inklusive Reihendaten'+NewLine+
-'FILE SIZE=Dateigröße'+NewLine+
+'FILE SIZE=DateigrГ¶Гџe'+NewLine+
 'DELIMITER=Abgrenzung'+NewLine+
 'XML=XML'+NewLine+
 'HTML TABLE=HTML Tabelle'+NewLine+
 'EXCEL=Excel'+NewLine+
 'COLON=Doppelpunkt'+NewLine+
-'INCLUDE=einschließen'+NewLine+
+'INCLUDE=einschlieГџen'+NewLine+
 'POINT LABELS=Punkt-Beschriftung'+NewLine+
 'POINT INDEX=Punkt-Index'+NewLine+
 'HEADER=Kopfzeile'+NewLine+
@@ -1195,7 +1195,7 @@ begin
 'COMPRESSION=Kompression'+NewLine+
 'LZW=LZW'+NewLine+
 'RLE=RLE'+NewLine+
-'NEAREST=nächster'+NewLine+
+'NEAREST=nГ¤chster'+NewLine+
 'FLOYD STEINBERG=Floyd Steinberg'+NewLine+
 'STUCKI=Stucki'+NewLine+
 'SIERRA=Sierra'+NewLine+
@@ -1209,9 +1209,9 @@ begin
 'NETSCAPE=Netscape'+NewLine+
 'QUANTIZE=Quantize'+NewLine+
 'QUANTIZE 256=Quantize 256'+NewLine+
-'% QUALITY=% Qualität'+NewLine+
+'% QUALITY=% QualitГ¤t'+NewLine+
 'PERFORMANCE=Erscheinung'+NewLine+
-'QUALITY=Qualität'+NewLine+
+'QUALITY=QualitГ¤t'+NewLine+
 'SPEED=Geschw.'+NewLine+
 'COMPRESSION LEVEL=Kompressionsgrad'+NewLine+
 'CHART TOOLS GALLERY=Chart Tools Gallerie'+NewLine+
@@ -1221,7 +1221,7 @@ begin
 'COLOR LINE=farbige Linie'+NewLine+
 'DRAG MARKS=Ziehmarken'+NewLine+
 'MARK TIPS=Tip-Marken'+NewLine+
-'NEAREST POINT=nächster Punkt'+NewLine+
+'NEAREST POINT=nГ¤chster Punkt'+NewLine+
 'ROTATE=drehen'+NewLine+
 'YES=Ja'+NewLine+
 'POINTS=Punkte'+NewLine+
@@ -1232,10 +1232,10 @@ begin
 'FLAT=flach'+NewLine+
 'OFF=AUS'+NewLine+
 'ON=AN'+NewLine+
-'PIE SLICES=Kuchenstücke'+NewLine+
+'PIE SLICES=KuchenstГјcke'+NewLine+
 'GANTT DRAG=Gantt ziehen'+NewLine+
 'SERIES ANIMATION=Reihen-Animation'+NewLine+
-'GRID BAND TOOL=Gitterbänder'+NewLine+
+'GRID BAND TOOL=GitterbГ¤nder'+NewLine+
 '3D GRID TRANSPOSE=3D Transposition'+NewLine+
 'GAUGE=Instrument'+NewLine+
 'RADIAL OFFSET=radialer Ursprung'+NewLine+
@@ -1250,12 +1250,12 @@ begin
 'SQUARED=viereckig'+NewLine+
 'DEFAULT BORDER=normaler Rand'+NewLine+
 'SHOW PAGE NUMBER=Seitenanzahl anzeigen'+NewLine+
-'BINARY=binär'+NewLine+
+'BINARY=binГ¤r'+NewLine+
 'POINT COLORS=Punktfarbe'+NewLine+
 'CALLOUT=Verweis'+NewLine+
 
 {$IFDEF TEEOCX}
-'TEECHART PRO -- SELECT ADO DATASOURCE=TeeChart Pro -- ADO Datenquelle auswählen'+NewLine+
+'TEECHART PRO -- SELECT ADO DATASOURCE=TeeChart Pro -- ADO Datenquelle auswГ¤hlen'+NewLine+
 'CONNECTION=Verbindung'+NewLine+
 'DATASET=Datensatz'+NewLine+
 'TABLE=Table'+NewLine+
@@ -1266,37 +1266,37 @@ begin
 'TEECHART IMPORT=TeeChart Import'+NewLine+
 'IMPORT CHART FROM=Chart importieren aus'+NewLine+
 'IMPORT NOW=importieren'+NewLine+
-'EDIT CHART=Chart ändern'+NewLine+
+'EDIT CHART=Chart Г¤ndern'+NewLine+
 {$ENDIF}
 
 'PERIOD=Zeitraum'+NewLine+
 'UP=Auf'+NewLine+
 'DOWN=Ab'+NewLine+
 'TEXT ALIGNMENT=Textausrichtung'+NewLine+
-'AVAILABLE LANGUAGES=verfügbare Sprachen'+NewLine+
-'CHOOSE A LANGUAGE=Sprache wählen'+NewLine+
+'AVAILABLE LANGUAGES=verfГјgbare Sprachen'+NewLine+
+'CHOOSE A LANGUAGE=Sprache wГ¤hlen'+NewLine+
 'CALCULATE USING=berechnen mit'+NewLine+
 'EVERY NUMBER OF POINTS=Alle (Anzahl von) Punkte(n)'+NewLine+
 'EVERY RANGE=Jede(r) (Anzahl) Bereich(e)'+NewLine+
 'INCLUDE NULL VALUES=Nullwerte einbeziehen'+NewLine+
 'ENTER DATE=Datum eingeben'+NewLine+
 'ENTER TIME=Zeit eingeben'+NewLine+
-'BEVEL SIZE=Rahmengröße'+NewLine+
+'BEVEL SIZE=RahmengrГ¶Гџe'+NewLine+
 'DEVIATION=Abweichung'+NewLine+
 'UPPER=Obere(r)'+NewLine+
 'LOWER=Untere(r)'+NewLine+
 'NOTHING=Nichts'+NewLine+
 'LEFT TRIANGLE=linkes Dreieck'+NewLine+
 'RIGHT TRIANGLE=rechtes Dreieck'+NewLine+
-'SHOW PREVIOUS BUTTON=vorherige Schaltfläche anzeigen'+NewLine+
-'SHOW NEXT BUTTON=nächste Schaltfläche anzeigen'+NewLine+
+'SHOW PREVIOUS BUTTON=vorherige SchaltflГ¤che anzeigen'+NewLine+
+'SHOW NEXT BUTTON=nГ¤chste SchaltflГ¤che anzeigen'+NewLine+
 'CONSTANT=Konstante'+NewLine+
 'SHOW COLORS=Farben anzeigen'+NewLine+
 'XYZ SERIES=XYZ-Reihe'+NewLine+
 'SHOW X VALUES=X-Werte anzeigen'+NewLine+
-'DELETE ROW=Zeile löschen'+NewLine+
+'DELETE ROW=Zeile lГ¶schen'+NewLine+
 'VOLUME SERIES=Band'+NewLine+
-'ACCUMULATE=anhäufen'+NewLine+
+'ACCUMULATE=anhГ¤ufen'+NewLine+
 'SINGLE=einzel'+NewLine+
 'REMOVE CUSTOM COLORS=benutzerdefinierte Farben entfernen'+NewLine+
 'STEP=Schritt'+NewLine+
@@ -1306,19 +1306,19 @@ begin
 'AXIS MINIMUM=Achsen-Minimum'+NewLine+
 'DRAG REPAINT=neuzeichnen bei ziehen'+NewLine+
 'NO LIMIT DRAG=unbegrenzt ziehen'+NewLine+
-'DAILY (NONE)=täglich (Kein'+NewLine+
-'WEEKLY=wöchentlich'+NewLine+
+'DAILY (NONE)=tГ¤glich (Kein'+NewLine+
+'WEEKLY=wГ¶chentlich'+NewLine+
 'MONTHLY=monatlich'+NewLine+
 'BI-MONTHLY=zweimonatlich'+NewLine+
-'QUARTERLY=vierteljählich'+NewLine+
-'YEARLY=jährlich'+NewLine+
+'QUARTERLY=vierteljГ¤hlich'+NewLine+
+'YEARLY=jГ¤hrlich'+NewLine+
 'DATETIME PERIOD=Datum/Zeit Zeitraum'+NewLine+
-'SMOOTH=glätten'+NewLine+
+'SMOOTH=glГ¤tten'+NewLine+
 'INTERPOLATE=interpolieren'+NewLine+
 'START X=Start X'+NewLine+
 'NUM. POINTS=Anz. Punkte'+NewLine+
-'COLOR EACH LINE=jede Linie färben'+NewLine+
-'CASE SENSITIVE=Groß-/Kleinschreibung beachten'+NewLine+
+'COLOR EACH LINE=jede Linie fГ¤rben'+NewLine+
+'CASE SENSITIVE=GroГџ-/Kleinschreibung beachten'+NewLine+
 'SORT BY=sortieren nach'+NewLine+
 '(NONE)=(Kein)'+NewLine+
 'CALCULATION=Berechnung'+NewLine+
@@ -1336,7 +1336,7 @@ begin
 'SEPARATION=Abstand'+NewLine+
 'ROUND BORDER=runde Umrandung'+NewLine+
 'RESIZE PIXELS TOLERANCE=Toleranz Pixel'+NewLine+
-'FULL REPAINT=vollständig Neuzeichnen'+NewLine+
+'FULL REPAINT=vollstГ¤ndig Neuzeichnen'+NewLine+
 'BAND 1=Band 1'+NewLine+
 'BAND 2=Band 2'+NewLine+
 'GRID 3D SERIES=Gitter 3D Reihe'+NewLine+
@@ -1352,42 +1352,42 @@ begin
 'PIE SERIES=Tortendiagramm-Reihe'+NewLine+
 'FOCUS=Fokus'+NewLine+
 'EXPLODE=absondern'+NewLine+
-'BOX SIZE=Kastengröße'+NewLine+
+'BOX SIZE=KastengrГ¶Гџe'+NewLine+
 'REVERSAL AMOUNT=inverser Wert'+NewLine+
 'PERCENTAGE=Prozentsatz'+NewLine+
 'COMPLETE R.M.S.=Gesamt-R.M.S.'+NewLine+
-'BUTTON=Schaltfläche'+NewLine+
+'BUTTON=SchaltflГ¤che'+NewLine+
 'START AT MIN. VALUE=mit Minimalwert beginnen'+NewLine+
-'EXECUTE !=Ausführen !'+NewLine+
+'EXECUTE !=AusfГјhren !'+NewLine+
 'IMAG. SYMBOL=Bild-Symbol'+NewLine+
 'FACTOR=Faktor'+NewLine+
 'SELF STACK=Gleiche aufeinander stapeln'+NewLine+
 'SIDE LINES=Seitenlinien'+NewLine+
 'CHART FROM TEMPLATE (*.TEE FILE)=Diagramm aus Formatvorlage (*.TEE Datei)'+NewLine+
-'OPEN TEECHART TEMPLATE FILE FROM=TeeChart Formatvorlage öffnen aus'+NewLine+
+'OPEN TEECHART TEMPLATE FILE FROM=TeeChart Formatvorlage Г¶ffnen aus'+NewLine+
 'EXPORT DIALOG=Exportdialog'+NewLine+
-'CLOSE LOCATION VALUE=Standortwert schließen'+NewLine+
+'CLOSE LOCATION VALUE=Standortwert schlieГџen'+NewLine+
 'COMMODITY CHANNEL INDEX=Commodity channel index'+NewLine+
 'CROSS POINTS=Kreuzungspunkte'+NewLine+
 'EXP.TREND=exponentieller Trend'+NewLine+
 'ON BALANCE VOLUME=on balance Volume'+NewLine+
-'SMOOTHING=glätten'+NewLine+
+'SMOOTHING=glГ¤tten'+NewLine+
 'TREND=Trend'+NewLine+
 'VOLUME OSCILLATOR=Volume Oscillator'+NewLine+
 'RADIAL=Radial'+NewLine+
 'BALANCE=Balance'+NewLine+
 'DRAG POINT=Punktezieher'+NewLine+
-'EXTRA LEGEND=Zusätzliche Legende'+NewLine+
+'EXTRA LEGEND=ZusГ¤tzliche Legende'+NewLine+
 'COVER=Abdeckung'+NewLine+
 'ARROW WIDTH=Pfeilbreite'+NewLine+
-'ARROW HEIGHT=Pfeilhöhe'+NewLine+
+'ARROW HEIGHT=PfeilhГ¶he'+NewLine+
 'DEFAULT COLOR=Standardfarbe'+NewLine+
 'VALUE SOURCE=Wertquelle'+NewLine+
 
 // added by R.Krause 1.5.04
 'DECIMALS=Nachkommastellen'+NewLine+
 'FIXED=feste Stellen'+NewLine+
-'CURRENCY=Währung'+NewLine+
+'CURRENCY=WГ¤hrung'+NewLine+
 'THOUSANDS=Tausender'+NewLine+
 'DATE TIME=Datum/Zeit'+NewLine+
 'GEOGRAPHIC=geographisch'+NewLine+
@@ -1400,7 +1400,7 @@ begin
 'FIRE=Feuer'+NewLine+
 'SNOW=Schnee'+NewLine+
 // added by R.Krause 8.11.04
-'BAR DEPTH=Säulentiefe'+NewLine+
+'BAR DEPTH=SГ¤ulentiefe'+NewLine+
 'DEPTH TOP=Tiefe oben'+NewLine+
 'ALTERNATE=im Wechsel'+NewLine+
 'THEMES=Themes'+NewLine+
@@ -1430,12 +1430,12 @@ begin
 'UNDERLINE=unterstrichen'+NewLine+
 'ZOOM ON UP LEFT DRAG=herauszoomen: Maus nach links oben'+NewLine+
 'SHOW ALL LABELS=alle Beschr. zeigen'+NewLine+
-'BLUR=Unschärfe'+NewLine+
+'BLUR=UnschГ¤rfe'+NewLine+
 'DIAGONAL UP=diagonal hoch'+NewLine+
 'DIAGONAL DOWN=diagonal runter'+NewLine+
 'TEXT ALIGN=Ausrichtung'+NewLine+
 'VERT. MARGIN=vert. Rand'+NewLine+
-'LOAD..=Öffnen'+NewLine+
+'LOAD..=Г–ffnen'+NewLine+
 'BACK IMAGE INSIDE=Hintergrundbild innen'+NewLine+
 'AUTO SCALE AXIS=Achsenskalierung automatisch'+NewLine+
 'CLIP TEXT=Text abschneiden'+NewLine+
@@ -1456,7 +1456,7 @@ begin
 'LEGEND PALETTE=Legende Palette'+NewLine+
 'SERIES BAND=Reihenband'+NewLine+
 'STATISTICS=Statistik'+NewLine+
-'SURFACE NEAREST=Nächster(Fläche)'+NewLine+
+'SURFACE NEAREST=NГ¤chster(FlГ¤che)'+NewLine+
 'TIP-MARKS=Hinweis-Marker'+NewLine+
 '2D LIGHTING=2D-Beleuchtung'+NewLine+
 'ANNOTATION=Anmerkung'+NewLine+
@@ -1464,7 +1464,7 @@ begin
 'DATA TABLE=Datentabelle'+NewLine+
 'FADER=Fader'+NewLine+
 'FRAME=Rahmen'+NewLine+
-'FULL SCREEN=Bildsch.füllend'+NewLine+
+'FULL SCREEN=Bildsch.fГјllend'+NewLine+
 'LEGEND SCROLLBAR=Legende Scrollbalken'+NewLine+
 'MAGNIFIY=Lupe'+NewLine+
 'RECTANGLE=Rechteck'+NewLine+
@@ -1478,31 +1478,31 @@ begin
 (*
 // Tools Gallery
 'RECORD VIDEO !=Video aufzeichnen !'+NewLine+
-'DRAG CHART TO SCROLL SERIES'+NewLine+'THAT DOES NOT DISPLAY OUTSIDE AXES=Chart ziehen um Reihen zu scrollen außerhalb Achse wird abgeschnitten.'+NewLine+
+'DRAG CHART TO SCROLL SERIES'+NewLine+'THAT DOES NOT DISPLAY OUTSIDE AXES=Chart ziehen um Reihen zu scrollen auГџerhalb Achse wird abgeschnitten.'+NewLine+
 'CLICK AND DRAG CURSOR LINES=Mauszeiger-Linien klicken und ziehen'+NewLine+
 'THIS IS AN ANNOTATION TOOL=Dies ist ein Anmerkungstool'+NewLine+
 'CLICK AND DRAG TO ROTATE=Klicken und ziehen um zu drehen'+NewLine+
 'CLICK SERIES MARKS TO DRAG=Reiehnmarker klicken und verschieben'+NewLine+
 'CLICK AND DRAG TO DRAW LINES=Klicken und ziehen um Linien zu zeichnen'+NewLine+
 'DRAG CHART TO SCROLL AXES AND IMAGE=Chart ziehen um Achse und Bild zu scrollen'+NewLine+
-'Move the mouse over Series points=Maus über Reihenpunkte bewegen'+NewLine+
+'Move the mouse over Series points=Maus Гјber Reihenpunkte bewegen'+NewLine+
 'Series points display animated=Animierte Anzeige der Reihenpunkte'+NewLine+
-'Move mouse over Series points to display hints=Maus über Reihenpunkte bewegen um Hinweise zu anzuzeigen'+NewLine+
+'Move mouse over Series points to display hints=Maus Гјber Reihenpunkte bewegen um Hinweise zu anzuzeigen'+NewLine+
 'Several Color lines displayed'+NewLine+'at random positions=Zufallsverteile farbige Linien'+NewLine+
-'Color bands to fill axes background=Farbbänder füllen Achsenhintergrund'+NewLine+
-'Two bands fill axes grid lines space=Zwei Bänder füllen Achsengitter'+NewLine+
+'Color bands to fill axes background=FarbbГ¤nder fГјllen Achsenhintergrund'+NewLine+
+'Two bands fill axes grid lines space=Zwei BГ¤nder fГјllen Achsengitter'+NewLine+
 'Click axes arrow to scroll=Achsen klicken zum scrollen'+NewLine+
 'Drag axes to scroll=Achsen ziehen zum scrollen'+NewLine+
-'Annotations that can be dragged and resized=Anmerkungen vergrößern und verschieben'+NewLine+
-'Move mouse over Surface to highlight cells=Zellen hervorheben: Maus darüber ziehen'+NewLine+
+'Annotations that can be dragged and resized=Anmerkungen vergrГ¶Гџern und verschieben'+NewLine+
+'Move mouse over Surface to highlight cells=Zellen hervorheben: Maus darГјber ziehen'+NewLine+
 'Click and drag Series points=Reihenpunkte klicken und verschieben'+NewLine+
-'Show additional Legend panels=zusätzliche Legenden anzeigen'+NewLine+
-'Click Gantt bars to drag and resize=Gantt-Balken klicken zum verschieben und vergrößern'+NewLine+
-'Move mouse over Pie slices=Maus über Kuchenstücke führen'+NewLine+
+'Show additional Legend panels=zusГ¤tzliche Legenden anzeigen'+NewLine+
+'Click Gantt bars to drag and resize=Gantt-Balken klicken zum verschieben und vergrГ¶Гџern'+NewLine+
+'Move mouse over Pie slices=Maus Гјber KuchenstГјcke fГјhren'+NewLine+
 'Statistics of Series data=Statisik der Reiehndaten'+NewLine+
-'Fill the region between two Series=Den Bereich zwischen zwei Reihen füllen'+NewLine+
-'Smooth line edges=geglättete Linienränder'+NewLine+
-'Click to select Chart items=Klicken um Chart-Elemente auszuwählen'+NewLine+
+'Fill the region between two Series=Den Bereich zwischen zwei Reihen fГјllen'+NewLine+
+'Smooth line edges=geglГ¤ttete LinienrГ¤nder'+NewLine+
+'Click to select Chart items=Klicken um Chart-Elemente auszuwГ¤hlen'+NewLine+
 'Click me=Klicke mich'+NewLine+
 'Shows Page numbering=Zeigt Seitennummern'+NewLine+
 'Displays a grid with Series data=Zeigt eine Tabelle mit Reihendaten'+NewLine+
@@ -1510,18 +1510,18 @@ begin
 'Displays scrollbar at Legend=Scrollbalken in der Legende anzeigen'+NewLine+
 'Displays a frame around Chart=Rahmen um die Grafik anzeigen'+NewLine+
 'Displays legend of Series color palettes=Legende der Reiehfarben anzeigen'+NewLine+
-'Fills region between Series and value=Bereich zwischen Reihe und Wert füllen'+NewLine+
+'Fills region between Series and value=Bereich zwischen Reihe und Wert fГјllen'+NewLine+
 'Swaps rows by columns=Zeilen mit Spalten tauschen'+NewLine+
 'Text scrolling and blinking=Text scrolen und blinken lassen'+NewLine+
 'Scrolling text=Scrollender Text'+NewLine+
-'Maximizes a Chart to full desktop size=Maximiert Chart auf Bildschrimgröße'+NewLine+
-'Adds 3D text annotations=Fügt eine 3D Text Anmerkung hinzu'+NewLine+
-'Magnify a Chart portion under the mouse=Chartauschnitt unter der Maus vergößern (Lupe)'+NewLine+
+'Maximizes a Chart to full desktop size=Maximiert Chart auf BildschrimgrГ¶Гџe'+NewLine+
+'Adds 3D text annotations=FГјgt eine 3D Text Anmerkung hinzu'+NewLine+
+'Magnify a Chart portion under the mouse=Chartauschnitt unter der Maus vergГ¶Гџern (Lupe)'+NewLine+
 'Fade in/out a Chart=Chart Ein- oder Ausblenden'+NewLine+
 'Multiple Charts inside a Chart=Mehrere Chart innerhalb eines Charts'+NewLine+
 'Create AVI Video with Chart images=AVI Video aus Charts erzeugen'+NewLine+
 'Play AVI videos inside Chart regions=AVI Video im Chart wiedergeben'+NewLine+
-'Press ESC key or Alt + F4 to reset=ESC-Taste oder Alt-F4 drücken zum Zurücksetzen'+NewLine+
+'Press ESC key or Alt + F4 to reset=ESC-Taste oder Alt-F4 drГјcken zum ZurГјcksetzen'+NewLine+
 //Image Tool
 'Displays a picture using the specified Series axes as boundaries. When the axis are zoomed or scrolled, the picture will follow the new boundaries.'+NewLine+
 //Clip Series Tool
@@ -1536,9 +1536,9 @@ begin
 // TeeOffice
 'ALIGNMENT=Ausrichtung'+NewLine+
 'ANNOTATION PROPERTIES=Eigenschaften Anmerkung'+NewLine+
-'AREA LINES=Flächenränder'+NewLine+
-'AUTO SIZE=Größe Auto'+NewLine+
-'AUTOSIZE=Größe auto'+NewLine+
+'AREA LINES=FlГ¤chenrГ¤nder'+NewLine+
+'AUTO SIZE=GrГ¶Гџe Auto'+NewLine+
+'AUTOSIZE=GrГ¶Гџe auto'+NewLine+
 'AXIS LINE=Achsenlinie'+NewLine+
 'AXIS PROPERTIES=Eigenschaften Achse'+NewLine+
 'CHECK-BOXES=Ankreuzfelder'+NewLine+
@@ -1567,32 +1567,32 @@ begin
   if Assigned(TeeGermanLanguage) then
   begin
     TeeGermanLanguage.Text:=TeeGermanLanguage.Text+
-'% BAR DEPTH=% Säulentiefe'+NewLine+
+'% BAR DEPTH=% SГ¤ulentiefe'+NewLine+
 '(ALLE)=(Alle)'+NewLine+
 '0X0=OXO'+NewLine+                                                                   //Problem
 '3D GRADIENT=3D Gradient'+NewLine+
 '50%=50%'+NewLine+
 'ACCELERATION=Beschleunigung'+NewLine+
-'ACCELERATOR DECELERATOR=Beschleunigung-Verzögerung'+NewLine+
+'ACCELERATOR DECELERATOR=Beschleunigung-VerzГ¶gerung'+NewLine+
 'ACE=Ass'+NewLine+
 'ACTIVE CENTER=aktives Zentrum'+NewLine+
-'ADD ANIMATION GROUP=Animationsgruppe hinzufügen'+NewLine+
-'ADD ANIMATION=Animation hinzufügen'+NewLine+
+'ADD ANIMATION GROUP=Animationsgruppe hinzufГјgen'+NewLine+
+'ADD ANIMATION=Animation hinzufГјgen'+NewLine+
 'ADDIEREN=addieren'+NewLine+
 'AFRICA=Afrika'+NewLine+
 'ALL FONTS=alle Schriften'+NewLine+
 'ALLIGATOR=Alligator'+NewLine+
-'ALLOW RESIZE CHART=Größe ändern erlauben'+NewLine+
+'ALLOW RESIZE CHART=GrГ¶Гџe Г¤ndern erlauben'+NewLine+
 'AMOUNT=Menge'+NewLine+               
 'ANIMATION EDITOR=Animationseditor'+NewLine+
 'ANIMATIONS=Animationen'+NewLine+
-'ANTI ALIAS TEXT=Textglättung'+NewLine+
+'ANTI ALIAS TEXT=TextglГ¤ttung'+NewLine+
 'ANTI ALIAS=Anti-Alias'+NewLine+
-'ANTI OVERLAP=Überlappungfrei'+NewLine+
-'ANTI-ALIAS LINES=Linienglättung'+NewLine+
+'ANTI OVERLAP=Гњberlappungfrei'+NewLine+
+'ANTI-ALIAS LINES=LinienglГ¤ttung'+NewLine+
 'ANWACHSEND=anwachsend'+NewLine+
-'APPEND ROW=Zeile anfügen'+NewLine+
-'APPEND=anfügen'+NewLine+
+'APPEND ROW=Zeile anfГјgen'+NewLine+
+'APPEND=anfГјgen'+NewLine+
 'ARCS=ARCS'+NewLine+
 'ASCII=ASCII'+NewLine+
 'ASIA=Asien'+NewLine+
@@ -1606,29 +1606,29 @@ begin
 'AXIS INSIDE=Achsen innen'+NewLine+
 'AXISBREAKSEDITOR=Achsenunterbrechnungseditor'+NewLine+
 'BACK COLOR=Hintergrundfarbe'+NewLine+
-'BANDS PEN=Bänder'+NewLine+
+'BANDS PEN=BГ¤nder'+NewLine+
 'BASE LINE=Basislinie'+NewLine+
 'BEHIND GRID=hinter Gitter'+NewLine+
 'BEST=bestes'+NewLine+
-'BEVEL PERCENTAGE=Rahmenhöhe Prozent'+NewLine+
+'BEVEL PERCENTAGE=RahmenhГ¶he Prozent'+NewLine+
 'BEZIEHUUNG=Beziehung'+NewLine+
 'BIG ENDIAN UNICODE=Big-Endian Unicode'+NewLine+
 'BLACKISBACK=BlackisBack'+NewLine+
-'BLINK DELAY OFF=Blinkverzögerung aus'+NewLine+
-'BLINK DELAY ON=Blinkverzögerung an'+NewLine+
+'BLINK DELAY OFF=BlinkverzГ¶gerung aus'+NewLine+
+'BLINK DELAY ON=BlinkverzГ¶gerung an'+NewLine+
 'BLINK=Blinken'+NewLine+
 'BLUES=Blues'+NewLine+
 'BOUNDS=Begrenzung'+NewLine+
 'BREAKS=Unterbrechnungen'+NewLine+
-'BRUSH BACK CLEAR=Hintergrundmuster löschen'+NewLine+
+'BRUSH BACK CLEAR=Hintergrundmuster lГ¶schen'+NewLine+
 'BUBBLE=Blase'+NewLine+
 'BUBBLEWEIGHT=Blasenbreite'+NewLine+
-'BUSINESS=geschäftlich'+NewLine+
-'BUTTON WIDTH=breite Schaltfläche'+NewLine+
+'BUSINESS=geschГ¤ftlich'+NewLine+
+'BUTTON WIDTH=breite SchaltflГ¤che'+NewLine+
 'BUY=kaufen'+NewLine+
 'C:\TMP\=c:\tmp\'+NewLine+
 'CALCULATE=berechnen'+NewLine+
-'CALLOUT LEG SIZE=Sprechblase Pfeilgröße'+NewLine+
+'CALLOUT LEG SIZE=Sprechblase PfeilgrГ¶Гџe'+NewLine+
 'CAMERA=Kamera'+NewLine+
 'CANDLE DEPTH=Kerzentiefe'+NewLine+
 'CARIBE SUN=karibische Sonne'+NewLine+
@@ -1658,7 +1658,7 @@ begin
 'COOL=cool'+NewLine+
 'CROATIAN,36=Kroatien,36'+NewLine+
 'CROATIAN=Kroatien'+NewLine+
-'CURVED=gekrümmt'+NewLine+
+'CURVED=gekrГјmmt'+NewLine+
 'CUSTOM PALETTES=Benutzerpaletten'+NewLine+
 'CUSTOMLEGENDTOOLEDITOR=Benutzerspez. Legendenwerkzeug'+NewLine+
 'CUT OFF=abschneiden'+NewLine+
@@ -1666,10 +1666,10 @@ begin
 'DATE PERIOD=Zeitraum'+NewLine+
 'DEFAULT THEME=Vorgabetheme'+NewLine+
 'DEGREE=Grad'+NewLine+
-'DELETE TEMPORARY FILES AFTER COMPILATION=Temporäre Dateien nach Kompilierung löschen'+NewLine+
-'DELMæNGDE='+NewLine+                                                                //Problem
+'DELETE TEMPORARY FILES AFTER COMPILATION=TemporГ¤re Dateien nach Kompilierung lГ¶schen'+NewLine+
+'DELMГ¦NGDE='+NewLine+                                                                //Problem
 'DENSITY=Dichte'+NewLine+
-'DESERT=Wüste'+NewLine+
+'DESERT=WГјste'+NewLine+
 'DESIGN TIME OPTIONS=Entwurfszeitoptionen'+NewLine+
 'DIFFUSE=diffus'+NewLine+
 'DIGITAL FONT=digitaler Schrifttyp'+NewLine+
@@ -1704,16 +1704,16 @@ begin
 'EUROPE=Europa'+NewLine+
 'EVALUE=exp. Wert'+NewLine+
 'EXCEL FILE=Exceldatei'+NewLine+
-'FACEBRUSH=Oberflächenmuster'+NewLine+
+'FACEBRUSH=OberflГ¤chenmuster'+NewLine+
 'FADE IN=einblenden'+NewLine+
 'FADE OUT=ausblenden'+NewLine+
 'FAKTA=Fakta'+NewLine+
-'FANS=Fächer'+NewLine+
+'FANS=FГ¤cher'+NewLine+
 'FARM=Farm'+NewLine+
 'FAST BRUSH=schnelles Muster'+NewLine+
 'FIBONACCI STYLE=Fibonaccistil'+NewLine+
 'FILE NAME=Dateiname'+NewLine+
-'FILLED=gefüllt'+NewLine+
+'FILLED=gefГјllt'+NewLine+
 'FINANZEN=Finanzen'+NewLine+
 'FIXED COLS=feste Spalten'+NewLine+
 'FIXED ROWS=feste Zeilen'+NewLine+
@@ -1725,16 +1725,16 @@ begin
 'FUNCTION STYLE=Funktionsstil'+NewLine+
 'FUNKY=funky'+NewLine+
 'GALLERY=Gallerie'+NewLine+
-'GAP=Lücke'+NewLine+
+'GAP=LГјcke'+NewLine+
 'GATOR OSCILLATOR=Gator Oszillator'+NewLine+
 'GDI+ EDITOR=GDI+ Editor'+NewLine+
-'GESCHäFTLICH=geschäftlich'+NewLine+
-'GLäTTEN=glätten'+NewLine+
+'GESCHГ¤FTLICH=geschГ¤ftlich'+NewLine+
+'GLГ¤TTEN=glГ¤tten'+NewLine+
 'GOLD=Gold'+NewLine+
 'GOLF=Golf'+NewLine+
 'GRADIENT BRIGHT=Gradientenhelligkeit'+NewLine+
 'GRADIENT DIRECTION=Gradientenrichtung'+NewLine+
-'GREEN LINE=grüne Linie'+NewLine+
+'GREEN LINE=grГјne Linie'+NewLine+
 'GRID EVERY=Gitter alle'+NewLine+
 'HAND DISTANCE=Zeigerabstand'+NewLine+
 'HAND OFFSET=Zeigeroffset'+NewLine+
@@ -1745,7 +1745,7 @@ begin
 'HIDE SERIES AT EDITOR=Reihen im Editor verbergen'+NewLine+
 'HIDE TRIANGLES=Dreiecke verbergen'+NewLine+
 'HIGH-LOW=hoch-tief'+NewLine+
-'HIGHEST=Höchste'+NewLine+
+'HIGHEST=HГ¶chste'+NewLine+
 'HIGHLIGHT=hervorheben'+NewLine+
 'HISTORICAL UNZOOM=unzoom histroy'+NewLine+
 'HORIZ. PARALLEL=horiz. parallel'+NewLine+
@@ -1753,10 +1753,10 @@ begin
 'HTTP://WWW.STEEMA.COM=HTTP://WWW.STEEMA.COM'+NewLine+
 'IMAGE TOOL=Bildwerkzeug'+NewLine+
 'INDEX=Index'+NewLine+
-'INERTIA=Trägheit'+NewLine+
+'INERTIA=TrГ¤gheit'+NewLine+
 'INGEN KOMPRESSION=Ingen-Kompression'+NewLine+
-'INITIAL DELAY=Anfangsverzögerung'+NewLine+
-'INSERT=Einfügen'+NewLine+
+'INITIAL DELAY=AnfangsverzГ¶gerung'+NewLine+
+'INSERT=EinfГјgen'+NewLine+
 'INVERT. ARROW=invert. Pfeil'+NewLine+
 'INVERT. CONE=invert. Kegel'+NewLine+
 'INVERT=invertieren'+NewLine+
@@ -1780,7 +1780,7 @@ begin
 'LOAD MODE=Lademodus'+NewLine+
 'LOCATION=Ort'+NewLine+
 'LOOP=Wiederholen'+NewLine+
-'MAßE=Maße'+NewLine+
+'MAГџE=MaГџe'+NewLine+
 'MAC OS=Mac OS'+NewLine+
 'MAKE NULL POINT=Nullpunkt'+NewLine+
 'MALAYSIAN,35=Malaysia,35'+NewLine+
@@ -1788,7 +1788,7 @@ begin
 'MAP=Karte'+NewLine+
 'MAPS=Karten'+NewLine+
 'MARGIN %=Rand %'+NewLine+
-'MARGINSEDITOR=Rändereditor'+NewLine+
+'MARGINSEDITOR=RГ¤ndereditor'+NewLine+
 'MARKERS=Marker'+NewLine+
 'MARKS ON BAR=Marker auf Balken'+NewLine+
 'MAX. INDICATOR=max. Anzeige'+NewLine+
@@ -1806,11 +1806,11 @@ begin
 'MOUSE WHEEL ZOOM=Mausrad-Zoom'+NewLine+
 'MOUSE=Maus'+NewLine+
 'MSEC PER FRAME=msec. pro Frame'+NewLine+
-'MULTIPLE PIES=Mehrfache Stücke'+NewLine+
-'NäCHSTER >=nächster >='+NewLine+
+'MULTIPLE PIES=Mehrfache StГјcke'+NewLine+
+'NГ¤CHSTER >=nГ¤chster >='+NewLine+
 'NEDSKALERING='+NewLine+                                                             //Problem
 'NEW CHART=Chart neu'+NewLine+
-'NEXT FRAME=nächster Frame'+NewLine+
+'NEXT FRAME=nГ¤chster Frame'+NewLine+
 'NIGHT=Nacht'+NewLine+
 'NODES=Knoten'+NewLine+
 'NORTH AMERICA=Nordamerika'+NewLine+
@@ -1818,22 +1818,22 @@ begin
 'ONE MICROSECOND=eine Mikrosekunde'+NewLine+
 'ONE WAY=einfach'+NewLine+
 'OPERA=Opera'+NewLine+
-'OUTER=Außen'+NewLine+
+'OUTER=AuГџen'+NewLine+
 'PALETTE STEPS=Palettenschritte'+NewLine+
 'PASPARTOU=Passepartout'+NewLine+
 'PASTEL=Pastellton'+NewLine+
-'PASTELS=Pastelltöne'+NewLine+
+'PASTELS=PastelltГ¶ne'+NewLine+
 'PATH TO ADOBE FLEX COMPILER=Pfad zu Adobe Flex Compiler'+NewLine+
 'PATTERN EDITOR=Mustereditor'+NewLine+
 'PAUSE=Pause'+NewLine+
-'PERCENT BODY=Prozent Körper'+NewLine+
+'PERCENT BODY=Prozent KГ¶rper'+NewLine+
 'PERCENT FONT=Prozent Schrift'+NewLine+
-'PERCENT SIZE=Prozent Größe'+NewLine+
-'PERCENTAGE CHANGE=Prozent Änderung'+NewLine+
+'PERCENT SIZE=Prozent GrГ¶Гџe'+NewLine+
+'PERCENTAGE CHANGE=Prozent Г„nderung'+NewLine+
 'PINE=Pine'+NewLine+
-'PLANE=Fläche'+NewLine+
+'PLANE=FlГ¤che'+NewLine+
 'PLAY=spielen'+NewLine+
-'POINT SIZE=Punktgröße'+NewLine+
+'POINT SIZE=PunktgrГ¶Гџe'+NewLine+
 'POINT=Punkt'+NewLine+
 'POLYNOMY=Polynom'+NewLine+
 'PREVIEW AFTER COMPILE=Vorschau nach Kompilierung'+NewLine+
@@ -1846,13 +1846,13 @@ begin
 'RELATIVE TO OPEN=relativ zu Beginn'+NewLine+
 'RELATIVE TO PREVIOUS CLOSE=relativ zu vorh. Ende'+NewLine+
 'REMEMBER POSITION=Position behalten'+NewLine+
-'REMEMBER SIZE=Größe behalten'+NewLine+
+'REMEMBER SIZE=GrГ¶Гџe behalten'+NewLine+
 'REMOVE=entfernen'+NewLine+
 'RENAME=umbenennen'+NewLine+
 'RENDER=rendern'+NewLine+
 'RENDERER=Renderer'+NewLine+
-'RESET POSITION=Position zurücksetzen'+NewLine+
-'RESET=zurücksetzen'+NewLine+
+'RESET POSITION=Position zurГјcksetzen'+NewLine+
+'RESET=zurГјcksetzen'+NewLine+
 'RETRACEMENT=Retracement'+NewLine+
 'RIGHT TO LEFT=rechts > links'+NewLine+
 'ROTATE LABELS=Beschr. drehen'+NewLine+
@@ -1864,14 +1864,14 @@ begin
 'SAR=SAR'+NewLine+
 'SCALED=skaliert'+NewLine+
 'SCOPE ONLY=nur Scope'+NewLine+
-'SCOPE SIZE=Scopegröße'+NewLine+
+'SCOPE SIZE=ScopegrГ¶Гџe'+NewLine+
 'SCOPE STYLE=Scopestil'+NewLine+
 'SCOPE=Scope'+NewLine+
-'SCROLL DELAY=Scrollverzögerung'+NewLine+
+'SCROLL DELAY=ScrollverzГ¶gerung'+NewLine+
 'SCROLL DIRECTION=Scrollrichtung'+NewLine+
 'SEA 2=Ozean 2'+NewLine+
 'SEA=Ozean'+NewLine+
-'SELECT NEW LINES=neue Linie Wählen'+NewLine+
+'SELECT NEW LINES=neue Linie WГ¤hlen'+NewLine+
 'SELL=verkaufen'+NewLine+
 'SEPARATION %=Trennung %'+NewLine+
 'SERIES GROUPS=Reihengruppen'+NewLine+
@@ -1882,33 +1882,33 @@ begin
 'SHOW VISUALS='+NewLine+
 'SIGNAL=Signal'+NewLine+
 'SILVER=Silber'+NewLine+
-'SIZEBY=Größe ändern um'+NewLine+
+'SIZEBY=GrГ¶Гџe Г¤ndern um'+NewLine+
 'SKEWNESS=Schiefe'+NewLine+
 'SLANT CUBE=gedrehtes Rechteck'+NewLine+
 'SLICE  DICE=Slice Dice'+NewLine+
 'SLOPE=Slope'+NewLine+
-'SMOOTHED MOVING AVERAGE=geglätteter gleitender Durchschn.'+NewLine+
-'SMOOTHED=gegelättet'+NewLine+
+'SMOOTHED MOVING AVERAGE=geglГ¤tteter gleitender Durchschn.'+NewLine+
+'SMOOTHED=gegelГ¤ttet'+NewLine+
 'SNAP STYLE=Anhaftstil'+NewLine+
 'SORT 2=sortieren 2'+NewLine+
-'SOUTH AMERICA=Südamerika'+NewLine+
+'SOUTH AMERICA=SГјdamerika'+NewLine+
 'SPACING=Abstand'+NewLine+
 'SPAIN=Spanien'+NewLine+
-'SPECULAR=glänzend'+NewLine+
+'SPECULAR=glГ¤nzend'+NewLine+
 'SPOT=Spot'+NewLine+
 'SPOTLIGHT=Spotlicht'+NewLine+
 'STACKING=stapelnd'+NewLine+
 'STATISTIKEN=Statistiken'+NewLine+
 'STATS=Stats'+NewLine+
 'STOP=Stop'+NewLine+
-'STRIP=ablösen'+NewLine+
+'STRIP=ablГ¶sen'+NewLine+
 'SUNSET=Sonnenuntergang'+NewLine+
 'SVG OPTIONS=SVG-Optionen'+NewLine+
 'TARGET=Zielobjekt'+NewLine+
 'TEECHART LIGHTING=Teechart Beleuchtung'+NewLine+
-'TEETH=Zähne'+NewLine+
-'TEMPORARY FOLDER=temporäres Verzeichnis'+NewLine+
-'TERNARY STYLE=Ternärstil'+NewLine+
+'TEETH=ZГ¤hne'+NewLine+
+'TEMPORARY FOLDER=temporГ¤res Verzeichnis'+NewLine+
+'TERNARY STYLE=TernГ¤rstil'+NewLine+
 'TEXT ANTI-ALIAS=Text Antialias'+NewLine+
 'TEXT EDITOR=Texteditor'+NewLine+
 'TEXT FONT=Textschrifttyp'+NewLine+
@@ -1918,7 +1918,7 @@ begin
 'THUMB 4=Thumb 4'+NewLine+
 'THUMB=Thumb'+NewLine+
 'TICK LINES=Teilstriche'+NewLine+
-'TILFæLDIG='+NewLine+                                                                // Problem
+'TILFГ¦LDIG='+NewLine+                                                                // Problem
 'TILING STYLE=Kachelungsstil'+NewLine+
 'TILT=Neigung'+NewLine+
 'TIME PERIOD=Zeitperiode'+NewLine+
@@ -1939,11 +1939,11 @@ begin
 'UTF-16=UTF-16'+NewLine+
 'UTF-7=UTF-7'+NewLine+
 'UTF-8=UTF-8'+NewLine+
-'VALUE AREA=Wertefläche'+NewLine+
+'VALUE AREA=WerteflГ¤che'+NewLine+
 'VALUE FORMAT=Werteformat'+NewLine+
 'VALUES RANGE=Wertebereich'+NewLine+
 'VALUESBUBBLE=Werteblase'+NewLine+
-'VALUESBUBBLEWEIGHT=Werteblasegröße'+NewLine+
+'VALUESBUBBLEWEIGHT=WerteblasegrГ¶Гџe'+NewLine+
 'VARIANZ=Varianz'+NewLine+
 'VERT. PARALLEL=vert. parallel'+NewLine+
 'VERTEX TITLE A=Vertex Titel A'+NewLine+
@@ -1969,7 +1969,7 @@ begin
 'WWW.WEB3D.ORG=WWW.WEB3D.ORG'+NewLine+
 'XML DATA=XML-Daten'+NewLine+
 'XML ENCODING=XML-Kodierung'+NewLine+
-'ZäHLEN=zählen'+NewLine+
+'ZГ¤HLEN=zГ¤hlen'+NewLine+
 'Z DATETIME=Z-Datum/Uhrzeit'+NewLine+
 'ZOOM %=Zoom %'+NewLine+
 
@@ -1981,9 +1981,9 @@ begin
 'GAMMA CORRECTION=Gammakorrektur'+NewLine+
 'MIRROR=spiegeln'+NewLine+
 'MOSAIC=Mosaik'+NewLine+
-'RESIZE=Größe ändern'+NewLine+
+'RESIZE=GrГ¶Гџe Г¤ndern'+NewLine+
 'REVERSE=umkehren'+NewLine+
-'SHARPEN=schärfen'+NewLine+
+'SHARPEN=schГ¤rfen'+NewLine+
 'LEFT=Links'+NewLine+
 'RIGHT=Rechts'+NewLine+
 'BOTTOM=Unten'+NewLine+

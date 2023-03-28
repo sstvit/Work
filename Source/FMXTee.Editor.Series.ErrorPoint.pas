@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Series.ErrorPoint;
+﻿unit FMXTee.Editor.Series.ErrorPoint;
 
 interface
 

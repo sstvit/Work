@@ -1,4 +1,4 @@
-unit TeeGeometry;
+﻿unit TeeGeometry;
 {$I TeeDefs.inc}
 
 // This unit contains many needed types, functions and procedures for

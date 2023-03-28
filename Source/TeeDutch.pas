@@ -1,4 +1,4 @@
-unit TeeDutch;
+Ôªøunit TeeDutch;
 {$I TeeDefs.inc}
 
 interface
@@ -29,7 +29,7 @@ uses
 Procedure TeeDutchConstants;
 begin
   { TeeConst }
-  TeeMsg_Copyright          :='© 1995-2021 by Steema Software';
+  TeeMsg_Copyright          :='¬© 1995-2021 by Steema Software';
   TeeMsg_LegendFirstValue   :='Eerste Legenda waarde moet > 0';
   TeeMsg_LegendColorWidth   :='Laatste Legenda kleurbreedte moet > 0%';
   TeeMsg_SeriesSetDataSource:='Geen grafiek om data oorsprong te valideren';
@@ -141,7 +141,7 @@ begin
 
   TeeMsg_GalleryShape       :='Vorm';
   TeeMsg_GalleryBubble      :='Bel';
-  TeeMsg_FunctionNone       :='KopiÎren';
+  TeeMsg_FunctionNone       :='Kopi–ªren';
 
   TeeMsg_None               :='(geen)';
 
@@ -364,11 +364,11 @@ begin
   TeeCommanMsg_Normal   :='Normaal';
   TeeCommanMsg_Edit     :='Bewerken';
   TeeCommanMsg_Print    :='Afdrukken';
-  TeeCommanMsg_Copy     :='KopiÎren';
+  TeeCommanMsg_Copy     :='Kopi–ªren';
   TeeCommanMsg_Save     :='Opslaan';
   TeeCommanMsg_3D       :='3D';
 
-  TeeCommanMsg_Rotating :='Rotatie: %d∞ Verhoging: %d∞';
+  TeeCommanMsg_Rotating :='Rotatie: %d¬∞ Verhoging: %d¬∞';
   TeeCommanMsg_Rotate   :='Ronddraaien';
 
   TeeCommanMsg_Moving   :='Horiz.Offset: %d Vert.Offset: %d';
@@ -401,7 +401,7 @@ begin
   TeeMsg_AllSeries :='Alle Reeksen';
   TeeMsg_Edit      :='Bewerken';
 
-  TeeMsg_GalleryFinancial    :='FinanciÎel';
+  TeeMsg_GalleryFinancial    :='Financi–ªel';
 
   TeeMsg_CursorTool    :='Kruisdraden';
   TeeMsg_DragMarksTool :='Merktekens slepen';
@@ -429,8 +429,8 @@ begin
   TeeMsg_ActionSeriesActiveHint :='Tonen / Verbergen Reeksen';
   TeeMsg_ActionEditHint         :='Bewerken Grafiek';
   TeeMsg_ActionEdit             :='&Bewerken...';
-  TeeMsg_ActionCopyHint         :='KopiÎren naar Klembord';
-  TeeMsg_ActionCopy             :='&KopiÎren';
+  TeeMsg_ActionCopyHint         :='Kopi–ªren naar Klembord';
+  TeeMsg_ActionCopy             :='&Kopi–ªren';
   TeeMsg_ActionPrintHint        :='Afdrukvoorbeeld Grafiek';
   TeeMsg_ActionPrint            :='&Afdrukken...';
   TeeMsg_ActionAxesHint         :='Tonen / Verbergen Assen';
@@ -530,7 +530,7 @@ begin
   TeeMsg_SeriesTextSrcError  := 'Ongeldige serie';
   TeeMsg_AxisTextSrcError    := 'Ongeldige as';
   TeeMsg_DelSeriesDatasource := 'Bent u zeker dat u %s wenst te verwijderen ?';
-  TeeMsg_OCXNoPrinter        := 'Geen printer geÔnstalleerd.';
+  TeeMsg_OCXNoPrinter        := 'Geen printer ge–ønstalleerd.';
   TeeMsg_ActiveXPictureNotValid:='Geen geldige figuur';
   {$ENDIF}
 
@@ -932,7 +932,7 @@ begin
 'ROUND FIRST=Afronden'+NewLine+
 'MARK=Teken'+NewLine+
 'LABELS FORMAT=Opmaak labels'+NewLine+
-'EXPONENTIAL=ExponentiÎel'+NewLine+
+'EXPONENTIAL=Exponenti–ªel'+NewLine+
 'DEFAULT ALIGNMENT=Standaard uitlijning'+NewLine+
 'LEN=Len'+NewLine+
 'INNER=Binnenin'+NewLine+
@@ -1125,7 +1125,7 @@ begin
 'POINT LABELS=Etiketten'+NewLine+
 'POINT INDEX=Waarden'+NewLine+
 'HEADER=Hoofd'+NewLine+
-'COPY=KopiÎren'+NewLine+
+'COPY=Kopi–ªren'+NewLine+
 'SAVE=Opslaan'+NewLine+
 'SEND=Versturen'+NewLine+
 'FUNCTIONS=Functies'+NewLine+
@@ -1300,7 +1300,7 @@ begin
 'INVERT. ARROW=Omgekeerde pijl'+NewLine+
 'INVERT. CONE=Omgekeerde kegel'+NewLine+
 'TICK LINES=Tick Lijnen'+NewLine+
-'RELATIVE GRADIENT=Relative GradiÎnt'+NewLine+
+'RELATIVE GRADIENT=Relative Gradi–ªnt'+NewLine+
 '% BAR DEPTH=% Balk Diepte'+NewLine+
 'LOCATION=Lokatie'+NewLine+
 'MARKS ON BAR=Etiket op Balk'+NewLine+
@@ -1436,7 +1436,7 @@ begin
 'LABELS RANGE=Label bereik'+NewLine+
 'SIZEBY=Vergroot met'+NewLine+
 'WEIGHT=Gewicht'+NewLine+
-'INITIAL DELAY= InitiÎle vertraging'+NewLine+
+'INITIAL DELAY= Initi–ªle vertraging'+NewLine+
 'FADE=Vloeien'+NewLine+
 'RESET=Terugzetten'+NewLine+
 'FADE IN= In-Vloeien'+NewLine+
@@ -1595,7 +1595,7 @@ begin
 'ZAKEN=Zaken'+NewLine+
 'BLUES=Blues'+NewLine+
 'FAKTA=Fakta'+NewLine+
-'TILFÊLDIG=TILFÊLDIG'+NewLine+
+'TILF–∂LDIG=TILF–∂LDIG'+NewLine+
 'NODES=Nodes'+NewLine+
 'LINE STYLE=Lijn Stijl'+NewLine+
 'SPACING=Tussenruimte'+NewLine+
@@ -1604,10 +1604,10 @@ begin
 'ENABLED BUTTON=Knop mogelijk gemaakt'+NewLine+
 'DISABLED BUTTON=Knop onmogelijk gemaakt'+NewLine+
 'MULTIPLE PIES=Meerder Taarten'+NewLine+
-'GRADIENT BRIGHT=Heldere GradiÎnt'+NewLine+
+'GRADIENT BRIGHT=Heldere Gradi–ªnt'+NewLine+
 'BEVEL PERCENTAGE=Schuinte percentage'+NewLine+
 'EDGE STYLE=Rand stijl'+NewLine+
-'3D GRADIENT=3D GradiÎnt'+NewLine+
+'3D GRADIENT=3D Gradi–ªnt'+NewLine+
 'DISABLE=onbruikbaar'+NewLine+
 'CURVED=gebogen'+NewLine+
 'COLOR EACH SLICE=kleur elke punt'+NewLine+
@@ -1636,7 +1636,7 @@ begin
 'LOOP=Lus'+NewLine+
 'START AT MIN. VALUE=Begin bij Min. waarde'+NewLine+
 'EXECUTE !=Uitvoeren !'+NewLine+
-'ONE WAY=ÈÈn Richting'+NewLine+
+'ONE WAY=–π–πn Richting'+NewLine+
 'CIRCULAR=Cirkelvormig'+NewLine+
 'DRAW BEHIND SERIES=Teken achter de Series'+NewLine+
 'BOUNDS=Grensen'+NewLine+
@@ -1690,14 +1690,14 @@ begin
 'BOLD=Vet'+NewLine+
 'STRIKEOUT=Doorgestreept'+NewLine+
 'UNDERLINE=Onderstreept'+NewLine+
-'OUTLINE GRADIENT=Omtrek GradiÎnt'+NewLine+
+'OUTLINE GRADIENT=Omtrek Gradi–ªnt'+NewLine+
 'ACCELERATOR DECELERATOR=Versneller Vertrager'+NewLine+
 'AFVLAKKEN=Afvlakken'+NewLine+
 'ALLIGATOR=Alligator'+NewLine+
 'ATR=ATR'+NewLine+
 'AWESOME OSCILLATOR=Geweldige Oscillator'+NewLine+
 'BOLLINGERBND=Bollingerband'+NewLine+
-'DELMÊNGDE=DELMÊNGDE'+NewLine+
+'DELM–∂NGDE=DELM–∂NGDE'+NewLine+
 'DIFFERENTIAAL=Differentiaal'+NewLine+
 'EXP. GEMIDDELDE=Exp. Gemiddelde'+NewLine+
 'EXP.LOP.GEMIDD.=Exp. Gew. Gemiddelde'+NewLine+
@@ -1719,12 +1719,12 @@ begin
 'SAR=SAR'+NewLine+
 'SKEWNESS=Schuin'+NewLine+
 'SLOPE=Helling'+NewLine+
-'SMOOTHED MOVING AVERAGE=GeÈffend Voortschijdende Gemiddelde'+NewLine+
+'SMOOTHED MOVING AVERAGE=Ge–πffend Voortschijdende Gemiddelde'+NewLine+
 'SNIJPUNTEN=Snijpunten'+NewLine+
 'STOCHASTICS=Stochastics'+NewLine+
 'VARIANS=Verschillen'+NewLine+
 '(ALLES)=(Alles)'+NewLine+
-'FINANCIÎEL=FinanciÎel'+NewLine+
+'FINANCI–ªEL=Financi–ªel'+NewLine+
 'MAPS=Kaarten'+NewLine+
 'MATEN=Maten'+NewLine+
 'STATISTIEKEN=Statistieken'+NewLine+
@@ -1736,7 +1736,7 @@ begin
 'SUBGRADIENT=Subgradient'+NewLine+
 'ACE=Aas'+NewLine+
 'BUSINESS=Zaak'+NewLine+
-'CARIBE SUN=CaraÔbische Zon'+NewLine+
+'CARIBE SUN=Cara–øbische Zon'+NewLine+
 'CLEAR DAY=Heldere Dag'+NewLine+
 'DESERT=Woestijn'+NewLine+
 'FARM=Boerderij'+NewLine+
@@ -1791,8 +1791,8 @@ begin
 'MAP=Kaart'+NewLine+
 'WORLD=Wereld'+NewLine+
 'AFRICA=Afrika'+NewLine+
-'ASIA=AsiÎ'+NewLine+
-'AUSTRALIA=AustraliÎ'+NewLine+
+'ASIA=Asi–ª'+NewLine+
+'AUSTRALIA=Australi–ª'+NewLine+
 'CENTRAL AMERICA=Centraal Amerika'+NewLine+
 'EUROPE=Europa'+NewLine+
 'EUROPE 15=Europa 15'+NewLine+

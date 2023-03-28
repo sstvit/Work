@@ -1,4 +1,4 @@
-unit Tee3DSFormat;
+﻿unit Tee3DSFormat;
 {$I TeeDefs.inc}
 
 interface

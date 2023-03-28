@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.SeriesRegion;
+﻿unit FMXTee.Editor.Tools.SeriesRegion;
 
 interface
 

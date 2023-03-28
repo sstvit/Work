@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Tools.Fibonacci;
+﻿unit FMXTee.Editor.Tools.Fibonacci;
 
 interface
 

@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TCandleSeries (derived from OHLCSeries)    }
 {   TVolumeSeries (derived from TCustomSeries) }
 {   TRSIFunction  (Resistance Strength Index)  }
@@ -9,7 +9,7 @@
 {   Copyright (c) 1995-2021 by Steema Software }
 {                                              }
 {   TDarvasSeries                              }
-{   Copyright (c) 2006-2021 by Narc�s Calvet   }
+{   Copyright (c) 2006-2021 by Narcнs Calvet   }
 {**********************************************}
 unit CandleCh;
 {$I TeeDefs.inc}

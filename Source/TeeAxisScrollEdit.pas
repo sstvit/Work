@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  TAxisScrollTool Editor                     }
 {  Copyright (c) 2006-2021 by Steema Software }
 {        All Rights Reserved                  }

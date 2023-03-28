@@ -1,4 +1,4 @@
-{********************************************}
+ï»¿{********************************************}
 { TeeChart Pro Constants                     }
 { Copyright (c) 1995-2021 by Steema Software }
 {         All Rights Reserved                }
@@ -609,7 +609,7 @@ implementation
 
 Procedure TeeSetConstants;
 begin
-  TeeMsg_Copyright          :={$IFDEF LCL}'(C)'{$ELSE}'©'{$ENDIF}+' 1995-2021 by Steema Software';
+  TeeMsg_Copyright          :={$IFDEF LCL}'(C)'{$ELSE}'Â©'{$ENDIF}+' 1995-2021 by Steema Software';
 
   TeeMsg_Test               :='Test...';
   TeeMsg_LegendFirstValue   :='First Legend Value must be > 0';
@@ -1011,7 +1011,7 @@ begin
   TeeMsg_XAMLFilter           :='XAML files (*.xaml)|*.xaml';
   TeeMsg_SelectTmpFolder      :='Select temporary folder';
   TeeMsg_PathAdobeFlexCompiler:='Select folder with Adobe Flex mxmlc.exe compiler';
-  TeePolarDegreeSymbol        :='°';
+  TeePolarDegreeSymbol        :='Â°';
   TeeMsg_NewChart             :='New Chart';
   TeeMsg_RenameChart          :='Rename Chart';
   TeeMsg_ChartName            :='Chart Name:';

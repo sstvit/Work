@@ -1,4 +1,4 @@
-unit FMXTee.Editor.Panel;
+﻿unit FMXTee.Editor.Panel;
 
 interface
 

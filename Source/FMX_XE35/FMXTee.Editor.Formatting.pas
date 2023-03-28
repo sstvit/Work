@@ -1,4 +1,4 @@
-{*********************************************}
+ï»¿{*********************************************}
 {  TeeChart Charting Library for FireMonkey   }
 {  Copyright (c) 2012-2020 by Steema Software }
 {  All Rights Reserved                        }
@@ -335,14 +335,14 @@ begin
   CBCustom.Items.Add(string('0.0%'));
 
   CBGeo.Items.Clear;
-  CBGeo.Items.Add(string('ddd° mm'' ss".zzz'));
+  CBGeo.Items.Add(string('dddÂ° mm'' ss".zzz'));
   CBGeo.Items.Add('ddd mm'' ss".zzz');
   CBGeo.Items.Add('ddd deg mm'' ss".zzz');
   CBGeo.Items.Add('ddd mm'' ss".zzz');
   CBGeo.Items.Add('ddd mm ss.zzz');
   CBGeo.Items.Add('ddd mm ss');
   CBGeo.Items.Add('ddd mm');
-  CBGeo.Items.Add(string('ddd°'));
+  CBGeo.Items.Add(string('dddÂ°'));
   CBGeo.Items.Add('ddd');
 
 

@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TCustomBoxSeries Editor dialog             }
 {     TBoxSeries                               }
 {     THorizBoxSeries                          }

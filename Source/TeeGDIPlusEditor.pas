@@ -1,4 +1,4 @@
-unit TeeGDIPlusEditor;
+﻿unit TeeGDIPlusEditor;
 {$I TeeDefs.inc}
 
 interface

@@ -1,4 +1,4 @@
-{*********************************************}
+﻿{*********************************************}
 {  THistogramFunction                         }
 {  Copyright (c) 2004-2021 by Steema Software }
 {  Creates a histogram from series            }

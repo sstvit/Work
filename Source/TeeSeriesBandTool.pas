@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   TSeriesBandTool                            }
 {   Copyright (c) 2003-2021 by Steema Software }
 {   Portions Copyright (c) 2015 by             }

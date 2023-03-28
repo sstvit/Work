@@ -1,4 +1,4 @@
-{********************************************}
+﻿{********************************************}
 { TeeChart Text Shape Editor dialog          }
 { Copyright (c) 2012-2021 by Steema Software }
 {         All Rights Reserved                }

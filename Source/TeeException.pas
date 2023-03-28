@@ -1,4 +1,4 @@
-{**********************************************}
+﻿{**********************************************}
 {   Custom Exception dialog                    }
 {   Copyright (c) 2004-2021 by Steema Software }
 {   All Rights Reserved                        }
