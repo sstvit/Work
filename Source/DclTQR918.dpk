@@ -1,4 +1,4 @@
-package DclTQR918;
+﻿package DclTQR918;
 
 {$R *.res}
 {$ALIGN 8}

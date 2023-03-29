@@ -1,4 +1,4 @@
-package TeeLanguage925;
+﻿package TeeLanguage925;
 
 {$R *.res}
 {$ALIGN 8}

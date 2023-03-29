@@ -1,4 +1,4 @@
-package FmxTeeUI922;
+﻿package FmxTeeUI922;
 
 {$R *.res}
 {$ALIGN 8}

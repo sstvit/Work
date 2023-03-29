@@ -1,4 +1,4 @@
-package TeeDB96;
+﻿package TeeDB96;
 
 {$R *.res}
 {$ALIGN 8}

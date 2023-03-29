@@ -1,4 +1,4 @@
-package TeeImage918;
+﻿package TeeImage918;
 
 {$R *.res}
 {$ALIGN 8}

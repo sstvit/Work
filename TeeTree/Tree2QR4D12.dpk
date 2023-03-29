@@ -1,4 +1,4 @@
-package Tree2QR4D12;
+﻿package Tree2QR4D12;
 
 {$R *.res}
 {$ALIGN 8}

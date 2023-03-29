@@ -1,4 +1,4 @@
-package DclTeeStd927;
+﻿package DclTeeStd927;
 
 {$WARN IMPLICIT_IMPORT OFF}
 

@@ -1,4 +1,4 @@
-package TeeUI923;
+﻿package TeeUI923;
 
 {$R *.res}
 {$ALIGN 8}

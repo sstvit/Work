@@ -1,4 +1,4 @@
-package DclTGL97;
+﻿package DclTGL97;
 
 {$R *.res}
 {$ALIGN 8}

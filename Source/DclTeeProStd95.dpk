@@ -1,4 +1,4 @@
-package DclTeeProStd95;
+﻿package DclTeeProStd95;
 
 {$R *.res}
 {$ALIGN ON}

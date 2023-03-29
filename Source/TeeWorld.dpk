@@ -1,4 +1,4 @@
-package TeeWorld;
+﻿package TeeWorld;
 
 {$R *.res}
 {$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}

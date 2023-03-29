@@ -1,4 +1,4 @@
-package TeeWorld94;
+﻿package TeeWorld94;
 
 {$R *.res}
 {$ALIGN ON}

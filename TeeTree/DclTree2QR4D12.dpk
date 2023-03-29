@@ -1,4 +1,4 @@
-package DclTree2QR4D12;
+﻿package DclTree2QR4D12;
 
 {$R *.res}
 {$ALIGN 8}

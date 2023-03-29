@@ -1,4 +1,4 @@
-package TeeQR916;
+﻿package TeeQR916;
 
 {$R *.res}
 {$ALIGN 8}

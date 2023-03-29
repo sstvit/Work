@@ -1,4 +1,4 @@
-package DclTQR95;
+﻿package DclTQR95;
 
 {$R *.RES}
 {$ALIGN ON}

@@ -1,4 +1,4 @@
-package DclTeePro927;
+﻿package DclTeePro927;
 
 {$R *.res}
 {$ALIGN 8}

@@ -1,4 +1,4 @@
-package TeeQR95;
+﻿package TeeQR95;
 
 {$R *.RES}
 {$ALIGN ON}
