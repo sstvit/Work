@@ -29,7 +29,7 @@
 [submodule "Test"]
 	path = Test
 	url = git@git-data.ru:Tests/Test.git
-[submodule "DataBase"]
-	path = DataBase
-	url = git@git-data.ru:Stash/DataBase.git
+[submodule "Database"]
+	path = Database
+	url = git@git-data.ru:Stash/Database.git
 	branch = Develop
