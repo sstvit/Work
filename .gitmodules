@@ -26,10 +26,11 @@
 	path = Tools
 	url = git@git-data.ru:tools/Tools.git
 	branch = master
-[submodule "Test"]
-	path = Test
-	url = git@git-data.ru:Tests/Test.git
 [submodule "Database"]
 	path = Database
 	url = git@git-data.ru:Stash/Database.git
+	branch = Develop
+[submodule "TestsApp"]
+	path = TestsApp
+	url = git@git-data.ru:Tests/TestsApp.git
 	branch = Develop
