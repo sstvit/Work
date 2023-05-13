@@ -43,7 +43,7 @@ begin
   RegisterClasses([TBindDBChartLink]);
 
   try
-    RegisterBindComponents(SDataBindingsCategory_DBLinks,[TBindDBChartLink]);
+//    RegisterBindComponents(SDataBindingsCategory_DBLinks,[TBindDBChartLink]);
   except
     on E:Exception do
     begin
