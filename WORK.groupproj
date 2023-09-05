@@ -6,6 +6,21 @@
         <Projects Include="Masterpiece\Packages\rtl.Demon.dproj">
             <Dependencies/>
         </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Core.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Data.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Persistence.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Extensions.dproj">
+            <Dependencies/>
+        </Projects>
         <Projects Include="Masterpiece\Packages\rtl.Kernel.dproj">
             <Dependencies/>
         </Projects>
@@ -30,10 +45,10 @@
         <Projects Include="Masterpiece\Packages\rtl.Ui.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Masterpiece\Packages\dcl.Design.dproj">
+        <Projects Include="Adv\Packages\rtl.Adv.dproj">
             <Dependencies/>
         </Projects>
-        <Projects Include="Adv\Packages\rtl.Adv.dproj">
+        <Projects Include="Masterpiece\Packages\dcl.Design.dproj">
             <Dependencies/>
         </Projects>
         <Projects Include="Adv\Packages\dcl.Adv.dproj">
@@ -76,6 +91,51 @@
     </Target>
     <Target Name="rtl_Demon:Make">
         <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Base">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj"/>
+    </Target>
+    <Target Name="Spring_Base:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Base:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Core">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Core.dproj"/>
+    </Target>
+    <Target Name="Spring_Core:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Core.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Core:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Core.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Data">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Data.dproj"/>
+    </Target>
+    <Target Name="Spring_Data:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Data.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Data:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Data.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Persistence">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Persistence.dproj"/>
+    </Target>
+    <Target Name="Spring_Persistence:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Persistence.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Persistence:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Persistence.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Extensions">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Extensions.dproj"/>
+    </Target>
+    <Target Name="Spring_Extensions:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Extensions.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Extensions:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Extensions.dproj" Targets="Make"/>
     </Target>
     <Target Name="rtl_Kernel">
         <MSBuild Projects="Masterpiece\Packages\rtl.Kernel.dproj"/>
@@ -149,15 +209,6 @@
     <Target Name="rtl_Ui:Make">
         <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj" Targets="Make"/>
     </Target>
-    <Target Name="dcl_Design">
-        <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj"/>
-    </Target>
-    <Target Name="dcl_Design:Clean">
-        <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj" Targets="Clean"/>
-    </Target>
-    <Target Name="dcl_Design:Make">
-        <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj" Targets="Make"/>
-    </Target>
     <Target Name="rtl_Adv">
         <MSBuild Projects="Adv\Packages\rtl.Adv.dproj"/>
     </Target>
@@ -166,6 +217,15 @@
     </Target>
     <Target Name="rtl_Adv:Make">
         <MSBuild Projects="Adv\Packages\rtl.Adv.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="dcl_Design">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj"/>
+    </Target>
+    <Target Name="dcl_Design:Clean">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="dcl_Design:Make">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj" Targets="Make"/>
     </Target>
     <Target Name="dcl_Adv">
         <MSBuild Projects="Adv\Packages\dcl.Adv.dproj"/>
@@ -240,13 +300,13 @@
         <MSBuild Projects="Retail\Projects\Sklad.dproj" Targets="Make"/>
     </Target>
     <Target Name="Build">
-        <CallTarget Targets="rtl_Demon;rtl_Kernel;rtl_Core;rtl_Leaf;rtl_DataLayer;rtl_Controls;rtl_Domain;vcl_Domain;rtl_Ui;dcl_Design;rtl_Adv;dcl_Adv;rtl_Retail;vcl_Retail;dcl_Demon;dcl_Masterpiece;Queue;Shop;Sklad"/>
+        <CallTarget Targets="rtl_Demon;Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Kernel;rtl_Core;rtl_Leaf;rtl_DataLayer;rtl_Controls;rtl_Domain;vcl_Domain;rtl_Ui;rtl_Adv;dcl_Design;dcl_Adv;rtl_Retail;vcl_Retail;dcl_Demon;dcl_Masterpiece;Queue;Shop;Sklad"/>
     </Target>
     <Target Name="Clean">
-        <CallTarget Targets="rtl_Demon:Clean;rtl_Kernel:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_DataLayer:Clean;rtl_Controls:Clean;rtl_Domain:Clean;vcl_Domain:Clean;rtl_Ui:Clean;dcl_Design:Clean;rtl_Adv:Clean;dcl_Adv:Clean;rtl_Retail:Clean;vcl_Retail:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;Queue:Clean;Shop:Clean;Sklad:Clean"/>
+        <CallTarget Targets="rtl_Demon:Clean;Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Kernel:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_DataLayer:Clean;rtl_Controls:Clean;rtl_Domain:Clean;vcl_Domain:Clean;rtl_Ui:Clean;rtl_Adv:Clean;dcl_Design:Clean;dcl_Adv:Clean;rtl_Retail:Clean;vcl_Retail:Clean;dcl_Demon:Clean;dcl_Masterpiece:Clean;Queue:Clean;Shop:Clean;Sklad:Clean"/>
     </Target>
     <Target Name="Make">
-        <CallTarget Targets="rtl_Demon:Make;rtl_Kernel:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_DataLayer:Make;rtl_Controls:Make;rtl_Domain:Make;vcl_Domain:Make;rtl_Ui:Make;dcl_Design:Make;rtl_Adv:Make;dcl_Adv:Make;rtl_Retail:Make;vcl_Retail:Make;dcl_Demon:Make;dcl_Masterpiece:Make;Queue:Make;Shop:Make;Sklad:Make"/>
+        <CallTarget Targets="rtl_Demon:Make;Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Kernel:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_DataLayer:Make;rtl_Controls:Make;rtl_Domain:Make;vcl_Domain:Make;rtl_Ui:Make;rtl_Adv:Make;dcl_Design:Make;dcl_Adv:Make;rtl_Retail:Make;vcl_Retail:Make;dcl_Demon:Make;dcl_Masterpiece:Make;Queue:Make;Shop:Make;Sklad:Make"/>
     </Target>
     <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
 </Project>
