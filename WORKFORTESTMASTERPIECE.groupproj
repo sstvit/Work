@@ -1,0 +1,288 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{4C209682-5EE6-4924-AF89-0D517C0D2A6E}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Masterpiece\Packages\dcl.Demon.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\dcl.Masterpiece.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\rtl.Demon.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Core.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Data.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Persistence.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ThirdParty\Spring4d\Packages\Delphi11\Spring.Extensions.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\rtl.Kernel.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\rtl.Core.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\rtl.Leaf.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\rtl.DataLayer.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\rtl.Controls.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Domain\Packages\rtl.Domain.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Domain\Packages\vcl.Domain.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\rtl.Ui.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\dcl.Supports.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Masterpiece\Packages\dcl.Design.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Adv\Packages\rtl.Adv.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Adv\Packages\dcl.Adv.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Retail\Packages\rtl.Retail.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Retail\Packages\vcl.Retail.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="dcl_Demon">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Demon.dproj"/>
+    </Target>
+    <Target Name="dcl_Demon:Clean">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Demon.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="dcl_Demon:Make">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Demon.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="dcl_Masterpiece">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Masterpiece.dproj"/>
+    </Target>
+    <Target Name="dcl_Masterpiece:Clean">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Masterpiece.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="dcl_Masterpiece:Make">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Masterpiece.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Demon">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj"/>
+    </Target>
+    <Target Name="rtl_Demon:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Demon:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Demon.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Base">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj"/>
+    </Target>
+    <Target Name="Spring_Base:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Base:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Base.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Core">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Core.dproj"/>
+    </Target>
+    <Target Name="Spring_Core:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Core.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Core:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Core.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Data">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Data.dproj"/>
+    </Target>
+    <Target Name="Spring_Data:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Data.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Data:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Data.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Persistence">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Persistence.dproj"/>
+    </Target>
+    <Target Name="Spring_Persistence:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Persistence.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Persistence:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Persistence.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Spring_Extensions">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Extensions.dproj"/>
+    </Target>
+    <Target Name="Spring_Extensions:Clean">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Extensions.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Spring_Extensions:Make">
+        <MSBuild Projects="ThirdParty\Spring4d\Packages\Delphi11\Spring.Extensions.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Kernel">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Kernel.dproj"/>
+    </Target>
+    <Target Name="rtl_Kernel:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Kernel.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Kernel:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Kernel.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Core">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Core.dproj"/>
+    </Target>
+    <Target Name="rtl_Core:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Core.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Core:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Core.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Leaf">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Leaf.dproj"/>
+    </Target>
+    <Target Name="rtl_Leaf:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Leaf.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Leaf:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Leaf.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_DataLayer">
+        <MSBuild Projects="Masterpiece\Packages\rtl.DataLayer.dproj"/>
+    </Target>
+    <Target Name="rtl_DataLayer:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.DataLayer.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_DataLayer:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.DataLayer.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Controls">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Controls.dproj"/>
+    </Target>
+    <Target Name="rtl_Controls:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Controls.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Controls:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Controls.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Domain">
+        <MSBuild Projects="Domain\Packages\rtl.Domain.dproj"/>
+    </Target>
+    <Target Name="rtl_Domain:Clean">
+        <MSBuild Projects="Domain\Packages\rtl.Domain.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Domain:Make">
+        <MSBuild Projects="Domain\Packages\rtl.Domain.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="vcl_Domain">
+        <MSBuild Projects="Domain\Packages\vcl.Domain.dproj"/>
+    </Target>
+    <Target Name="vcl_Domain:Clean">
+        <MSBuild Projects="Domain\Packages\vcl.Domain.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="vcl_Domain:Make">
+        <MSBuild Projects="Domain\Packages\vcl.Domain.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Ui">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj"/>
+    </Target>
+    <Target Name="rtl_Ui:Clean">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Ui:Make">
+        <MSBuild Projects="Masterpiece\Packages\rtl.Ui.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="dcl_Supports">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Supports.dproj"/>
+    </Target>
+    <Target Name="dcl_Supports:Clean">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Supports.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="dcl_Supports:Make">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Supports.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="dcl_Design">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj"/>
+    </Target>
+    <Target Name="dcl_Design:Clean">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="dcl_Design:Make">
+        <MSBuild Projects="Masterpiece\Packages\dcl.Design.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Adv">
+        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj"/>
+    </Target>
+    <Target Name="rtl_Adv:Clean">
+        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Adv:Make">
+        <MSBuild Projects="Adv\Packages\rtl.Adv.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="dcl_Adv">
+        <MSBuild Projects="Adv\Packages\dcl.Adv.dproj"/>
+    </Target>
+    <Target Name="dcl_Adv:Clean">
+        <MSBuild Projects="Adv\Packages\dcl.Adv.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="dcl_Adv:Make">
+        <MSBuild Projects="Adv\Packages\dcl.Adv.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="rtl_Retail">
+        <MSBuild Projects="Retail\Packages\rtl.Retail.dproj"/>
+    </Target>
+    <Target Name="rtl_Retail:Clean">
+        <MSBuild Projects="Retail\Packages\rtl.Retail.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="rtl_Retail:Make">
+        <MSBuild Projects="Retail\Packages\rtl.Retail.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="vcl_Retail">
+        <MSBuild Projects="Retail\Packages\vcl.Retail.dproj"/>
+    </Target>
+    <Target Name="vcl_Retail:Clean">
+        <MSBuild Projects="Retail\Packages\vcl.Retail.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="vcl_Retail:Make">
+        <MSBuild Projects="Retail\Packages\vcl.Retail.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="dcl_Demon;dcl_Masterpiece;rtl_Demon;Spring_Base;Spring_Core;Spring_Data;Spring_Persistence;Spring_Extensions;rtl_Kernel;rtl_Core;rtl_Leaf;rtl_DataLayer;rtl_Controls;rtl_Domain;vcl_Domain;rtl_Ui;dcl_Supports;dcl_Design;rtl_Adv;dcl_Adv;rtl_Retail;vcl_Retail"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="dcl_Demon:Clean;dcl_Masterpiece:Clean;rtl_Demon:Clean;Spring_Base:Clean;Spring_Core:Clean;Spring_Data:Clean;Spring_Persistence:Clean;Spring_Extensions:Clean;rtl_Kernel:Clean;rtl_Core:Clean;rtl_Leaf:Clean;rtl_DataLayer:Clean;rtl_Controls:Clean;rtl_Domain:Clean;vcl_Domain:Clean;rtl_Ui:Clean;dcl_Supports:Clean;dcl_Design:Clean;rtl_Adv:Clean;dcl_Adv:Clean;rtl_Retail:Clean;vcl_Retail:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="dcl_Demon:Make;dcl_Masterpiece:Make;rtl_Demon:Make;Spring_Base:Make;Spring_Core:Make;Spring_Data:Make;Spring_Persistence:Make;Spring_Extensions:Make;rtl_Kernel:Make;rtl_Core:Make;rtl_Leaf:Make;rtl_DataLayer:Make;rtl_Controls:Make;rtl_Domain:Make;vcl_Domain:Make;rtl_Ui:Make;dcl_Supports:Make;dcl_Design:Make;rtl_Adv:Make;dcl_Adv:Make;rtl_Retail:Make;vcl_Retail:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>
