@@ -34,3 +34,7 @@
 	path = TestsApp
 	url = git@git-data.ru:Tests/TestsApp.git
 	branch = Develop
+[submodule "ProjectGroups"]
+	path = ProjectGroups
+	url = git@git-data.ru:Stash/ProjectGroups.git
+	branch = Develop
