@@ -403,7 +403,7 @@ begin
   IGallery.IRemoving:=True;
   try
     for t:=0 to Count-1 do
-        Items[t].{$IFDEF D18}DisposeOf{$ELSE}Free{$ENDIF};
+        Items[t].Free;
 
     {$IFDEF D18}
     Clear;

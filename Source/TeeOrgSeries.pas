@@ -704,11 +704,7 @@ begin
   inherited;
 
   if FNodes.Count>ValueIndex then
-     {$IFDEF D18}
-     FNodes[ValueIndex].DisposeOf;
-     {$ELSE}
-     FNodes[ValueIndex].Free;
-     {$ENDIF}
+    FNodes[ValueIndex].Free;
 
   with NotMandatoryValueList do
   for tmp:=0 to Count-1 do

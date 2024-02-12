@@ -1782,14 +1782,8 @@ end;
 
 Destructor TADXFunction.Destroy;
 begin
-  {$IFDEF D18}
-  IDMDown.DisposeOf;
-  IDMUp.DisposeOf;
-  {$ELSE}
   IDMDown.Free;
   IDMUp.Free;
-  {$ENDIF}
-
   inherited;
 end;
 

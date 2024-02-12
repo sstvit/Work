@@ -1312,7 +1312,7 @@ begin
     if Count > 0 then
       for t:=Count-1 downto 0 do
       Begin
-          THighLowPolygon(self[t]).{$IFDEF D18}DisposeOf{$ELSE}Free{$ENDIF};
+          THighLowPolygon(self[t]).Free;
           //THighLowPolygon(self[t]).DisposeOf;
           self.Remove(self[t]);
       End;

@@ -1689,7 +1689,7 @@ procedure TSeriesPointerItems.Delete(Index:Integer);
 begin
   if Count>Index then
   begin
-    TSeriesPointer(IList[Index]).{$IFDEF D18}DisposeOf{$ELSE}Free{$ENDIF};
+    TSeriesPointer(IList[Index]).Free;
     IList.Delete(Index);
   end;
 end;
@@ -1722,7 +1722,7 @@ begin
   if Assigned(IList) then
   begin
     for t:=0 to IList.Count-1 do
-        TSeriesPointer(IList[t]).{$IFDEF D18}DisposeOf{$ELSE}Free{$ENDIF};
+        TSeriesPointer(IList[t]).Free;
 
     FreeAndNil(IList);
   end;
@@ -1741,7 +1741,7 @@ end;
 procedure TSeriesPointerItems.InternalPut(Index:Integer; const Value:TSeriesPointer);
 begin
   if Assigned(IList[Index]) then
-     TSeriesPointer(IList[Index]).{$IFDEF D18}DisposeOf{$ELSE}Free{$ENDIF};
+     TSeriesPointer(IList[Index]).Free;
 
   IList[Index]:=Value;
 end;

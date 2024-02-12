@@ -2582,11 +2582,7 @@ procedure TTeePolygonList.Delete(Start, Quantity: Integer);
 var t: Integer;
 begin
   for t:=1 to Quantity do
-      {$IFDEF D18}
-      Items[Start].DisposeOf;
-      {$ELSE}
-      Items[Start].Free;
-      {$ENDIF}
+    Items[Start].Free;
 end;
 
 function TTeePolygonList.Get(Index: Integer): TTeePolygon;
@@ -3206,12 +3202,7 @@ begin
     tmp:=Shapes[ValueIndex];
 
     tmp.ParentSeries:=nil; // Avoid tmp.Destroy to re-delete !
-
-    {$IFDEF D18}
-    tmp.DisposeOf;
-    {$ELSE}
     tmp.Free;
-    {$ENDIF}
   end;
 end;
 

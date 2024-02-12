@@ -2605,12 +2605,7 @@ end;
 
 Destructor TRVIFunction.Destroy;
 begin
-  {$IFDEF D18}
-  ISignal.DataSource.DisposeOf;
-  {$ELSE}
   ISignal.DataSource.Free;
-  {$ENDIF}
-
   ISignal.Free;
   inherited;
 end;
@@ -2960,14 +2955,8 @@ end;
 
 Destructor TAlligatorFunction.Destroy;
 begin
-  {$IFDEF D18}
-  Teeth.DisposeOf;
-  Lips.DisposeOf;
-  {$ELSE}
   Teeth.Free;
   Lips.Free;
-  {$ENDIF}
-
   inherited;
 end;
 

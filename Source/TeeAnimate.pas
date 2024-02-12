@@ -1204,7 +1204,7 @@ begin
       // Used by TMaker.TBlocks, should be replaced with an internal OnStop
       // to destroy the Animate there, instead of free it here.
       if FreeOnStop then
-         {$IFDEF D18}DisposeOf{$ELSE}Free{$ENDIF}
+         Free
     end;
   end;
 end;
@@ -1450,7 +1450,7 @@ begin
 
       if not Animation[t].IDontFree then
       begin
-         Animation[t].{$IFDEF D18}DisposeOf{$ELSE}Free{$ENDIF};
+         Animation[t].Free;
 
          {$IFNDEF D18}
          inherited Items[t]:=nil;

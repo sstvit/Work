@@ -382,12 +382,7 @@ end;
 
 Destructor TTeePreviewPanel.Destroy;
 begin
-  {$IFDEF D18}
-  Margins.DisposeOf;
-  {$ELSE}
   Margins.Free;
-  {$ENDIF}
-
   FPaperShadow.Free;
   FreeAndNil(FPanels);
   inherited;
