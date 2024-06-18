@@ -71,6 +71,37 @@
 {$DEFINE TEENOASM}   // No ASM (Inline Assembler) in Android
 {$ENDIF}
 
+{$IFDEF VER360}  // RAD Studio 12
+                 // Win 32bit / Win 64bit / OSX 64bit / OSX 64bit ARM / iOS 64 FMX / Android & C++ / Linux 64bit
+  {$DEFINE D3}
+  {$DEFINE D4}
+  {$DEFINE D5}
+  {$DEFINE D6}
+  {$DEFINE D7}
+  {$DEFINE D8}
+  {$DEFINE D9}
+  {$DEFINE D10}
+  {$DEFINE D105}
+  {$DEFINE D11}
+  {$DEFINE D12}
+  {$DEFINE D14}
+  {$DEFINE D15}
+  {$DEFINE D16}
+  {$DEFINE D17}
+  {$DEFINE D18}
+  {$DEFINE D19}
+  {$DEFINE D20}
+  {$DEFINE D21}
+  {$DEFINE D22}
+  {$DEFINE D23}
+  {$DEFINE D24}
+  {$DEFINE D25}
+  {$DEFINE D26}
+  {$DEFINE D27}
+  {$DEFINE D28}
+  {$DEFINE D29}
+{$ENDIF}
+
 {$IFDEF VER350}  // RAD Studio XE v14.0 (11) Alexandria (Olympus) 2021 (v 22.0)
                  // Win 32bit / Win 64bit / OSX 64bit / OSX 64bit ARM / iOS 64 FMX / Android & C++ / Linux 64bit
   {$DEFINE D3}

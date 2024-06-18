@@ -99,6 +99,7 @@
   {$DEFINE D26}
   {$DEFINE D27}
   {$DEFINE D28}
+  {$DEFINE D29}
 {$ENDIF}
 
 {$IFDEF VER350}  // RAD Studio XE v14.0 (11) Alexandria (Olympus) 2021 (v 22.0)
