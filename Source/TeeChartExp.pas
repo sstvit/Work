@@ -49,7 +49,11 @@ type
     function GetAuthor: string;
     function GetComment: string;
     function GetPage: string;
+  {$IF (CompilerVersion > 36) or Declared(RTLVersion122)}
+    function GetGlyph: THandle;
+  {$ELSE}
     function GetGlyph: Cardinal;
+  {$ENDIF}
 
     {$IFDEF D9}
     function GetGalleryCategory: IOTAGalleryCategory;
@@ -637,7 +641,11 @@ begin
 end;
 
 {$IFDEF D7} // Delphi 5
+{$IF (CompilerVersion > 36) or Declared(RTLVersion122)}
+function TTeeChartWizard.GetGlyph: THandle;
+{$ELSE}
 function TTeeChartWizard.GetGlyph: Cardinal;
+{$ENDIF}
 {$ELSE}
 function TTeeChartWizard.GetGlyph: HICON;
 {$ENDIF}

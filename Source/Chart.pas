@@ -414,7 +414,7 @@ type
     ILegend : TCustomChartLegend;
 
     Procedure ClearItems;
-    function GetItem(Index:Integer):TLegendItem;
+    function GetItem(Index:NativeInt):TLegendItem;
     procedure SetCustom(const Value: Boolean);
     procedure SetCustomPosition(const Value: Boolean);
   public
@@ -428,7 +428,7 @@ type
 
     property Custom:Boolean read FCustom write SetCustom;
     property CustomPosition:Boolean read FCustomPosition write SetCustomPosition;
-    property Items[Index:Integer]:TLegendItem read GetItem; default;
+    property Items[Index:NativeInt]:TLegendItem read GetItem; default;
   end;
 
   TLegendJustify=(ljAutomatic, ljYes, ljNo);
@@ -1443,9 +1443,9 @@ type
   TTeeToolTypes=class(TList{$IFDEF TEELISTMETA}<TTeeCustomToolClass>{$ENDIF}) // QC115377
   {$IFNDEF TEELISTMETA}
   private
-    Function Get(Index:Integer):TTeeCustomToolClass;
+    Function Get(Index:NativeInt):TTeeCustomToolClass;
   public
-    property Items[Index:Integer]:TTeeCustomToolClass read Get; default;
+    property Items[Index:NativeInt]:TTeeCustomToolClass read Get; default;
   end
   {$ENDIF};
 
@@ -5479,7 +5479,7 @@ begin
 end;
 {$ENDIF}
 
-function TLegendItems.GetItem(Index:Integer):TLegendItem;
+function TLegendItems.GetItem(Index:NativeInt):TLegendItem;
 begin
   while Index>(Count-1) do Add(nil);
 
@@ -8118,7 +8118,7 @@ end;
 { TTeeToolTypes }
 
 {$IFNDEF TEELISTMETA}
-function TTeeToolTypes.Get(Index: Integer): TTeeCustomToolClass;
+function TTeeToolTypes.Get(Index: NativeInt): TTeeCustomToolClass;
 begin
   result:=TTeeCustomToolClass({$IFOPT R-}List{$ELSE}inherited Items{$ENDIF}[Index]);
 end;

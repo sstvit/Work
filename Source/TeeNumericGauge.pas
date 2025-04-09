@@ -80,8 +80,8 @@ type
   private
     {$IFDEF AUTOREFCOUNT}[weak]{$ENDIF}FGauge : TNumericGauge;
 
-    function Get(Index: Integer): TNumericMarker;
-    procedure Put(Index: Integer; const Value: TNumericMarker);
+    function Get(Index: NativeInt): TNumericMarker;
+    procedure Put(Index: NativeInt; const Value: TNumericMarker);
     procedure SetParentChart(const Value:TCustomTeePanel);
   public
     function Add(const AText:String):TNumericMarker; overload;
@@ -90,7 +90,7 @@ type
     procedure Assign(Source:TNumericMarkers); overload;
 
     property Gauge:TNumericGauge read FGauge;
-    property Items[Index:Integer]:TNumericMarker read Get write Put; default;
+    property Items[Index:NativeInt]:TNumericMarker read Get write Put; default;
   end;
 
   TCustomGauge=class(TChartSeries)
@@ -809,12 +809,12 @@ begin
       Add('').Assign(Source[t]);
 end;
 
-function TNumericMarkers.Get(Index: Integer): TNumericMarker;
+function TNumericMarkers.Get(Index: NativeInt): TNumericMarker;
 begin
   result:=TNumericMarker(inherited {$IFDEF D18}Items[Index]{$ELSE}Get(Index){$ENDIF});
 end;
 
-procedure TNumericMarkers.Put(Index: Integer; const Value: TNumericMarker);
+procedure TNumericMarkers.Put(Index: NativeInt; const Value: TNumericMarker);
 begin
   Items[Index]:=Value;
 end;

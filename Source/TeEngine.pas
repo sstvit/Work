@@ -1611,12 +1611,12 @@ type
 
   TChartAnimations=class(TChartTools)
   private
-    Function Get(Index:Integer):TTeeCustomAnimation;
+    Function Get(Index:NativeInt):TTeeCustomAnimation;
   public
     function Add(const Value:TTeeCustomAnimation):TTeeCustomAnimation; overload;
     function AddClass(const Value:TTeeCustomAnimationClass):TTeeCustomAnimation; overload;
 
-    property Items[Index:Integer]:TTeeCustomAnimation read Get; default;
+    property Items[Index:NativeInt]:TTeeCustomAnimation read Get; default;
   end;
 
   // Base object for tools that have a Series property
@@ -16227,7 +16227,7 @@ begin
 end;
 
 { TChartAnimations }
-function TChartAnimations.Get(Index: Integer): TTeeCustomAnimation;
+function TChartAnimations.Get(Index: NativeInt): TTeeCustomAnimation;
 begin
   result:=TTeeCustomAnimation({$IFOPT R-}List{$ELSE}inherited Items{$ENDIF}[Index]);
 end;
