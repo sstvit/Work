@@ -8,7 +8,8 @@ unit TeEngine;
 
 interface
 
-uses {$IFDEF LCL}
+uses TeeChart.Types,
+     {$IFDEF LCL}
      LCLIntf, LMessages, LCLType,
      {$ENDIF}
 
@@ -1611,12 +1612,12 @@ type
 
   TChartAnimations=class(TChartTools)
   private
-    Function Get(Index:NativeInt):TTeeCustomAnimation;
+    Function Get(Index:TListIndex):TTeeCustomAnimation;
   public
     function Add(const Value:TTeeCustomAnimation):TTeeCustomAnimation; overload;
     function AddClass(const Value:TTeeCustomAnimationClass):TTeeCustomAnimation; overload;
 
-    property Items[Index:NativeInt]:TTeeCustomAnimation read Get; default;
+    property Items[Index:TListIndex]:TTeeCustomAnimation read Get; default;
   end;
 
   // Base object for tools that have a Series property
@@ -16227,7 +16228,7 @@ begin
 end;
 
 { TChartAnimations }
-function TChartAnimations.Get(Index: NativeInt): TTeeCustomAnimation;
+function TChartAnimations.Get(Index: TListIndex): TTeeCustomAnimation;
 begin
   result:=TTeeCustomAnimation({$IFOPT R-}List{$ELSE}inherited Items{$ENDIF}[Index]);
 end;

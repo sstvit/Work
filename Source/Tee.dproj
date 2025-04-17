@@ -173,6 +173,7 @@
         <DCCReference Include="TeeException.pas">
             <Form>TeeExceptionForm</Form>
         </DCCReference>
+        <DCCReference Include="TeeChart.Types.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>
