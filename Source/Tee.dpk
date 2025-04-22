@@ -53,6 +53,7 @@ contains
   TeeAbout in 'TeeAbout.pas' {TeeAboutForm},
   TeeSpline in 'TeeSpline.pas',
   TeeGDIPlus in 'TeeGDIPlus.pas',
-  TeeException in 'TeeException.pas' {TeeExceptionForm};
+  TeeException in 'TeeException.pas' {TeeExceptionForm},
+  TeeChart.Types in 'TeeChart.Types.pas';
 
 end.

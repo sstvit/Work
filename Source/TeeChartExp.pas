@@ -12,6 +12,7 @@ unit TeeChartExp;
 interface
 
 uses
+     TeeChart.Types,
      {$IFNDEF LINUX}
      Windows,
      {$ENDIF}
@@ -49,7 +50,7 @@ type
     function GetAuthor: string;
     function GetComment: string;
     function GetPage: string;
-    function GetGlyph: Cardinal;
+    function GetGlyph: TGlyphHandle;
 
     {$IFDEF D9}
     function GetGalleryCategory: IOTAGalleryCategory;
@@ -637,7 +638,7 @@ begin
 end;
 
 {$IFDEF D7} // Delphi 5
-function TTeeChartWizard.GetGlyph: Cardinal;
+function TTeeChartWizard.GetGlyph: TGlyphHandle;
 {$ELSE}
 function TTeeChartWizard.GetGlyph: HICON;
 {$ENDIF}

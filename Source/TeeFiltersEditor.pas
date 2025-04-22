@@ -9,7 +9,8 @@ unit TeeFiltersEditor;
 
 interface
 
-uses {$IFNDEF LINUX}
+uses TeeChart.Types,
+     {$IFNDEF LINUX}
      Windows, Messages,
      {$ENDIF}
      SysUtils, Classes,
@@ -36,10 +37,10 @@ type
 
   TFormItems=class(TList)
   private
-    function Get(Index:Integer):TFormItem;
+    function Get(Index:TListIndex):TFormItem;
   public
     Procedure Clear; override;
-    property Items[Index:Integer]:TFormItem read Get; default;
+    property Items[Index:TListIndex]:TFormItem read Get; default;
   end;
 
   TFormCreator=class(TComponent,IFormCreator)
@@ -820,7 +821,7 @@ begin
   inherited;
 end;
 
-function TFormItems.Get(Index: Integer): TFormItem;
+function TFormItems.Get(Index: TListIndex): TFormItem;
 begin
   result:=TFormItem({$IFOPT R-}List{$ELSE}inherited Items{$ENDIF}[Index]);
 end;

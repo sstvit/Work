@@ -8,6 +8,7 @@ unit TeeNumericGauge;
 interface
 
 uses
+  TeeChart.Types,
   {$IFNDEF LINUX}
   {$IFNDEF FMX}
   Windows, Messages,
@@ -80,8 +81,8 @@ type
   private
     {$IFDEF AUTOREFCOUNT}[weak]{$ENDIF}FGauge : TNumericGauge;
 
-    function Get(Index: Integer): TNumericMarker;
-    procedure Put(Index: Integer; const Value: TNumericMarker);
+    function Get(Index: TListIndex): TNumericMarker;
+    procedure Put(Index: TListIndex; const Value: TNumericMarker);
     procedure SetParentChart(const Value:TCustomTeePanel);
   public
     function Add(const AText:String):TNumericMarker; overload;
@@ -90,7 +91,7 @@ type
     procedure Assign(Source:TNumericMarkers); overload;
 
     property Gauge:TNumericGauge read FGauge;
-    property Items[Index:Integer]:TNumericMarker read Get write Put; default;
+    property Items[Index:TListIndex]:TNumericMarker read Get write Put; default;
   end;
 
   TCustomGauge=class(TChartSeries)
@@ -809,12 +810,12 @@ begin
       Add('').Assign(Source[t]);
 end;
 
-function TNumericMarkers.Get(Index: Integer): TNumericMarker;
+function TNumericMarkers.Get(Index: TListIndex): TNumericMarker;
 begin
   result:=TNumericMarker(inherited {$IFDEF D18}Items[Index]{$ELSE}Get(Index){$ENDIF});
 end;
 
-procedure TNumericMarkers.Put(Index: Integer; const Value: TNumericMarker);
+procedure TNumericMarkers.Put(Index: TListIndex; const Value: TNumericMarker);
 begin
   Items[Index]:=Value;
 end;
