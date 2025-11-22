@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<PersonalityInfo>
+		<Option>
+			<Option Name="Personality" Type="String">Default.Personality</Option>
+			<Option Name="ProjectType" Type="String"></Option>
+			<Option Name="Version" Type="String">1.0</Option>
+			<Option Name="GUID" Type="String">{E3F6DAA0-D557-4BF7-8EBE-BEA0262056A7}</Option>
+		</Option>
+	</PersonalityInfo>
+	<Default.Personality>  <Projects>
+      <Projects Name="Tee99.bpl">Tee99.bdsproj</Projects>
+      <Projects Name="TeeUI99.bpl">TeeUI99.bdsproj</Projects>
+      <Projects Name="TeeDB99.bpl">TeeDB99.bdsproj</Projects>
+      <Projects Name="TeePro99.bpl">TeePro99.bdsproj</Projects>
+      <Projects Name="TeeLanguage99.bpl">TeeLanguage99.bdsproj</Projects>
+      <Projects Name="TeeGL99.bpl">TeeGL99.bdsproj</Projects>
+      <Projects Name="TeeImage99.bpl">TeeImage99.bdsproj</Projects>
+      <Projects Name="DclTeePro99.bpl">DclTeePro99.bdsproj</Projects>
+      <Projects Name="TeeMaker19.bpl">..\Demos9\TeeMaker\TeeMaker19.bdsproj</Projects>
+      <Projects Name="DclTeeMaker19.bpl">..\Demos9\TeeMaker\DclTeeMaker19.bdsproj</Projects>
+      <Projects Name="Targets">Tee99.bpl TeeUI99.bpl TeeDB99.bpl TeePro99.bpl TeeLanguage99.bpl TeeGL99.bpl TeeImage99.bpl DclTeePro99.bpl TeeMaker19.bpl DclTeeMaker19.bpl</Projects>
+    </Projects>
+    <Dependencies/>
+  </Default.Personality>
+</BorlandProject>

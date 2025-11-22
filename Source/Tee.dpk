@@ -1,0 +1,59 @@
+﻿package Tee;
+
+{$R *.res}
+{$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS ON}
+{$RANGECHECKS ON}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES ON}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42300000}
+{$DEFINE DEBUG}
+{$ENDIF IMPLICITBUILDING}
+{$DESCRIPTION 'TeeChart 2021 Components'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl,
+  vclimg;
+
+contains
+  TeeConst in 'TeeConst.pas',
+  TeeHtml in 'TeeHtml.pas',
+  TeCanvas in 'TeCanvas.pas',
+  TeeFilters in 'TeeFilters.pas',
+  TeeProcs in 'TeeProcs.pas',
+  TeEngine in 'TeEngine.pas',
+  Chart in 'Chart.pas',
+  TeeFunci in 'TeeFunci.pas',
+  Series in 'Series.pas',
+  TeeShape in 'TeeShape.pas',
+  GanttCh in 'GanttCh.pas',
+  BubbleCh in 'BubbleCh.pas',
+  ArrowCha in 'ArrowCha.pas',
+  TeeStore in 'TeeStore.pas',
+  TeeDraw3D in 'TeeDraw3D.pas',
+  TeeAbout in 'TeeAbout.pas' {TeeAboutForm},
+  TeeSpline in 'TeeSpline.pas',
+  TeeGDIPlus in 'TeeGDIPlus.pas',
+  TeeException in 'TeeException.pas' {TeeExceptionForm},
+  TeeChart.Types in 'TeeChart.Types.pas';
+
+end.

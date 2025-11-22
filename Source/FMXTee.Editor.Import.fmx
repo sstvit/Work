@@ -1,0 +1,215 @@
+object ImportEditor: TImportEditor
+  Left = 0
+  Top = 0
+  Caption = 'TeeChart Import'
+  ClientHeight = 381
+  ClientWidth = 419
+  Visible = False
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnActivate = FormActivate
+  OnResize = FormResize
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 419.000000000000000000
+    Height = 331.000000000000000000
+    TabOrder = 0
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    OnChange = TabControl1Change
+    object TabOrigin: TTabItem
+      Width = 50.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 0
+      Index = 0
+      Text = 'Origin'
+      WordWrap = False
+      object GroupBox1: TGroupBox
+        Position.Point = '(24,24)'
+        Width = 329.000000000000000000
+        Height = 233.000000000000000000
+        TabOrder = 0
+        Text = 'Where is the data?'
+        object RGFile: TRadioButton
+          Position.Point = '(24,40)'
+          Width = 265.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 0
+          IsChecked = True
+          Text = 'File'
+          OnChange = RGFileChange
+        end
+        object RGWeb: TRadioButton
+          Position.Point = '(24,75)'
+          Width = 265.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 1
+          Text = 'Web URL'
+          OnChange = RGFileChange
+        end
+        object RGComponent: TRadioButton
+          Position.Point = '(24,112)'
+          Width = 265.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 2
+          Text = 'Component'
+          OnChange = RGFileChange
+        end
+      end
+    end
+    object TabOptions: TTabItem
+      Position.Point = '(50,0)'
+      Width = 58.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 1
+      Index = 1
+      Text = 'Options'
+      WordWrap = False
+      object LFile: TLabel
+        Position.Point = '(24,16)'
+        Width = 120.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 0
+        Text = 'File:'
+      end
+      object CBFile: TComboEdit
+        Position.Point = '(24,35)'
+        Width = 345.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 1
+        KeyboardType = vktDefault
+        OnChange = CBFileChange
+        ItemHeight = 19.000000000000000000
+        ItemIndex = -1
+        ListBoxResource = 'combolistboxstyle'
+      end
+      object LURL: TLabel
+        Position.Point = '(24,72)'
+        Width = 120.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 2
+        Text = 'Web URL:'
+      end
+      object CBURL: TComboEdit
+        Position.Point = '(24,91)'
+        Width = 345.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 3
+        KeyboardType = vktDefault
+        OnChange = CBURLChange
+        ItemHeight = 19.000000000000000000
+        ItemIndex = -1
+        ListBoxResource = 'combolistboxstyle'
+      end
+      object LComponent: TLabel
+        Position.Point = '(24,128)'
+        Width = 169.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 4
+        Text = 'Component:'
+      end
+      object Tree: TTreeView
+        Position.Point = '(24,149)'
+        Width = 345.000000000000000000
+        Height = 129.000000000000000000
+        TabOrder = 5
+        OnChange = TreeChange
+      end
+      object ChooseFile: TSpeedButton
+        Position.Point = '(372,35)'
+        Width = 25.000000000000000000
+        Height = 22.000000000000000000
+        OnClick = ChooseFileClick
+        TabOrder = 6
+        Text = '...'
+      end
+    end
+    object TabPreview: TTabItem
+      Position.Point = '(108,0)'
+      Width = 57.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 2
+      Index = 2
+      Text = 'Preview'
+      WordWrap = False
+      object PreviewChart: TChart
+        Align = alClient
+        Width = 419.000000000000000000
+        Height = 308.000000000000000000
+        Foot.Font.Family = 'Segoe UI'
+        Legend.Font.Family = 'Segoe UI'
+        Legend.Title.Font.Family = 'Segoe UI'
+        SubFoot.Font.Family = 'Segoe UI'
+        SubTitle.Font.Family = 'Segoe UI'
+        Title.Font.Family = 'Segoe UI'
+        Title.Text.Strings = (
+          'TChart')
+        BottomAxis.LabelsFormat.Font.Family = 'Segoe UI'
+        BottomAxis.Shape.Font.Family = 'Segoe UI'
+        BottomAxis.Title.Font.Family = 'Segoe UI'
+        DepthAxis.LabelsFormat.Font.Family = 'Segoe UI'
+        DepthAxis.Shape.Font.Family = 'Segoe UI'
+        DepthAxis.Title.Font.Family = 'Segoe UI'
+        DepthTopAxis.LabelsFormat.Font.Family = 'Segoe UI'
+        DepthTopAxis.Shape.Font.Family = 'Segoe UI'
+        DepthTopAxis.Title.Font.Family = 'Segoe UI'
+        LeftAxis.LabelsFormat.Font.Family = 'Segoe UI'
+        LeftAxis.Shape.Font.Family = 'Segoe UI'
+        LeftAxis.Title.Font.Family = 'Segoe UI'
+        RightAxis.LabelsFormat.Font.Family = 'Segoe UI'
+        RightAxis.Shape.Font.Family = 'Segoe UI'
+        RightAxis.Title.Font.Family = 'Segoe UI'
+        TopAxis.LabelsFormat.Font.Family = 'Segoe UI'
+        TopAxis.Shape.Font.Family = 'Segoe UI'
+        TopAxis.Title.Font.Family = 'Segoe UI'
+        View3D = False
+        Zoom.Brush.Kind = bkNone
+        Zoom.Pen.Fill.Color = claSilver
+        Color = claWhite
+        TabOrder = 0
+      end
+    end
+  end
+  object PanelButtons: TLayout
+    Align = alBottom
+    Position.Point = '(0,331)'
+    Width = 419.000000000000000000
+    Height = 50.000000000000000000
+    object Layout1: TLayout
+      Align = alRight
+      Position.Point = '(299,0)'
+      Width = 120.000000000000000000
+      Height = 50.000000000000000000
+      object BImport: TButton
+        Position.Point = '(24,16)'
+        Width = 80.000000000000000000
+        Height = 22.000000000000000000
+        OnClick = BImportClick
+        TabOrder = 0
+        Text = 'Import'
+      end
+    end
+    object BPrevious: TSpeedButton
+      Enabled = False
+      Position.Point = '(16,16)'
+      Width = 33.000000000000000000
+      Height = 22.000000000000000000
+      OnClick = BPreviousClick
+      TabOrder = 1
+      Text = '<'
+    end
+    object BNext: TSpeedButton
+      Position.Point = '(64,16)'
+      Width = 41.000000000000000000
+      Height = 22.000000000000000000
+      OnClick = BNextClick
+      TabOrder = 2
+      Text = '>'
+    end
+  end
+  object OpenDialog1: TOpenDialog
+    Left = 192
+    Top = 176
+  end
+end

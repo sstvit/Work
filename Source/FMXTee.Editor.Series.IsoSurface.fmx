@@ -1,0 +1,84 @@
+inherited IsoSurfaceSeriesEditor: TIsoSurfaceSeriesEditor
+  Caption = 'IsoSurface Series Editor'
+  ClientHeight = 252
+  inherited TabControl1: TTabControl
+    Height = 252.000000000000000000
+    OnChange = TabControl1Change
+    inherited TabGlobal: TTabItem
+      inherited CBSmoothPalette: TCheckBox
+        Position.Point = '(196,122)'
+      end
+      inherited BPen: TButton
+        Position.Point = '(13,24)'
+      end
+      inherited BBrush: TButton
+        Position.Point = '(13,56)'
+      end
+      inherited UDSurfaceTransp: TSpinBox
+        Position.Point = '(100,120)'
+      end
+      inherited Label6: TLabel
+        Position.Point = '(4,124)'
+      end
+      inherited GroupBox1: TGroupBox
+        Position.Point = '(100,16)'
+        inherited rbWireFrame: TRadioButton
+          Position.Point = '(96,26)'
+        end
+        inherited rbDotFrame: TRadioButton
+          Position.Point = '(184,26)'
+        end
+        inherited rbSolid: TRadioButton
+          Position.Point = '(16,26)'
+        end
+      end
+      inherited BSideBrush: TButton
+        Position.Point = '(196,88)'
+      end
+      inherited BSideLines: TButton
+        Position.Point = '(103,88)'
+      end
+      inherited CBFastBrush: TCheckBox
+        Position.Point = '(284,90)'
+      end
+      inherited CBHideCells: TCheckBox
+        Position.Point = '(196,144)'
+      end
+      object GroupBox2: TGroupBox
+        Position.Point = '(16,176)'
+        Width = 185.000000000000000000
+        Height = 49.000000000000000000
+        TabOrder = 10
+        object CBUseY: TCheckBox
+          Position.Point = '(16,18)'
+          Width = 73.000000000000000000
+          Height = 19.000000000000000000
+          TabOrder = 1
+          Text = 'Use Y'
+          OnChange = CBUseYChange
+        end
+        object EYPosition: TEdit
+          Position.Point = '(88,16)'
+          Width = 73.000000000000000000
+          Height = 22.000000000000000000
+          TabOrder = 2
+          KeyboardType = vktDefault
+          OnChange = EYPositionChange
+          Password = False
+        end
+      end
+    end
+    inherited TabGrid3D: TTabItem
+      Position.Point = '(80,0)'
+    end
+    object TabBands: TTabItem
+      Position.Point = '(160,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 3
+      Index = 2
+      Text = 'Bands'
+      WordWrap = False
+    end
+  end
+end

@@ -1,0 +1,1444 @@
+﻿unit FMXTee.Languages.Turkish;
+{$DEFINE FMX}
+{$I TeeDefs.inc}
+
+//Codepage=1254#
+
+interface
+
+uses
+  Classes,
+  {$IFDEF FMX}
+  FMXTee.ProConstants
+  {$ELSE}
+  TeeProCo
+  {$ENDIF};
+
+Var TeeTurkishLanguage:TLanguageStrings=nil;
+
+Procedure TeeSetTurkish;
+Procedure TeeCreateTurkish;
+
+implementation
+
+uses
+  SysUtils,
+  {$IFDEF FMX}
+  FMXTee.Constants, FMXTee.Languages.Translate
+  {$ELSE}
+  TeeConst, TeeTranslate
+  {$ENDIF};
+
+Procedure TeeTurkishConstants;
+begin
+  { TeeConst }
+  TeeMsg_Copyright          :='© 1995-2021 Steema Software';
+  TeeMsg_LegendFirstValue   :='İlk Açıklayıcı değeri > 0 olmalı';
+  TeeMsg_LegendColorWidth   :='Açıklayıcı Renk Genişliği %0''dan büyük olmalı';
+  TeeMsg_SeriesSetDataSource:='Veri kaynağını doğrulamak için gerekli ana grafik mevcut değil';
+  TeeMsg_SeriesInvDataSource:='Geçerli veri kaynağı mevcut değil: %s';
+  TeeMsg_AxisLogDateTime    :='Tarih/Saat tipi eksen logaritmik olamaz';
+  TeeMsg_AxisLogNotPositive :='Logaritmik Eksen Minimum ve Maksimum değerleri > 0 olmalıdır';
+  TeeMsg_AxisLabelSep       :='Etiket aralık yüzdesi > %0 olmalı';
+  TeeMsg_AxisIncrementNeg   :='Eksen artış birimi > 0 olmalı';
+  TeeMsg_AxisMinMax         :='Eksen Minimum Değeri <= Eksen Maksimum Değeri olmalı';
+  TeeMsg_AxisMaxMin         :='Eksen Maksimum Değeri  >= Eksen Minimum Değeri olmalı';
+  TeeMsg_AxisLogBase        :='Eksen Logaritma Tabanı >= 2 olmalı';
+  TeeMsg_MaxPointsPerPage   :='Sayfa başına maksimum nokta sayısı >= 0 olmalı';
+  TeeMsg_CircularSeries     :='Dairesel Seri Bağımlılığı yasak'; //****/
+
+  TeeMsg_DefaultPercentOf   :='%s / %s';
+  TeeMsg_DefaultPercentOf2  :='%s'+NewLine+'/ %s';
+  TeeMsg_DefPercentFormat   :='##0,## %';
+  TeeMsg_DefValueFormat     :='#.##0,###';
+  TeeMsg_DefLogValueFormat  :='#,0 "x10" E+0';
+  TeeMsg_AxisTitle          :='Eksen Başlığı';
+  TeeMsg_AxisLabels         :='Eksen Etiketleri';
+  TeeMsg_RefreshInterval    :='Yenileme Aralığı 0 ile 60 sn arasında olmalı';
+  TeeMsg_SeriesParentNoSelf :='Series.ParentChart kendim değilim!';
+  TeeMsg_GalleryLine        :='Çizgi';
+  TeeMsg_GalleryPoint       :='Nokta';
+  TeeMsg_GalleryArea        :='Alan';
+  TeeMsg_GalleryBar         :='Çubuk';
+  TeeMsg_GalleryHorizBar    :='Yatay Çubuk';
+  TeeMsg_Stack              :='Yığın';
+  TeeMsg_GalleryPie         :='Elma';
+  TeeMsg_GalleryCircled     :='Dairesel';
+  TeeMsg_GalleryFastLine    :='Hızlı Çizgi';
+  TeeMsg_GalleryHorizLine   :='Yatay Çizgi';
+
+  TeeMsg_PieSample1         :='Arbalar';
+  TeeMsg_PieSample2         :='Telefonlar';
+  TeeMsg_PieSample3         :='Masalar';
+  TeeMsg_PieSample4         :='Monitörler';
+  TeeMsg_PieSample5         :='Lambalar';
+  TeeMsg_PieSample6         :='Klavyeler';
+  TeeMsg_PieSample7         :='Bisikletler';
+  TeeMsg_PieSample8         :='Sandalyeler';
+
+  TeeMsg_GalleryLogoFont    :='Courier New';
+  TeeMsg_Editing            :='%s düzenleniyor';
+
+  TeeMsg_GalleryStandard    :='Standart';
+  TeeMsg_GalleryExtended    :='İlave';
+  TeeMsg_GalleryFunctions   :='Fonksiyonlar';
+
+  TeeMsg_EditChart          :='Grafiği &Düzenle...';
+  TeeMsg_PrintPreview       :='&Baskı Öngörünüm...';
+  TeeMsg_ExportChart        :='Grafiği &İhraç Et...';
+  TeeMsg_CustomAxes         :='Kişisel Eksenler...';
+
+  TeeMsg_InvalidEditorClass :='%s: Düzenleyici Sınıfı geçerli değil: %s';
+  TeeMsg_MissingEditorClass :='%s: Düzenleyici Diyaloğuna sahip değil';
+
+  TeeMsg_GalleryArrow       :='Ok';
+
+  TeeMsg_ExpFinish          :='&Bitir';
+  TeeMsg_ExpNext            :='&Sonraki >';
+
+  TeeMsg_GalleryGantt       :='Gantt';
+
+  TeeMsg_GanttSample1       :='Dizayn';
+  TeeMsg_GanttSample2       :='Prototip';
+  TeeMsg_GanttSample3       :='Geliştirme';
+  TeeMsg_GanttSample4       :='Satış';
+  TeeMsg_GanttSample5       :='Pazarlama';
+  TeeMsg_GanttSample6       :='Kalite Kontrol';
+  TeeMsg_GanttSample7       :='Üretim';
+  TeeMsg_GanttSample8       :='Hata Ayıklama';
+  TeeMsg_GanttSample9       :='Yeni Versiyon';
+  TeeMsg_GanttSample10      :='Maliye';
+
+  TeeMsg_ChangeSeriesTitle  :='Seri Başlığını Değiştir';
+  TeeMsg_NewSeriesTitle     :='Yeni Seri Başlığı:';
+  TeeMsg_DateTime           :='Tarih/Saat';
+  TeeMsg_TopAxis            :='Üst Eksen';
+  TeeMsg_BottomAxis         :='Alt Eksen';
+  TeeMsg_LeftAxis           :='Sol Eksen';
+  TeeMsg_RightAxis          :='Sağ Eksen';
+
+  TeeMsg_SureToDelete       :='%s silinsin mi ?';
+  TeeMsg_DateTimeFormat     :='Tarih/Saat Biçimi:';
+  TeeMsg_Default            :='Varsayılan';
+  TeeMsg_ValuesFormat       :='Değer &Biçimi:';
+  TeeMsg_Maximum            :='Maksimum';
+  TeeMsg_Minimum            :='Minimum';
+  TeeMsg_DesiredIncrement   :='İstenen %s Artışı';
+
+  TeeMsg_IncorrectMaxMinValue:='Geçersiz Değer. Sebep: %s';
+  TeeMsg_EnterDateTime      :='Giriniz [Gün Sayısı] [ss:dd:ss]';
+
+  TeeMsg_SureToApply        :='Değişiklikler uygulansın mı ?';
+  TeeMsg_SelectedSeries     :='(Seçilen Seri)';
+  TeeMsg_RefreshData        :='Veriyi &Yenile';
+
+  TeeMsg_DefaultFontSize    :={$IFDEF LINUX}'10'{$ELSE}'8'{$ENDIF};
+  TeeMsg_DefaultEditorSize  :='419';
+  TeeMsg_FunctionAdd        :='Toplam';
+  TeeMsg_FunctionSubtract   :='Çıkart';
+  TeeMsg_FunctionMultiply   :='Çarp';
+  TeeMsg_FunctionDivide     :='Böl';
+  TeeMsg_FunctionHigh       :='Yüksek';
+  TeeMsg_FunctionLow        :='Düşük';
+  TeeMsg_FunctionAverage    :='Ortalama';
+
+  TeeMsg_GalleryShape       :='Şekil';
+  TeeMsg_GalleryBubble      :='Kabarcık';
+  TeeMsg_FunctionNone       :='Kopyala';
+
+  TeeMsg_None               :='(hiçbiri)';
+
+  TeeMsg_PrivateDeclarations:='{ Özel tanımlar }';
+  TeeMsg_PublicDeclarations :='{ Genel tanımlar }';
+
+  TeeMsg_DefaultFontName    :=TeeMsg_DefaultEngFontName;
+
+  TeeMsg_CheckPointerSize   :='Gösterici büyüklüğü değeri sıfırdan büyük olmalı';
+
+  //if folowing three lines  are palette pages in delphi toolbar no change, there is no turkish version of delphi
+  tcAdditional              :='Additional'; //tcAdditional              :='Ekstra';
+  tcDControls               :='Data Controls';//tcDControls               :='Veri Kontrolleri';
+  tcQReport                 :='QReport';//tcQReport                 :='QReport';
+
+  TeeMsg_About              :='TeeChart &Hakkında...';
+
+  //Again, programmers use delphi in english usually so for myself I will prefer to use Data Set instead of turkish synonym
+  TeeMsg_DataSet            :='Table/Query';//TeeMsg_DataSet            :='Veri Kümesi';
+  TeeMsg_AskDataSet         :='&Table/Query:';//TeeMsg_DataSet            :='&Veri Kümesi:';
+
+
+
+  TeeMsg_SingleRecord       :='Tek bir kayıt';
+  TeeMsg_AskDataSource      :='&Veri Kümesi:';
+
+  TeeMsg_Summary            :='Özet';
+
+  TeeMsg_FunctionPeriod     :='Fonksyion periyodu >= 0 olmalı';
+
+  TeeMsg_TeeChartWizard     :='TeeChart Sihibazı';
+
+  TeeMsg_ClearImage         :='&Temizle';
+  TeeMsg_BrowseImage        :='&Gözat...';
+
+  TeeMsg_WizardSureToClose  :='TeeChart Sihirbazını kapatmak istediğinize emin misiniz ?';
+  TeeMsg_FieldNotFound      :='% alanı mevcut değil';
+
+  TeeMsg_DepthAxis          :='Derinlik Ekseni';
+  TeeMsg_PieOther           :='Diğer';
+  TeeMsg_ShapeGallery1      :='abc';
+  TeeMsg_ShapeGallery2      :='123';
+  TeeMsg_ValuesX            :='X';
+  TeeMsg_ValuesY            :='Y';
+  TeeMsg_ValuesPie          :='Pasta';
+  TeeMsg_ValuesBar          :='Çubuk';
+  TeeMsg_ValuesAngle        :='Açı';
+  TeeMsg_ValuesGanttStart   :='Başlangıç';
+  TeeMsg_ValuesGanttEnd     :='Bitiş';
+  TeeMsg_ValuesGanttNextTask:='SonrakiGörev';
+  TeeMsg_ValuesBubbleRadius :='Yarıçap';
+  TeeMsg_ValuesArrowEndX    :='Bitiş X';
+  TeeMsg_ValuesArrowEndY    :='Bitiş Y';
+  TeeMsg_Legend             :='Açıklayıcı';
+  TeeMsg_Title              :='Başlık';
+  TeeMsg_Foot               :='Altlık';
+  TeeMsg_Period             :='Periyod';
+  TeeMsg_PeriodRange        :='Periyod Uzanımı';
+  TeeMsg_CalcPeriod         :='%s hesaplama şekli:';
+  TeeMsg_SmallDotsPen       :='Küçük Nokta';
+
+  TeeMsg_InvalidTeeFile     :='*.'+TeeMsg_TeeExtension+' dosyasındaki grafik geçersiz ';
+  TeeMsg_WrongTeeFileFormat :='*.'+TeeMsg_TeeExtension+' dosya biçimi hatalı';
+  TeeMsg_EmptyTeeFile       :='*.'+TeeMsg_TeeExtension+' dosyası boş';
+
+  TeeMsg_ChartAxesCategoryName   := 'Grafik Eksenleri';
+  TeeMsg_ChartAxesCategoryDesc   := 'Grafik Ekseni özellik ve olayları';
+  TeeMsg_ChartWallsCategoryName  := 'Grafik Duvarları';
+  TeeMsg_ChartWallsCategoryDesc  := 'Grafik Duvar özellik ve olayları';
+  TeeMsg_ChartTitlesCategoryName := 'Grafik Başlıkları';
+  TeeMsg_ChartTitlesCategoryDesc := 'Grafik Başlığı özellik ve olayları';
+  TeeMsg_Chart3DCategoryName     := '3B Grafik';
+  TeeMsg_Chart3DCategoryDesc     := '3B Grafik özellik ve olayları';
+
+  TeeMsg_CustomAxesEditor       :='Kişiselleştir ';
+  TeeMsg_Series                 :='Seriler';
+  TeeMsg_SeriesList             :='Seriler...';
+
+  TeeMsg_PageOfPages            :='Sayfa %d / %d';
+  TeeMsg_FileSize               :='%d byte';
+
+  TeeMsg_First  :='İlk';
+  TeeMsg_Prior  :='Önceki';
+  TeeMsg_Next   :='Sonraki';
+  TeeMsg_Last   :='Son';
+  TeeMsg_Insert :='Yeni';
+  TeeMsg_Delete :='Sil';
+  TeeMsg_Edit   :='Düzenle';
+  TeeMsg_Post   :='Kaydet';
+  TeeMsg_Cancel :='Vazgeç';
+
+  TeeMsg_All    :='(tümü)'; {las series}
+  TeeMsg_Index  :='İndis';
+  TeeMsg_Text   :='Metin';
+
+  TeeMsg_AsBMP        :='&Bitmap olarak';
+  TeeMsg_BMPFilter    :='Bitmap (*.bmp)|*.bmp';
+  TeeMsg_AsEMF        :='&Metafile olarak';
+  TeeMsg_EMFFilter    :='Gelişmiş Metafile  (*.emf)|*.emf|Metafile (*.wmf)|*.wmf';
+  TeeMsg_ExportPanelNotSet := 'İhraç biçiminde panel özelliği atanmamış.';
+
+  TeeMsg_Normal    :='Normal';
+  TeeMsg_NoBorder  :='Kenarsız';
+  TeeMsg_Dotted    :='Noktalı';
+  TeeMsg_Colors    :='Renkler';
+  TeeMsg_Filled    :='Doldurulmuş';
+  TeeMsg_Marks     :='İşaretler';
+  TeeMsg_Stairs    :='Basamaklar';
+  TeeMsg_Points    :='Noktalar';
+  TeeMsg_Height    :='Yükseklik';
+  TeeMsg_Hollow    :='Oyuk';
+  TeeMsg_Point2D   :='2B Nokta';
+  TeeMsg_Triangle  :='Üçgen';
+  TeeMsg_Star      :='Yıldız';
+  TeeMsg_Circle    :='Çamber';
+  TeeMsg_DownTri   :='Aşağı Üçgen';
+  TeeMsg_Cross     :='Haç';
+  TeeMsg_Diamond   :='Karo';
+  TeeMsg_NoLines   :='Çizgisiz';
+  TeeMsg_Stack100  :='%100 Yığılmış';
+  TeeMsg_Pyramid   :='Piramit';
+  TeeMsg_Ellipse   :='Elips';
+  TeeMsg_InvPyramid:='Ters Piramit';
+  TeeMsg_Sides     :='Kenar';
+  TeeMsg_SideAll   :='Tüm KenarTodas las caras';
+  TeeMsg_Patterns  :='Desenler';
+  TeeMsg_Exploded  :='Patlamış';
+  TeeMsg_Shadow    :='Gölge';
+  TeeMsg_SemiPie   :='Yarım Pasta';
+  TeeMsg_Rectangle :='DikDörtgen';
+  TeeMsg_VertLine  :='Dikey Çizgi';
+  TeeMsg_HorizLine :='Yatay Çizgi';
+  TeeMsg_Line      :='Çizgi';
+  TeeMsg_Cube      :='Küp';
+  TeeMsg_DiagCross :='Çarpı';
+
+  TeeMsg_CanNotFindTempPath    :='Temp dizini blunamadı';
+  TeeMsg_CanNotCreateTempChart :='Temp dosyası oluşturulamıyor';
+  TeeMsg_CanNotEmailChart      :='Grafik e-postalanamadı. Mapi Hatası: %d';
+
+  TeeMsg_SeriesDelete :='Seri Silme: Seri indisi %d sınırlar dışında (min:0 , max:%d).';
+
+  TeeMsg_AskLanguage  :='&Dil...';
+
+  { TeeProCo }
+  TeeMsg_GalleryPolar       :='Polar';
+  TeeMsg_GalleryCandle      :='Mum';
+  TeeMsg_GalleryVolume      :='Hacim';
+  TeeMsg_GallerySurface     :='Yüzey';
+  TeeMsg_GalleryContour     :='Kontur';
+  TeeMsg_GalleryBezier      :='Bezier';
+  TeeMsg_GalleryPoint3D     :='3B Nokta';
+  TeeMsg_GalleryRadar       :='Radar';
+  TeeMsg_GalleryDonut       :='Simit';
+  TeeMsg_GalleryCursor      :='İmleç';
+  TeeMsg_GalleryBar3D       :='3B Çubuk';
+  TeeMsg_GalleryBigCandle   :='Büyük Mum';
+  TeeMsg_GalleryLinePoint   :='Nokta Çizgi';
+  TeeMsg_GalleryHistogram   :='Histogram';
+  TeeMsg_GalleryWaterFall   :='Şellale';
+  TeeMsg_GalleryWindRose    :='Rüzgar Gülü';
+  TeeMsg_GalleryClock       :='Saat';
+  TeeMsg_GalleryColorGrid   :='Renk Izgarası';
+  TeeMsg_GalleryBoxPlot     :='Dikey Kutu';
+  TeeMsg_GalleryHorizBoxPlot:='Yatay Kutu';
+  TeeMsg_GalleryBarJoin     :='Çubuk Birleşim';
+  TeeMsg_GallerySmith       :='Smith';
+  TeeMsg_GalleryPyramid     :='Piramit';
+  TeeMsg_GalleryMap         :='Harita';
+
+  TeeMsg_PolyDegreeRange     :='Polinom derecesi 1 ile 20 arasında olmalı';
+  TeeMsg_AnswerVectorIndex   :='Cevap vektör indisi 1 ile %d arasında olmalı';
+  TeeMsg_FittingError        :='Uyarlama hesaplaması yapılamıyor';
+  TeeMsg_PeriodRange         :='Periyod >= 0 olmalı';
+  TeeMsg_ExpAverageWeight    :='Üssel Ort. Ağırlığı 0 ile 1 arasında olmalı';
+  TeeMsg_GalleryErrorBar     :='Hata Çubuğu';
+  TeeMsg_GalleryError        :='Hata';
+  TeeMsg_GalleryHighLow      :='Yüksek-Düşük';
+  TeeMsg_FunctionMomentum    :='Momentum';
+  TeeMsg_FunctionMomentumDiv :='Mom.Bölümü';
+  TeeMsg_FunctionExpAverage  :='Üssel Ort.';
+  TeeMsg_FunctionMovingAverage:='Hareketli Ort.';
+  TeeMsg_FunctionExpMovAve   :='Üssel Hareketli Ort.';
+  TeeMsg_FunctionRSI         :='R.S.I.';
+  TeeMsg_FunctionCurveFitting:='Kavis Uyarlama';
+  TeeMsg_FunctionTrend       :='Trend';
+  TeeMsg_FunctionExpTrend    :='Üssel Trend';
+  TeeMsg_FunctionLogTrend    :='Logaritmik Trend';
+  TeeMsg_FunctionCumulative  :='Kümülatif';
+  TeeMsg_FunctionStdDeviation:='Std. Sapma';
+  TeeMsg_FunctionBollinger   :='Bollinger';
+  TeeMsg_FunctionRMS         :='Root Mean Square';
+  TeeMsg_FunctionMACD        :='MACD';
+  TeeMsg_FunctionStochastic  :='Stokastik';
+  TeeMsg_FunctionADX         :='ADX';
+
+  TeeMsg_FunctionCount       :='Sayı';
+  TeeMsg_LoadChart           :='TeeChart grafiği yükle...';
+  TeeMsg_SaveChart           :='TeeChart grafiği kaydet...';
+  TeeMsg_TeeFiles            :='TeeChart Pro dosyaları';
+
+  TeeMsg_GallerySamples      :='Diğer';
+  TeeMsg_GalleryStats        :='İstatistik';
+
+  TeeMsg_CannotFindEditor    :='Seri düzenleyici editör formu bulunamadı: %s';
+
+  TeeMsg_CannotLoadChartFromURL:='%s adresinden grafik yükleme işleminde hata. Hata Mesajı: %d';
+  TeeMsg_CannotLoadSeriesDataFromURL:='%s adresinden seri verisi yüklemesinde hata. Hata Mesajı: %d';
+
+  TeeMsg_Test                :='Test Et...';
+
+  TeeMsg_ValuesDate          :='Tarih';
+  TeeMsg_ValuesOpen          :='Açılış';
+  TeeMsg_ValuesHigh          :='Yüksek';
+  TeeMsg_ValuesLow           :='Düşük';
+  TeeMsg_ValuesClose         :='Kapanış';
+  TeeMsg_ValuesOffset        :='Ofset';
+  TeeMsg_ValuesStdError      :='Std.Hata';
+
+  TeeMsg_Grid3D              :='3B Izgara';
+
+  TeeMsg_LowBezierPoints     :='Bezier nokta sayısı > 1 olmalı';
+
+  { TeeCommander component... }
+
+  TeeCommanMsg_Normal   :='Normal';
+  TeeCommanMsg_Edit     :='Düzenle';
+  TeeCommanMsg_Print    :='Yazdır';
+  TeeCommanMsg_Copy     :='Kopyala';
+  TeeCommanMsg_Save     :='Kaydet';
+  TeeCommanMsg_3D       :='3B';
+
+  TeeCommanMsg_Rotating :='Rotasyon: %d° Elevasyon: %d°';
+  TeeCommanMsg_Rotate   :='Döndür';
+
+  TeeCommanMsg_Moving   :='Yatay Ofset: %d Dikey Ofset: %d';
+  TeeCommanMsg_Move     :='Taşı';
+
+  TeeCommanMsg_Zooming  :='Büyüt: %d %%';
+  TeeCommanMsg_Zoom     :='Büyüt';
+
+  TeeCommanMsg_Depthing :='3B: %d %%';
+  TeeCommanMsg_Depth    :='Derinlik';
+
+  TeeCommanMsg_Chart    :='Grafik';
+  TeeCommanMsg_Panel    :='Panel';
+
+  TeeCommanMsg_RotateLabel:='Döndürmek için %s ''yi sürükleyin';
+  TeeCommanMsg_MoveLabel  :='Taşımak için %s'' yi sürükleyin';
+  TeeCommanMsg_ZoomLabel  :='Büyütmek için %s'' yi sürükleyin';
+  TeeCommanMsg_DepthLabel :='3B''yi ayarlamak için %s''yi sürükleyin';
+
+  TeeCommanMsg_NormalLabel:='Büyütmek için Sol düğmesini, kaydırmak için Sağ düğmesini sürükleyin';
+  TeeCommanMsg_NormalPieLabel:='Pasta dilimini patlatmak için o dilimi sürükleyin';
+
+  TeeCommanMsg_PieExploding := 'Dilim: %d Patlama: %d %%';
+
+  TeeMsg_TriSurfaceLess:='Nokta sayısı >= 4 olmalı';
+  TeeMsg_TriSurfaceAllColinear:='Tüm yardımcı çizgisel veri noktaları';
+  TeeMsg_TriSurfaceSimilar:='Benzer noktalar - işlemi devam ettiremiyorum';
+  TeeMsg_GalleryTriSurface:='Üçgensel Yüzey';
+
+  TeeMsg_AllSeries := 'Tüm Seriler';
+  TeeMsg_Edit      := 'Düzenle';
+
+  TeeMsg_GalleryFinancial    :='Finansal';
+
+  TeeMsg_CursorTool    :='İmleç';
+  TeeMsg_DragMarksTool :='İşaret Sürükleyici';
+  TeeMsg_AxisArrowTool :='Eksen Okları';
+  TeeMsg_DrawLineTool  :='Çizgi Çizme';
+  TeeMsg_NearestTool   :='En Yakın Nokta';
+  TeeMsg_ColorBandTool :='Renk Bandı';
+  TeeMsg_ColorLineTool :='Renk Çizgisi';
+  TeeMsg_RotateTool    :='Döndür';
+  TeeMsg_ImageTool     :='Görüntü';
+  TeeMsg_MarksTipTool  :='İşaret Tavsiyeleri';
+
+  TeeMsg_CantDeleteAncestor  :='Üst seviyemi (ancestor) silemiyorum';
+
+  TeeMsg_Load            :='Yükle...';
+  TeeMsg_NoSeriesSelected:='Seri seçilmedi';
+
+  { TeeChart Actions }
+  TeeMsg_CategoryChartActions  :='Grafik';
+  TeeMsg_CategorySeriesActions :='Grafik Serileri';
+
+  TeeMsg_Action3D               :='&3B';
+  TeeMsg_Action3DHint           :='2B / 3B anahtarı';
+  TeeMsg_ActionSeriesActive     :='&Aktifleştir';
+  TeeMsg_ActionSeriesActiveHint :='Serileri Göster / Sakla';
+  TeeMsg_ActionEditHint         :='Grafiği Düzenle';
+  TeeMsg_ActionEdit             :='&Düzenle...';
+  TeeMsg_ActionCopyHint         :='Hafızaya Kopyala';
+  TeeMsg_ActionCopy             :='&Kopyala';
+  TeeMsg_ActionPrintHint        :='Grafik baskı önizleme';
+  TeeMsg_ActionPrint            :='&Baskı Önizleme...';
+  TeeMsg_ActionAxesHint         :='Eksenleri Göster / Sakla';
+  TeeMsg_ActionAxes             :='&Eksenler';
+  TeeMsg_ActionGridsHint        :='Izgarayı Göster / Sakla';
+  TeeMsg_ActionGrids            :='&Izgara';
+  TeeMsg_ActionLegendHint       :='Açıklayıcıları Göster / Sakla';
+  TeeMsg_ActionLegend           :='&Açıklayıcılar';
+  TeeMsg_ActionSeriesEditHint   :='Serileri Düzenle';
+  TeeMsg_ActionSeriesMarksHint  :='İşaretleri Göster / Sakla';
+  TeeMsg_ActionSeriesMarks      :='&İşaretler';
+  TeeMsg_ActionSaveHint         :='Grafiği Kaydet';
+  TeeMsg_ActionSave             :='&Kaydet...';
+
+  TeeMsg_CandleBar              :='Çubuk';
+  TeeMsg_CandleNoOpen           :='Açlışı gizle';
+  TeeMsg_CandleNoClose          :='Kapanışı gizle';
+  TeeMsg_NoLines                :='Çizgileri gizle';
+  TeeMsg_NoHigh                 :='Yükseği gizle';
+  TeeMsg_NoLow                  :='Düşüğü gizle';
+  TeeMsg_ColorRange             :='Renk Uzanımı';
+  TeeMsg_WireFrame              :='Tel Çerçeve';
+  TeeMsg_DotFrame               :='Nokta Çerçeve';
+  TeeMsg_Positions              :='Pozisyonlar';
+  TeeMsg_NoGrid                 :='Izgarayı gizle';
+  TeeMsg_NoPoint                :='Noktaları gizle';
+  TeeMsg_NoLine                 :='Çizgileri gizle';
+  TeeMsg_Labels                 :='Etiketler';
+  TeeMsg_NoCircle               :='Daireleri gizle';
+  TeeMsg_Lines                  :='Çizgiler';
+  TeeMsg_Border                 :='Sınır';
+
+  TeeMsg_SmithResistance      :='Direnç';
+  TeeMsg_SmithReactance       :='Reaktans';
+
+  TeeMsg_Column  :='Sütun';
+
+  TeeMsg_Separator            :='Ayraç';
+  TeeMsg_FunnelSegment        :='Kısım ';
+  TeeMsg_FunnelSeries         :='Huni';
+  TeeMsg_FunnelPercent        :='0.00 %';
+  TeeMsg_FunnelExceed         :='Kota aşıldı';
+  TeeMsg_FunnelWithin         :=' kota içinde';
+  TeeMsg_FunnelBelow          :=' veya kota altında';
+  TeeMsg_CalendarSeries       :='Takvim';
+  TeeMsg_DeltaPointSeries     :='Delta Nokta';
+  TeeMsg_ImagePointSeries     :='Görüntü Nokta';
+  TeeMsg_ImageBarSeries       :='Görüntü Çubuk';
+  TeeMsg_SeriesTextFieldZero  :='SeriesText: Alan indisi sıfırdan büyük olmalıdır.';
+
+  TeeMsg_AsJPEG        :='&JPEG olarak';
+  TeeMsg_JPEGFilter    :='JPEG dosyaları (*.jpg)|*.jpg';
+  TeeMsg_AsGIF         :='&GIF olarak';
+  TeeMsg_GIFFilter     :='GIF dosyaları (*.gif)|*.gif';
+  TeeMsg_AsPNG         :='&PNG olarak';
+  TeeMsg_PNGFilter     :='PNG dosyaları (*.png)|*.png';
+  TeeMsg_AsPCX         :='PC&X olarak';
+  TeeMsg_PCXFilter     :='PCX dosyaları (*.pcx)|*.pcx';
+  TeeMsg_AsVML         :='&VML (HTM) olarak';
+  TeeMsg_VMLFilter     :='VML dosyaları (*.htm)|*.htm';
+
+  TeeMsg_Origin               := 'Başlangıç';
+  TeeMsg_Transparency         := 'Saydamlık';
+  TeeMsg_Box                  := 'Kutu';
+  TeeMsg_ExtrOut              := 'ExtrOut';
+  TeeMsg_MildOut              := 'MildOut';
+  TeeMsg_PageNumber           := 'Sayfa No';
+  TeeMsg_TextFile             := 'Metin Dosya';
+
+  TeeMsg_DragPoint            := 'Drag Point';
+  TeeMsg_OpportunityValues    := 'OpportunityValues';
+  TeeMsg_QuoteValues          := 'QuoteValues';
+
+  // TeeConst
+
+  TeeMsg_FunctionCustom   :='y = f(x)';
+  TeeMsg_AsPDF            :='&PDF olarak';
+  TeeMsg_PDFFilter        :='PDF dosyaları (*.pdf)|*.pdf';
+  TeeMsg_AsPS             :='PostScript olarak';
+  TeeMsg_PSFilter         :='PostScript dosyaları (*.eps)|*.eps';
+  TeeMsg_GalleryHorizArea :='Yatay'#13'Alan';
+  TeeMsg_SelfStack        :='Kendi Üzerine Yığılmış';
+  TeeMsg_DarkPen          :='Koyu Kenar';
+  TeeMsg_SelectFolder     :='Veritabanı klasörünü seç';
+  TeeMsg_BDEAlias         :='&Alias:';   // Turkish translation is not proper
+  TeeMsg_ADOConnection    :='&Bağlantı';
+
+  // TeeProCo
+
+  TeeMsg_FunctionSmooth       :='Yumuşatma';
+  TeeMsg_FunctionCross        :='Kesişme Noktaları';
+  TeeMsg_GridTranspose        :='3B Izgara Transpozesi';
+  TeeMsg_FunctionCompress     :='Sıkıştırma';
+  TeeMsg_ExtraLegendTool      :='Extra Açıklayıcı';
+  TeeMsg_FunctionCLV          :='Kapanış Konum'#13'Değeri';
+  TeeMsg_FunctionOBV          :='On Balance'#13'Volume';
+  TeeMsg_FunctionCCI          :='Commodity'#13'Channel Index';
+  TeeMsg_FunctionPVO          :='Volume'#13'Oscillator';
+  TeeMsg_SeriesAnimTool       :='Seri Animasyonu';
+  TeeMsg_GalleryPointFigure   :='Point & Figure';
+  TeeMsg_Up                   :='Yukarı';
+  TeeMsg_Down                 :='Aşağı';
+  TeeMsg_GanttTool            :='Gantt Sürükle';
+  TeeMsg_XMLFile              :='XML dosya';
+  TeeMsg_GridBandTool         :='Izgara ve Bant aracı';
+  TeeMsg_FunctionPerf         :='Performans';
+  TeeMsg_GalleryGauge         :='Gauge';
+  TeeMsg_GalleryGauges        :='Gauges';
+  TeeMsg_ValuesVectorEndZ     :='Bitiş';
+  TeeMsg_GalleryVector3D      :='Vektör 3B';
+  TeeMsg_Gallery3D            :='3B';
+  TeeMsg_GalleryTower         :='Kule';
+  TeeMsg_SingleColor          :='Tek Renk';
+  TeeMsg_Cover                :='Kapla';
+  TeeMsg_Cone                 :='Koni';
+  TeeMsg_PieTool              :='Elma Dilimleri';
+
+  TeeMsg_View2D               :='2D';
+  TeeMsg_Outline              :='Sinir';
+
+  TeeMsg_Stop                 :='Durdur';
+  TeeMsg_Execute              :='ÇalIŞtir !';
+  TeeMsg_Themes               :='Temalar';
+  TeeMsg_LightTool            :='2D IŞIKLANDIRMA';
+  TeeMsg_Current              :='ŞİMDİKİ';
+  TeeMsg_FunctionCorrelation  :='Korrelasyon';
+  TeeMsg_FunctionVariance     :='Varyans';
+  TeeMsg_GalleryBubble3D      :='Balon 3D';
+  TeeMsg_GalleryHorizHistogram:='Yatay'#13'Hİstogram';
+  TeeMsg_FunctionPerimeter    :='Çevre';
+  TeeMsg_SurfaceNearestTool   :='YÜzey en Yakin';
+  TeeMsg_AxisScrollTool       :='Eksen Kaydirma ÇubuĞu';
+  TeeMsg_RectangleTool        :='DİkdÖrtgen';
+  TeeMsg_GalleryPolarBar      :='Kutup Çİzgİsİ';
+  TeeMsg_AsWapBitmap          :='Wap Bitmap';
+  TeeMsg_WapBMPFilter         :='Wap Bitmap (*.wbmp)|*.wbmp';
+  TeeMsg_ClipSeries           :='Serİlerİ Kes';
+  TeeMsg_SeriesBandTool       :='Serİ Bandi';
+end;
+
+Procedure TeeCreateTurkish;
+begin
+  if not Assigned(TeeTurkishLanguage) then
+  begin
+    TeeTurkishLanguage:=TLanguageStrings.Create;
+    TeeTurkishLanguage.Text:=
+
+'LABELS=Etiketler'+NewLine+
+'DATASET=Veri Kümesi'+NewLine+
+'ALL RIGHTS RESERVED.=Tüm hakları saklıdır.'+NewLine+
+'APPLY=Uygula'+NewLine+
+'CLOSE=Kapat'+NewLine+
+'OK=Tamam'+NewLine+
+'OPTIONS=Seçimler'+NewLine+
+'FORMAT=Biçim'+NewLine+
+'TEXT=Metin'+NewLine+
+'GRADIENT=Eğim'+NewLine+
+'SHADOW=Gölge'+NewLine+
+'POSITION=Pozisyon'+NewLine+
+'LEFT=Sol'+NewLine+
+'TOP=Üst'+NewLine+
+'CUSTOM=Kişisel'+NewLine+
+'PEN=Kalem'+NewLine+
+'PATTERN=Desen'+NewLine+
+'SIZE=Boyut'+NewLine+
+'BEVEL=Yükselti'+NewLine+
+'INVERTED=Ters'+NewLine+
+'INVERTED SCROLL=Ters Kaydırma'+NewLine+
+'BORDER=Sınır'+NewLine+
+'ORIGIN=Başlangıç'+NewLine+
+'USE ORIGIN=Kullanılacak Başlangıç'+NewLine+
+'AREA LINES=Alan Çizgileri'+NewLine+
+'AREA=Alan'+NewLine+
+'COLOR=Renk'+NewLine+
+'SERIES=Seriler'+NewLine+
+'SUM=Toplam'+NewLine+
+'DAY=Gün'+NewLine+
+'QUARTER=Çeyrek'+NewLine+
+'(MAX)=(maks)'+NewLine+
+'(MIN)=(min)'+NewLine+
+'VISIBLE=Görünür'+NewLine+
+'CURSOR=İmleç'+NewLine+
+'GLOBAL=Global'+NewLine+
+'X=X'+NewLine+
+'Y=Y'+NewLine+
+'Z=Z'+NewLine+
+'3D=3B'+NewLine+
+'HORIZ. LINE=Yatay Çizgi'+NewLine+
+'LABEL AND PERCENT=Etiket ve Yüzde'+NewLine+
+'LABEL AND VALUE=Etiket ve Değer'+NewLine+
+'LABEL AND PERCENT TOTAL=Etiket ve Yüzde Toplam'+NewLine+
+'PERCENT TOTAL=Yüzde Toplam'+NewLine+
+'MSEC.=msan.'+NewLine+
+'SUBTRACT=Çıkart'+NewLine+
+'MULTIPLY=Çarp'+NewLine+
+'DIVIDE=Böl'+NewLine+
+'STAIRS=Basamaklar'+NewLine+
+'MOMENTUM=Momentum'+NewLine+
+'AVERAGE=Ortalama'+NewLine+
+'XML=XML'+NewLine+
+'HTML TABLE=HTML Tablosu'+NewLine+
+'EXCEL=Excel'+NewLine+
+'NONE=Hiçbiri'+NewLine+
+'(NONE)=Hiçbiri'+NewLine+
+'WIDTH=Genişlik'+NewLine+
+'HEIGHT=Yükseklik'+NewLine+
+'COLOR EACH=Herbirini Renklendir'+NewLine+
+'STACK=Yığın'+NewLine+
+'STACKED=Yığılmış'+NewLine+
+'STACKED 100%=%100 yığılmış'+NewLine+
+'AXIS=Eksen'+NewLine+
+'LENGTH=Uzunluk'+NewLine+
+'CANCEL=Vazgeç'+NewLine+
+'SCROLL=Kaydır'+NewLine+
+'INCREMENT=Artış'+NewLine+
+'VALUE=Değer'+NewLine+
+'STYLE=Stil'+NewLine+
+'JOIN=Birleştir'+NewLine+
+'AXIS INCREMENT=Eksen Artışı'+NewLine+
+'AXIS MAXIMUM AND MINIMUM=Eksen Maksimum ve minimumu'+NewLine+
+'% BAR WIDTH=% Çubuk Genişliği %'+NewLine+
+'% BAR OFFSET=% Çubuk Ofseti'+NewLine+
+'BAR SIDE MARGINS=Çubuk Yan Marjinleri'+NewLine+
+'AUTO MARK POSITION=Otomatik İşaret Pozisyonları.'+NewLine+
+'DARK BAR 3D SIDES=Koyu Çubuk 3B Yanları'+NewLine+
+'MONOCHROME=Tek Renkli'+NewLine+
+'COLORS=Renkler'+NewLine+
+'DEFAULT=Varsayılan'+NewLine+
+'MEDIAN=Medyan'+NewLine+
+'IMAGE=Görüntü'+NewLine+
+'DAYS=Günler'+NewLine+
+'WEEKDAYS=İş Günleri'+NewLine+
+'TODAY=Bugün'+NewLine+
+'SUNDAY=Pazar'+NewLine+
+'MONTHS=Aylar'+NewLine+
+'LINES=Çizgiler'+NewLine+
+'UPPERCASE=Büyük Harf'+NewLine+
+'STICK=Mum'+NewLine+
+'CANDLE WIDTH=Mum Genişliği'+NewLine+
+'BAR=Çubuk'+NewLine+
+'OPEN CLOSE=Açılış Kapanış'+NewLine+
+'DRAW 3D=3B Çiz'+NewLine+
+'DARK 3D=Koyu 3B'+NewLine+
+'SHOW OPEN=Açılışı göster'+NewLine+
+'SHOW CLOSE=Kapanışı Göster'+NewLine+
+'UP CLOSE=Yükselen Kapanış'+NewLine+
+'DOWN CLOSE=Düşen Kapanış'+NewLine+
+'CIRCLED=Dairesel'+NewLine+
+'CIRCLE=Daire'+NewLine+
+'3 DIMENSIONS=3 Boyutlu'+NewLine+
+'ROTATION=Rotasyon'+NewLine+
+'RADIUS=Yarıçap'+NewLine+
+'HOURS=Saatler'+NewLine+
+'HOUR=Saat'+NewLine+
+'MINUTES=Dakikalar'+NewLine+
+'SECONDS=Saniyeler'+NewLine+
+'FONT=Yazı Tipi'+NewLine+
+'INSIDE=İç Kısım'+NewLine+
+'ROTATED=Döndürülmüş'+NewLine+
+'ROMAN=Roma'+NewLine+
+'TRANSPARENCY=Saydamlık'+NewLine+
+'DRAW BEHIND=Arkaya Çiz'+NewLine+
+'RANGE=Uzanım'+NewLine+
+'PALETTE=Palet'+NewLine+
+'STEPS=Adımlar'+NewLine+
+'GRID=Izgara'+NewLine+
+'GRID SIZE=Izgara Boyu'+NewLine+
+'ALLOW DRAG=Sürüklemeye İzin Ver'+NewLine+
+'AUTOMATIC=Otomatik'+NewLine+
+'LEVEL=Seviye'+NewLine+
+'LEVELS POSITION=Seviye Pozisyonu'+NewLine+
+'SNAP=Tuttur'+NewLine+
+'FOLLOW MOUSE=Fareyi İzle'+NewLine+
+'TRANSPARENT=Saydam'+NewLine+
+'ROUND FRAME=Oval Çerçeve'+NewLine+
+'FRAME=Çerçeve'+NewLine+
+'START=Başlangıç'+NewLine+
+'END=Bitiş'+NewLine+
+'MIDDLE=Orta'+NewLine+
+'NO MIDDLE=Orta Yok'+NewLine+
+'DIRECTION=Yön'+NewLine+
+'DATASOURCE=Veri Kaynağı'+NewLine+
+'AVAILABLE=Mevcut'+NewLine+
+'SELECTED=Seçilen'+NewLine+
+'CALC=Hesapla'+NewLine+
+'GROUP BY=Grupla'+NewLine+
+'OF=/'+NewLine+
+'HOLE %=Delik %'+NewLine+
+'RESET POSITIONS=Pozisyonları Sıfırla'+NewLine+
+'MOUSE BUTTON=Fare Butonu'+NewLine+
+'ENABLE DRAWING=Çizime İzin Ver'+NewLine+
+'ENABLE SELECT=Seçime İzin Ver'+NewLine+
+'ORTHOGONAL=Ortagonal'+NewLine+
+'ANGLE=Açı'+NewLine+
+'ZOOM TEXT=Metni Büyüt'+NewLine+
+'PERSPECTIVE=Perspektif'+NewLine+
+'ZOOM=Büyüt'+NewLine+
+'ELEVATION=Yükseklik'+NewLine+
+'BEHIND=Arkada'+NewLine+
+'AXES=Eksenler'+NewLine+
+'SCALES=Ölçekler'+NewLine+
+'TITLE=Başlık'+NewLine+
+'TICKS=Tikler'+NewLine+
+'MINOR=Minör'+NewLine+
+'CENTERED=Ortalı'+NewLine+
+'CENTER=Orta'+NewLine+
+'PATTERN COLOR EDITOR=Desen Renk Düzenleyici'+NewLine+
+'START VALUE=Başlangıç Değeri'+NewLine+
+'END VALUE=Bitiş Değeri'+NewLine+
+'COLOR MODE=Renk Modu'+NewLine+
+'LINE MODE=Öizgi Modu'+NewLine+
+'HEIGHT 3D=3B Yükseklik'+NewLine+
+'OUTLINE=Sınır'+NewLine+
+'PRINT PREVIEW=Baskı Önizleme'+NewLine+
+'ANIMATED=Hareketli'+NewLine+
+'ALLOW=İzin Ver'+NewLine+
+'DASH=Kısa Çizgi'+NewLine+
+'DOT=Nokta'+NewLine+
+'DASH DOT DOT=Çizgi Nokta Nokta'+NewLine+
+'PALE=Soluk'+NewLine+
+'STRONG=Parlak'+NewLine+
+'WIDTH UNITS=Birim'+NewLine+
+'FOOT=Altlık'+NewLine+
+'SUBFOOT=İkincil Altlık'+NewLine+
+'SUBTITLE=Alt Başlık'+NewLine+
+'LEGEND=Açıklayıcı'+NewLine+
+'COLON=Kolon'+NewLine+
+'AXIS ORIGIN=Eksen Başlangıcı'+NewLine+
+'UNITS=Birim'+NewLine+
+'PYRAMID=Piramit'+NewLine+
+'DIAMOND=Karo'+NewLine+
+'CUBE=Küp'+NewLine+
+'TRIANGLE=Üçgen'+NewLine+
+'STAR=Yıldız'+NewLine+
+'SQUARE=Kare'+NewLine+
+'DOWN TRIANGLE=Aşağı Üçgen'+NewLine+
+'SMALL DOT=Noktacık'+NewLine+
+'LOAD=Yükle'+NewLine+
+'FILE=Dosya'+NewLine+
+'RECTANGLE=Dikdörtgen'+NewLine+
+'HEADER=Başlık'+NewLine+
+'CLEAR=Temizle'+NewLine+
+'ONE HOUR=Bir Saat'+NewLine+
+'ONE YEAR=Bir Yıl'+NewLine+
+'ELLIPSE=Elips'+NewLine+
+'CONE=Koni'+NewLine+
+'ARROW=Ok'+NewLine+
+'CYLLINDER=Silindir'+NewLine+
+'TIME=Zaman'+NewLine+
+'BRUSH=Fırça'+NewLine+
+'LINE=Çizgi'+NewLine+
+'VERTICAL LINE=Dikey Çizgi'+NewLine+
+'AXIS ARROWS=Eksen Okları'+NewLine+
+'MARK TIPS=İşaret Tavsiyeleri'+NewLine+
+'DASH DOT=Çizgi Nokta'+NewLine+
+'COLOR BAND=Renk Bandı'+NewLine+
+'COLOR LINE=Renk Çizgisi'+NewLine+
+'INVERT. TRIANGLE=Ters Üçgen'+NewLine+
+'INVERT. PYRAMID=Ters Piramit'+NewLine+
+'INVERTED PYRAMID=Ters Piramit'+NewLine+
+'SERIES DATASOURCE TEXT EDITOR=Seri veri kaynağı düzenleyicisi'+NewLine+
+'SOLID=Yekpare'+NewLine+
+'WIREFRAME=Tel Çerçeve'+NewLine+
+'DOTFRAME=Noktalar'+NewLine+
+'SIDE BRUSH=Yanal Fırça'+NewLine+
+'SIDE=Yan'+NewLine+
+'SIDE ALL=Tüm Yanlar'+NewLine+
+'ANNOTATION=Not'+NewLine+
+'ROTATE=Döndür'+NewLine+
+'SMOOTH PALETTE=Yumuşak Palet'+NewLine+
+'CHART TOOLS GALLERY=Grafik Araç Galerisi'+NewLine+
+'ADD=Ekle'+NewLine+
+'BORDER EDITOR=Sınır Düzenleyici'+NewLine+
+'DRAWING MODE=Çizim Modu'+NewLine+
+'CLOSE CIRCLE=Kapalı Daire'+NewLine+
+'PICTURE=Resim'+NewLine+
+'NATIVE=Yerel'+NewLine+
+'DATA=Veri'+NewLine+
+'KEEP ASPECT RATIO=Kenar Uzunluk Oranlarını Koru'+NewLine+
+'COPY=Kopyala'+NewLine+
+'SAVE=Kaydet'+NewLine+
+'SEND=Gönder'+NewLine+
+'INCLUDE SERIES DATA=Seri Verisini Dahil Et'+NewLine+
+'FILE SIZE=Dosya Boyutu'+NewLine+
+'INCLUDE=Dahil Et'+NewLine+
+'POINT INDEX=Nokta İndisi'+NewLine+
+'POINT LABELS=Nokta Etiketleri'+NewLine+
+'DELIMITER=Ayraç'+NewLine+
+'DEPTH=Derinlik'+NewLine+
+'COMPRESSION LEVEL=Sıkıştırma Seviyesi'+NewLine+
+'COMPRESSION=Sıkıştırma'+NewLine+
+'PATTERNS=Desenler'+NewLine+
+'LABEL=Etiket'+NewLine+
+'GROUP SLICES=Grup Bölümleri'+NewLine+
+'EXPLODE BIGGEST=En Büyüğü Patlat'+NewLine+
+'TOTAL ANGLE=Toplam Açı'+NewLine+
+'HORIZ. SIZE=Yatay Boyut'+NewLine+
+'VERT. SIZE=Dikey Boyut'+NewLine+
+'SHAPES=Şekiller'+NewLine+
+'INFLATE MARGINS=Marjinleri Genişlet'+NewLine+
+'QUALITY=Kalite'+NewLine+
+'SPEED=Hız'+NewLine+
+'% QUALITY=Kalite Yüzdesi'+NewLine+
+'GRAY SCALE=Gri Ölçek'+NewLine+
+'PERFORMANCE=Performans'+NewLine+
+'BROWSE=Gözat'+NewLine+
+'TILED=Mozayik'+NewLine+
+'HIGH=Yüksek'+NewLine+
+'LOW=Düşük'+NewLine+
+'DATABASE CHART=Veritabanı Grafiği'+NewLine+
+'NON DATABASE CHART=Veritabanı Olmayan Grafik'+NewLine+
+'HELP=Yardım'+NewLine+
+'NEXT >=İleri >'+NewLine+
+'< BACK=< Geri'+NewLine+
+'TEECHART WIZARD=TeeChart Sihirbazı'+NewLine+
+'PERCENT=Yüzde'+NewLine+
+'PIXELS=Piksel'+NewLine+
+'ERROR WIDTH=Hata Genişliği'+NewLine+
+'ENHANCED=Gelişmiş'+NewLine+
+'VISIBLE WALLS=Görünür Duvarlar'+NewLine+
+'ACTIVE=Aktif'+NewLine+
+'DELETE=Sil'+NewLine+
+'ALIGNMENT=Hiza'+NewLine+
+'ADJUST FRAME=Çerçeveyi Ayarla'+NewLine+
+'HORIZONTAL=Yatay'+NewLine+
+'VERTICAL=Dikey'+NewLine+
+'VERTICAL POSITION=Dikey Pozisyon'+NewLine+
+'NUMBER=Sayı'+NewLine+
+'LEVELS=Seviyeler'+NewLine+
+'OVERLAP=Üstüste Bindir'+NewLine+
+'STACK 100%=%100 Yığınla'+NewLine+
+'MOVE=Taşı'+NewLine+
+'CLICK=Tıkla'+NewLine+
+'DELAY=Gecikme'+NewLine+
+'DRAW LINE=Çizgi Çiz'+NewLine+
+'FUNCTIONS=Fonksyiyonlar'+NewLine+
+'SOURCE SERIES=Kaynak Seriler'+NewLine+
+'ABOVE=Üst'+NewLine+
+'BELOW=Alt'+NewLine+
+'Dif. Limit=Fark Limiti'+NewLine+
+'WITHIN=İçinde'+NewLine+
+'EXTENDED=Uzatılmış'+NewLine+
+'STANDARD=Standart'+NewLine+
+'STATS=İstistik'+NewLine+
+'FINANCIAL=Fİnsnsal'+NewLine+
+'OTHER=Diğer'+NewLine+
+'TEECHART GALLERY=TeeChart Galerisi'+NewLine+
+'CONNECTING LINES=Noktaları Birleştir'+NewLine+
+'REDUCTION=Azaltma'+NewLine+
+'LIGHT=Işık'+NewLine+
+'INTENSITY=Yoğunluk'+NewLine+
+'FONT OUTLINES=Yazı Sınırları'+NewLine+
+'SMOOTH SHADING=Yumuşak Gölgeleme'+NewLine+
+'AMBIENT LIGHT=Çevre Işığı'+NewLine+
+'MOUSE ACTION=Fare Hareketi'+NewLine+
+'CLOCKWISE=Saat Yönü'+NewLine+
+'ANGLE INCREMENT=Açı Artışı'+NewLine+
+'RADIUS INCREMENT=Yarıçap Artışı'+NewLine+
+'PRINTER=Yazıcı'+NewLine+
+'SETUP=Ayarlar'+NewLine+
+'ORIENTATION=Oryantasyon'+NewLine+
+'PORTRAIT=Dikey'+NewLine+
+'LANDSCAPE=Yatay'+NewLine+
+'MARGINS (%)=Marjinler (%)'+NewLine+
+'MARGINS=Marjinler'+NewLine+
+'DETAIL=Detay'+NewLine+
+'MORE=Daha'+NewLine+
+'PROPORTIONAL=Orantılı'+NewLine+
+'VIEW MARGINS=Marjinleri Göster'+NewLine+
+'RESET MARGINS=Marjinleri Sıfırla'+NewLine+
+'PRINT=Yazdır'+NewLine+
+'TEEPREVIEW EDITOR=Baskı Önizleme Düzenleyicisi'+NewLine+
+'ALLOW MOVE=Taşımaya İzin ver'+NewLine+
+'ALLOW RESIZE=Boyut Değiştirmeye İzin Ver'+NewLine+
+'SHOW IMAGE=Görüntüyü Göster'+NewLine+
+'DRAG IMAGE=Görüntüyü Çiz'+NewLine+
+'AS BITMAP=Bitmap olarak'+NewLine+
+'SIZE %=Boyut %'+NewLine+
+'FIELDS=Alanlar'+NewLine+
+'SOURCE=Kaynak'+NewLine+
+'SEPARATOR=Ayraç'+NewLine+
+'NUMBER OF HEADER LINES=Başlık satır sayısı'+NewLine+
+'COMMA=Virgül'+NewLine+
+'EDITING=Düzenliyor'+NewLine+
+'TAB=Çizelgeleme'+NewLine+
+'SPACE=Boşluk'+NewLine+
+'ROUND RECTANGLE=Oval Dikdörtgen'+NewLine+
+'BOTTOM=Alt'+NewLine+
+'RIGHT=Sağ'+NewLine+
+'C PEN=C Kalem'+NewLine+
+'R PEN=R Kalem'+NewLine+
+'C LABELS=C Etiketler'+NewLine+
+'R LABELS=R Etiketler'+NewLine+
+'MULTIPLE BAR=Birden Çok Çubuk'+NewLine+
+'MULTIPLE AREAS=Birden Çok Alan'+NewLine+
+'STACK GROUP=Yığın Grubu'+NewLine+
+'BOTH=İkisi de'+NewLine+
+'BACK DIAGONAL=Ters Diyagonal'+NewLine+
+'B.DIAGONAL=Ters Diyagonal'+NewLine+
+'DIAG.CROSS=Diyagonal Haç'+NewLine+
+'WHISKER=Kedi Bıyığı'+NewLine+
+'CROSS=Haç'+NewLine+
+'DIAGONAL CROSS=Diyagonal Haç'+NewLine+
+'LEFT RIGHT=Sol Sağ'+NewLine+
+'RIGHT LEFT=Sağ Sol'+NewLine+
+'FROM CENTER=Merkezden'+NewLine+
+'FROM TOP LEFT=Sol Üstten'+NewLine+
+'FROM BOTTOM LEFT=Sağ Alttan'+NewLine+
+'SHOW WEEKDAYS=İşgünlerini Göster'+NewLine+
+'SHOW MONTHS=Ayları Göster'+NewLine+
+'SHOW PREVIOUS BUTTON=Önceki Butonunu Göster'+NewLine+
+'SHOW NEXT BUTTON=Ver Sonraki Butonunu Göster'+NewLine+
+'TRAILING DAYS=İzleyen Günler'+NewLine+
+'SHOW TODAY=Bugünü Göster'+NewLine+
+'TRAILING=İzleyen'+NewLine+
+'LOWERED=Alçaltılmış'+NewLine+
+'RAISED=Yükseltilmiş'+NewLine+
+'HORIZ. OFFSET=Yatay Ofset'+NewLine+
+'VERT. OFFSET=Dikey Ofset'+NewLine+
+'INNER=Dahili'+NewLine+
+'LEN=Uzunluk'+NewLine+
+'AT LABELS ONLY=Sadece etiketlerde'+NewLine+
+'MAXIMUM=Maksimum'+NewLine+
+'MINIMUM=Minimum'+NewLine+
+'CHANGE=Değiştir'+NewLine+
+'LOGARITHMIC=Logaritmik'+NewLine+
+'LOG BASE=Log. Tabanı'+NewLine+
+'DESIRED INCREMENT=İstenen Artış'+NewLine+
+'(INCREMENT)=(Artış)'+NewLine+
+'MULTI-LINE=Çoklu-Çizgi'+NewLine+
+'MULTI LINE=Çoklu Çizgi'+NewLine+
+'RESIZE CHART=Grafiği Yeniden Boyutlandır'+NewLine+
+'X AND PERCENT=X ve Yüzde'+NewLine+
+'X AND VALUE=X ve Değer'+NewLine+
+'RIGHT PERCENT=Dağ Yüzde'+NewLine+
+'LEFT PERCENT=Sol Yüzde'+NewLine+
+'LEFT VALUE=Sol Değer'+NewLine+
+'RIGHT VALUE=Sağ Değer'+NewLine+
+'PLAIN=Sade'+NewLine+
+'LAST VALUES=Son Değerler'+NewLine+
+'SERIES VALUES=Seri Değerleri'+NewLine+
+'SERIES NAMES=Seri Adları'+NewLine+
+'NEW=Yeni'+NewLine+
+'EDIT=Düzenle'+NewLine+
+'PANEL COLOR=Panel Rengi'+NewLine+
+'TOP BOTTOM=Üst Alt'+NewLine+
+'BOTTOM TOP=Alt Üst'+NewLine+
+'DEFAULT ALIGNMENT=Varsayılan Hizalama'+NewLine+
+'EXPONENTIAL=Üssel'+NewLine+
+'LABELS FORMAT=Etiket Biçimi'+NewLine+
+'MIN. SEPARATION %=Min. Ayrıklık %'+NewLine+
+'YEAR=Yıl'+NewLine+
+'MONTH=Ay'+NewLine+
+'WEEK=Hafta'+NewLine+
+'WEEKDAY=İş Günü'+NewLine+
+'MARK=İşaret'+NewLine+
+'ROUND FIRST=İlkini Yuvarla'+NewLine+
+'LABEL ON AXIS=Eksen Üzerinde Etiket'+#13
+
+{$IFDEF LCL}
+;  TeeTurkishLanguage.Text:=TeeTurkishLanguage.Text
+{$ENDIF}
+
++
+'COUNT=Sayı'+NewLine+
+'POSITION %=Pozisyon %'+NewLine+
+'START %=Başlangıç %'+NewLine+
+'END %=Bitiş %'+NewLine+
+'OTHER SIDE=Diğer Taraf'+NewLine+
+'INTER-CHAR SPACING=Harfler arası boşluk'+NewLine+
+'VERT. SPACING=Dikey Boşluk'+NewLine+
+'POSITION OFFSET %=Pozisyon Ofseti %'+NewLine+
+'GENERAL=Genel'+NewLine+
+'MANUAL=Manuel'+NewLine+
+'PERSISTENT=Kalıcı'+NewLine+
+'PANEL=Panel'+NewLine+
+'ALIAS=Lakab'+NewLine+
+'2D=2B'+NewLine+
+'ADX=ADX'+NewLine+
+'BOLLINGER=Bollinger'+NewLine+
+'TEEOPENGL EDITOR=OpenGL Düzenleyici'+NewLine+
+'FONT 3D DEPTH=Yazıtip 3B Derinliği'+NewLine+
+'NORMAL=Normal'+NewLine+
+'TEEFONT EDITOR=Yazı Tipi Düzenleyici'+NewLine+
+'CLIP POINTS=Noktaları Kes'+NewLine+
+'CLIPPED=Kesilmiş'+NewLine+
+'3D %=3B %'+NewLine+
+'QUANTIZE=Nicelendir'+NewLine+
+'QUANTIZE 256=Nicelendir 256'+NewLine+
+'DITHER=Dither'+NewLine+
+'VERTICAL SMALL=Küçük Dikey'+NewLine+
+'HORIZ. SMALL=Küçük Yatay'+NewLine+
+'DIAG. SMALL=Küçük Diyagonal'+NewLine+
+'BACK DIAG. SMALL=Ters Küçük Diyagonal'+NewLine+
+'DIAG. CROSS SMALL=Diyagonal Küçük Haç'+NewLine+
+'MINIMUM PIXELS=Minimum Pixel Sayısı'+NewLine+
+'ALLOW SCROLL=Kaydırmaya İzin Ver'+NewLine+
+'SWAP=Değiştir'+NewLine+
+'GRADIENT EDITOR=Eğimli Renk Düzenleyici'+NewLine+
+'TEXT STYLE=Metin Stili'+NewLine+
+'DIVIDING LINES=Bölüm Çizgileri'+NewLine+
+'SYMBOLS=Semboller'+NewLine+
+'CHECK BOXES=Onaylama Kutucuğu'+NewLine+
+'FONT SERIES COLOR=Seri Rengi'+NewLine+
+'LEGEND STYLE=Açıklayıcı Stili'+NewLine+
+'POINTS PER PAGE=Sayfa Başına Nokta'+NewLine+
+'SCALE LAST PAGE=Son Sayfayı Ölçeklendir'+NewLine+
+'CURRENT PAGE LEGEND=Şuanki Sayfa Açıklayıcıları'+NewLine+
+'BACKGROUND=Arka Plan'+NewLine+
+'BACK IMAGE=Arka Plan Resmi'+NewLine+
+'STRETCH=Ger'+NewLine+
+'TILE=Mozayik'+NewLine+
+'BORDERS=Sınırlar'+NewLine+
+'CALCULATE EVERY=Hesaplama Peryodu'+NewLine+
+'NUMBER OF POINTS=Nokta Sayısı'+NewLine+
+'RANGE OF VALUES=Değer Uzanımları'+NewLine+
+'FIRST=İlk'+NewLine+
+'LAST=Son'+NewLine+
+'ALL POINTS=Tüm Noktalar'+NewLine+
+'DATA SOURCE=Veri Kaynağı'+NewLine+
+'WALLS=Duvarlar'+NewLine+
+'PAGING=Sayfalama'+NewLine+
+'CLONE=Klonla'+NewLine+
+'TITLES=Başlıklar'+NewLine+
+'TOOLS=Araçlar'+NewLine+
+'EXPORT=İhraç Et'+NewLine+
+'CHART=Grafik'+NewLine+
+'BACK=Arka'+NewLine+
+'LEFT AND RIGHT=Sol ve Sağ'+NewLine+
+'SELECT A CHART STYLE=Bir grafik stili seçiniz'+NewLine+
+'SELECT A DATABASE TABLE=Bir veritabanı tablosu seçiniz'+NewLine+
+'TABLE=Tablo'+NewLine+
+'SELECT THE DESIRED FIELDS TO CHART=Grafikten istenen alanı seçiniz'+NewLine+
+'SELECT A TEXT LABELS FIELD=Etiket alanı seçiniz'+NewLine+
+'CHOOSE THE DESIRED CHART TYPE=İstenen grafik tipini seçiniz'+NewLine+
+'CHART PREVIEW=Grafik Öngörünüm'+NewLine+
+'SHOW LEGEND=Açıklayıcıları Göster'+NewLine+
+'SHOW MARKS=İşaretleri Göster'+NewLine+
+'FINISH=Bitir'+NewLine+
+'RANDOM=Rasgele'+NewLine+
+'DRAW EVERY=Çizim Peryodu'+NewLine+
+'ARROWS=Oklar'+NewLine+
+'ASCENDING=Artan'+NewLine+
+'DESCENDING=Azalan'+NewLine+
+'VERTICAL AXIS=Dikey Eksen'+NewLine+
+'DATETIME=Tarih/Saat'+NewLine+
+'TOP AND BOTTOM=Üst ve Alt'+NewLine+
+'HORIZONTAL AXIS=Yatay Eksen'+NewLine+
+'PERCENTS=Yüzdeler'+NewLine+
+'VALUES=Değerler'+NewLine+
+'FORMATS=Biçimler'+NewLine+
+'SHOW IN LEGEND=Açıklayıcıda Göster'+NewLine+
+'SORT=Sırala'+NewLine+
+'MARKS=İşaretler'+NewLine+
+'BEVEL INNER=İç Seviyelendirici'+NewLine+
+'BEVEL OUTER=Dış Seviyelndirici'+NewLine+
+'PANEL EDITOR=Panel Düzenleyici'+NewLine+
+'CONTINUOUS=Devamlı'+NewLine+
+'HORIZ. ALIGNMENT=Yatay Hiza'+NewLine+
+'EXPORT CHART=Grafiği İhraç Et'+NewLine+
+'BELOW %=% Altta'+NewLine+
+'BELOW VALUE=Değerin Altında'+NewLine+
+'NEAREST POINT=En Yakın Nokta'+NewLine+
+'DRAG MARKS=İşaret Taşıyıcı'+NewLine+
+'TEECHART PRINT PREVIEW=Baskı Önizleme'+NewLine+
+'X VALUE=X Değeri'+NewLine+
+'X AND Y VALUES=X ve Y Değeri'+NewLine+
+'SHININESS=Parlaklık'+NewLine+
+'ALL SERIES VISIBLE=Bütün Seriler Görünür'+NewLine+
+'MARGIN=Marjin'+NewLine+
+'DIAGONAL=Diyagonal'+NewLine+
+'LEFT TOP=Sol Üst'+NewLine+
+'LEFT BOTTOM=Sol Alt'+NewLine+
+'RIGHT TOP=Sağ Üst'+NewLine+
+'RIGHT BOTTOM=Sağ Alt'+NewLine+
+'EXACT DATE TIME=Tam Tarih/Saat'+NewLine+
+'RECT. GRADIENT=Eğimli'+NewLine+
+'CROSS SMALL=Küçük Haç'+NewLine+
+'AVG=Ortalama'+NewLine+
+'FUNCTION=Fonksiyon'+NewLine+
+'AUTO=Otomatik'+NewLine+
+'ONE MILLISECOND=Bir milisaniye'+NewLine+
+'ONE SECOND=Bir saniye'+NewLine+
+'FIVE SECONDS=Beş saniye'+NewLine+
+'TEN SECONDS=On saniye'+NewLine+
+'FIFTEEN SECONDS=Onbeş saniye'+NewLine+
+'THIRTY SECONDS=Otuz saniye'+NewLine+
+'ONE MINUTE=Bir dakika'+NewLine+
+'FIVE MINUTES=Beş Dakika'+NewLine+
+'TEN MINUTES=On Dakika'+NewLine+
+'FIFTEEN MINUTES=Onbeş Dakika'+NewLine+
+'THIRTY MINUTES=Otuz Dakika'+NewLine+
+'TWO HOURS=İki Saat'+NewLine+
+'SIX HOURS=Altı Saat'+NewLine+
+'TWELVE HOURS=Oniki Saat'+NewLine+
+'ONE DAY=Bir gün'+NewLine+
+'TWO DAYS=İki gün'+NewLine+
+'THREE DAYS=Üç gün'+NewLine+
+'ONE WEEK=Bir hafta'+NewLine+
+'HALF MONTH=Yarım ay'+NewLine+
+'ONE MONTH=Bir ay'+NewLine+
+'TWO MONTHS=İki ay'+NewLine+
+'THREE MONTHS=Üç ay'+NewLine+
+'FOUR MONTHS=Dört ay'+NewLine+
+'SIX MONTHS=Altı ay'+NewLine+
+'IRREGULAR=Düzensiz'+NewLine+
+'CLICKABLE=Tıklanabilir'+NewLine+
+'ROUND=Oval'+NewLine+
+'FLAT=Yassı'+NewLine+
+'PIE=Pasta'+NewLine+
+'HORIZ. BAR=Yatay Çubuk'+NewLine+
+'BUBBLE=Kabarcık'+NewLine+
+'SHAPE=Şekil'+NewLine+
+'POINT=Nokta'+NewLine+
+'FAST LINE=Hızlı Çizgi'+NewLine+
+'CANDLE=Mum'+NewLine+
+'VOLUME=Hacim'+NewLine+
+'HORIZ LINE=Yatay Çizgi'+NewLine+
+'SURFACE=Yüzey'+NewLine+
+'LEFT AXIS=Sol Eksen'+NewLine+
+'RIGHT AXIS=Sağ Eksen'+NewLine+
+'TOP AXIS=Üst Eksen'+NewLine+
+'BOTTOM AXIS=Alt Eksen'+NewLine+
+'CHANGE SERIES TITLE=Seri Başlığını Değiştir'+NewLine+
+'DELETE %S ?=%s silinsin mi ?'+NewLine+
+'DESIRED %S INCREMENT=İstenen %s artışı'+NewLine+
+'INCORRECT VALUE. REASON: %S=Geçersiz Değer. Neden: %s'+NewLine+
+'FILLSAMPLEVALUES NUMVALUES MUST BE > 0=FillSampleValues. Değer sayısı > 0 olmalı.'+NewLine+
+'VISIT OUR WEB SITE !=Web sitemizi ziyaret edin !'+NewLine+
+'SHOW PAGE NUMBER=Sayfa Numarasını Göster'+NewLine+
+'PAGE NUMBER=Sayfa No'+NewLine+
+'PAGE %D OF %D=Sayfa %d / %d'+NewLine+
+'TEECHART LANGUAGES=TeeChart Dilleri'+NewLine+
+'CHOOSE A LANGUAGE=Bir dil seçiniz'+NewLine+
+'SELECT ALL=Tümünü Seç'+NewLine+
+'MOVE UP=Yukarı Taşı'+NewLine+
+'MOVE DOWN=Aşağı Taşı'+NewLine+
+'DRAW ALL=Tümünü Çiz'+NewLine+
+'TEXT FILE=Metin Dosya'+NewLine+
+'IMAG. SYMBOL=Görüntü Sembolü'+NewLine+
+'DRAG REPAINT=Sürükle yeniden boya'+NewLine+
+'NO LIMIT DRAG=Sürüklemeyi sınırlama'+NewLine+
+
+'BEVEL SIZE=Çerçeve genışlığı'+NewLine+
+'DELETE ROW=Satir sıl'+NewLine+
+'VOLUME SERIES=İş.hacmı serısı'+NewLine+
+'SINGLE=Tek'+NewLine+
+'REMOVE CUSTOM COLORS=Kışısel Renklerı kaldir'+NewLine+
+'USE PALETTE MINIMUM=Palet mınımumunu kullan'+NewLine+
+'AXIS MAXIMUM=Eksen mınınmumu'+NewLine+
+'AXIS CENTER=Eksen merkezı'+NewLine+
+'AXIS MINIMUM=Eksen mınımumu'+NewLine+
+'DAILY (NONE)=Günlük (yok)'+NewLine+
+'WEEKLY=Haftalik'+NewLine+
+'MONTHLY=Aylik'+NewLine+
+'BI-MONTHLY=2 Aylik'+NewLine+
+'QUARTERLY=3 Aylik'+NewLine+
+'YEARLY=Yillik'+NewLine+
+'DATETIME PERIOD=Tarıh peryodu'+NewLine+
+'CASE SENSITIVE=Büyük/küçük harf duyarli'+NewLine+
+'DRAG STYLE=Sürükleme stılı'+NewLine+
+'SQUARED=Kare'+NewLine+
+'GRID 3D SERIES=Izgara 3d serısı'+NewLine+
+'DARK BORDER=Koyu kenar'+NewLine+
+'PIE SERIES=Elma serısı'+NewLine+
+'FOCUS=Odaklan'+NewLine+
+'EXPLODE=Ayrik'+NewLine+
+'FACTOR=Faktör'+NewLine+
+'CHART FROM TEMPLATE (*.TEE FILE)=şablondan grafık (*.tee dosyasi)'+NewLine+
+'OPEN TEECHART TEMPLATE FILE FROM=Teechart şablonunu dosyadan aç'+NewLine+
+'BINARY=ıkılı'+NewLine+
+'VOLUME OSCILLATOR=Volume Oscillator'+NewLine+
+'PIE SLICES=Elma dılımlerı'+NewLine+
+'ARROW WIDTH=Ok genışlığı'+NewLine+
+'ARROW HEIGHT=Ok yükseklığı'+NewLine+
+'DEFAULT COLOR=Varsayilan Renk'+NewLine+
+'PERIOD=PERİYOT'+NewLine+
+'UP=YUKARI'+NewLine+
+'DOWN=AŞAĞI'+NewLine+
+'SHADOW EDITOR=GÖLGE EDİTÖRÜ'+NewLine+
+'CALLOUT='+NewLine+
+'TEXT ALIGNMENT=METİN HİZALAMA'+NewLine+
+'DISTANCE=UZAKLIK'+NewLine+
+'ARROW HEAD=OK BAŞLIĞI'+NewLine+
+'POINTER=İŞARETÇİ'+NewLine+
+'AVAILABLE LANGUAGES=MEVCUT DİLLER'+NewLine+
+'CALCULATE USING=HESAPLAMAK İÇİN KULLAN'+NewLine+
+'EVERY NUMBER OF POINTS=HER NOKTA'+NewLine+
+'EVERY RANGE=HER ARALIK'+NewLine+
+'INCLUDE NULL VALUES=BOŞ DEĞERLER DAHİL'+NewLine+
+'DATE=TARİH'+NewLine+
+'ENTER DATE=TARİH GİRİNİZ'+NewLine+
+'ENTER TIME=SAAT GİRİNİZ'+NewLine+
+'CYLINDER=SİLİNDİR'+NewLine+
+'SLANT CUBE=EĞİK SİLİNDİR'+NewLine+
+'TICK LINES=TİK ÇİZGİLERİ'+NewLine+
+'% BAR DEPTH=% ÇUBUK DERİNLİĞİ'+NewLine+
+'DEVIATION=SAPMA'+NewLine+
+'UPPER=ÜST'+NewLine+
+'LOWER=AŞAĞI'+NewLine+
+'FILL 80%=DOLU 80%'+NewLine+
+'FILL 60%=DOLU 60%'+NewLine+
+'FILL 40%=DOLU 40%'+NewLine+
+'FILL 20%=DOLU 20%'+NewLine+
+'FILL 10%=DOLU 10%'+NewLine+
+'ZIG ZAG=ZİG ZAG'+NewLine+
+'METAL=METAL'+NewLine+
+'WOOD=TAHTA'+NewLine+
+'STONE=TAŞ'+NewLine+
+'CLOUDS=BULUT'+NewLine+
+'GRASS=ÇİM'+NewLine+
+'FIRE=ATEŞ'+NewLine+
+'SNOW=KAR'+NewLine+
+'NOTHING=HİÇ BİRŞEY'+NewLine+
+'LEFT TRIANGLE=SOL ÜÇGEN'+NewLine+
+'RIGHT TRIANGLE=SAĞ ÜÇGEN'+NewLine+
+'HIGH-LOW=DÜŞÜK-YÜKSEK'+NewLine+
+'CONSTANT=SABİT'+NewLine+
+'VIEW SERIES NAMES=SERİ ADLARI'+NewLine+
+'SHOW LABELS=ETİKETLERİ GÖSTER'+NewLine+
+'SHOW COLORS=RENKLERİ GÖSTER'+NewLine+
+'XYZ SERIES=XYZ SERİLERİ'+NewLine+
+'SHOW X VALUES=X DEĞERLERİNİ GÖSTER'+NewLine+
+'EDIT COLOR=RENK DÜZENLE'+NewLine+
+'MAKE NULL POINT=BOŞ NOKTA YAP'+NewLine+
+'APPEND ROW=OK EKLE'+NewLine+
+'TEXT FONT=METİN YAZI TİPİ'+NewLine+
+'SMOOTH=DÜZGÜN'+NewLine+
+'CHART THEME SELECTOR=GRAFİK TEMA SEÇİCİSİ'+NewLine+
+'PREVIEW=ÖNİZLEME'+NewLine+
+'THEMES=TEMELAR'+NewLine+
+'COLOR PALETTE=RENK PALETİ'+NewLine+
+'VIEW 3D=3D GÖRÜNÜM'+NewLine+
+'SCALE=ÖLÇEK'+NewLine+
+'MARGIN %=SINIR'+NewLine+
+'ACCUMULATE=YIĞMAK'+NewLine+
+'DRAW BEHIND AXES=EKSENLERİN ARKASINDA ÇİZ '+NewLine+
+'X GRID EVERY=HER IZGARADA X'+NewLine+
+'Z GRID EVERY=HER IZGARADA Z'+NewLine+
+'DATE PERIOD=TARİH PERİYODU'+NewLine+
+'TIME PERIOD=SAAT PERİYODU'+NewLine+
+'INTERPOLATE=ENTERPOLASYON'+NewLine+
+'USE SERIES Z=Z SERİSİ KULLAN'+NewLine+
+'START X=BAŞLANGIÇ X'+NewLine+
+'STEP=ADIM'+NewLine+
+'NUM. POINTS=NOKTA SAYISI'+NewLine+
+'COLOR EACH LINE=HER ÇİZGİ RENKLİ'+NewLine+
+'SORT BY=SIRALI'+NewLine+
+'CALCULATION=HESAPLAMA'+NewLine+
+'GROUP=GRUP'+NewLine+
+'WEIGHT=AĞIRLIK'+NewLine+
+'EDIT LEGEND=AÇIKAYICIYI DÜZENLE'+NewLine+
+'IGNORE NULLS=BOŞLARI İHMAL ET'+NewLine+
+'NUMERIC FORMAT=SAYI FORMATI'+NewLine+
+'DATE TIME=TARİH SAAT'+NewLine+
+'GEOGRAPHIC=ÇOĞRAFİ'+NewLine+
+'DECIMALS=ONDALIK'+NewLine+
+'FIXED=SABİT'+NewLine+
+'THOUSANDS=BİNLERCE'+NewLine+
+'CURRENCY=PARA BİRİMİ'+NewLine+
+'VIEWS=GÖRÜNÜMLER'+NewLine+
+'OFFSET=OFSET'+NewLine+
+'ALTERNATE=DEĞİŞKEN'+NewLine+
+'ZOOM ON UP LEFT DRAG=YUKARI VE SOLA SÜRÜKLERKEN ZUMLA'+NewLine+
+'LIGHT 0=IŞIK 0'+NewLine+
+'LIGHT 1=IŞIK 1'+NewLine+
+'LIGHT 2=IŞIK 2'+NewLine+
+'FIXED POSITION=SABİT POZİSYON'+NewLine+
+'DRAW STYLE=ÇİZİM STİLİ'+NewLine+
+'POINTS=NOKTALAR'+NewLine+
+'NO CHECK BOXES=İŞARET KUTULARI YOK'+NewLine+
+'RADIO BUTTONS=SEÇENEK DÜĞMELERİ'+NewLine+
+'DEFAULT BORDER=VARSAYILAN SINIR'+NewLine+
+'SEPARATION=AYRIM'+NewLine+
+'ROUND BORDER=SINIRI YUVARLA'+NewLine+
+'Z DATETIME=Z TARİH/SAAT'+NewLine+
+'SYMBOL=SEMBOL'+NewLine+
+'NUMBER OF SAMPLE VALUES=ÖRNEK DEĞER SAYISI'+NewLine+
+'AUTO HIDE=OTOMATİK SAKLA'+NewLine+
+'DIF. LIMIT=FARK SINIRI'+NewLine+
+'RESIZE PIXELS TOLERANCE=PİKSEL TOLARANSINI AYARLA'+NewLine+
+'FULL REPAINT=TAMAMEN BOYA'+NewLine+
+'END POINT=BİTİŞ NOKTASI'+NewLine+
+'GALLERY=GALERİ'+NewLine+
+'INVERTED GRAY='+NewLine+
+'RAINBOW=GÖKKUŞAĞI'+NewLine+
+'BAND 1=ŞERİT 1'+NewLine+
+'BAND 2=ŞERİT 2'+NewLine+
+'TRANSPOSE NOW=ŞİMDİ TERS ÇEVİR'+NewLine+
+'TEECHART LIGHTING=GRAFİK IŞIKLANDIRMASI'+NewLine+
+'LINEAR=DOĞRUSAL'+NewLine+
+'SPOTLIGHT=SPOTLİGHT'+NewLine+
+'PERIOD 1=PERİYOT 1'+NewLine+
+'PERIOD 2=PERİYOT 2'+NewLine+
+'PERIOD 3=PERİYOT 3'+NewLine+
+'HISTOGRAM=HİSTOGRAM'+NewLine+
+'EXP. LINE=ÜSSEL DOĞRU'+NewLine+
+'MACD=MACD'+NewLine+
+'SHAPE INDEX=ŞEKİL İNDEKSİ'+NewLine+
+'CLOSED=KAPALI'+NewLine+
+'WEIGHTED=AĞIRLIKLI'+NewLine+
+'WEIGHTED BY INDEX=İNDEKS AĞIRLIKLI'+NewLine+
+'DESIGN TIME OPTIONS=TASARIM SEÇENEKLERİ'+NewLine+
+'LANGUAGE=DİL'+NewLine+
+'CHART GALLERY=GRAFİK GALERİSİ'+NewLine+
+'MODE=MOD'+NewLine+
+'CHART EDITOR=GRAFİK EDİTÖRÜ'+NewLine+
+'REMEMBER SIZE=BÜYÜKLÜĞÜ ANIMSA'+NewLine+
+'REMEMBER POSITION=YERİ ANIMSA'+NewLine+
+'TREE MODE=HİYERARŞİK MOD'+NewLine+
+'RESET=RESET'+NewLine+
+'NEW CHART=YENİ GRAFİK'+NewLine+
+'DEFAULT THEME=VARSAYILAN TEMA'+NewLine+
+'TEECHART DEFAULT=GRAFİK VARSAYILANI'+NewLine+
+'CLASSIC=KLASİK'+NewLine+
+'WINDOWS XP=WINDOWS XP'+NewLine+
+'BLUES=MAVİLER'+NewLine+
+'MULTIPLE PIES=ÇOKLU DİLİMLER'+NewLine+
+'3D GRADIENT=3D EĞİM'+NewLine+
+'DISABLE=PASİFLEŞTİR'+NewLine+
+'COLOR EACH SLICE=HER DİLİM RENKLİ'+NewLine+
+'BASE LINE=TABAN'+NewLine+
+'BOX SIZE=KUTU BÜYÜKLÜĞÜ'+NewLine+
+'REVERSAL AMOUNT=TERS DÖNME DEĞERİ'+NewLine+
+'PERCENTAGE=YÜZDE'+NewLine+
+'COMPLETE R.M.S.=TAMAMLANMIŞ R.M.S.'+NewLine+
+'BUTTON=DÜĞME'+NewLine+
+'ALL=HEPSİ'+NewLine+
+'INITIAL DELAY=BAŞLANGIÇ GECİKMESİ'+NewLine+
+'THUMB=Thumb'+NewLine+
+'AUTO-REPEAT=OTO-TEKRAR'+NewLine+
+'BACK COLOR=ARKA RENK'+NewLine+
+'HANDLES=Handles'+NewLine+
+'ALLOW RESIZE CHART=GRAFİK BOYUTLARINI DEĞİŞTİRMEYE İZİN VER'+NewLine+
+'LOOP=DÖNGÜ'+NewLine+
+'START AT MIN. VALUE=MİNİMUM DEĞERDEN BAŞLA'+NewLine+
+'EXECUTE !=ÇALIŞTIR !'+NewLine+
+'ONE WAY=Tek yol'+NewLine+
+'CIRCULAR=DAİRESEL'+NewLine+
+'DRAW BEHIND SERIES= SERİLERİN ARKASINDA ÇİZ'+NewLine+
+'WEB URL=Web Url'+NewLine+
+'SELF STACK=ÖZ YIĞIN'+NewLine+
+'CELL=HÜCRE'+NewLine+
+'ROW=Satir'+NewLine+
+'COLUMN=SÜTUN'+NewLine+
+'SIDE LINES=YAN HATLAR'+NewLine+
+'FAST BRUSH=HIZLI FIRÇALAMA'+NewLine+
+'SVG OPTIONS=SVG SEÇENEKLERİ'+NewLine+
+'TEXT ANTI-ALIAS=METİN ANTİ-ALİAS'+NewLine+
+'THEME=Tema'+NewLine+
+'EXPORT DIALOG=İHRAÇ ET DİYALOG'+NewLine+
+'TEXT QUOTES=METİN AYRAÇLARI'+NewLine+
+'POINT COLORS=NOKTA RENKLERİ'+NewLine+
+'OUTLINE GRADIENT=Sinir EĞİMLERİ'+NewLine+
+'PERIMETER=Çevre'+NewLine+
+'ROOT MEAN SQUARE=Root Mean Sq.'+NewLine+
+'STD. SAPMA='+NewLine+
+'TREND=Trend'+NewLine+
+'ACE=Yildiz'+NewLine+
+'BUSINESS=İŞ'+NewLine+
+'CARIBE SUN=CARİBE GÜNEŞİ'+NewLine+
+'CLEAR DAY=AÇIK HAVA'+NewLine+
+'DESERT=ÇÖL'+NewLine+
+'FARM=ÇİFTLİK'+NewLine+
+'FUNKY=Funkİ'+NewLine+
+'GOLF=Golf'+NewLine+
+'HOT=SIÇAK'+NewLine+
+'NIGHT=GECE'+NewLine+
+'PASTEL=Pastel'+NewLine+
+'SEA=DENİZ'+NewLine+
+'SEA 2=DENİZ 2'+NewLine+
+'SUNSET=GÜn Batimi'+NewLine+
+'TROPICAL=Tropİk'+NewLine+
+'BALANCE=Denge'+NewLine+
+'RADIAL OFFSET=Radyal Ofset'+NewLine+
+'HORIZ=Yatay'+NewLine+
+'VERT=Dİkey'+NewLine+
+'RADIAL=Radyal'+NewLine+
+'DIAGONAL UP=Çapraz YUKARI'+NewLine+
+'DIAGONAL DOWN=Çapraz AŞAĞI'+NewLine+
+'COVER=Kapak'+NewLine+
+'HIDE TRIANGLES=ÜÇGENLERİ GİZLE'+NewLine+
+'MIRRORED=YANSIMALI'+NewLine+
+'VALUE SOURCE=DEĞER KAYNAĞI';
+  end;
+end;
+
+Procedure TeeSetTurkish;
+begin
+  TeeCreateTurkish;
+  TeeLanguage:=TeeTurkishLanguage;
+  TeeTurkishConstants;
+  TeeLanguageHotKeyAtEnd:=False;
+  TeeLanguageCanUpper:=True;
+end;
+
+initialization
+finalization
+  FreeAndNil(TeeTurkishLanguage);
+end.
+
+

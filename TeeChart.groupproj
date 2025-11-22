@@ -1,0 +1,144 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{AE55F27D-FA31-4D58-80FC-0AC2E2940523}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Source\Tee.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Source\TeeUI.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Source\TeeDB.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Source\TeePro.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Source\TeeImage.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Source\TeeLanguage.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Source\TeeWorld.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Source\TeeGL.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Source\TeeImport.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Source\DclTeePro.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="Tee">
+        <MSBuild Projects="Source\Tee.dproj"/>
+    </Target>
+    <Target Name="Tee:Clean">
+        <MSBuild Projects="Source\Tee.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Tee:Make">
+        <MSBuild Projects="Source\Tee.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeeUI">
+        <MSBuild Projects="Source\TeeUI.dproj"/>
+    </Target>
+    <Target Name="TeeUI:Clean">
+        <MSBuild Projects="Source\TeeUI.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeeUI:Make">
+        <MSBuild Projects="Source\TeeUI.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeeDB">
+        <MSBuild Projects="Source\TeeDB.dproj"/>
+    </Target>
+    <Target Name="TeeDB:Clean">
+        <MSBuild Projects="Source\TeeDB.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeeDB:Make">
+        <MSBuild Projects="Source\TeeDB.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeePro">
+        <MSBuild Projects="Source\TeePro.dproj"/>
+    </Target>
+    <Target Name="TeePro:Clean">
+        <MSBuild Projects="Source\TeePro.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeePro:Make">
+        <MSBuild Projects="Source\TeePro.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeeImage">
+        <MSBuild Projects="Source\TeeImage.dproj"/>
+    </Target>
+    <Target Name="TeeImage:Clean">
+        <MSBuild Projects="Source\TeeImage.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeeImage:Make">
+        <MSBuild Projects="Source\TeeImage.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeeLanguage">
+        <MSBuild Projects="Source\TeeLanguage.dproj"/>
+    </Target>
+    <Target Name="TeeLanguage:Clean">
+        <MSBuild Projects="Source\TeeLanguage.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeeLanguage:Make">
+        <MSBuild Projects="Source\TeeLanguage.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeeWorld">
+        <MSBuild Projects="Source\TeeWorld.dproj"/>
+    </Target>
+    <Target Name="TeeWorld:Clean">
+        <MSBuild Projects="Source\TeeWorld.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeeWorld:Make">
+        <MSBuild Projects="Source\TeeWorld.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeeGL">
+        <MSBuild Projects="Source\TeeGL.dproj"/>
+    </Target>
+    <Target Name="TeeGL:Clean">
+        <MSBuild Projects="Source\TeeGL.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeeGL:Make">
+        <MSBuild Projects="Source\TeeGL.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TeeImport">
+        <MSBuild Projects="Source\TeeImport.dproj"/>
+    </Target>
+    <Target Name="TeeImport:Clean">
+        <MSBuild Projects="Source\TeeImport.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TeeImport:Make">
+        <MSBuild Projects="Source\TeeImport.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="DclTeePro">
+        <MSBuild Projects="Source\DclTeePro.dproj"/>
+    </Target>
+    <Target Name="DclTeePro:Clean">
+        <MSBuild Projects="Source\DclTeePro.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="DclTeePro:Make">
+        <MSBuild Projects="Source\DclTeePro.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="Tee;TeeUI;TeeDB;TeePro;TeeImage;TeeLanguage;TeeWorld;TeeGL;TeeImport;DclTeePro"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="Tee:Clean;TeeUI:Clean;TeeDB:Clean;TeePro:Clean;TeeImage:Clean;TeeLanguage:Clean;TeeWorld:Clean;TeeGL:Clean;TeeImport:Clean;DclTeePro:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="Tee:Make;TeeUI:Make;TeeDB:Make;TeePro:Make;TeeImage:Make;TeeLanguage:Make;TeeWorld:Make;TeeGL:Make;TeeImport:Make;DclTeePro:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

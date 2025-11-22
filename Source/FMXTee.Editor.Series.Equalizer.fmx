@@ -1,0 +1,83 @@
+object EqualizerSeriesEditor: TEqualizerSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 255
+  ClientWidth = 359
+  Visible = False
+  OnActivate = FormActivate
+  StyleBook = StyleBook1
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 359.000000000000000000
+    Height = 255.000000000000000000
+    TabOrder = 0
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    object TabOptions: TTabItem
+      Width = 62.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 0
+      Index = 0
+      Text = 'Options'
+      WordWrap = False
+      object Label3: TLabel
+        Position.Point = '(38,41)'
+        Width = 112.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 0
+        TextAlign = taTrailing
+        Text = 'Degrade Interval:'
+      end
+      object Label1: TLabel
+        Position.Point = '(70,68)'
+        Width = 80.000000000000000000
+        Height = 15.000000000000000000
+        TabOrder = 1
+        TextAlign = taTrailing
+        Text = 'Down step:'
+      end
+      object UDDInterval: TSpinBox
+        Position.Point = '(176,40)'
+        Width = 73.000000000000000000
+        Height = 21.000000000000000000
+        HelpContext = 57
+        TabOrder = 2
+        KeyboardType = vktDefault
+        OnChange = UDDIntervalChange
+        Min = 1.000000000000000000
+        Max = 2000.000000000000000000
+        Value = 1.000000000000000000
+        Increment = 1.000000000000000000
+        Left = 218
+        Top = 44
+      end
+      object CBDHigh: TCheckBox
+        Position.Point = '(120,110)'
+        Width = 105.000000000000000000
+        Height = 17.000000000000000000
+        HelpContext = 1742
+        TabOrder = 3
+        TextAlign = taTrailing
+        Text = 'Degrade High'
+        OnChange = CBDHighChange
+        Left = 9
+        Top = 209
+      end
+      object EDDownStep: TEdit
+        Position.Point = '(176,66)'
+        Width = 73.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 4
+        KeyboardType = vktDefault
+        OnChange = EDDownStepChange
+        Password = False
+      end
+    end
+  end
+  object StyleBook1: TStyleBook
+    Left = 24
+    Top = 24
+  end
+end

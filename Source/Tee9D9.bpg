@@ -1,0 +1,43 @@
+#------------------------------------------------------------------------------
+VERSION = BWS.01
+#------------------------------------------------------------------------------
+!ifndef ROOT
+ROOT = $(MAKEDIR)\..
+!endif
+#------------------------------------------------------------------------------
+MAKE = $(ROOT)\bin\make.exe -$(MAKEFLAGS) -f$**
+DCC = $(ROOT)\bin\dcc32.exe $**
+BRCC = $(ROOT)\bin\brcc32.exe $**
+#------------------------------------------------------------------------------
+PROJECTS = tee99.bpl TeeUI99.bpl TeeDB99.bpl TeePro99.bpl \
+  TeeLanguage99.bpl DclTeePro99.bpl TeeGL99.bpl TeeImage99.bpl
+
+# missing: TeeQR99 and DclTQR99 packages
+
+#------------------------------------------------------------------------------
+default: $(PROJECTS)
+#------------------------------------------------------------------------------
+
+Tee99.bpl: Tee99.dpk
+  $(DCC)
+
+TeeDB99.bpl: TeeDB99.dpk
+  $(DCC)
+
+TeeUI99.bpl: TeeUI99.dpk
+  $(DCC)
+
+TeePro99.bpl: TeePro99.dpk
+  $(DCC)
+
+TeeLanguage99.bpl: TeeLanguage99.dpk
+  $(DCC)
+
+DclTeePro99.bpl: DclTeePro99.dpk
+  $(DCC)
+
+TeeGL99.bpl: TeeGL99.dpk
+  $(DCC)
+
+TeeImage99.bpl: TeeImage99.dpk
+  $(DCC)

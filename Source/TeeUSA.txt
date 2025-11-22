@@ -1,0 +1,49 @@
+72 Alabama,AL
+56 Arizona,AZ
+78 Arkansas,AR
+34 California,CA
+48 Colorado,CO
+26 Connecticut,CT
+42 Delaware,DE
+41 District of Columbia,DC
+83 Florida,FL
+74 Georgia,GA
+11 Idaho,ID
+40 Illinois,IL
+31 Indiana,IN
+16 Iowa,IA
+51 Kansas,KS
+49 Kentucky,KY
+79 Louisiana,LA
+4 Maine,ME
+44 Maryland,MD
+17 Massachusetts,MA
+90 Michigan,MI
+13 Minnesota,MN
+73 Mississippi,MS
+55 Missouri,MO
+3 Montana,MT
+20 Nebraska,NE
+32 Nevada,NV
+15 New Hampshire,NH
+30 New Jersey,NJ
+71 New Mexico,NM
+21 New York,NY
+58 North Carolina,NC
+6 North Dakota,ND
+39 Ohio,OH
+57 Oklahoma,OK
+14 Oregon,OR
+25 Pennsylvania,PA
+27 Rhode Island,RI
+76 South Carolina,SC
+7 South Dakota,SD
+64 Tennessee,TN
+65 Texas,TX
+33 Utah,UT
+12 Vermont,VT
+52 Virginia,VA
+0 Washington,WA
+43 West Virginia,WV
+9 Wisconsin,WI
+8 Wyoming,WY

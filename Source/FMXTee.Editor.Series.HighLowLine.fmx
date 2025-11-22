@@ -1,0 +1,69 @@
+object HighLowLineSeriesEditor: THighLowLineSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'HighLowLine Series Editor'
+  ClientHeight = 295
+  ClientWidth = 388
+  Visible = False
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 388.000000000000000000
+    Height = 295.000000000000000000
+    TabOrder = 1
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    OnChange = TabControl1Change
+    object TabOptions: TTabItem
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 1
+      Index = 0
+      Text = 'Options'
+      WordWrap = False
+      object BBorder: TButton
+        Position.Point = '(22,81)'
+        Width = 80.000000000000000000
+        Height = 22.000000000000000000
+        OnClick = BBorderClick
+        TabOrder = 0
+        Text = 'Border...'
+      end
+      object BColor: TComboColorBox
+        Position.Point = '(21,21)'
+        Width = 81.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 1
+        Color = claWhite
+        OnChange = BColorChange
+      end
+      object CBColorEach: TCheckBox
+        Position.Point = '(21,53)'
+        Width = 120.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 2
+        Text = 'Color Each'
+        OnChange = CBColorEachChange
+      end
+    end
+    object TabHigh: TTabItem
+      Position.Point = '(80,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 2
+      Index = 1
+      Text = 'High'
+      WordWrap = False
+    end
+    object TabLow: TTabItem
+      Position.Point = '(160,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 3
+      Index = 2
+      Text = 'Low'
+      WordWrap = False
+    end
+  end
+end

@@ -1,0 +1,120 @@
+object VectorSeriesEditor: TVectorSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'Vector Series Editor'
+  ClientHeight = 241
+  ClientWidth = 428
+  Visible = False
+  OnDestroy = FormDestroy
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 428.000000000000000000
+    Height = 241.000000000000000000
+    TabOrder = 0
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    object TabOptions: TTabItem
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 0
+      Index = 0
+      Text = 'Options'
+      WordWrap = False
+      object BEnd: TButton
+        Position.Point = '(16,120)'
+        Width = 80.000000000000000000
+        Height = 22.000000000000000000
+        OnClick = BEndClick
+        TabOrder = 0
+        Text = 'End...'
+      end
+      object BStart: TButton
+        Position.Point = '(16,88)'
+        Width = 80.000000000000000000
+        Height = 22.000000000000000000
+        OnClick = BStartClick
+        TabOrder = 1
+        Text = 'Start...'
+      end
+      object CBEnd: TCheckBox
+        Position.Point = '(104,121)'
+        Width = 120.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 2
+        Text = 'Default color'
+        OnChange = CBEndChange
+      end
+      object CBStart: TCheckBox
+        Position.Point = '(104,89)'
+        Width = 120.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 3
+        Text = 'Default color'
+        OnChange = CBStartChange
+      end
+      object Label1: TLabel
+        Position.Point = '(14,58)'
+        Width = 75.038078308105470000
+        Height = 18.630859375000000000
+        TabOrder = 4
+        AutoSize = True
+        TextAlign = taTrailing
+        Text = 'Arrow Height:'
+        WordWrap = False
+        Left = 21
+        Top = 113
+      end
+      object LHeight: TLabel
+        Position.Point = '(15,26)'
+        Width = 71.648918151855470000
+        Height = 18.630859375000000000
+        TabOrder = 5
+        AutoSize = True
+        TextAlign = taTrailing
+        Text = 'Arrow Width:'
+        WordWrap = False
+        Left = 21
+        Top = 113
+      end
+      object UDHeight: TSpinBox
+        Position.Point = '(103,55)'
+        Width = 81.000000000000000000
+        Height = 21.000000000000000000
+        TabOrder = 6
+        KeyboardType = vktDefault
+        OnChange = UDHeightChange
+        Min = 1.000000000000000000
+        Max = 1000.000000000000000000
+        Value = 4.000000000000000000
+        Increment = 1.000000000000000000
+        Left = 109
+        Top = 109
+      end
+      object UDWidth: TSpinBox
+        Position.Point = '(103,23)'
+        Width = 81.000000000000000000
+        Height = 21.000000000000000000
+        TabOrder = 7
+        KeyboardType = vktDefault
+        OnChange = UDWidthChange
+        Min = 1.000000000000000000
+        Max = 1000.000000000000000000
+        Value = 4.000000000000000000
+        Increment = 1.000000000000000000
+        Left = 109
+        Top = 109
+      end
+    end
+    object TabGrid3D: TTabItem
+      Position.Point = '(80,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 1
+      Index = 1
+      Text = 'Grid 3D'
+      WordWrap = False
+    end
+  end
+end

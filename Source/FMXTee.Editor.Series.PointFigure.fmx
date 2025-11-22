@@ -1,0 +1,89 @@
+object PointFigureSeriesEditor: TPointFigureSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'PointFigure Series Editor '
+  ClientHeight = 282
+  ClientWidth = 560
+  Visible = False
+  OnDestroy = FormDestroy
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 560.000000000000000000
+    Height = 282.000000000000000000
+    TabOrder = 0
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    object TabFormat: TTabItem
+      Width = 66.666664123535160000
+      Height = 20.000000000000000000
+      TabOrder = 0
+      Index = 0
+      Text = 'Format'
+      WordWrap = False
+      object EBoxSize: TEdit
+        Position.Point = '(122,22)'
+        Width = 73.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 0
+        KeyboardType = vktDefault
+        OnChange = EBoxSizeChange
+        Password = False
+        Text = '1'
+      end
+      object EReversal: TEdit
+        Position.Point = '(122,54)'
+        Width = 73.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 1
+        KeyboardType = vktDefault
+        OnChange = EReversalChange
+        Password = False
+        Text = '3'
+      end
+      object Label1: TLabel
+        Position.Point = '(23,57)'
+        Width = 91.521965026855470000
+        Height = 18.630859375000000000
+        TabOrder = 2
+        AutoSize = True
+        TextAlign = taTrailing
+        Text = 'Reversal amount:'
+        WordWrap = False
+        Left = 21
+        Top = 113
+      end
+      object LHeight: TLabel
+        Position.Point = '(39,25)'
+        Width = 48.322261810302730000
+        Height = 18.630859375000000000
+        TabOrder = 3
+        AutoSize = True
+        TextAlign = taTrailing
+        Text = 'Box size:'
+        WordWrap = False
+        Left = 21
+        Top = 113
+      end
+    end
+    object TabUp: TTabItem
+      Position.Point = '(66.6666641235352,0)'
+      Width = 66.666664123535160000
+      Height = 20.000000000000000000
+      TabOrder = 1
+      Index = 1
+      Text = 'Up'
+      WordWrap = False
+    end
+    object TabDown: TTabItem
+      Position.Point = '(133.33332824707,0)'
+      Width = 66.666664123535160000
+      Height = 20.000000000000000000
+      TabOrder = 2
+      Index = 2
+      Text = 'Down'
+      WordWrap = False
+    end
+  end
+end

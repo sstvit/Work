@@ -1,0 +1,49 @@
+﻿package TeeDB;
+
+{$R *.res}
+{$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS ON}
+{$RANGECHECKS ON}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES ON}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $42400000}
+{$DEFINE DEBUG}
+{$DEFINE DEBUG}
+{$ENDIF IMPLICITBUILDING}
+{$DESCRIPTION 'TeeChart 2021 Database Components'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  Vcl,
+  VclDb,
+  Tee,
+  TeeUI;
+
+contains
+  DBChart in 'DBChart.pas',
+  DBEditCh in 'DBEditCh.pas' {DBChartEditor},
+  TeeData in 'TeeData.pas',
+  TeeDBCrosstab in 'TeeDBCrosstab.pas',
+  TeeDBCrossTabEditor in 'TeeDBCrossTabEditor.pas' {DBChartCrossTabEditor},
+  TeeDBEdit in 'TeeDBEdit.pas' {BaseDBChartEditor},
+  TeeDBSumEdit in 'TeeDBSumEdit.pas' {DBChartSumEditor},
+  TeeDBSourceEditor in 'TeeDBSourceEditor.pas' {DBChartSourceEditor};
+
+end.

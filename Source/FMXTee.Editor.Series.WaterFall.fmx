@@ -1,0 +1,57 @@
+inherited WaterFallSeriesEditor: TWaterFallSeriesEditor
+  Caption = 'WaterFallSeriesEditor'
+  inherited TabControl1: TTabControl
+    inherited TabGlobal: TTabItem
+      inherited CBSmoothPalette: TCheckBox
+        Position.Point = '(196,122)'
+      end
+      inherited BPen: TButton
+        Position.Point = '(13,24)'
+      end
+      inherited BBrush: TButton
+        Position.Point = '(13,56)'
+      end
+      inherited UDSurfaceTransp: TSpinBox
+        Position.Point = '(100,120)'
+      end
+      inherited Label6: TLabel
+        Position.Point = '(4,124)'
+      end
+      inherited GroupBox1: TGroupBox
+        Position.Point = '(100,16)'
+        inherited rbWireFrame: TRadioButton
+          Position.Point = '(96,26)'
+        end
+        inherited rbDotFrame: TRadioButton
+          Position.Point = '(184,26)'
+        end
+        inherited rbSolid: TRadioButton
+          Position.Point = '(16,26)'
+        end
+      end
+      inherited BSideBrush: TButton
+        Position.Point = '(196,88)'
+      end
+      inherited BSideLines: TButton
+        Position.Point = '(103,88)'
+      end
+      inherited CBFastBrush: TCheckBox
+        Position.Point = '(284,90)'
+      end
+      inherited CBHideCells: TCheckBox
+        Position.Point = '(196,144)'
+      end
+      object BLines: TButton
+        Position.Point = '(13,88)'
+        Width = 76.000000000000000000
+        Height = 22.000000000000000000
+        OnClick = BPenClick
+        TabOrder = 10
+        Text = 'Lines...'
+      end
+    end
+    inherited TabGrid3D: TTabItem
+      Position.Point = '(80,0)'
+    end
+  end
+end

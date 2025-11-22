@@ -1,0 +1,92 @@
+inherited PolarGridSeriesEditor: TPolarGridSeriesEditor
+  Caption = ''
+  ClientHeight = 242
+  inherited TabControl1: TTabControl
+    Height = 242.000000000000000000
+    inherited TabOptions: TTabItem
+      inherited BPen: TButton
+        Position.Point = '(13,24)'
+      end
+      inherited BBrush: TButton
+        Position.Point = '(101,24)'
+      end
+      inherited UDTransp: TSpinBox
+        Position.Point = '(113,127)'
+      end
+      inherited Label6: TLabel
+        Position.Point = '(22,130)'
+      end
+      inherited CBColorEach: TCheckBox
+        Position.Point = '(216,66)'
+      end
+      inherited CBNulls: TComboBox
+        Position.Point = '(79,160)'
+        inherited ListBoxItem7: TListBoxItem
+          Position.Point = '(5000,5000)'
+        end
+        inherited ListBoxItem8: TListBoxItem
+          Position.Point = '(5000,5000)'
+        end
+        inherited ListBoxItem9: TListBoxItem
+          Position.Point = '(5000,5000)'
+        end
+      end
+      inherited Label1: TLabel
+        Position.Point = '(3,164)'
+      end
+      inherited SEAngleInc: TEdit
+        Position.Point = '(113,64)'
+      end
+      inherited LAngleInc: TLabel
+        Position.Point = '(0,68)'
+      end
+      inherited SERadiusInc: TEdit
+        Position.Point = '(113,96)'
+      end
+      inherited Label4: TLabel
+        Position.Point = '(0,100)'
+      end
+      inherited BPiePen: TButton
+        Position.Point = '(218,96)'
+      end
+      inherited CBClose: TCheckBox
+        Position.Point = '(216,130)'
+      end
+      inherited CBColor: TComboColorBox
+        Position.Point = '(216,24)'
+      end
+      object CBCentered: TCheckBox
+        Position.Point = '(80,192)'
+        Width = 120.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 14
+        Text = 'Centered'
+        OnChange = CBCenteredChange
+      end
+    end
+    inherited TabLabels: TTabItem
+      Position.Point = '(80,0)'
+      inherited CBAngleLabels: TCheckBox
+        Position.Point = '(32,16)'
+      end
+      inherited CBLabelsRot: TCheckBox
+        Position.Point = '(32,48)'
+      end
+      inherited CBClockWise: TCheckBox
+        Position.Point = '(136,16)'
+      end
+      inherited CBInside: TCheckBox
+        Position.Point = '(136,48)'
+      end
+      inherited UDMargin: TSpinBox
+        Position.Point = '(137,79)'
+      end
+      inherited Label2: TLabel
+        Position.Point = '(44,82)'
+      end
+    end
+    inherited TabFont: TTabItem
+      Position.Point = '(160,0)'
+    end
+  end
+end

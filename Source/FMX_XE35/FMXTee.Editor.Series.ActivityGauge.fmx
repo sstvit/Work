@@ -1,0 +1,41 @@
+object ActivityGaugeSeriesEditor: TActivityGaugeSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 255
+  ClientWidth = 359
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [dkDesktop, dkiPhone, dkiPad]
+  OnActivate = FormActivate
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 359.000000000000000000
+    Height = 255.000000000000000000
+    TabIndex = 0
+    TabOrder = 4
+    object TabOptions: TTabItem
+      IsSelected = True
+      Width = 62.000000000000000000
+      Height = 24.000000000000000000
+      TabOrder = 0
+      Text = 'Options'
+      object BBackColor: TComboColorBox
+        Color = claWhite
+        Position.X = 88.000000000000000000
+        Position.Y = 24.000000000000000000
+        Width = 60.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 0
+        OnChange = BBackColorChange
+      end
+      object Label3: TLabel
+        Position.X = 17.000000000000000000
+        Position.Y = 28.000000000000000000
+        Width = 80.000000000000000000
+        Height = 15.000000000000000000
+        Text = 'Back Color:'
+      end
+    end
+  end
+end

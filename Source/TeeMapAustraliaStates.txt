@@ -1,0 +1,11 @@
+Ashmore and Cartier Islands,AU-AS
+Australian Capital Territory,AU-ACT
+Coral Sea Islands,AU-CR
+New South Wales,AU-NSW
+Northern Territory,AU-NT
+Queensland,AU-QLD
+South Australia,AU-SA
+Tasmania,AU-TAS
+Macquarie Island,AU-TAS
+Victoria,AU-VIC
+Western Australia,AU-WA

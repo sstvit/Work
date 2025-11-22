@@ -1,0 +1,1528 @@
+<?xml version="1.0"?>
+<CONFIG>
+  <Package Version="4">
+    <PathDelim Value="\"/>
+    <Name Value="teechart"/>
+    <Type Value="RunAndDesignTime"/>
+    <AddToProjectUsesSection Value="True"/>
+    <Author Value="Steema Software - www.steema.com"/>
+    <CompilerOptions>
+      <Version Value="11"/>
+      <PathDelim Value="\"/>
+      <SearchPaths>
+        <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+      </SearchPaths>
+      <Parsing>
+        <SyntaxOptions>
+          <SyntaxMode Value="Delphi"/>
+        </SyntaxOptions>
+      </Parsing>
+      <Linking>
+        <Debugging>
+          <GenerateDebugInfo Value="False"/>
+        </Debugging>
+      </Linking>
+      <Other>
+        <CompilerMessages>
+          <IgnoredMessages idx5023="True" idx5024="True"/>
+        </CompilerMessages>
+        <CompilerPath Value="$(CompPath)"/>
+      </Other>
+    </CompilerOptions>
+    <Description Value="TeeChart components for Lazarus"/>
+    <License Value="Please visit the following link for licensing information:
+
+http://www.steema.com/licensing/vcl"/>
+    <Version Major="9"/>
+    <Files Count="367">
+      <Item1>
+        <Filename Value="ArrowCha.pas"/>
+        <UnitName Value="ArrowCha"/>
+      </Item1>
+      <Item2>
+        <Filename Value="Bar3D.pas"/>
+        <UnitName Value="Bar3D"/>
+      </Item2>
+      <Item3>
+        <Filename Value="BigCandl.pas"/>
+        <UnitName Value="BigCandl"/>
+      </Item3>
+      <Item4>
+        <Filename Value="BubbleCh.pas"/>
+        <UnitName Value="BubbleCh"/>
+      </Item4>
+      <Item5>
+        <Filename Value="CandleCh.pas"/>
+        <UnitName Value="CandleCh"/>
+      </Item5>
+      <Item6>
+        <Filename Value="Chart.pas"/>
+        <UnitName Value="Chart"/>
+      </Item6>
+      <Item7>
+        <Filename Value="CurvFitt.pas"/>
+        <UnitName Value="CurvFitt"/>
+      </Item7>
+      <Item8>
+        <Filename Value="DBChart.pas"/>
+        <UnitName Value="DBChart"/>
+      </Item8>
+      <Item9>
+        <Filename Value="DBEditCh.pas"/>
+        <UnitName Value="DBEditCh"/>
+      </Item9>
+      <Item10>
+        <Filename Value="EditChar.pas"/>
+        <UnitName Value="EditChar"/>
+      </Item10>
+      <Item11>
+        <Filename Value="ErrorBar.pas"/>
+        <UnitName Value="ErrorBar"/>
+      </Item11>
+      <Item12>
+        <Filename Value="GanttCh.pas"/>
+        <UnitName Value="GanttCh"/>
+      </Item12>
+      <Item13>
+        <Filename Value="ImageBar.pas"/>
+        <UnitName Value="ImageBar"/>
+      </Item13>
+      <Item14>
+        <Filename Value="ImaPoint.pas"/>
+        <UnitName Value="ImaPoint"/>
+      </Item14>
+      <Item15>
+        <Filename Value="MyPoint.pas"/>
+        <UnitName Value="MyPoint"/>
+      </Item15>
+      <Item16>
+        <Filename Value="OHLChart.pas"/>
+        <UnitName Value="OHLChart"/>
+      </Item16>
+      <Item17>
+        <Filename Value="OpenGL2.pas"/>
+        <UnitName Value="OpenGL2"/>
+      </Item17>
+      <Item18>
+        <Filename Value="Series.pas"/>
+        <UnitName Value="Series"/>
+      </Item18>
+      <Item19>
+        <Filename Value="StatChar.pas"/>
+        <UnitName Value="StatChar"/>
+      </Item19>
+      <Item20>
+        <Filename Value="TeCanvas.pas"/>
+        <UnitName Value="TeCanvas"/>
+      </Item20>
+      <Item21>
+        <Filename Value="TeeAbout.pas"/>
+        <UnitName Value="TeeAbout"/>
+      </Item21>
+      <Item22>
+        <Filename Value="TeeADXFuncEditor.pas"/>
+        <UnitName Value="TeeADXFuncEditor"/>
+      </Item22>
+      <Item23>
+        <Filename Value="TeeAfrica.txt"/>
+        <Type Value="Text"/>
+      </Item23>
+      <Item24>
+        <Filename Value="TeeAfrikaans.pas"/>
+        <UnitName Value="TeeAfrikaans"/>
+      </Item24>
+      <Item25>
+        <Filename Value="TeeAlligatorFuncEditor.pas"/>
+        <UnitName Value="TeeAlligatorFuncEditor"/>
+      </Item25>
+      <Item26>
+        <Filename Value="TeeAnimate.pas"/>
+        <UnitName Value="TeeAnimate"/>
+      </Item26>
+      <Item27>
+        <Filename Value="TeeAnnToolEdit.pas"/>
+        <UnitName Value="TeeAnnToolEdit"/>
+      </Item27>
+      <Item28>
+        <Filename Value="TeeAntiAlias.pas"/>
+        <UnitName Value="TeeAntiAlias"/>
+      </Item28>
+      <Item29>
+        <Filename Value="TeeArabic.pas"/>
+        <UnitName Value="TeeArabic"/>
+      </Item29>
+      <Item30>
+        <Filename Value="TeeAreaEdit.pas"/>
+        <UnitName Value="TeeAreaEdit"/>
+      </Item30>
+      <Item31>
+        <Filename Value="TeeArrowEdi.pas"/>
+        <UnitName Value="TeeArrowEdi"/>
+      </Item31>
+      <Item32>
+        <Filename Value="TeeArrowTool.pas"/>
+        <UnitName Value="TeeArrowTool"/>
+      </Item32>
+      <Item33>
+        <Filename Value="TeeArrowToolEditor.pas"/>
+        <UnitName Value="TeeArrowToolEditor"/>
+      </Item33>
+      <Item34>
+        <Filename Value="TeeAsia.txt"/>
+        <Type Value="Text"/>
+      </Item34>
+      <Item35>
+        <Filename Value="TeeAustraliaNewZealand.txt"/>
+        <Type Value="Text"/>
+      </Item35>
+      <Item36>
+        <Filename Value="TeeAvgFuncEditor.pas"/>
+        <UnitName Value="TeeAvgFuncEditor"/>
+      </Item36>
+      <Item37>
+        <Filename Value="TeeAxisArrowEdit.pas"/>
+        <UnitName Value="TeeAxisArrowEdit"/>
+      </Item37>
+      <Item38>
+        <Filename Value="TeeAxisBreaks.pas"/>
+        <UnitName Value="TeeAxisBreaks"/>
+      </Item38>
+      <Item39>
+        <Filename Value="TeeAxisBreaksEditor.pas"/>
+        <UnitName Value="TeeAxisBreaksEditor"/>
+      </Item39>
+      <Item40>
+        <Filename Value="TeeAxisIncr.pas"/>
+        <UnitName Value="TeeAxisIncr"/>
+      </Item40>
+      <Item41>
+        <Filename Value="TeeAxisScrollEdit.pas"/>
+        <UnitName Value="TeeAxisScrollEdit"/>
+      </Item41>
+      <Item42>
+        <Filename Value="TeeAxisToolEdit.pas"/>
+        <UnitName Value="TeeAxisToolEdit"/>
+      </Item42>
+      <Item43>
+        <Filename Value="TeeAxMaxMin.pas"/>
+        <UnitName Value="TeeAxMaxMin"/>
+      </Item43>
+      <Item44>
+        <Filename Value="TeeBackImage.pas"/>
+        <UnitName Value="TeeBackImage"/>
+      </Item44>
+      <Item45>
+        <Filename Value="TeeBannerTool.pas"/>
+        <UnitName Value="TeeBannerTool"/>
+      </Item45>
+      <Item46>
+        <Filename Value="TeeBannerToolEditor.pas"/>
+        <UnitName Value="TeeBannerToolEditor"/>
+      </Item46>
+      <Item47>
+        <Filename Value="TeeBarEdit.pas"/>
+        <UnitName Value="TeeBarEdit"/>
+      </Item47>
+      <Item48>
+        <Filename Value="TeeBarJoinEditor.pas"/>
+        <UnitName Value="TeeBarJoinEditor"/>
+      </Item48>
+      <Item49>
+        <Filename Value="TeeBaseFuncEdit.pas"/>
+        <UnitName Value="TeeBaseFuncEdit"/>
+      </Item49>
+      <Item50>
+        <Filename Value="TeeBezie.pas"/>
+        <UnitName Value="TeeBezie"/>
+      </Item50>
+      <Item51>
+        <Filename Value="TeeBmpOptions.pas"/>
+        <UnitName Value="TeeBmpOptions"/>
+      </Item51>
+      <Item52>
+        <Filename Value="TeeBollingerEditor.pas"/>
+        <UnitName Value="TeeBollingerEditor"/>
+      </Item52>
+      <Item53>
+        <Filename Value="TeeBoxPlot.pas"/>
+        <UnitName Value="TeeBoxPlot"/>
+      </Item53>
+      <Item54>
+        <Filename Value="TeeBoxPlotEditor.pas"/>
+        <UnitName Value="TeeBoxPlotEditor"/>
+      </Item54>
+      <Item55>
+        <Filename Value="TeeBrazil.pas"/>
+        <UnitName Value="TeeBrazil"/>
+      </Item55>
+      <Item56>
+        <Filename Value="TeeBrushDlg.pas"/>
+        <UnitName Value="TeeBrushDlg"/>
+      </Item56>
+      <Item57>
+        <Filename Value="TeeBubbleEdit.pas"/>
+        <UnitName Value="TeeBubbleEdit"/>
+      </Item57>
+      <Item58>
+        <Filename Value="TeeBulgarian.pas"/>
+        <UnitName Value="TeeBulgarian"/>
+      </Item58>
+      <Item59>
+        <Filename Value="TeeCalendar.pas"/>
+        <UnitName Value="TeeCalendar"/>
+      </Item59>
+      <Item60>
+        <Filename Value="TeeCalendarEditor.pas"/>
+        <UnitName Value="TeeCalendarEditor"/>
+      </Item60>
+      <Item61>
+        <Filename Value="TeeCandlEdi.pas"/>
+        <UnitName Value="TeeCandlEdi"/>
+      </Item61>
+      <Item62>
+        <Filename Value="TeeCatalan.pas"/>
+        <UnitName Value="TeeCatalan"/>
+      </Item62>
+      <Item63>
+        <Filename Value="TeeCCIFunction.pas"/>
+        <UnitName Value="TeeCCIFunction"/>
+      </Item63>
+      <Item64>
+        <Filename Value="TeeCentralAmerica.txt"/>
+        <Type Value="Text"/>
+      </Item64>
+      <Item65>
+        <Filename Value="TeeChartActions.pas"/>
+        <UnitName Value="TeeChartActions"/>
+      </Item65>
+      <Item66>
+        <Filename Value="TeeChartBook.pas"/>
+        <UnitName Value="TeeChartBook"/>
+      </Item66>
+      <Item67>
+        <Filename Value="TeeChartGrid.pas"/>
+        <UnitName Value="TeeChartGrid"/>
+      </Item67>
+      <Item68>
+        <Filename Value="TeeChinese.pas"/>
+        <UnitName Value="TeeChinese"/>
+      </Item68>
+      <Item69>
+        <Filename Value="TeeChineseSimp.pas"/>
+        <UnitName Value="TeeChineseSimp"/>
+      </Item69>
+      <Item70>
+        <Filename Value="TeeCircledEdit.pas"/>
+        <UnitName Value="TeeCircledEdit"/>
+      </Item70>
+      <Item71>
+        <Filename Value="TeeCircularGauge.pas"/>
+        <UnitName Value="TeeCircularGauge"/>
+      </Item71>
+      <Item72>
+        <Filename Value="TeeCircularGaugeEditor.pas"/>
+        <UnitName Value="TeeCircularGaugeEditor"/>
+      </Item72>
+      <Item73>
+        <Filename Value="TeeClockEditor.pas"/>
+        <UnitName Value="TeeClockEditor"/>
+      </Item73>
+      <Item74>
+        <Filename Value="TeeClustering.pas"/>
+        <UnitName Value="TeeClustering"/>
+      </Item74>
+      <Item75>
+        <Filename Value="TeeClusteringTool.pas"/>
+        <UnitName Value="TeeClusteringTool"/>
+      </Item75>
+      <Item76>
+        <Filename Value="TeeClusteringToolEditor.pas"/>
+        <UnitName Value="TeeClusteringToolEditor"/>
+      </Item76>
+      <Item77>
+        <Filename Value="TeeCLVFunction.pas"/>
+        <UnitName Value="TeeCLVFunction"/>
+      </Item77>
+      <Item78>
+        <Filename Value="TeeColorBandEdit.pas"/>
+        <UnitName Value="TeeColorBandEdit"/>
+      </Item78>
+      <Item79>
+        <Filename Value="TeeColorGridEditor.pas"/>
+        <UnitName Value="TeeColorGridEditor"/>
+      </Item79>
+      <Item80>
+        <Filename Value="TeeColorLineEditor.pas"/>
+        <UnitName Value="TeeColorLineEditor"/>
+      </Item80>
+      <Item81>
+        <Filename Value="TeeComma.pas"/>
+        <UnitName Value="TeeComma"/>
+      </Item81>
+      <Item82>
+        <Filename Value="TeeCompressOHLC.pas"/>
+        <UnitName Value="TeeCompressOHLC"/>
+      </Item82>
+      <Item83>
+        <Filename Value="TeeConst.pas"/>
+        <UnitName Value="TeeConst"/>
+      </Item83>
+      <Item84>
+        <Filename Value="TeeContourEdit.pas"/>
+        <UnitName Value="TeeContourEdit"/>
+      </Item84>
+      <Item85>
+        <Filename Value="TeeCount.pas"/>
+        <UnitName Value="TeeCount"/>
+      </Item85>
+      <Item86>
+        <Filename Value="TeeCroatian.pas"/>
+        <UnitName Value="TeeCroatian"/>
+      </Item86>
+      <Item87>
+        <Filename Value="TeeCumu.pas"/>
+        <UnitName Value="TeeCumu"/>
+      </Item87>
+      <Item88>
+        <Filename Value="TeeCursorEdit.pas"/>
+        <UnitName Value="TeeCursorEdit"/>
+      </Item88>
+      <Item89>
+        <Filename Value="TeeCurveFittingEditor.pas"/>
+        <UnitName Value="TeeCurveFittingEditor"/>
+      </Item89>
+      <Item90>
+        <Filename Value="TeeCustEdit.pas"/>
+        <UnitName Value="TeeCustEdit"/>
+      </Item90>
+      <Item91>
+        <Filename Value="TeeCustomFuncEditor.pas"/>
+        <UnitName Value="TeeCustomFuncEditor"/>
+      </Item91>
+      <Item92>
+        <Filename Value="TeeCustomLegendTool.pas"/>
+        <UnitName Value="TeeCustomLegendTool"/>
+      </Item92>
+      <Item93>
+        <Filename Value="TeeCustomLegendToolEditor.pas"/>
+        <UnitName Value="TeeCustomLegendToolEditor"/>
+      </Item93>
+      <Item94>
+        <Filename Value="TeeCustomShapeEditor.pas"/>
+        <UnitName Value="TeeCustomShapeEditor"/>
+      </Item94>
+      <Item95>
+        <Filename Value="TeeCzech.pas"/>
+        <UnitName Value="TeeCzech"/>
+      </Item95>
+      <Item96>
+        <Filename Value="TeeDanish.pas"/>
+        <UnitName Value="TeeDanish"/>
+      </Item96>
+      <Item97>
+        <Filename Value="TeeDashBoard.pas"/>
+        <UnitName Value="TeeDashBoard"/>
+      </Item97>
+      <Item98>
+        <Filename Value="TeeDashBoardEdit.pas"/>
+        <UnitName Value="TeeDashBoardEdit"/>
+      </Item98>
+      <Item99>
+        <Filename Value="TeeData.pas"/>
+        <UnitName Value="TeeData"/>
+      </Item99>
+      <Item100>
+        <Filename Value="TeeDataTableEditor.pas"/>
+        <UnitName Value="TeeDataTableEditor"/>
+      </Item100>
+      <Item101>
+        <Filename Value="TeeDataTableTool.pas"/>
+        <UnitName Value="TeeDataTableTool"/>
+      </Item101>
+      <Item102>
+        <Filename Value="TeeDBCrossTab.pas"/>
+        <UnitName Value="TeeDBCrossTab"/>
+      </Item102>
+      <Item103>
+        <Filename Value="TeeDBCrossTabEditor.pas"/>
+        <UnitName Value="TeeDBCrossTabEditor"/>
+      </Item103>
+      <Item104>
+        <Filename Value="TeeDBEdit.pas"/>
+        <UnitName Value="TeeDBEdit"/>
+      </Item104>
+      <Item105>
+        <Filename Value="TeeDBSumEdit.pas"/>
+        <UnitName Value="TeeDBSumEdit"/>
+      </Item105>
+      <Item106>
+        <Filename Value="TeeDefs.inc"/>
+        <Type Value="Include"/>
+      </Item106>
+      <Item107>
+        <Filename Value="TeeDesignOptions.pas"/>
+        <UnitName Value="TeeDesignOptions"/>
+      </Item107>
+      <Item108>
+        <Filename Value="TeeDonut.pas"/>
+        <UnitName Value="TeeDonut"/>
+      </Item108>
+      <Item109>
+        <Filename Value="TeeDonutEdit.pas"/>
+        <UnitName Value="TeeDonutEdit"/>
+      </Item109>
+      <Item110>
+        <Filename Value="TeeDownSampling.pas"/>
+        <UnitName Value="TeeDownSampling"/>
+      </Item110>
+      <Item111>
+        <Filename Value="TeeDragMarksEdit.pas"/>
+        <UnitName Value="TeeDragMarksEdit"/>
+      </Item111>
+      <Item112>
+        <Filename Value="TeeDragPoint.pas"/>
+        <UnitName Value="TeeDragPoint"/>
+      </Item112>
+      <Item113>
+        <Filename Value="TeeDragPointEditor.pas"/>
+        <UnitName Value="TeeDragPointEditor"/>
+      </Item113>
+      <Item114>
+        <Filename Value="TeeDraw3D.pas"/>
+        <UnitName Value="TeeDraw3D"/>
+      </Item114>
+      <Item115>
+        <Filename Value="TeeDrawLineEditor.pas"/>
+        <UnitName Value="TeeDrawLineEditor"/>
+      </Item115>
+      <Item116>
+        <Filename Value="TeeDutch.pas"/>
+        <UnitName Value="TeeDutch"/>
+      </Item116>
+      <Item117>
+        <Filename Value="TeeEdi3D.pas"/>
+        <UnitName Value="TeeEdi3D"/>
+      </Item117>
+      <Item118>
+        <Filename Value="TeeEdiAxis.pas"/>
+        <UnitName Value="TeeEdiAxis"/>
+      </Item118>
+      <Item119>
+        <Filename Value="TeeEdiFont.pas"/>
+        <UnitName Value="TeeEdiFont"/>
+      </Item119>
+      <Item120>
+        <Filename Value="TeeEdiGene.pas"/>
+        <UnitName Value="TeeEdiGene"/>
+      </Item120>
+      <Item121>
+        <Filename Value="TeeEdiGrad.pas"/>
+        <UnitName Value="TeeEdiGrad"/>
+      </Item121>
+      <Item122>
+        <Filename Value="TeeEdiLege.pas"/>
+        <UnitName Value="TeeEdiLege"/>
+      </Item122>
+      <Item123>
+        <Filename Value="TeeEdiPage.pas"/>
+        <UnitName Value="TeeEdiPage"/>
+      </Item123>
+      <Item124>
+        <Filename Value="TeeEdiPane.pas"/>
+        <UnitName Value="TeeEdiPane"/>
+      </Item124>
+      <Item125>
+        <Filename Value="TeeEdiPeri.pas"/>
+        <UnitName Value="TeeEdiPeri"/>
+      </Item125>
+      <Item126>
+        <Filename Value="TeeEdiSeri.pas"/>
+        <UnitName Value="TeeEdiSeri"/>
+      </Item126>
+      <Item127>
+        <Filename Value="TeeEdit.pas"/>
+        <UnitName Value="TeeEdit"/>
+      </Item127>
+      <Item128>
+        <Filename Value="TeeEditAnimations.pas"/>
+        <UnitName Value="TeeEditAnimations"/>
+      </Item128>
+      <Item129>
+        <Filename Value="TeeEditCha.pas"/>
+        <UnitName Value="TeeEditCha"/>
+      </Item129>
+      <Item130>
+        <Filename Value="TeeEdiTitl.pas"/>
+        <UnitName Value="TeeEdiTitl"/>
+      </Item130>
+      <Item131>
+        <Filename Value="TeeEditPro.pas"/>
+        <UnitName Value="TeeEditPro"/>
+      </Item131>
+      <Item132>
+        <Filename Value="TeeEditTools.pas"/>
+        <UnitName Value="TeeEditTools"/>
+      </Item132>
+      <Item133>
+        <Filename Value="TeeEdiWall.pas"/>
+        <UnitName Value="TeeEdiWall"/>
+      </Item133>
+      <Item134>
+        <Filename Value="TeeEmfOptions.pas"/>
+        <UnitName Value="TeeEmfOptions"/>
+      </Item134>
+      <Item135>
+        <Filename Value="TeeEquiVolEdi.pas"/>
+        <UnitName Value="TeeEquiVolEdi"/>
+      </Item135>
+      <Item136>
+        <Filename Value="TeeEquiVolume.pas"/>
+        <UnitName Value="TeeEquiVolume"/>
+      </Item136>
+      <Item137>
+        <Filename Value="TeeErrBarEd.pas"/>
+        <UnitName Value="TeeErrBarEd"/>
+      </Item137>
+      <Item138>
+        <Filename Value="TeeErrorPoint.pas"/>
+        <UnitName Value="TeeErrorPoint"/>
+      </Item138>
+      <Item139>
+        <Filename Value="TeeErrorPoint3DEdit.pas"/>
+        <UnitName Value="TeeErrorPoint3DEdit"/>
+      </Item139>
+      <Item140>
+        <Filename Value="TeeErrorPointEdit.pas"/>
+        <UnitName Value="TeeErrorPointEdit"/>
+      </Item140>
+      <Item141>
+        <Filename Value="TeeEurope.txt"/>
+        <Type Value="Text"/>
+      </Item141>
+      <Item142>
+        <Filename Value="TeeEurope_EC15.txt"/>
+        <Type Value="Text"/>
+      </Item142>
+      <Item143>
+        <Filename Value="TeeExcelSource.pas"/>
+        <UnitName Value="TeeExcelSource"/>
+      </Item143>
+      <Item144>
+        <Filename Value="TeeExpandAnimationEdit.pas"/>
+        <UnitName Value="TeeExpandAnimationEdit"/>
+      </Item144>
+      <Item145>
+        <Filename Value="TeeExpAveFuncEdit.pas"/>
+        <UnitName Value="TeeExpAveFuncEdit"/>
+      </Item145>
+      <Item146>
+        <Filename Value="TeeExport.pas"/>
+        <UnitName Value="TeeExport"/>
+      </Item146>
+      <Item147>
+        <Filename Value="TeeExtraLegendTool.pas"/>
+        <UnitName Value="TeeExtraLegendTool"/>
+      </Item147>
+      <Item148>
+        <Filename Value="TeeExtraLegendToolEditor.pas"/>
+        <UnitName Value="TeeExtraLegendToolEditor"/>
+      </Item148>
+      <Item149>
+        <Filename Value="TeeFaderTool.pas"/>
+        <UnitName Value="TeeFaderTool"/>
+      </Item149>
+      <Item150>
+        <Filename Value="TeeFarsi.pas"/>
+        <UnitName Value="TeeFarsi"/>
+      </Item150>
+      <Item151>
+        <Filename Value="TeeFibonacci.pas"/>
+        <UnitName Value="TeeFibonacci"/>
+      </Item151>
+      <Item152>
+        <Filename Value="TeeFibonacciEditor.pas"/>
+        <UnitName Value="TeeFibonacciEditor"/>
+      </Item152>
+      <Item153>
+        <Filename Value="TeeFilters.pas"/>
+        <UnitName Value="TeeFilters"/>
+      </Item153>
+      <Item154>
+        <Filename Value="TeeFiltersEditor.pas"/>
+        <UnitName Value="TeeFiltersEditor"/>
+      </Item154>
+      <Item155>
+        <Filename Value="TeeFinnish.pas"/>
+        <UnitName Value="TeeFinnish"/>
+      </Item155>
+      <Item156>
+        <Filename Value="TeeFLineEdi.pas"/>
+        <UnitName Value="TeeFLineEdi"/>
+      </Item156>
+      <Item157>
+        <Filename Value="TeeFormatting.pas"/>
+        <UnitName Value="TeeFormatting"/>
+      </Item157>
+      <Item158>
+        <Filename Value="TeeFrames.pas"/>
+        <UnitName Value="TeeFrames"/>
+      </Item158>
+      <Item159>
+        <Filename Value="TeeFrameTool.pas"/>
+        <UnitName Value="TeeFrameTool"/>
+      </Item159>
+      <Item160>
+        <Filename Value="TeeFrameToolEditor.pas"/>
+        <UnitName Value="TeeFrameToolEditor"/>
+      </Item160>
+      <Item161>
+        <Filename Value="TeeFrench.pas"/>
+        <UnitName Value="TeeFrench"/>
+      </Item161>
+      <Item162>
+        <Filename Value="TeeFuncEdit.pas"/>
+        <UnitName Value="TeeFuncEdit"/>
+      </Item162>
+      <Item163>
+        <Filename Value="TeeFunci.pas"/>
+        <UnitName Value="TeeFunci"/>
+      </Item163>
+      <Item164>
+        <Filename Value="TeeFunnel.pas"/>
+        <UnitName Value="TeeFunnel"/>
+      </Item164>
+      <Item165>
+        <Filename Value="TeeFunnelEditor.pas"/>
+        <UnitName Value="TeeFunnelEditor"/>
+      </Item165>
+      <Item166>
+        <Filename Value="TeeGalician.pas"/>
+        <UnitName Value="TeeGalician"/>
+      </Item166>
+      <Item167>
+        <Filename Value="TeeGalleryAlternate.pas"/>
+        <UnitName Value="TeeGalleryAlternate"/>
+      </Item167>
+      <Item168>
+        <Filename Value="TeeGalleryPanel.pas"/>
+        <UnitName Value="TeeGalleryPanel"/>
+      </Item168>
+      <Item169>
+        <Filename Value="TeeGally.pas"/>
+        <UnitName Value="TeeGally"/>
+      </Item169>
+      <Item170>
+        <Filename Value="TeeGanttEdi.pas"/>
+        <UnitName Value="TeeGanttEdi"/>
+      </Item170>
+      <Item171>
+        <Filename Value="TeeGanttTool.pas"/>
+        <UnitName Value="TeeGanttTool"/>
+      </Item171>
+      <Item172>
+        <Filename Value="TeeGanttToolEditor.pas"/>
+        <UnitName Value="TeeGanttToolEditor"/>
+      </Item172>
+      <Item173>
+        <Filename Value="TeeGaugeEditor.pas"/>
+        <UnitName Value="TeeGaugeEditor"/>
+      </Item173>
+      <Item174>
+        <Filename Value="TeeGauges.pas"/>
+        <UnitName Value="TeeGauges"/>
+      </Item174>
+      <Item175>
+        <Filename Value="TeeGeometry.pas"/>
+        <UnitName Value="TeeGeometry"/>
+      </Item175>
+      <Item176>
+        <Filename Value="TeeGerman.pas"/>
+        <UnitName Value="TeeGerman"/>
+      </Item176>
+      <Item177>
+        <Filename Value="TeeGridBandToolEdit.pas"/>
+        <UnitName Value="TeeGridBandToolEdit"/>
+      </Item177>
+      <Item178>
+        <Filename Value="TeeGriEd.pas"/>
+        <UnitName Value="TeeGriEd"/>
+      </Item178>
+      <Item179>
+        <Filename Value="TeeHebrew.pas"/>
+        <UnitName Value="TeeHebrew"/>
+      </Item179>
+      <Item180>
+        <Filename Value="TeeHellenic.pas"/>
+        <UnitName Value="TeeHellenic"/>
+      </Item180>
+      <Item181>
+        <Filename Value="TeeHighLowEdit.pas"/>
+        <UnitName Value="TeeHighLowEdit"/>
+      </Item181>
+      <Item182>
+        <Filename Value="TeeHighLowLine.pas"/>
+        <UnitName Value="TeeHighLowLine"/>
+      </Item182>
+      <Item183>
+        <Filename Value="TeeHighLowLineEditor.pas"/>
+        <UnitName Value="TeeHighLowLineEditor"/>
+      </Item183>
+      <Item184>
+        <Filename Value="TeeHindi.pas"/>
+        <UnitName Value="TeeHindi"/>
+      </Item184>
+      <Item185>
+        <Filename Value="TeeHistoEdit.pas"/>
+        <UnitName Value="TeeHistoEdit"/>
+      </Item185>
+      <Item186>
+        <Filename Value="TeeHistogram.pas"/>
+        <UnitName Value="TeeHistogram"/>
+      </Item186>
+      <Item187>
+        <Filename Value="TeeHtml.pas"/>
+        <UnitName Value="TeeHtml"/>
+      </Item187>
+      <Item188>
+        <Filename Value="TeeHTML5Canvas.pas"/>
+        <UnitName Value="TeeHTML5Canvas"/>
+      </Item188>
+      <Item189>
+        <Filename Value="TeeHungarian.pas"/>
+        <UnitName Value="TeeHungarian"/>
+      </Item189>
+      <Item190>
+        <Filename Value="TeeImaEd.pas"/>
+        <UnitName Value="TeeImaEd"/>
+      </Item190>
+      <Item191>
+        <Filename Value="TeeImageToolEdit.pas"/>
+        <UnitName Value="TeeImageToolEdit"/>
+      </Item191>
+      <Item192>
+        <Filename Value="TeeIndonesian.pas"/>
+        <UnitName Value="TeeIndonesian"/>
+      </Item192>
+      <Item193>
+        <Filename Value="TeeInspector.pas"/>
+        <UnitName Value="TeeInspector"/>
+      </Item193>
+      <Item194>
+        <Filename Value="TeeIsoSurface.pas"/>
+        <UnitName Value="TeeIsoSurface"/>
+      </Item194>
+      <Item195>
+        <Filename Value="TeeItalian.pas"/>
+        <UnitName Value="TeeItalian"/>
+      </Item195>
+      <Item196>
+        <Filename Value="TeeJapanese.pas"/>
+        <UnitName Value="TeeJapanese"/>
+      </Item196>
+      <Item197>
+        <Filename Value="TeeJavascript.pas"/>
+        <UnitName Value="TeeJavaScript"/>
+      </Item197>
+      <Item198>
+        <Filename Value="TeeJavascriptEditor.pas"/>
+        <UnitName Value="TeeJavascriptEditor"/>
+      </Item198>
+      <Item199>
+        <Filename Value="TeeKagiSeries.pas"/>
+        <UnitName Value="TeeKagiSeries"/>
+      </Item199>
+      <Item200>
+        <Filename Value="TeeKagiSeriesEditor.pas"/>
+        <UnitName Value="TeeKagiSeriesEditor"/>
+      </Item200>
+      <Item201>
+        <Filename Value="TeeKnobGauge.pas"/>
+        <UnitName Value="TeeKnobGauge"/>
+      </Item201>
+      <Item202>
+        <Filename Value="TeeKnobGaugeEditor.pas"/>
+        <UnitName Value="TeeKnobGaugeEditor"/>
+      </Item202>
+      <Item203>
+        <Filename Value="TeeKorean.pas"/>
+        <UnitName Value="TeeKorean"/>
+      </Item203>
+      <Item204>
+        <Filename Value="TeeLatvian.pas"/>
+        <UnitName Value="TeeLatvian"/>
+      </Item204>
+      <Item205>
+        <Filename Value="TeeLegendPalette.pas"/>
+        <UnitName Value="TeeLegendPalette"/>
+      </Item205>
+      <Item206>
+        <Filename Value="TeeLegendPaletteEditor.pas"/>
+        <UnitName Value="TeeLegendPaletteEditor"/>
+      </Item206>
+      <Item207>
+        <Filename Value="TeeLegendScrollBar.pas"/>
+        <UnitName Value="TeeLegendScrollBar"/>
+      </Item207>
+      <Item208>
+        <Filename Value="TeeLegendScrollBarEditor.pas"/>
+        <UnitName Value="TeeLegendScrollBarEditor"/>
+      </Item208>
+      <Item209>
+        <Filename Value="TeeLighting.pas"/>
+        <UnitName Value="TeeLighting"/>
+      </Item209>
+      <Item210>
+        <Filename Value="TeeLinearGauge.pas"/>
+        <UnitName Value="TeeLinearGauge"/>
+      </Item210>
+      <Item211>
+        <Filename Value="TeeLinearGaugeEditor.pas"/>
+        <UnitName Value="TeeLinearGaugeEditor"/>
+      </Item211>
+      <Item212>
+        <Filename Value="TeeLinePointEditor.pas"/>
+        <UnitName Value="TeeLinePointEditor"/>
+      </Item212>
+      <Item213>
+        <Filename Value="TeeLinkTool.pas"/>
+        <UnitName Value="TeeLinkTool"/>
+      </Item213>
+      <Item214>
+        <Filename Value="TeeLinkToolEditor.pas"/>
+        <UnitName Value="TeeLinkToolEditor"/>
+      </Item214>
+      <Item215>
+        <Filename Value="TeeLisB.pas"/>
+        <UnitName Value="TeeLisB"/>
+      </Item215>
+      <Item216>
+        <Filename Value="TeeLithuanian.pas"/>
+        <UnitName Value="TeeLithuanian"/>
+      </Item216>
+      <Item217>
+        <Filename Value="TeeMACDFuncEdit.pas"/>
+        <UnitName Value="TeeMACDFuncEdit"/>
+      </Item217>
+      <Item218>
+        <Filename Value="TeeMagnifyTool.pas"/>
+        <UnitName Value="TeeMagnifyTool"/>
+      </Item218>
+      <Item219>
+        <Filename Value="TeeMalaysian.pas"/>
+        <UnitName Value="TeeMalaysian"/>
+      </Item219>
+      <Item220>
+        <Filename Value="TeeMapSeries.pas"/>
+        <UnitName Value="TeeMapSeries"/>
+      </Item220>
+      <Item221>
+        <Filename Value="TeeMapSeriesEdit.pas"/>
+        <UnitName Value="TeeMapSeriesEdit"/>
+      </Item221>
+      <Item222>
+        <Filename Value="TeeMargins.pas"/>
+        <UnitName Value="TeeMargins"/>
+      </Item222>
+      <Item223>
+        <Filename Value="TeeMarksTipToolEdit.pas"/>
+        <UnitName Value="TeeMarksTipToolEdit"/>
+      </Item223>
+      <Item224>
+        <Filename Value="TeeMexican.pas"/>
+        <UnitName Value="TeeMexican"/>
+      </Item224>
+      <Item225>
+        <Filename Value="TeeMiddleEast.txt"/>
+        <Type Value="Text"/>
+      </Item225>
+      <Item226>
+        <Filename Value="TeeMoneyFlowFuncEdit.pas"/>
+        <UnitName Value="TeeMoneyFlowFuncEdit"/>
+      </Item226>
+      <Item227>
+        <Filename Value="TeeMouseCursor.pas"/>
+        <UnitName Value="TeeMouseCursor"/>
+      </Item227>
+      <Item228>
+        <Filename Value="TeeMovAveFuncEdit.pas"/>
+        <UnitName Value="TeeMovAveFuncEdit"/>
+      </Item228>
+      <Item229>
+        <Filename Value="TeeNavigator.pas"/>
+        <UnitName Value="TeeNavigator"/>
+      </Item229>
+      <Item230>
+        <Filename Value="TeeNearestToolEditor.pas"/>
+        <UnitName Value="TeeNearestToolEditor"/>
+      </Item230>
+      <Item231>
+        <Filename Value="TeEngine.pas"/>
+        <UnitName Value="TeEngine"/>
+      </Item231>
+      <Item232>
+        <Filename Value="TeeNorthAmerica.txt"/>
+        <Type Value="Text"/>
+      </Item232>
+      <Item233>
+        <Filename Value="TeeNorwegian.pas"/>
+        <UnitName Value="TeeNorwegian"/>
+      </Item233>
+      <Item234>
+        <Filename Value="TeeNumericGauge.pas"/>
+        <UnitName Value="TeeNumericGauge"/>
+      </Item234>
+      <Item235>
+        <Filename Value="TeeNumericGaugeEditor.pas"/>
+        <UnitName Value="TeeNumericGaugeEditor"/>
+      </Item235>
+      <Item236>
+        <Filename Value="TeeOBVFunction.pas"/>
+        <UnitName Value="TeeOBVFunction"/>
+      </Item236>
+      <Item237>
+        <Filename Value="TeeOrgSeries.pas"/>
+        <UnitName Value="TeeOrgSeries"/>
+      </Item237>
+      <Item238>
+        <Filename Value="TeeOrgSeriesEditor.pas"/>
+        <UnitName Value="TeeOrgSeriesEditor"/>
+      </Item238>
+      <Item239>
+        <Filename Value="TeePageNumTool.pas"/>
+        <UnitName Value="TeePageNumTool"/>
+      </Item239>
+      <Item240>
+        <Filename Value="TeePageNumToolEditor.pas"/>
+        <UnitName Value="TeePageNumToolEditor"/>
+      </Item240>
+      <Item241>
+        <Filename Value="TeePenDlg.pas"/>
+        <UnitName Value="TeePenDlg"/>
+      </Item241>
+      <Item242>
+        <Filename Value="TeePieEdit.pas"/>
+        <UnitName Value="TeePieEdit"/>
+      </Item242>
+      <Item243>
+        <Filename Value="TeePieTool.pas"/>
+        <UnitName Value="TeePieTool"/>
+      </Item243>
+      <Item244>
+        <Filename Value="TeePieToolEditor.pas"/>
+        <UnitName Value="TeePieToolEditor"/>
+      </Item244>
+      <Item245>
+        <Filename Value="TeePo3DEdit.pas"/>
+        <UnitName Value="TeePo3DEdit"/>
+      </Item245>
+      <Item246>
+        <Filename Value="TeePoEdi.pas"/>
+        <UnitName Value="TeePoEdi"/>
+      </Item246>
+      <Item247>
+        <Filename Value="TeePoin3.pas"/>
+        <UnitName Value="TeePoin3"/>
+      </Item247>
+      <Item248>
+        <Filename Value="TeePointFigure.pas"/>
+        <UnitName Value="TeePointFigure"/>
+      </Item248>
+      <Item249>
+        <Filename Value="TeePolar.pas"/>
+        <UnitName Value="TeePolar"/>
+      </Item249>
+      <Item250>
+        <Filename Value="TeePolarEditor.pas"/>
+        <UnitName Value="TeePolarEditor"/>
+      </Item250>
+      <Item251>
+        <Filename Value="TeePolarGrid.pas"/>
+        <UnitName Value="TeePolarGrid"/>
+      </Item251>
+      <Item252>
+        <Filename Value="TeePolarGridEditor.pas"/>
+        <UnitName Value="TeePolarGridEditor"/>
+      </Item252>
+      <Item253>
+        <Filename Value="TeePolish.pas"/>
+        <UnitName Value="TeePolish"/>
+      </Item253>
+      <Item254>
+        <Filename Value="TeePoly.pas"/>
+        <UnitName Value="TeePoly"/>
+      </Item254>
+      <Item255>
+        <Filename Value="TeePortuguese.pas"/>
+        <UnitName Value="TeePortuguese"/>
+      </Item255>
+      <Item256>
+        <Filename Value="TeePrevi.pas"/>
+        <UnitName Value="TeePrevi"/>
+      </Item256>
+      <Item257>
+        <Filename Value="TeePreviewPanel.pas"/>
+        <UnitName Value="TeePreviewPanel"/>
+      </Item257>
+      <Item258>
+        <Filename Value="TeePreviewPanelEditor.pas"/>
+        <UnitName Value="TeePreviewPanelEditor"/>
+      </Item258>
+      <Item259>
+        <Filename Value="TeeProCo.pas"/>
+        <UnitName Value="TeeProCo"/>
+      </Item259>
+      <Item260>
+        <Filename Value="TeeProcs.pas"/>
+        <UnitName Value="TeeProcs"/>
+      </Item260>
+      <Item261>
+        <Filename Value="TeePSCanvas.pas"/>
+        <UnitName Value="TeePSCanvas"/>
+      </Item261>
+      <Item262>
+        <Filename Value="TeePVOFunction.pas"/>
+        <UnitName Value="TeePVOFunction"/>
+      </Item262>
+      <Item263>
+        <Filename Value="TeePyramid.pas"/>
+        <UnitName Value="TeePyramid"/>
+      </Item263>
+      <Item264>
+        <Filename Value="TeePyramidEdit.pas"/>
+        <UnitName Value="TeePyramidEdit"/>
+      </Item264>
+      <Item265>
+        <Filename Value="TeeRenkoSeries.pas"/>
+        <UnitName Value="TeeRenkoSeries"/>
+      </Item265>
+      <Item266>
+        <Filename Value="TeeRenkoSeriesEditor.pas"/>
+        <UnitName Value="TeeRenkoSeriesEditor"/>
+      </Item266>
+      <Item267>
+        <Filename Value="TeeRMSFuncEdit.pas"/>
+        <UnitName Value="TeeRMSFuncEdit"/>
+      </Item267>
+      <Item268>
+        <Filename Value="TeeRomanian.pas"/>
+        <UnitName Value="TeeRomanian"/>
+      </Item268>
+      <Item269>
+        <Filename Value="TeeRose.pas"/>
+        <UnitName Value="TeeRose"/>
+      </Item269>
+      <Item270>
+        <Filename Value="TeeRoseEditor.pas"/>
+        <UnitName Value="TeeRoseEditor"/>
+      </Item270>
+      <Item271>
+        <Filename Value="TeeRotateToolEditor.pas"/>
+        <UnitName Value="TeeRotateToolEditor"/>
+      </Item271>
+      <Item272>
+        <Filename Value="TeeRussian.pas"/>
+        <UnitName Value="TeeRussian"/>
+      </Item272>
+      <Item273>
+        <Filename Value="TeeRVIFuncEditor.pas"/>
+        <UnitName Value="TeeRVIFuncEditor"/>
+      </Item273>
+      <Item274>
+        <Filename Value="TeeSAR.pas"/>
+        <UnitName Value="TeeSAR"/>
+      </Item274>
+      <Item275>
+        <Filename Value="TeeScroB.pas"/>
+        <UnitName Value="TeeScroB"/>
+      </Item275>
+      <Item276>
+        <Filename Value="TeeScrollPagerEditor.pas"/>
+        <UnitName Value="TeeScrollPagerEditor"/>
+      </Item276>
+      <Item277>
+        <Filename Value="TeeScrollPagerTool.pas"/>
+        <UnitName Value="TeeScrollPagerTool"/>
+      </Item277>
+      <Item278>
+        <Filename Value="TeeSelectList.pas"/>
+        <UnitName Value="TeeSelectList"/>
+      </Item278>
+      <Item279>
+        <Filename Value="TeeSelectorTool.pas"/>
+        <UnitName Value="TeeSelectorTool"/>
+      </Item279>
+      <Item280>
+        <Filename Value="TeeSelectorToolEditor.pas"/>
+        <UnitName Value="TeeSelectorToolEditor"/>
+      </Item280>
+      <Item281>
+        <Filename Value="TeeSerbian.pas"/>
+        <UnitName Value="TeeSerbian"/>
+      </Item281>
+      <Item282>
+        <Filename Value="TeeSeriesAnimEdit.pas"/>
+        <UnitName Value="TeeSeriesAnimEdit"/>
+      </Item282>
+      <Item283>
+        <Filename Value="TeeSeriesBandTool.pas"/>
+        <UnitName Value="TeeSeriesBandTool"/>
+      </Item283>
+      <Item284>
+        <Filename Value="TeeSeriesBandToolEditor.pas"/>
+        <UnitName Value="TeeSeriesBandToolEditor"/>
+      </Item284>
+      <Item285>
+        <Filename Value="TeeSeriesRegion.pas"/>
+        <UnitName Value="TeeSeriesRegion"/>
+      </Item285>
+      <Item286>
+        <Filename Value="TeeSeriesRegionEditor.pas"/>
+        <UnitName Value="TeeSeriesRegionEditor"/>
+      </Item286>
+      <Item287>
+        <Filename Value="TeeSeriesStats.pas"/>
+        <UnitName Value="TeeSeriesStats"/>
+      </Item287>
+      <Item288>
+        <Filename Value="TeeSeriesStatsEditor.pas"/>
+        <UnitName Value="TeeSeriesStatsEditor"/>
+      </Item288>
+      <Item289>
+        <Filename Value="TeeSeriesTextEd.pas"/>
+        <UnitName Value="TeeSeriesTextEd"/>
+      </Item289>
+      <Item290>
+        <Filename Value="TeeShadowEditor.pas"/>
+        <UnitName Value="TeeShadowEditor"/>
+      </Item290>
+      <Item291>
+        <Filename Value="TeeShape.pas"/>
+        <UnitName Value="TeeShape"/>
+      </Item291>
+      <Item292>
+        <Filename Value="TeeShapeEdi.pas"/>
+        <UnitName Value="TeeShapeEdi"/>
+      </Item292>
+      <Item293>
+        <Filename Value="TeeSHP.pas"/>
+        <UnitName Value="TeeSHP"/>
+      </Item293>
+      <Item294>
+        <Filename Value="TeeSlovak.pas"/>
+        <UnitName Value="TeeSlovak"/>
+      </Item294>
+      <Item295>
+        <Filename Value="TeeSlovene.pas"/>
+        <UnitName Value="TeeSlovene"/>
+      </Item295>
+      <Item296>
+        <Filename Value="TeeSmith.pas"/>
+        <UnitName Value="TeeSmith"/>
+      </Item296>
+      <Item297>
+        <Filename Value="TeeSmithEdit.pas"/>
+        <UnitName Value="TeeSmithEdit"/>
+      </Item297>
+      <Item298>
+        <Filename Value="TeeSmoothFuncEdit.pas"/>
+        <UnitName Value="TeeSmoothFuncEdit"/>
+      </Item298>
+      <Item299>
+        <Filename Value="TeeSourceEdit.pas"/>
+        <UnitName Value="TeeSourceEdit"/>
+      </Item299>
+      <Item300>
+        <Filename Value="TeeSouthAmerica.txt"/>
+        <Type Value="Text"/>
+      </Item300>
+      <Item301>
+        <Filename Value="TeeSpain.txt"/>
+        <Type Value="Text"/>
+      </Item301>
+      <Item302>
+        <Filename Value="TeeSpanish.pas"/>
+        <UnitName Value="TeeSpanish"/>
+      </Item302>
+      <Item303>
+        <Filename Value="TeeSpline.pas"/>
+        <UnitName Value="TeeSpline"/>
+      </Item303>
+      <Item304>
+        <Filename Value="TeeStackBarEdit.pas"/>
+        <UnitName Value="TeeStackBarEdit"/>
+      </Item304>
+      <Item305>
+        <Filename Value="TeeStore.pas"/>
+        <UnitName Value="TeeStore"/>
+      </Item305>
+      <Item306>
+        <Filename Value="TeeStringsEditor.pas"/>
+        <UnitName Value="TeeStringsEditor"/>
+      </Item306>
+      <Item307>
+        <Filename Value="TeeSubChart.pas"/>
+        <UnitName Value="TeeSubChart"/>
+      </Item307>
+      <Item308>
+        <Filename Value="TeeSubChartEditor.pas"/>
+        <UnitName Value="TeeSubChartEditor"/>
+      </Item308>
+      <Item309>
+        <Filename Value="TeeSubsetEditor.pas"/>
+        <UnitName Value="TeeSubsetEditor"/>
+      </Item309>
+      <Item310>
+        <Filename Value="TeeSurfa.pas"/>
+        <UnitName Value="TeeSurfa"/>
+      </Item310>
+      <Item311>
+        <Filename Value="TeeSurfaceTool.pas"/>
+        <UnitName Value="TeeSurfaceTool"/>
+      </Item311>
+      <Item312>
+        <Filename Value="TeeSurfaceToolEditor.pas"/>
+        <UnitName Value="TeeSurfaceToolEditor"/>
+      </Item312>
+      <Item313>
+        <Filename Value="TeeSurfEdit.pas"/>
+        <UnitName Value="TeeSurfEdit"/>
+      </Item313>
+      <Item314>
+        <Filename Value="TeeSwedish.pas"/>
+        <UnitName Value="TeeSwedish"/>
+      </Item314>
+      <Item315>
+        <Filename Value="TeeSymbolEditor.pas"/>
+        <UnitName Value="TeeSymbolEditor"/>
+      </Item315>
+      <Item316>
+        <Filename Value="TeeTagCloud.pas"/>
+        <UnitName Value="TeeTagCloud"/>
+      </Item316>
+      <Item317>
+        <Filename Value="TeeTagCloudEditor.pas"/>
+        <UnitName Value="TeeTagCloudEditor"/>
+      </Item317>
+      <Item318>
+        <Filename Value="TeeTernary.pas"/>
+        <UnitName Value="TeeTernary"/>
+      </Item318>
+      <Item319>
+        <Filename Value="TeeTernaryEdit.pas"/>
+        <UnitName Value="TeeTernaryEdit"/>
+      </Item319>
+      <Item320>
+        <Filename Value="TeeText3D.pas"/>
+        <UnitName Value="TeeText3D"/>
+      </Item320>
+      <Item321>
+        <Filename Value="TeeThemeEditor.pas"/>
+        <UnitName Value="TeeThemeEditor"/>
+      </Item321>
+      <Item322>
+        <Filename Value="TeeThemes.pas"/>
+        <UnitName Value="TeeThemes"/>
+      </Item322>
+      <Item323>
+        <Filename Value="TeeTools.pas"/>
+        <UnitName Value="TeeTools"/>
+      </Item323>
+      <Item324>
+        <Filename Value="TeeToolSeriesEdit.pas"/>
+        <UnitName Value="TeeToolSeriesEdit"/>
+      </Item324>
+      <Item325>
+        <Filename Value="TeeToolsGallery.pas"/>
+        <UnitName Value="TeeToolsGallery"/>
+      </Item325>
+      <Item326>
+        <Filename Value="TeeToolsGalleryDemos.pas"/>
+        <UnitName Value="TeeToolsGalleryDemos"/>
+      </Item326>
+      <Item327>
+        <Filename Value="TeeTowerEdit.pas"/>
+        <UnitName Value="TeeTowerEdit"/>
+      </Item327>
+      <Item328>
+        <Filename Value="TeeTranslate.pas"/>
+        <UnitName Value="TeeTranslate"/>
+      </Item328>
+      <Item329>
+        <Filename Value="TeeTransposeSeries.pas"/>
+        <UnitName Value="TeeTransposeSeries"/>
+      </Item329>
+      <Item330>
+        <Filename Value="TeeTransposeSeriesEditor.pas"/>
+        <UnitName Value="TeeTransposeSeriesEditor"/>
+      </Item330>
+      <Item331>
+        <Filename Value="TeeTransposeTool.pas"/>
+        <UnitName Value="TeeTransposeTool"/>
+      </Item331>
+      <Item332>
+        <Filename Value="TeeTransposeToolEditor.pas"/>
+        <UnitName Value="TeeTransposeToolEditor"/>
+      </Item332>
+      <Item333>
+        <Filename Value="TeeTreeMapSeries.pas"/>
+        <UnitName Value="TeeTreeMapSeries"/>
+      </Item333>
+      <Item334>
+        <Filename Value="TeeTreeMapSeriesEditor.pas"/>
+        <UnitName Value="TeeTreeMapSeriesEditor"/>
+      </Item334>
+      <Item335>
+        <Filename Value="TeeTriangulate.pas"/>
+        <UnitName Value="TeeTriangulate"/>
+      </Item335>
+      <Item336>
+        <Filename Value="TeeTriSurface.pas"/>
+        <UnitName Value="TeeTriSurface"/>
+      </Item336>
+      <Item337>
+        <Filename Value="TeeTriSurfEdit.pas"/>
+        <UnitName Value="TeeTriSurfEdit"/>
+      </Item337>
+      <Item338>
+        <Filename Value="TeeTurkish.pas"/>
+        <UnitName Value="TeeTurkish"/>
+      </Item338>
+      <Item339>
+        <Filename Value="TeeUkrainian.pas"/>
+        <UnitName Value="TeeUkrainian"/>
+      </Item339>
+      <Item340>
+        <Filename Value="TeeUnicode.pas"/>
+        <UnitName Value="TeeUnicode"/>
+      </Item340>
+      <Item341>
+        <Filename Value="TeeUrdu.pas"/>
+        <UnitName Value="TeeUrdu"/>
+      </Item341>
+      <Item342>
+        <Filename Value="TeeURL.pas"/>
+        <UnitName Value="TeeURL"/>
+      </Item342>
+      <Item343>
+        <Filename Value="TeeUSA.txt"/>
+        <Type Value="Text"/>
+      </Item343>
+      <Item344>
+        <Filename Value="TeeUSA_Alaska.txt"/>
+        <Type Value="Text"/>
+      </Item344>
+      <Item345>
+        <Filename Value="TeeVectorEdit.pas"/>
+        <UnitName Value="TeeVectorEdit"/>
+      </Item345>
+      <Item346>
+        <Filename Value="TeeVisualsEditor.pas"/>
+        <UnitName Value="TeeVisualsEditor"/>
+      </Item346>
+      <Item347>
+        <Filename Value="TeeVMLCanvas.pas"/>
+        <UnitName Value="TeeVMLCanvas"/>
+      </Item347>
+      <Item348>
+        <Filename Value="TeeVolEd.pas"/>
+        <UnitName Value="TeeVolEd"/>
+      </Item348>
+      <Item349>
+        <Filename Value="TeeVolumePipe.pas"/>
+        <UnitName Value="TeeVolumePipe"/>
+      </Item349>
+      <Item350>
+        <Filename Value="TeeVolumePipeEditor.pas"/>
+        <UnitName Value="TeeVolumePipeEditor"/>
+      </Item350>
+      <Item351>
+        <Filename Value="TeeVRML3D.pas"/>
+        <UnitName Value="TeeVRML3D"/>
+      </Item351>
+      <Item352>
+        <Filename Value="TeeWaterFallEdit.pas"/>
+        <UnitName Value="TeeWaterFallEdit"/>
+      </Item352>
+      <Item353>
+        <Filename Value="TeeWindRoseEditor.pas"/>
+        <UnitName Value="TeeWindRoseEditor"/>
+      </Item353>
+      <Item354>
+        <Filename Value="TeeWorld.txt"/>
+        <Type Value="Text"/>
+      </Item354>
+      <Item355>
+        <Filename Value="TeeWorldCities.txt"/>
+        <Type Value="Text"/>
+      </Item355>
+      <Item356>
+        <Filename Value="TeeWorldSeries.pas"/>
+        <UnitName Value="TeeWorldSeries"/>
+      </Item356>
+      <Item357>
+        <Filename Value="TeeWorldSeriesEditor.pas"/>
+        <UnitName Value="TeeWorldSeriesEditor"/>
+      </Item357>
+      <Item358>
+        <Filename Value="TeeXAMLCanvas.pas"/>
+        <UnitName Value="TeeXAMLCanvas"/>
+      </Item358>
+      <Item359>
+        <Filename Value="TeeXAMLCanvasEditor.pas"/>
+        <UnitName Value="TeeXAMLCanvasEditor"/>
+      </Item359>
+      <Item360>
+        <Filename Value="TeeXML.pas"/>
+        <UnitName Value="TeeXML"/>
+      </Item360>
+      <Item361>
+        <Filename Value="TeExport.pas"/>
+        <UnitName Value="TeExport"/>
+      </Item361>
+      <Item362>
+        <Filename Value="TeeChartReg.pas"/>
+        <HasRegisterProc Value="True"/>
+        <UnitName Value="TeeChartReg"/>
+      </Item362>
+      <Item363>
+        <Filename Value="TeeChartPro.pas"/>
+        <HasRegisterProc Value="True"/>
+        <UnitName Value="TeeChartPro"/>
+      </Item363>
+      <Item364>
+        <Filename Value="TeeAnimations.pas"/>
+        <UnitName Value="TeeAnimations"/>
+      </Item364>
+      <Item365>
+        <Filename Value="TeeAnimationsGallery.pas"/>
+        <UnitName Value="TeeAnimationsGallery"/>
+      </Item365>
+      <Item366>
+        <Filename Value="TeeGDIPlus.pas"/>
+        <UnitName Value="TeeGDIPlus"/>
+      </Item366>
+      <Item367>
+        <Filename Value="TeeEurope_EC28.txt"/>
+        <Type Value="Text"/>
+      </Item367>
+    </Files>
+    <RequiredPkgs Count="3">
+      <Item1>
+        <PackageName Value="IDEIntf"/>
+      </Item1>
+      <Item2>
+        <PackageName Value="LCLBase"/>
+      </Item2>
+      <Item3>
+        <PackageName Value="FCL"/>
+        <MinVersion Major="1" Valid="True"/>
+      </Item3>
+    </RequiredPkgs>
+    <UsageOptions>
+      <UnitPath Value="$(PkgOutDir)"/>
+    </UsageOptions>
+    <PublishOptions>
+      <Version Value="2"/>
+    </PublishOptions>
+  </Package>
+</CONFIG>

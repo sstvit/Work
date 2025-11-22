@@ -1,0 +1,1395 @@
+Parramatta - North-West
+Parramatta - South
+Penrith - East
+Penrith - West
+Pittwater,AU-NSW-PI
+Port Macquarie-Hastings - Pt A
+Port Macquarie-Hastings - Pt B
+Port Stephens,AU-NSW-PS
+Queanbeyan,AU-NSW-QB
+Randwick,AU-NSW-RA
+Sutherland Shire - East
+Sutherland Shire - West
+Sydney - East
+Sydney - Inner
+Sydney - South
+Sydney - West
+Tamworth Regional - Pt A
+Tamworth Regional - Pt B
+Temora,AU-NSW-TE
+Tenterfield,AU-NSW-TN
+Harrison
+Hawker
+Higgins
+Holder
+Holt
+Hughes
+Hume
+Isaacs
+Isabella Plains
+Jerrabomberra
+Jervis Bay
+Kaleen
+Dungog,AU-NSW-DG
+Eurobodalla,AU-NSW-EU
+Fairfield - East
+Fairfield - West
+Forbes,AU-NSW-FO
+Gilgandra,AU-NSW-GG
+Glen Innes Severn
+Gloucester,AU-NSW-GC
+Gosford - East
+Gosford - West
+Goulburn Mulwaree - Goulburn
+Goulburn Mulwaree Bal
+Great Lakes,AU-NSW-GL
+Tumbarumba,AU-NSW-TU
+Tumut,AU-NSW-TT
+Tweed  - Tweed Coast
+Tweed  - Tweed-Heads
+Tweed - Pt B
+Unincorp. Far West
+Upper Hunter Shire
+Upper Lachlan Shire
+Uralla,AU-NSW-UR
+Urana,AU-NSW-UN
+Wagga Wagga - Pt A
+Wagga Wagga - Pt B
+Charters Towers,AU-QLD-CT
+Chelmer
+Cherbourg,AU-QLD-CG
+Chermside
+Chermside West
+Chinchilla,AU-QLD-CH
+City
+City - Inner
+City - Remainder
+n.a.1
+Acton
+Ainslie
+Amaroo
+Aranda
+Banks
+Barton
+Belconnen - SSD Bal
+Belconnen Town Centre
+Bonython
+Braddon
+Bruce
+Calwell
+Campbell
+Chapman
+Charnwood
+Chifley
+Chisholm
+City
+Conder
+Cook
+Curtin
+Deakin
+Dickson
+Downer
+Duffy
+Dunlop
+Duntroon
+Evatt
+Fadden
+Farrer
+Fisher
+Florey
+Flynn
+Forrest
+Fraser
+Fyshwick
+Garran
+Gilmore
+Giralang
+Gordon
+Gowrie
+Greenway
+Griffith
+Gungahlin
+Gungahlin-Hall - SSD Bal
+Hackett
+Hall
+Harman
+Kambah
+Kingston
+Kowen
+Latham
+Lyneham
+Lyons
+Macarthur
+Macgregor
+Macquarie
+Majura
+Mawson
+McKellar
+Melba
+Mitchell
+Monash
+Narrabundah
+Ngunnawal
+Nicholls
+Oaks Estate
+O'Connor
+O'Malley
+Oxley
+Page
+Palmerston
+Parkes
+Pearce
+Phillip
+Pialligo
+Red Hill
+Reid
+Remainder of ACT
+Richardson
+Rivett
+Russell
+Scullin
+Spence
+Stirling
+Stromlo
+Symonston
+Theodore
+Torrens
+Tuggeranong - SSD Bal
+Turner
+Wanniassa
+Waramanga
+Watson
+Weetangera
+Weston
+Weston Creek-Stromlo - SSD Bal
+Yarralumla
+n.a.2
+Albury,AU-NSW-AL
+Armidale Dumaresq,AU-NSW-AD
+Armidale Dumaresq Bal,AU-NSW-AD
+Ashfield,AU-NSW-AS
+Auburn,AU-NSW-AU
+Ballina,AU-NSW-BA
+Balranald,AU-NSW-BN
+Bankstown  - North-West
+Bankstown  - South
+Bankstown - North-East
+Bathurst Regional - Pt A
+Bathurst Regional - Pt B
+Baulkham Hills  - North
+Baulkham Hills  - South
+Baulkham Hills - Central
+Bega Valley,AU-NSW-BV
+Bellingen,AU-NSW-BE
+Berrigan,AU-NSW-BG
+Blacktown  - North
+Blacktown  - South-West
+Blacktown - South-East
+Bland,AU-NSW-BD
+Blayney,AU-NSW-BL
+Blue Mountains,AU-NSW-BM
+Bogan,AU-NSW-BX
+Bombala,AU-NSW-BO
+Boorowa,AU-NSW-BW
+Botany Bay,AU-NSW-BB
+Bourke,AU-NSW-BQ
+Brewarrina,AU-NSW-BR
+Broken Hill,AU-NSW-BH
+Burwood,AU-NSW-BU
+Byron,AU-NSW-BY
+Cabonne,AU-NSW-CE
+Camden,AU-NSW-CN
+Campbelltown  - South
+Campbelltown - North
+Canada Bay - Concord
+Canada Bay - Drummoyne
+Canterbury,AU-NSW-CA
+Carrathool,AU-NSW-CH
+Central Darling,AU-NSW-CD
+Cessnock,AU-NSW-CS
+Clarence Valley Bal
+Clarence Valley- Coast
+Clarence Valley- Grafton
+Cobar,AU-NSW-CR
+Coffs Harbour - Pt A
+Coffs Harbour - Pt B
+Conargo,AU-NSW-CG
+Coolamon,AU-NSW-CO
+Cooma-Monaro,AU-NSW-CM
+Coonamble,AU-NSW-CJ
+Cootamundra,AU-NSW-CQ
+Corowa,AU-NSW-CV
+Cowra,AU-NSW-CW
+Deniliquin,AU-NSW-DE
+Dubbo - Pt A
+Dubbo - Pt B
+Greater Hume Shire - Pt A
+Greater Hume Shire - Pt B
+Greater Taree,AU-NSW-GT
+Griffith,AU-NSW-GH
+Gundagai,AU-NSW-GU
+Gunnedah,AU-NSW-GD
+Guyra,AU-NSW-GY
+Gwydir
+Harden,AU-NSW-HD
+Hawkesbury,AU-NSW-HW
+Hay,AU-NSW-HY
+Holroyd,AU-NSW-HO
+Hornsby - North
+Hornsby - South
+Hunters Hill,AU-NSW-HH
+Hurstville,AU-NSW-HV
+Inverell - Pt A
+Inverell - Pt B
+Jerilderie,AU-NSW-JE
+Junee,AU-NSW-JU
+Kempsey,AU-NSW-KE
+Kiama,AU-NSW-KI
+Kogarah,AU-NSW-KO
+Ku-ring-gai,AU-NSW-KU
+Kyogle,AU-NSW-KY
+Lachlan,AU-NSW-LA
+Lake Macquarie  - North
+Lake Macquarie - East
+Lake Macquarie - West
+Lane Cove,AU-NSW-LC
+Leeton,AU-NSW-LE
+Leichhardt,AU-NSW-LH
+Lismore - Pt A
+Lismore - Pt B
+Lithgow,AU-NSW-LG
+Liverpool - East
+Liverpool - West
+Liverpool Plains
+Lockhart,AU-NSW-LO
+Lord Howe Island
+Maitland,AU-NSW-MD
+Manly,AU-NSW-MN
+Marrickville,AU-NSW-MV
+Mid-Western Regional - Pt A
+Mid-Western Regional - Pt B
+Moree Plains,AU-NSW-MP
+Mosman,AU-NSW-MO
+Murray,AU-NSW-MU
+Murrumbidgee,AU-NSW-MB
+Muswellbrook,AU-NSW-MS
+Nambucca,AU-NSW-NC
+Narrabri,AU-NSW-NB
+Narrandera,AU-NSW-ND
+Narromine,AU-NSW-NA
+Newcastle - Inner City
+Newcastle - Outer West
+Newcastle - Throsby
+North Sydney,AU-NSW-NS
+Oberon,AU-NSW-OB
+Orange,AU-NSW-OR
+Palerang - Pt A
+Palerang - Pt B
+Parkes,AU-NSW-PK
+Parramatta  - Inner
+Parramatta - North-East
+Richmond Valley - Casino
+Richmond Valley Bal
+Rockdale,AU-NSW-RO
+Ryde,AU-NSW-RD
+Shellharbour,AU-NSW-SH
+Shoalhaven - Pt A
+Shoalhaven - Pt B
+Singleton,AU-NSW-SI
+Snowy River,AU-NSW-SR
+Strathfield,AU-NSW-ST
+Wakool,AU-NSW-WK
+Walcha,AU-NSW-WH
+Walgett,AU-NSW-WA
+Warren,AU-NSW-WN
+Warringah,AU-NSW-WR
+Warrumbungle Shire
+Waverley,AU-NSW-WV
+Weddin,AU-NSW-WD
+Wellington,AU-NSW-WT
+Wentworth,AU-NSW-WE
+Willoughby,AU-NSW-WB
+Wingecarribee,AU-NSW-WC
+Wollondilly,AU-NSW-WL
+Wollongong - Inner
+Wollongong Bal
+Woollahra,AU-NSW-WO
+Wyong - North-East
+Wyong - South and West
+Yass Valley,AU-NSW-YS
+Young,AU-NSW-YO
+Alawa
+Alice Springs - Larapinta
+Alice Springs- Charles
+Alice Springs- Heavitree
+Alice Springs- Ross
+Alice Springs- Stuart
+Alpurrurulam,AU-NT-AL
+Angurugu,AU-NT-AN
+Anmatjere,AU-NT-AM
+Anula
+Arltarlpilta,AU-NT-AR
+Bakewell
+Bayview-Woolner
+Belyuen,AU-NT-BE
+Binjari,AU-NT-BI
+Borroloola,AU-NT-BO
+Brinkin
+City - Inner
+City - Remainder
+Coconut Grove
+Coomalie,AU-NT-CO
+Cox Peninsula,AU-NT-CP
+Cox-Finniss
+Daguragu,AU-NT-DG
+Daly
+Driver
+Durack
+East Arm
+East Arnhem - Bal
+Elliott District,AU-NT-EL
+Elsey
+Fannie Bay
+Gray
+Groote Eylandt
+Gulf
+Gunn-Palmerston
+Hanson
+Jabiru,AU-NT-JA
+Jilkminggan,AU-NT-JI
+Jingili
+Karama
+Katherine,AU-NT-KA
+Kunbarllanjnja,AU-NT-KU
+Lajamanu,AU-NT-LA
+Larrakeyah
+Leanyer
+Lee Point-Leanyer Swamp
+Litchfield - Pt A
+Litchfield - Pt B
+Ltyentye Purte,AU-NT-LT
+Ludmilla
+Malak
+Marngarr,AU-NT-MG
+Marrara
+Mataranka,AU-NT-MT
+Millner
+Moil
+Moulden
+Nakara
+Narrows
+Nauiyu Nambiyu,AU-NT-NN
+Nhulunbuy
+Nightcliff
+Numbulwar/Numburindi,AU-NT-NU
+Nyirranggulung Mardrulk Ngadberre
+Palmerston,AU-NT-PA
+Parap
+Petermann-Simpson
+Pine Creek,AU-NT-PC
+Rapid Creek
+Sandover
+South Alligator
+Stuart Park
+Tableland
+Tanami
+Tapatijatjaka,AU-NT-TP
+Tennant Creek,AU-NT-TC
+Tennant Creek - Bal
+Thamarrurr
+The Gardens
+Timber Creek,AU-NT-TM
+Tiwi
+Tiwi Islands
+Victoria
+Wagaman
+Walingeri-Ngumpinku,AU-NT-WN
+Wallace Rockhole,AU-NT-WR
+Wanguri
+Watiyawanu,AU-NT-WA
+West Arnhem
+Winnellie
+Woodroffe
+Wulagi
+Yuendumu,AU-NT-YU
+Yugal Mangi,AU-NT-YM
+Acacia Ridge
+Aitkenvale
+Albany Creek
+Albion
+Alderley
+Alexandra Hills
+Algester
+Annerley
+Anstead
+Aramac,AU-QLD-AR
+Archerfield
+Ascot
+Ashgrove
+Ashmore-Benowa
+Aspley
+Atherton,AU-QLD-AT
+Aurukun,AU-QLD-AU
+Badu
+Bald Hills
+Balmoral
+Balonne,AU-QLD-BA
+Bamaga
+Banana,AU-QLD-BN
+Banyo
+Barcaldine,AU-QLD-BC
+Barcoo,AU-QLD-BQ
+Bardon
+Bauhinia,AU-QLD-BH
+Beaudesert  - Pt A
+Beaudesert  - Pt B
+Beaudesert  - Pt C
+Beenleigh
+Bellbowrie
+Belmont-Mackenzie
+Belyando,AU-QLD-BY
+Bendemere,AU-QLD-BM
+Bethania-Waterford
+Biggenden,AU-QLD-BI
+Biggera Waters-Labrador
+Bilinga-Tugun
+Birkdale
+Blackall,AU-QLD-BL
+Boigu
+Boonah,AU-QLD-BF
+Boondall
+Booringa,AU-QLD-BG
+Boulia,AU-QLD-BO
+Bowen,AU-QLD-BW
+Bowen Hills
+Bracken Ridge
+Bray Park
+Bribie Island
+Bridgeman Downs
+Brighton
+Broadbeach Waters
+Broadbeach-Mermaid Beach
+Broadsound,AU-QLD-BS
+Brookfield (incl. Brisbane Forest Park)
+Browns Plains
+Bulimba
+Bulloo,AU-QLD-BU
+Bundaberg,AU-QLD-BB
+Bundall
+Bungil,AU-QLD-BJ
+Burbank
+Burdekin,AU-QLD-BD
+Burke,AU-QLD-BK
+Burleigh Heads
+Burleigh Waters
+Burnett  - Pt A
+Burnett  - Pt B
+Burpengary-Narangba
+Caboolture  - Central
+Caboolture  - East
+Caboolture - Hinterland
+Caboolture - Midwest
+Cairns  - Barron
+Cairns  - City
+Cairns - Central Suburbs
+Cairns - Mt Whitfield
+Cairns - Northern Suburbs
+Cairns - Pt B
+Cairns - Trinity
+Clayfield
+Cleveland
+Perenjori,AU-WA-PJ
+Perth,AU-WA-PE
+Pingelly,AU-WA-PI
+Plantagenet,AU-WA-PL
+Port Hedland,AU-WA-PO
+Quairading,AU-WA-QR
+Ravensthorpe,AU-WA-RA
+Rockingham,AU-WA-RC
+Roebourne,AU-WA-RB
+Sandstone,AU-WA-SA
+Serpentine-Jarrahdale,AU-WA-SJ
+Cairns - Western Suburbs
+Calamvale
+Calliope - Pt A
+Calliope - Pt B
+Caloundra - Caloundra N.
+Caloundra - Caloundra S.
+Caloundra - Hinterland
+Caloundra - Kawana
+Caloundra - Rail Corridor
+Cambooya - Pt A
+Cambooya - Pt B
+Camp Hill
+Cannon Hill
+Capalaba
+Carbrook-Cornubia
+Cardwell,AU-QLD-CW
+Carina
+Carina Heights
+Carindale
+Carpentaria,AU-QLD-CA
+Carrara-Merrimac
+Carseldine
+Central Pine West
+Chandler-Capalaba West
+Chapel Hill
+Clifton,AU-QLD-CF
+Cloncurry,AU-QLD-CL
+Clontarf
+Cook,AU-QLD-CK
+Coolangatta
+Cooloola - Gympie only
+Cooloola (excl. Gympie)
+Coombabah
+Coopers Plains
+Coorparoo
+Corinda
+Cranbrook
+Crow's Nest - Pt A
+Crow's Nest - Pt B
+Croydon,AU-QLD-CR
+Currajong
+Currumbin
+Currumbin Valley-Tallebudgera
+Currumbin Waters
+Daisy Hill-Priestdale
+Dakabin-Kallangur-M. Downs
+Dalby,AU-QLD-DB
+Dalrymple,AU-QLD-DR
+Darra-Sumner
+Dauan
+Deagon
+Deception Bay
+Diamantina,AU-QLD-DI
+Doolandella-Forest Lake
+Doomadgee,AU-QLD-DM
+Douglas,AU-QLD-DG
+Duaringa,AU-QLD-DU
+Durack
+Dutton Park
+Eacham,AU-QLD-EA
+Eagleby
+East Brisbane
+Edens Landing-Holmview
+Eidsvold,AU-QLD-EI
+Eight Mile Plains
+Elanora
+Ellen Grove
+Emerald,AU-QLD-EM
+Enoggera
+Erub
+Esk,AU-QLD-ES
+Etheridge,AU-QLD-ET
+Everton Park
+Fairfield
+Ferny Grove
+Fig Tree Pocket
+Fitzroy - Pt A
+Fitzroy - Pt B
+Flinders,AU-QLD-FL
+Fortitude Valley
+Garbutt
+Gatton,AU-QLD-GT
+Gayndah,AU-QLD-GD
+Geebung
+Gladstone,AU-QLD-GL
+Goondiwind
+Graceville
+Grange
+Greenbank-Boronia Heights
+Greenslopes
+Griffin-Mango Hill
+Guanaba-Springbrook
+Gulliver
+Gumdale-Ransome
+Hamilton
+Hammond
+Hawthorne
+Heatley
+Helensvale
+Hemmant-Lytton
+Hendra
+Herberton,AU-QLD-HE
+Hermit Park
+Herston
+Hervey Bay - Pt A
+Hervey Bay - Pt B
+Highgate Hill
+Hills District
+Hinchinbrook,AU-QLD-HI
+Holland Park
+Holland Park West
+Hope Island
+Hopevale,AU-QLD-HO
+Hyde Park-Mysterton
+Iama
+Ilfracombe,AU-QLD-IL
+Inala
+Indooroopilly
+Inglewood,AU-QLD-IN
+Injinoo
+Ipswich - Central
+Ipswich - East
+Ipswich - North
+Ipswich - South-West
+Ipswich - West
+Isis,AU-QLD-IS
+Isisford,AU-QLD-IF
+Jacobs Well-Alberton
+Jamboree Heights
+Jericho,AU-QLD-JE
+Jindalee
+Johnstone,AU-QLD-JS
+Jondaryan - Pt A
+Jondaryan - Pt B
+Kangaroo Point
+Karana Downs-Lake Manchester
+Kedron
+Kelso
+Kelvin Grove
+Kenmore
+Kenmore Hills
+Keperra
+Kilcoy,AU-QLD-KC
+Kilkivan,AU-QLD-KK
+Kingaroy,AU-QLD-KI
+Kingsholme-Upper Coomera
+Kingston
+Kirwan
+Kolan,AU-QLD-KL
+Kowanyama,AU-QLD-KW
+Kubin
+Kuraby
+Laidley,AU-QLD-LA
+Lawnton
+Livingstone - Pt A
+Livingstone - Pt B
+Lockhart River
+Logan,AU-QLD-LG
+Loganholme
+Loganlea
+Longreach,AU-QLD-LR
+Lota
+Lutwyche
+Mabuiag
+MacGregor
+Mackay - Pt A
+Mackay - Pt B
+Magnetic Island
+Main Beach-South Stradbroke
+Manly
+Manly West
+Mansfield
+Mapoon
+Mareeba,AU-QLD-ME
+Margate-Woody Point
+Maroochy,AU-QLD-MY
+Maroochy - Buderim
+Maroochy - Coastal North
+Maroochy - Maroochydore
+Maroochy - Mooloolaba
+Maroochy - Nambour
+Maroochy - Paynter-Petrie Creek
+Marsden
+Maryborough,AU-QLD-MA
+McDowall
+McKinlay,AU-QLD-MC
+Mer
+Mermaid Wtrs-Clear Is. Wtrs
+Miami
+Middle Park
+Millmerran,AU-QLD-ML
+Milton
+Mirani,AU-QLD-MR
+Miriam Vale,AU-QLD-MV
+Mitchelton
+Moggill
+Molendinar
+Monto,AU-QLD-MN
+Moorooka
+Morayfield
+Moreton Island
+Morningside
+Mornington,AU-QLD-MO
+Mount Gravatt
+Mount Gravatt East
+Mount Isa,AU-QLD-MI
+Mount Morgan,AU-QLD-MM
+Mount Ommaney
+Mt Louisa-Mt St John-Bohle
+Mt Warren Park
+Mudgeeraba-Reedy Creek
+Mundingburra
+Mundubbera,AU-QLD-MD
+Murarrie
+Murgon,AU-QLD-MG
+Murilla,AU-QLD-MU
+Murray
+Murweh,AU-QLD-MW
+Nanango,AU-QLD-NA
+Napranum
+Nathan
+Nebo,AU-QLD-NE
+Nerang
+New Farm
+New Mapoon
+Newmarket
+Newstead
+Noosa - Noosa-Noosaville
+Noosa - Sunshine-Peregian
+Noosa - Tewantin
+Noosa Bal
+Norman Park
+North Ward-Castle Hill
+Northgate
+Nudgee
+Nundah
+Oonoonba-Idalia-Cluden
+Ormeau-Yatala
+Ormiston
+Oxenford-Maudsland
+Oxley
+Pacific Pines-Gaven
+Paddington
+Pallara-Heathwood-Larapinta
+Pallarenda-Shelley Beach
+Palm Beach
+Palm Island
+Paradise Point-Runaway Bay
+Parkinson-Drewvale
+Parkwood-Arundel
+Paroo,AU-QLD-PA
+Peak Downs,AU-QLD-PD
+Perry,AU-QLD-PE
+Petrie
+Pimlico
+Pimpama-Coomera
+Pine Rivers Bal,AU-QLD-PR
+Pinjarra Hills
+Pinkenba-Eagle Farm
+Pittsworth,AU-QLD-PI
+Pormpuraaw,AU-QLD-PO
+Poruma
+Pullenvale
+Quilpie,AU-QLD-QP
+Railway Estate
+Red Hill
+Redcliffe-Scarborough
+Redland Bal
+Redland Bay
+Richlands
+Richmond,AU-QLD-RI
+Riverhills
+Robertson
+Robina
+Rochedale
+Rochedale South
+Rockhampton,AU-QLD-RH
+Rocklea
+Roma,AU-QLD-RM
+Rosalie - Pt A
+Rosalie - Pt B
+Rosslea
+Rothwell-Kippa-Ring
+Rowes Bay-Belgian Gardens
+Runcorn
+Saibai
+Salisbury
+Sandgate
+Sarina,AU-QLD-SA
+Seisia
+Seventeen Mile Rocks
+Shailer Park
+Sheldon-Mt Cotton
+Sherwood
+Slacks Creek
+South Brisbane
+South Townsville
+Southport
+Spring Hill
+Springwood
+St Lucia
+St Pauls
+Stafford
+Stafford Heights
+Stanthorpe,AU-QLD-ST
+Strathpine-Brendale
+Stretton-Karawatha
+Stuart-Roseneath
+Sunnybank
+Sunnybank Hills
+Surfers Paradise
+Taigum-Fitzgibbon
+Tambo,AU-QLD-TA
+Tanah Merah
+Tara,AU-QLD-TR
+Taringa
+Taroom,AU-QLD-TM
+Tarragindi
+The Gap
+Thorneside
+Thornlands
+Thuringowa - Pt A Bal
+Thuringowa - Pt B
+Tiaro,AU-QLD-TI
+Tingalpa
+Toowong
+Toowoomba - Central
+Toowoomba - North-East
+Toowoomba - North-West
+Toowoomba - South-East
+Toowoomba - West
+Torres,AU-QLD-TO
+Townsville - Pt B
+Ugar
+Umagico
+Underwood
+Upper Kedron
+Upper Mount Gravatt
+Varsity Lakes
+Victoria Point
+Vincent
+Virginia
+Wacol
+Waggamba,AU-QLD-WG
+Wakerley
+Wambo,AU-QLD-WB
+Warraber
+Warroo,AU-QLD-WR
+Warwick - Central
+Warwick - East
+Warwick - North
+Warwick - West
+Waterford West
+Wavell Heights
+Weipa
+Wellington Point
+West End
+Westlake
+Whitsunday,AU-QLD-WH
+Willawong
+Wilston
+Windsor
+Winton,AU-QLD-WI
+Wishart
+Wolffdene-Bahrs Scrub
+Wondai,AU-QLD-WD
+Woocoo,AU-QLD-WC
+Woodridge
+Woolloongabba
+Wooloowin
+Woorabinda,AU-QLD-WO
+Worongary-Tallai
+Wujal Wujal,AU-QLD-WW
+Wulguru
+Wynnum
+Wynnum West
+Yarrabah,AU-QLD-YA
+Yeerongpilly
+Yeronga
+Yorke
+Zillmere
+Adelaide,AU-SA-AD
+Adelaide Hills - North
+Adelaide Hills --Central
+Adelaide Hills -Ranges
+Adelaide Hills-Bal
+Alexandrina - Coastal
+Alexandrina- Strathalbyn
+Anangu Pitjantjatjara
+Barossa  - Angaston
+Barossa  - Barossa
+Barossa  - Tanunda
+Barunga West,AU-SA-BW
+Berri & Barmera  - Barmera
+Berri & Barmera  - Berri
+Burnside  - South-West
+Burnside - North-East
+Campbelltown - East
+Campbelltown - West
+Ceduna,AU-SA-CE
+Charles Sturt - Coastal
+Charles Sturt - Inner East
+Charles Sturt - Inner West
+Charles Sturt - North-East
+Clare and Gilbert Valleys,AU-SA-CG
+Cleve,AU-SA-CL
+Coober Pedy,AU-SA-CP
+Copper Coast,AU-SA-CC
+Elliston,AU-SA-EL
+Flinders Ranges,AU-SA-FR
+Franklin Harbour,AU-SA-FH
+Gawler,AU-SA-GA
+Goyder,AU-SA-GO
+Grant,AU-SA-GR
+Holdfast Bay - North
+Holdfast Bay - South
+Kangaroo Island,AU-SA-KI
+Karoonda East Murray,AU-SA-KE
+Kimba,AU-SA-KB
+Kingston
+Le Hunte,AU-SA-LH
+Light,AU-SA-LI
+Lower Eyre Peninsula,AU-SA-LE
+Loxton Waikerie  - East
+Loxton Waikerie - West
+Mallala,AU-SA-ML
+Maralinga Tjarutja
+Marion - Central
+Marion - North
+Marion - South
+Mid Murray,AU-SA-MM
+Mitcham  - West
+Mitcham - Hills
+Mitcham - North-East
+Mount Barker  - Central
+Mount Barker Bal
+Mount Gambier,AU-SA-MG
+Mount Remarkable (DC)
+Murray Bridge,AU-SA-MU
+Naracoorte Lucindale,AU-SA-NL
+Northern Areas,AU-SA-NA
+Norw. P'ham St Ptrs  - East
+Norw. P'ham St Ptrs  - West
+Onkaparinga - Hackham
+Onkaparinga - Hills
+Onkaparinga - Morphett
+Onkaparinga - North Coast
+Onkaparinga - Reservoir
+Onkaparinga - South Coast
+Onkaparinga - Woodcroft
+Orroroo/Carrieton,AU-SA-OC
+Peterborough,AU-SA-PB
+Playford - East Central
+Playford - Elizabeth
+Playford - Hills
+Playford - West
+Playford - West Central
+Port Adel. Enfield - Coast
+Port Adel. Enfield - East
+Port Adel. Enfield - Inner
+Port Adel. Enfield - Park
+Port Adel. Enfield - Port
+Port Augusta,AU-SA-PA
+Port Lincoln,AU-SA-PL
+Port Pirie C Dists - City
+Port Pirie C Dists Bal
+Prospect,AU-SA-PR
+Renmark Paringa - Paringa
+Renmark Paringa - Renmark
+Robe,AU-SA-RO
+Roxby Downs,AU-SA-RD
+Salisbury - Central
+Salisbury - Inner North
+Salisbury - North-East
+Salisbury - South-East
+Salisbury Bal
+Southern Mallee,AU-SA-SM
+Streaky Bay,AU-SA-SB
+Tatiara,AU-SA-TA
+Tea Tree Gully  - Hills
+Tea Tree Gully - Central
+Kwinana,AU-WA-KW
+Lake Grace,AU-WA-LG
+Laverton,AU-WA-LA
+Leonora,AU-WA-LE
+Mandurah,AU-WA-MA
+Manjimup,AU-WA-MJ
+Meekatharra,AU-WA-MT
+Melville,AU-WA-MV
+Menzies,AU-WA-MZ
+Merredin,AU-WA-ME
+Mingenew,AU-WA-MI
+Moora,AU-WA-MR
+Morawa,AU-WA-MO
+Ngaanyatjarraku,AU-WA-NG
+Northam,AU-WA-NR
+Northampton,AU-WA-NP
+Nungarin,AU-WA-NU
+Peppermint Grove,AU-WA-PG
+Shark Bay,AU-WA-SB
+South Perth,AU-WA-SP
+Stirling,AU-WA-ST
+Subiaco,AU-WA-SU
+Swan,AU-WA-SW
+Tambellup,AU-WA-TB
+Tammin,AU-WA-TM
+Three Springs,AU-WA-TS
+Tea Tree Gully - North
+Tea Tree Gully - South
+The Coorong
+Tumby Bay,AU-SA-TB
+Unincorp. Far North
+Unincorp. Flinders Ranges
+Unincorp. Lincoln
+Unincorp. Murray Mallee
+Unincorp. Pirie
+Unincorp. Riverland
+Unincorp. West Coast
+Unincorp. Western
+Unincorp. Whyalla
+Unincorp. Yorke
+Unley - East
+Unley - West
+Victor Harbor,AU-SA-VH
+Wakefield,AU-SA-WF
+Walkerville,AU-SA-WV
+Wattle Range  - West
+Wattle Range - East
+West Torrens - East
+West Torrens - West
+Whyalla,AU-SA-WH
+Yankalilla,AU-SA-YA
+Yorke Peninsula - North
+Yorke Peninsula - South
+Break O'Day,AU-TAS-BO
+Brighton,AU-TAS-BR
+Burnie  - Pt A
+Burnie  - Pt B
+Central Coast - Pt A
+Central Coast - Pt B
+Central Highlands,AU-TAS-CH
+Circular Head,AU-TAS-CI
+Clarence,AU-TAS-CL
+Derwent Valley,AU-TAS-DV
+Devonport,AU-TAS-DE
+Dorset,AU-TAS-DO
+Flinders,AU-TAS-FL
+George Town - Pt A
+George Town - Pt B
+Glamorgan-Spring Bay,AU-TAS-GS
+Glenorchy,AU-TAS-GL
+Hobart,AU-TAS-HO
+Huon Valley,AU-TAS-HV
+Kentish,AU-TAS-KE
+King Island,AU-TAS-KI
+Kingborough,AU-TAS-KB
+Latrobe - Pt A
+Latrobe - Pt B
+Launceston - Pt B
+Launceston - Pt C
+Meander Valley,AU-TAS-MV
+Northern Midlands - Pt A
+Northern Midlands - Pt B
+Sorell,AU-TAS-SO
+Southern Midlands,AU-TAS-SM
+Tasman,AU-TAS-TA
+Waratah/Wynyard - Pt A
+Waratah/Wynyard - Pt B
+West Coast,AU-TAS-WC
+West Tamar - Pt A
+West Tamar - Pt B
+Macquarie Island,AU-TAS-BO
+Alpine - East
+Alpine- West
+Ararat,AU-VIC-AR
+Ballarat  - Central
+Ballarat  - Inner North
+Ballarat  - South
+Ballarat - North
+Banyule - Heidelberg
+Banyule - North
+Bass Coast  - Phillip Is.
+Bass Coast  Bal
+Baw Baw  - Pt A
+Baw Baw  - Pt B West
+Baw Baw - Pt B East
+Bayside  - Brighton
+Bayside  - South
+Bellarine - Inner
+Benalla  Bal
+Benalla - Benalla
+Boroondara  - Camberwell N.
+Boroondara  - Camberwell S.
+Boroondara  - Hawthorn
+Boroondara  - Kew
+Brimbank  - Keilor
+Brimbank - Sunshine
+Buloke  - North
+Buloke  - South
+C. Goldfields  - M'borough
+C. Goldfields Bal
+Campaspe - Echuca
+Campaspe - Kyabram
+Campaspe - Rochester
+Campaspe - South
+Cardinia  - South
+Cardinia - North
+Cardinia - Pakenham
+Casey - Berwick
+Casey - Cranbourne
+Casey - Hallam
+Casey - South
+Colac-Otway - Colac
+Colac-Otway - North
+Colac-Otway - South
+Corangamite - North
+Corangamite - South
+Corio - Inner
+Darebin - Preston
+Darebin- Northcote
+E. Gippsland - Bairnsdale
+E. Gippsland - Orbost
+E. Gippsland - South-West
+E. Gippsland Bal
+Falls Creek Alpine Resort
+Frankston - East
+Frankston - West
+French Island
+Gannawarra,AU-VIC-GA
+Geelong
+Geelong West
+Glen Eira - Caulfield
+Glen Eira - South
+Glenelg - Heywood
+Glenelg - North
+Glenelg - Portland
+Golden Plains - North-West
+Golden Plains - South-East
+Gr. Bendigo - Central
+Gr. Bendigo - Eaglehawk
+Gr. Bendigo - Inner East
+Gr. Bendigo - Inner North
+Gr. Bendigo - Inner West
+Gr. Bendigo - Pt B
+Gr. Bendigo - S'saye
+Gr. Dandenong - Dandenong
+Gr. Dandenong Bal
+Gr. Shepparton - Pt A
+Gr. Shepparton - Pt B East
+Gr. Shepparton - Pt B West
+Greater Geelong - Pt B
+Greater Geelong - Pt C
+Hepburn - East
+Hepburn - West
+Hindmarsh,AU-VIC-HI
+Hobsons Bay - Altona
+Hobsons Bay - Williamstown
+Horsham - Central
+Horsham Bal
+Hume - Broadmeadows
+Hume - Craigieburn
+Hume - Sunbury
+Indigo - Pt A
+Indigo - Pt B
+Kingston - North
+Kingston - South
+Knox - North-East
+Knox - North-West
+Knox - South
+Lady Julia Percy Island
+Lake Mountain Alpine Resort
+Latrobe - Moe
+Latrobe - Morwell
+Latrobe - Traralgon
+Latrobe Bal
+Loddon - North
+Loddon - South
+Macedon Ranges - Kyneton
+Macedon Ranges - Romsey
+Macedon Ranges Bal
+Manningham - East
+Manningham - West
+Mansfield
+Maribyrnong,AU-VIC-MB
+Maroondah - Croydon
+Maroondah - Ringwood
+Melbourne - Inner
+Melbourne - Remainder
+Melbourne - S'bank-D'lands
+Melton - East
+Melton Bal
+Mildura - Pt A
+Mildura - Pt B
+Mitchell - North
+Mitchell - South
+Moira - East
+Moira - West
+Monash - South-West
+Monash - Waverley East
+Monash - Waverley West
+Moonee Valley - Essendon
+Moonee Valley - West
+Moorabool - Bacchus Marsh
+Moorabool - Ballan
+Moorabool - West
+Moreland - Brunswick
+Moreland - Coburg
+Moreland - North
+Mornington P'sula - East
+Mornington P'sula - South
+Mornington P'sula - West
+Mount Alexander  - C'maine
+Mount Alexander Bal
+Mount Baw Baw Alpine Resort
+Mount Buller Alpine Resort
+Mount Hotham Alpine Resort
+Mount Stirling Alpine Resort
+Moyne - North-East
+Moyne - North-West
+Moyne - South
+Murrindindi - East
+Murrindindi - West
+N. Grampians  - Stawell
+N. Grampians - St Arnaud
+Newtown
+Nillumbik  - South-West
+Nillumbik - South
+Nillumbik Bal
+Port Phillip - St Kilda
+Port Phillip - West
+Pyrenees - North
+Pyrenees - South
+Queenscliffe,AU-VIC-QC
+S. Grampians - Hamilton
+S. Grampians - Wannon
+S. Grampians Bal
+South Barwon - Inner
+South Gippsland - Central
+South Gippsland - East
+South Gippsland - West
+Stonnington - Malvern
+Stonnington - Prahran
+Strathbogie,AU-VIC-SB
+Surf Coast - East
+Surf Coast - West
+Swan Hill - Central
+Swan Hill - Robinvale
+Swan Hill Bal
+Towong - Pt A
+Towong - Pt B
+Wangaratta - Central
+Wangaratta - North
+Wangaratta - South
+Warrnambool,AU-VIC-WR
+Wellington - Alberton
+Wellington - Avon
+Wellington - Maffra
+Wellington - Rosedale
+Wellington - Sale
+West Wimmera,AU-VIC-WW
+Whitehorse  - Nunawading W.
+Whitehorse - Box Hill
+Whitehorse - Nunawading E.
+Whittlesea  - South-East
+Whittlesea  - South-West
+Whittlesea - North
+Wodonga,AU-VIC-WO
+Wyndham - North
+Wyndham - South
+Wyndham - West
+Yarra - North
+Yarra - Richmond
+Yarra Ranges - Central
+Yarra Ranges - Dandenongs
+Yarra Ranges - Lilydale
+Yarra Ranges - North
+Yarra Ranges - Pt B
+Yarra Ranges - Seville
+Yarriambiack - North
+Yarriambiack - South
+Albany,AU-WA-AL
+Armadale,AU-WA-AR
+Ashburton,AU-WA-AS
+Augusta-Margaret River,AU-WA-AM
+Bassendean,AU-WA-BA
+Bayswater,AU-WA-BW
+Belmont,AU-WA-BE
+Beverley,AU-WA-BV
+Boddington,AU-WA-BO
+Boyup Brook,AU-WA-BB
+Bridgetown-Greenbushes,AU-WA-BG
+Brookton,AU-WA-BK
+Broome,AU-WA-BM
+Broomehill,AU-WA-BH
+Bruce Rock,AU-WA-BR
+Bunbury,AU-WA-BU
+Busselton,AU-WA-BS
+Cambridge,AU-WA-CG
+Canning,AU-WA-CN
+Capel,AU-WA-CP
+Carnamah,AU-WA-CM
+Carnarvon,AU-WA-CA
+Chapman Valley,AU-WA-CV
+Chittering,AU-WA-CH
+Claremont,AU-WA-CL
+Cockburn,AU-WA-CK
+Collie,AU-WA-CE
+Coolgardie,AU-WA-CO
+Coorow,AU-WA-CW
+Corrigin,AU-WA-CI
+Cottesloe,AU-WA-CT
+Cranbrook,AU-WA-CR
+Cuballing,AU-WA-CB
+Cue,AU-WA-CU
+Cunderdin,AU-WA-CD
+Dalwallinu,AU-WA-DL
+Dandaragan,AU-WA-DN
+Dardanup,AU-WA-DP
+Denmark,AU-WA-DE
+Derby-West Kimberley,AU-WA-DW
+Donnybrook-Balingup,AU-WA-DB
+Dowerin,AU-WA-DO
+Dumbleyung,AU-WA-DY
+Dundas,AU-WA-DU
+East Fremantle,AU-WA-EF
+East Pilbara,AU-WA-EP
+Esperance,AU-WA-ES
+Exmouth,AU-WA-EX
+Fremantle,AU-WA-FR
+Geraldton,AU-WA-GE
+Gingin,AU-WA-GI
+Gnowangerup,AU-WA-GN
+Goomalling,AU-WA-GM
+Gosnells,AU-WA-GS
+Greenough,AU-WA-GR
+Halls Creek,AU-WA-HC
+Harvey,AU-WA-HA
+Irwin,AU-WA-IR
+Jerramungup,AU-WA-JE
+Joondalup,AU-WA-JO
+Kalamunda,AU-WA-KL
+Kalgoorlie/Boulder,AU-WA-KB
+Katanning,AU-WA-KT
+Kellerberrin,AU-WA-KE
+Kent,AU-WA-KN
+Kojonup,AU-WA-KJ
+Kondinin,AU-WA-KO
+Koorda,AU-WA-KR
+Kulin,AU-WA-KU
+Mosman Park,AU-WA-MP
+Mount Magnet,AU-WA-MG
+Mount Marshall,AU-WA-MM
+Mukinbudin,AU-WA-MB
+Mullewa,AU-WA-MW
+Mundaring,AU-WA-MN
+Murchison,AU-WA-MU
+Murray,AU-WA-MY
+n.a.3
+Nannup,AU-WA-NN
+Narembeen,AU-WA-NB
+Narrogin,AU-WA-NT
+Nedlands,AU-WA-NE
+Toodyay,AU-WA-TO
+Trayning,AU-WA-TR
+Upper Gascoyne,AU-WA-UG
+Victoria Park,AU-WA-VK
+Victoria Plains,AU-WA-VP
+Vincent,AU-WA-VI
+Wagin,AU-WA-WG
+Wandering,AU-WA-WD
+Wanneroo,AU-WA-WR
+Waroona,AU-WA-WO
+West Arthur,AU-WA-WA
+Westonia,AU-WA-WT
+Wickepin,AU-WA-WC
+Williams,AU-WA-WS
+Wiluna,AU-WA-WL
+Wongan-Ballidu,AU-WA-WB
+Woodanilling,AU-WA-WN
+Wyalkatchem,AU-WA-WY
+Wyndham-East Kimberley,AU-WA-WE
+Yalgoo,AU-WA-YA
+Yilgarn,AU-WA-YI
+York,AU-WA-YO

@@ -1,0 +1,107 @@
+object FunnelSeriesEditor: TFunnelSeriesEditor
+  Left = 0
+  Top = 0
+  ClientHeight = 116
+  ClientWidth = 354
+  Visible = False
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object LAboveColor: TLabel
+    Position.Point = '(8,17)'
+    Width = 49.000000000000000000
+    Height = 15.000000000000000000
+    TabOrder = 0
+    TextAlign = taTrailing
+    Text = 'Above:'
+  end
+  object Label2: TLabel
+    Position.Point = '(8,48)'
+    Width = 49.000000000000000000
+    Height = 15.000000000000000000
+    TabOrder = 1
+    TextAlign = taTrailing
+    Text = 'Within:'
+  end
+  object Label3: TLabel
+    Position.Point = '(8,80)'
+    Width = 49.000000000000000000
+    Height = 15.000000000000000000
+    TabOrder = 2
+    TextAlign = taTrailing
+    Text = 'Below:'
+  end
+  object BLines: TButton
+    Position.Point = '(167,43)'
+    Width = 80.000000000000000000
+    Height = 22.000000000000000000
+    OnClick = BLinesClick
+    TabOrder = 3
+    Text = 'Lines...'
+  end
+  object BPattern: TButton
+    Position.Point = '(258,43)'
+    Width = 83.000000000000000000
+    Height = 22.000000000000000000
+    OnClick = BPatternClick
+    TabOrder = 4
+    Text = 'Pattern...'
+  end
+  object BLineBorder: TButton
+    Position.Point = '(166,75)'
+    Width = 82.000000000000000000
+    Height = 22.000000000000000000
+    OnClick = BLineBorderClick
+    TabOrder = 5
+    Text = 'Border...'
+    Left = 4
+    Top = 9
+  end
+  object UDDifLimit: TSpinBox
+    Position.Point = '(256,13)'
+    Width = 81.000000000000000000
+    Height = 21.000000000000000000
+    TabOrder = 6
+    KeyboardType = vktDefault
+    OnChange = UDDifLimitChange
+    Max = 1000.000000000000000000
+    Increment = 1.000000000000000000
+    Left = 109
+    Top = 109
+  end
+  object LHeight: TLabel
+    Position.Point = '(197,17)'
+    Width = 52.500972747802730000
+    Height = 18.630859375000000000
+    TabOrder = 7
+    AutoSize = True
+    TextAlign = taTrailing
+    Text = 'Dif. Limit:'
+    WordWrap = False
+    Left = 21
+    Top = 113
+  end
+  object BColorAbove: TComboColorBox
+    Position.Point = '(64,12)'
+    Width = 60.000000000000000000
+    Height = 22.000000000000000000
+    StyleLookup = 'comboboxstyle'
+    TabOrder = 8
+    Color = claWhite
+  end
+  object BColorWithin: TComboColorBox
+    Position.Point = '(64,43)'
+    Width = 60.000000000000000000
+    Height = 22.000000000000000000
+    StyleLookup = 'comboboxstyle'
+    TabOrder = 9
+    Color = claWhite
+  end
+  object BColorBelow: TComboColorBox
+    Position.Point = '(64,75)'
+    Width = 60.000000000000000000
+    Height = 22.000000000000000000
+    StyleLookup = 'comboboxstyle'
+    TabOrder = 10
+    Color = claWhite
+  end
+end

@@ -1,0 +1,44 @@
+#------------------------------------------------------------------------------
+VERSION = BWS.01
+#------------------------------------------------------------------------------
+!ifndef ROOT
+ROOT = $(MAKEDIR)\..
+!endif
+#------------------------------------------------------------------------------
+MAKE = $(ROOT)\bin\make.exe -$(MAKEFLAGS) -f$**
+DCC = $(ROOT)\bin\dcc32.exe -DNOUSE_BDE $**
+BRCC = $(ROOT)\bin\brcc32.exe $**
+#------------------------------------------------------------------------------
+PROJECTS = Tee96.bpl TeeUI96.bpl DclTeeStd96.bpl TeePro96.bpl \
+  TeeImage96.bpl TeeLanguage96.bpl DCLTeeProStd96.bpl TeeGL96.bpl DclTGL96.bpl
+#------------------------------------------------------------------------------
+default: $(PROJECTS)
+#------------------------------------------------------------------------------
+
+Tee96.bpl: Tee96.dpk
+  $(DCC)
+
+TeeUI96.bpl: TeeUI96.dpk
+  $(DCC)
+
+DclTeeStd96.bpl: DclTeeStd96.dpk
+  $(DCC)
+
+TeePro96.bpl: TeePro96.dpk
+  $(DCC)
+
+TeeGL96.bpl: TeeGL96.dpk
+  $(DCC)
+
+TeeLanguage96.bpl: TeeLanguage96.dpk
+  $(DCC)
+
+DCLTeeProStd96.bpl: DCLTeeProStd96.dpk
+  $(DCC)
+
+DclTGL96.bpl: DclTGL96.dpk
+  $(DCC)
+
+TeeImage96.bpl: TeeImage96.dpk
+  $(DCC)
+

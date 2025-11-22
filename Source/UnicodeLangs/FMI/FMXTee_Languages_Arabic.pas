@@ -1,0 +1,1116 @@
+﻿unit FMXTee_Languages_Arabic;
+{$DEFINE FMI}
+{$DEFINE FMX}
+{$I TeeDefs.inc}
+
+//Codepage=1256#
+
+interface
+
+uses
+  Classes,
+  {$IFDEF FMX}
+  FMXTee_ProConstants
+  {$ELSE}
+  TeeProCo
+  {$ENDIF};
+
+Var TeeArabicLanguage:TLanguageStrings=nil;
+
+Procedure TeeSetArabic;
+
+implementation
+
+uses
+  SysUtils,
+  {$IFDEF FMX}
+  FMXTee_Constants, FMXTee_Languages_Translate
+  {$ELSE}
+  TeeConst, TeeTranslate
+  {$ENDIF};
+
+Procedure TeeArabicConstants;
+begin
+  { TeeConst }
+  TeeMsg_Copyright          :='© 1995-2021 by Steema Software';
+  TeeMsg_LegendFirstValue   :='القيمة الاولى لوسيلة ايضاح  يجب ان تكون> 0';
+  TeeMsg_LegendColorWidth   :='عرض اللون لوسيلة ايضاح يجب ان يكون > 0%';
+  TeeMsg_SeriesSetDataSource:='لايوجد رسمة لمراجعة مصدر البيانات';
+  TeeMsg_SeriesInvDataSource:='غير محددة مصدر البيانات: %s';
+  TeeMsg_AxisLogDateTime    :='محورالتاريخ يجب الا يكون لوغاريتمى';
+  TeeMsg_AxisLogNotPositive :='الحد الاعلى و الادنى للمحور اللوغاريتمى يجب ان يكون >= 0';
+  TeeMsg_AxisLabelSep       :='فواصل عناوين % يجب ان يكون 0';
+  TeeMsg_AxisIncrementNeg   :='الزيادة فى المحور يجب ان يكون >= 0';
+  TeeMsg_AxisMinMax         :='الحد الادنى للمحور يجب ان يكون <= الحد الاعلى';
+  TeeMsg_AxisMaxMin         :='الحد الادنى للمحور يجب ان يكون <= الحد الاعلى';
+  TeeMsg_AxisLogBase        :='محور اساس اللوغاريتم  يجب ان يكون >= 2';
+  TeeMsg_MaxPointsPerPage   :='الحد الاعلى للنقاط بالصفحة  يجب ان يكون >= 0';
+  TeeMsg_CircularSeries     :='  غير مسموح بالسلاسل المرتبطة المعاد مرجعيتها ';
+
+  TeeMsg_DefaultPercentOf   :='%s of %s';
+  TeeMsg_DefaultPercentOf2  :='%s'+NewLine+'of %s';
+  TeeMsg_DefPercentFormat   :='##0.## %';
+  TeeMsg_DefValueFormat     :='#,##0.###';
+  TeeMsg_DefLogValueFormat  :='#.0 "x10" E+0';
+  TeeMsg_AxisTitle          :='عنوان المحور ';
+  TeeMsg_AxisLabels         :='اسماء المحور ';
+  TeeMsg_RefreshInterval    :='Refresh Interval must be between 0 and 60';
+  TeeMsg_SeriesParentNoSelf :='Series.ParentChart is not myself!';
+  TeeMsg_GalleryLine        :='خط';
+  TeeMsg_GalleryPoint       :='نقطة';
+  TeeMsg_GalleryArea        :='مساحة';
+  TeeMsg_GalleryBar         :='شريطى';
+  TeeMsg_GalleryHorizBar    :='افقى شريطى';
+  TeeMsg_Stack              :='الوان متراصفه';
+  TeeMsg_GalleryPie         :='دائرى';
+  TeeMsg_GalleryCircled     :='دائرى';
+  TeeMsg_GalleryFastLine    :='خط سريع';
+  TeeMsg_GalleryHorizLine   :='خط افقى';
+
+  TeeMsg_PieSample1         :='سيارات';
+  TeeMsg_PieSample2         :='هواتف';
+  TeeMsg_PieSample3         :='جداول';
+  TeeMsg_PieSample4         :='شاشات';
+  TeeMsg_PieSample5         :='مصابيح';
+  TeeMsg_PieSample6         :='لوحات مفاتيح';
+  TeeMsg_PieSample7         :='دراجات';
+  TeeMsg_PieSample8         :='كراسى';
+
+  TeeMsg_GalleryLogoFont    :='Courier New';
+  TeeMsg_Editing            :='تحرير %s';
+
+  TeeMsg_GalleryStandard    :='قياسى';
+  TeeMsg_GalleryExtended    :='محسن';
+  TeeMsg_GalleryFunctions   :='دالة';
+
+  TeeMsg_EditChart          :='ت&حرير الرسم البيانى...';
+  TeeMsg_PrintPreview       :='&عرض الطباعة...';
+  TeeMsg_ExportChart        :='تصدير الرسم البيانى...';
+  TeeMsg_CustomAxes         :='محاور مخصصة ..';
+
+  TeeMsg_InvalidEditorClass :='%s: Invalid Editor Class: %s';
+  TeeMsg_MissingEditorClass :='%s: has no Editor Dialog';
+
+  TeeMsg_GalleryArrow       :='سهم';
+
+  TeeMsg_ExpFinish          :='&انهاء';
+  TeeMsg_ExpNext            :='&التالى >';
+
+  TeeMsg_GalleryGantt       :='رسمة جانت';
+
+  TeeMsg_GanttSample1       :='تصميم';
+  TeeMsg_GanttSample2       :='Prototyping';
+  TeeMsg_GanttSample3       :='تطوير';
+  TeeMsg_GanttSample4       :='مبيعات';
+  TeeMsg_GanttSample5       :='تسويق';
+  TeeMsg_GanttSample6       :='تجربة';
+  TeeMsg_GanttSample7       :='صناعى';
+  TeeMsg_GanttSample8       :='Debugging';
+  TeeMsg_GanttSample9       :='نسخة جديدة';
+  TeeMsg_GanttSample10      :='بنوك';
+
+  TeeMsg_ChangeSeriesTitle  :='تغيير  عنوان مسلسل ';
+  TeeMsg_NewSeriesTitle     :='عنوان مسلسل جديد :';
+  TeeMsg_DateTime           :='التاريخ';
+  TeeMsg_TopAxis            :='محور اعلى ';
+  TeeMsg_BottomAxis         :='محور اسفل ';
+  TeeMsg_LeftAxis           :='محور شمال ';
+  TeeMsg_RightAxis          :='محور يمين ';
+
+  TeeMsg_SureToDelete       :='حذف %s ?';
+  TeeMsg_DateTimeFormat     :='شكل التاريخ:';
+  TeeMsg_Default            :='افتراضى';
+  TeeMsg_ValuesFormat       :='تنسيق الارقام:';
+  TeeMsg_Maximum            :='العظمى';
+  TeeMsg_Minimum            :='الصغرى';
+  TeeMsg_DesiredIncrement   :='المطلوبة %s الزيادة ';
+
+  TeeMsg_IncorrectMaxMinValue:='القيمة غير صحيحة .بسبب: %s';
+  TeeMsg_EnterDateTime      :='ادخل [عدد الايام] '+TeeMsg_HHNNSS;
+
+  TeeMsg_SureToApply        :='نفذ التعديلات ?';
+  TeeMsg_SelectedSeries     :='(اختار السلسله)';
+  TeeMsg_RefreshData        :='&Refresh Data';
+
+  TeeMsg_DefaultFontSize    :={$IFDEF LINUX}'10'{$ELSE}'8'{$ENDIF};
+  TeeMsg_FunctionAdd        :='اضافه';
+  TeeMsg_FunctionSubtract   :='طرح';
+  TeeMsg_FunctionMultiply   :='ضرب';
+  TeeMsg_FunctionDivide     :='قسمة';
+  TeeMsg_FunctionHigh       :='الاعلى';
+  TeeMsg_FunctionLow        :='الادنى';
+  TeeMsg_FunctionAverage    :='المتوسط';
+
+  TeeMsg_GalleryShape       :='اشكال';
+  TeeMsg_GalleryBubble      :='فقاعى';
+  TeeMsg_FunctionNone       :='نسخ';
+
+  TeeMsg_None               :='(فارغ)';
+
+  TeeMsg_PrivateDeclarations:='{ Private declarations }';
+  TeeMsg_PublicDeclarations :='{ Public declarations }';
+  TeeMsg_DefaultFontName    :=TeeMsg_DefaultEngFontName;
+
+  TeeMsg_CheckPointerSize   :='لابد ان يكون اكبر منPointer حجم  zero';
+  TeeMsg_About              :='حو&ل TeeChart...';
+
+  tcAdditional              :='اضافى';
+  tcDControls               :='Data Controls';
+  tcQReport                 :='QReport';
+
+  TeeMsg_DataSet            :='Dataset';
+  TeeMsg_AskDataSet         :='&Dataset:';
+
+  TeeMsg_SingleRecord       :='سجل واحد';
+  TeeMsg_AskDataSource      :='&DataSource:';
+
+  TeeMsg_Summary            :='Summary';
+
+  TeeMsg_FunctionPeriod     :='دالة فترة لابد ان تكون  >= 0';
+
+  TeeMsg_WizardTab          :='Business';
+  TeeMsg_TeeChartWizard     :='TeeChart مساعد';
+
+  TeeMsg_ClearImage         :='حذف';
+  TeeMsg_BrowseImage        :='استعرا&ض...';
+
+  TeeMsg_WizardSureToClose  :='سوف يتم اغلاق TeeChart Wizard ?';
+  TeeMsg_FieldNotFound      :='الحقل  %s غير موجود ';
+
+  TeeMsg_DepthAxis          :='محور العمق ';
+  TeeMsg_PieOther           :='اخري';
+  TeeMsg_ShapeGallery1      :='abc';
+  TeeMsg_ShapeGallery2      :='123';
+  TeeMsg_ValuesX            :='X';
+  TeeMsg_ValuesY            :='Y';
+  TeeMsg_ValuesPie          :='دائرى';
+  TeeMsg_ValuesBar          :='شريطى';
+  TeeMsg_ValuesAngle        :='الزاويه';
+  TeeMsg_ValuesGanttStart   :='البداية';
+  TeeMsg_ValuesGanttEnd     :='النهاية';
+  TeeMsg_ValuesGanttNextTask:='المهمة التالية';
+  TeeMsg_ValuesBubbleRadius :='القطر';
+  TeeMsg_ValuesArrowEndX    :='نهاية X';
+  TeeMsg_ValuesArrowEndY    :='نهاية Y';
+  TeeMsg_Legend             :='مفتاح الرسم';
+  TeeMsg_Title              :='عنوان';
+  TeeMsg_Foot               :='تذييل ';
+  TeeMsg_Period             :='فترة';
+  TeeMsg_PeriodRange        :='فترة مدى';
+  TeeMsg_CalcPeriod         :='احسب  %s  كل :';
+  TeeMsg_SmallDotsPen       :='Small Dots';
+
+  TeeMsg_InvalidTeeFile     :='Invalid الرسم البيانى in *.'+TeeMsg_TeeExtension+' file';
+  TeeMsg_WrongTeeFileFormat :='Wrong *.'+TeeMsg_TeeExtension+' file format';
+  TeeMsg_EmptyTeeFile       :='Empty *.'+TeeMsg_TeeExtension+' file';
+
+  TeeMsg_ChartAxesCategoryName   := 'محور الرسم';
+  TeeMsg_ChartAxesCategoryDesc   := 'الرسم البيانى Axes properties and events';
+  TeeMsg_ChartWallsCategoryName  := 'الرسم البيانى Walls';
+  TeeMsg_ChartWallsCategoryDesc  := 'الرسم البيانى Walls properties and events';
+  TeeMsg_ChartTitlesCategoryName := 'عناوين الرسم';
+  TeeMsg_ChartTitlesCategoryDesc := 'الرسم البيانى Titles properties and events';
+  TeeMsg_Chart3DCategoryName     := 'الرسم البيانى 3D';
+  TeeMsg_Chart3DCategoryDesc     := 'الرسم البيانى 3D properties and events';
+
+  TeeMsg_CustomAxesEditor       :='مخصصة ';
+  TeeMsg_Series                 :='سلسلة';
+  TeeMsg_SeriesList             :='سلسلة...';
+
+  TeeMsg_PageOfPages            :='الصفحة رقم %d من %d';
+  TeeMsg_FileSize               :='%d bytes';
+
+  TeeMsg_First  :='الاول';
+  TeeMsg_Prior  :='السابق';
+  TeeMsg_Next   :='التالى';
+  TeeMsg_Last   :='الاخير';
+  TeeMsg_Insert :='اضافه';
+  TeeMsg_Delete :='حذف';
+  TeeMsg_Edit   :='تحرير';
+  TeeMsg_Post   :='حفظ';
+  TeeMsg_Cancel :='الغاء';
+
+  TeeMsg_All    :='(الكل)';
+  TeeMsg_Index  :='Index';
+  TeeMsg_Text   :='Text';
+
+  TeeMsg_AsBMP        :='as &Bitmap';
+  TeeMsg_BMPFilter    :='Bitmaps (*.bmp)|*.bmp';
+  TeeMsg_AsEMF        :='as &Metafile';
+  TeeMsg_EMFFilter    :='Enhanced Metafiles (*.emf)|*.emf|Metafiles (*.wmf)|*.wmf';
+  TeeMsg_ExportPanelNotSet := 'لوحة property is not set in Export تصميم';
+
+  TeeMsg_Normal    :='طبيعى';
+  TeeMsg_NoBorder  :='لا اطار';
+  TeeMsg_Dotted    :='منقط';
+  TeeMsg_Colors    :='الوان';
+  TeeMsg_Filled    :='مملوء';
+  TeeMsg_Marks     :='علامات';
+  TeeMsg_Stairs    :='Stairs';
+  TeeMsg_Points    :='نقاط';
+  TeeMsg_Height    :='ارتفاع';
+  TeeMsg_Hollow    :='مفرغ';
+  TeeMsg_Point2D   :='نقطة 2D';
+  TeeMsg_Triangle  :='مثلث';
+  TeeMsg_Star      :='نجمة';
+  TeeMsg_Circle    :='دائرة';
+  TeeMsg_DownTri   :='Down Tri.';
+  TeeMsg_Cross     :='Cross';
+  TeeMsg_Diamond   :='Diamond';
+  TeeMsg_NoLines   :='بدون خطوط';
+  TeeMsg_Stack100  :='متراصفه 100%';
+  TeeMsg_Pyramid   :='هرمى';
+  TeeMsg_Ellipse   :='Ellipse';
+  TeeMsg_InvPyramid:='هرم مقلوب';
+  TeeMsg_Sides     :='جوانب';
+  TeeMsg_SideAll   :='جوانب للكل';
+  TeeMsg_Patterns  :='نقوش';
+  TeeMsg_Exploded  :='منتشر';
+  TeeMsg_Shadow    :='ظل';
+  TeeMsg_SemiPie   :='شبة دائرى';
+  TeeMsg_Rectangle :='مستطيل';
+  TeeMsg_VertLine  :='خط رأسي';
+  TeeMsg_HorizLine :='خط افقى';
+  TeeMsg_Line      :='خط';
+  TeeMsg_Cube      :='مكعب';
+  TeeMsg_DiagCross :='Diag.Cross';
+
+  TeeMsg_CanNotFindTempPath    :='لا استطيع find Temp folder';
+  TeeMsg_CanNotCreateTempChart :='لا استطيع create Temp file';
+  TeeMsg_CanNotEmailChart      :='لا استطيع email TeeChart. Mapi خطأ: %d';
+
+  TeeMsg_SeriesDelete :='Series Delete: ValueIndex %d out of bounds (0 to %d).';
+
+  TeeMsg_AsJPEG        :='as &JPEG';
+  TeeMsg_JPEGFilter    :='JPEG files (*.jpg)|*.jpg';
+  TeeMsg_AsGIF         :='as &GIF';
+  TeeMsg_GIFFilter     :='GIF files (*.gif)|*.gif';
+  TeeMsg_AsPNG         :='as &PNG';
+  TeeMsg_PNGFilter     :='PNG files (*.png)|*.png';
+  TeeMsg_AsPCX         :='as PC&X';
+  TeeMsg_PCXFilter     :='PCX files (*.pcx)|*.pcx';
+
+  TeeMsg_AskLanguage  :='الل&غة...';
+
+  { TeeProCo }
+  TeeMsg_GalleryPolar       :='Polar';
+  TeeMsg_GalleryCandle      :='شمعة';
+  TeeMsg_GalleryVolume      :='Volume';
+  TeeMsg_GallerySurface     :='سطحى';
+  TeeMsg_GalleryContour     :='Contour';
+  TeeMsg_GalleryBezier      :='Bezier';
+  TeeMsg_GalleryPoint3D     :='نقطة 3D';
+  TeeMsg_GalleryRadar       :='نسيجى';
+  TeeMsg_GalleryDonut       :='Donut';
+  TeeMsg_GalleryCursor      :='Cursor';
+  TeeMsg_GalleryBar3D       :='شريطى 3D';
+  TeeMsg_GalleryBigCandle   :='Big Candle';
+  TeeMsg_GalleryLinePoint   :='خط نقطة';
+  TeeMsg_GalleryHistogram   :='خطى متجانس';
+  TeeMsg_GalleryWaterFall   :='شلالات';
+  TeeMsg_GalleryWindRose    :='Wind Rose';
+  TeeMsg_GalleryClock       :='ساعه';
+  TeeMsg_GalleryColorGrid   :='شبكة الوان';
+  TeeMsg_GalleryBoxPlot     :='BoxPlot';
+  TeeMsg_GalleryHorizBoxPlot:='Horiz.BoxPlot';
+  TeeMsg_GalleryBarJoin     :='شريطى متحد';
+  TeeMsg_GallerySmith       :='Smith';
+  TeeMsg_GalleryPyramid     :='هرم';
+  TeeMsg_GalleryMap         :='خريطة';
+
+  TeeMsg_PolyDegreeRange    :='درجة متعدد الحدود يجب ان يكون بين 1 و 20';
+  TeeMsg_AnswerVectorIndex   :='Answer Vector index must be between 1 and %d';
+  TeeMsg_FittingError        :='Cannot process fitting';
+  TeeMsg_PeriodRange         :='فترة يجب ان يكون >= 0';
+  TeeMsg_ExpAverageWeight    :='ExpAverage Weight must be between 0 and 1';
+  TeeMsg_GalleryErrorBar     :='خطأ شريطى';
+  TeeMsg_GalleryError        :='خطأ';
+  TeeMsg_GalleryHighLow      :='عالى-منخفض';
+  TeeMsg_FunctionMomentum    :='كمية التحرك';
+  TeeMsg_FunctionMomentumDiv :='كمية التحرك قسم';
+  TeeMsg_FunctionExpAverage  :='Exp. Average';
+  TeeMsg_FunctionMovingAverage:='المتوسط المتحرك';
+  TeeMsg_FunctionExpMovAve   :='Exp.Mov.Avrg.';
+  TeeMsg_FunctionRSI         :='R.S.I.';
+  TeeMsg_FunctionCurveFitting:='Curve Fitting';
+  TeeMsg_FunctionTrend       :='Trend';
+  TeeMsg_FunctionExpTrend    :='Exp.Trend';
+  TeeMsg_FunctionLogTrend    :='Log.Trend';
+  TeeMsg_FunctionCumulative  :='تراكمى';
+  TeeMsg_FunctionStdDeviation:='الانحراف المعيارى';
+  TeeMsg_FunctionBollinger   :='Bollinger';
+  TeeMsg_FunctionRMS         :='Root Mean Sq.';
+  TeeMsg_FunctionMACD        :='MACD';
+  TeeMsg_FunctionStochastic  :='Stochastic';
+  TeeMsg_FunctionADX         :='ADX';
+
+  TeeMsg_FunctionCount       :='عدد';
+  TeeMsg_LoadChart           :='فتح TeeChart...';
+  TeeMsg_SaveChart           :='حفظ TeeChart...';
+  TeeMsg_TeeFiles            :='TeeChart Pro ملفات';
+
+  TeeMsg_GallerySamples      :='اخر';
+  TeeMsg_GalleryStats        :='Stats';
+
+  TeeMsg_CannotFindEditor    :='لا استطيع ايجاد محرر السلاسل: %s';
+
+
+  TeeMsg_CannotLoadChartFromURL:='خطأ code: %d تحميل الرسم البيانى from URL: %s';
+  TeeMsg_CannotLoadSeriesDataFromURL:='خطأ code: %d تحميل بيانات السلسلة من URL: %s';
+
+  TeeMsg_Test                :='تجربة...';
+
+  TeeMsg_ValuesDate          :='تاريخ';
+  TeeMsg_ValuesOpen          :='فتح';
+  TeeMsg_ValuesHigh          :='عالى';
+  TeeMsg_ValuesLow           :='منخفض';
+  TeeMsg_ValuesClose         :='اغلاق';
+  TeeMsg_ValuesOffset        :='Offset';
+  TeeMsg_ValuesStdError      :='خطأ قياسى';
+
+  TeeMsg_Grid3D              :='الشبكة 3D';
+
+  TeeMsg_LowBezierPoints     :='Number of Bezier points should be > 1';
+
+  { TeeCommander component... }
+
+  TeeCommanMsg_Normal   :='طبيعى';
+  TeeCommanMsg_Edit     :='تحرير';
+  TeeCommanMsg_Print    :='طباعه';
+  TeeCommanMsg_Copy     :='نسخ';
+  TeeCommanMsg_Save     :='حفظ';
+  TeeCommanMsg_3D       :='3D';
+
+  TeeCommanMsg_Rotating :='تدوير: %d° Elevation: %d°';
+  TeeCommanMsg_Rotate   :='دور';
+
+  TeeCommanMsg_Moving   :='Horiz.Offset: %d Vert.Offset: %d';
+  TeeCommanMsg_Move     :='حرك';
+
+  TeeCommanMsg_Zooming  :='القياس: %d %%';
+  TeeCommanMsg_Zoom     :='القياس';
+
+  TeeCommanMsg_Depthing :='3D: %d %%';
+  TeeCommanMsg_Depth    :='عمق';
+
+  TeeCommanMsg_Chart    :='الرسم البيانى';
+  TeeCommanMsg_Panel    :='لوحة';
+
+  TeeCommanMsg_RotateLabel:='اسحب %s لتدور';
+  TeeCommanMsg_MoveLabel  :='اسحب %s للحركة';
+  TeeCommanMsg_ZoomLabel  :='اسحب %s لتغيير المقياس';
+  TeeCommanMsg_DepthLabel :='اسحب %s لتغيير الحجم  3D';
+
+  TeeCommanMsg_NormalLabel:='اسحب Left button to Zoom, Right button to Scroll';
+  TeeCommanMsg_NormalPieLabel:='اسحب a دائرى Slice to Explode it';
+
+  TeeCommanMsg_PieExploding :='Slice: %d Exploded: %d %%';
+
+  TeeMsg_TriSurfaceLess        :='عدد النقاط يجب ان  يكون  >= 4';
+  TeeMsg_TriSurfaceAllColinear :='All colinear data points';
+  TeeMsg_TriSurfaceSimilar     :='Similar points - cannot execute';
+  TeeMsg_GalleryTriSurface     :='مثلث مسطح';
+
+  TeeMsg_AllSeries :='كل السلاسل';
+  TeeMsg_Edit      :='تحرير';
+
+  TeeMsg_GalleryFinancial    :='مالى';
+
+  TeeMsg_CursorTool    :='Cursor';
+  TeeMsg_DragMarksTool :='اسحب علامات';
+  TeeMsg_AxisArrowTool :='محور الاسهم';
+  TeeMsg_DrawLineTool  :='رسم خط';
+  TeeMsg_NearestTool   :='اقرب  نقطة';
+  TeeMsg_ColorBandTool :='لون اللوحة';
+  TeeMsg_ColorLineTool :='لون الخط';
+  TeeMsg_RotateTool    :='يدور';
+  TeeMsg_ImageTool     :='صورة';
+  TeeMsg_MarksTipTool  :='Mark Tips';
+
+  TeeMsg_CantDeleteAncestor  :='لا استطيع delete ancestor';
+
+  TeeMsg_Load             :='تحميل...';
+  TeeMsg_NoSeriesSelected :='لا يوجد سلاسل مختارة';
+
+  { TeeChart Actions }
+  TeeMsg_CategoryChartActions  :='رسم بيانى';
+  TeeMsg_CategorySeriesActions :='سلاسل الرسم البيانى';
+
+  TeeMsg_Action3D               := '&ثلاثى الابعاد';
+  TeeMsg_Action3DHint           := 'التحويل بين 2D / 3D';
+  TeeMsg_ActionSeriesActive     := '&نشط';
+  TeeMsg_ActionSeriesActiveHint := 'اظهار\اخفاء السلسلة';
+  TeeMsg_ActionEditHint         := 'تحرير الرسم البيانى';
+  TeeMsg_ActionEdit             := '&تحرير...';
+  TeeMsg_ActionCopyHint         := 'نسخ';
+  TeeMsg_ActionCopy             := '&نسخ';
+  TeeMsg_ActionPrintHint        := 'عرض الطباعة الرسم البيانى';
+  TeeMsg_ActionPrint            := '&طباعه...';
+  TeeMsg_ActionAxesHint         := 'اظهار\اخفاء المحور';
+  TeeMsg_ActionAxes             := '&محور';
+  TeeMsg_ActionGridsHint        := 'اظهار\اخفاء الشبكة';
+  TeeMsg_ActionGrids            := '&الشبكة';
+  TeeMsg_ActionLegendHint       := 'اظهار\اخفاء  مفتاح الرسم';
+  TeeMsg_ActionLegend           := '&مفتاح الرسم';
+  TeeMsg_ActionSeriesEditHint   := 'تحرير السلسلة';
+  TeeMsg_ActionSeriesMarksHint  := 'اظهار\اخفاء  علامات السلسلة';
+  TeeMsg_ActionSeriesMarks      := '&علامات';
+  TeeMsg_ActionSaveHint         := 'حفظ الرسم البيانى';
+  TeeMsg_ActionSave             := '&حفظ...';
+
+  TeeMsg_CandleBar              := 'شريطى';
+  TeeMsg_CandleNoOpen           := 'No Open';
+  TeeMsg_CandleNoClose          := 'No Close';
+  TeeMsg_NoLines                := 'No Lines';
+  TeeMsg_NoHigh                 := 'No High';
+  TeeMsg_NoLow                  := 'No Low';
+  TeeMsg_ColorRange             := 'لون مدى';
+  TeeMsg_WireFrame              := 'Wireframe';
+  TeeMsg_DotFrame               := 'Dot Frame';
+  TeeMsg_Positions              := 'مواقع';
+  TeeMsg_NoGrid                 := 'بلا شبكة';
+  TeeMsg_NoPoint                := 'بلا نقطة';
+  TeeMsg_NoLine                 := 'بلا خط';
+  TeeMsg_Labels                 := 'عناوين';
+  TeeMsg_NoCircle               := 'بلا دائرة';
+  TeeMsg_Lines                  := 'خطوط';
+  TeeMsg_Border                 := 'اطار';
+
+  TeeMsg_SmithResistance      := 'مقاومة';
+  TeeMsg_SmithReactance       := 'Reactance';
+
+  TeeMsg_Column               := 'عمود';
+
+  TeeMsg_Separator            := 'فاصل';
+  TeeMsg_FunnelSegment        := 'قطاع ';
+  TeeMsg_FunnelSeries         := 'Funnel';
+  TeeMsg_FunnelPercent        := '0.00 %';
+  TeeMsg_FunnelExceed         := 'Exceeds quota';
+  TeeMsg_FunnelWithin         := ' within quota';
+  TeeMsg_FunnelBelow          := ' or more below quota';
+  TeeMsg_CalendarSeries       := 'Calendar';
+  TeeMsg_DeltaPointSeries     := 'DeltaPoint';
+  TeeMsg_ImagePointSeries     := 'ImagePoint';
+  TeeMsg_ImageBarSeries       := 'ImageBar';
+  TeeMsg_SeriesTextFieldZero  := 'SeriesText: Field index should be greater than zero.';
+
+  TeeMsg_Origin               := 'الاصل';
+  TeeMsg_Transparency         := 'شفاف';
+  //TeeMsg_InvertedScroll       := 'تمرير معكوس';
+  TeeMsg_Box                  := 'صندوق';
+  TeeMsg_ExtrOut              := 'ExtrOut';
+  TeeMsg_MildOut              := 'MildOut';
+  TeeMsg_PageNumber           := 'رقم الصفحة';
+end;
+
+Procedure TeeCreateArabic;
+begin
+  if not Assigned(TeeArabicLanguage) then
+  begin
+    TeeArabicLanguage:=TLanguageStrings.Create;
+    TeeArabicLanguage.Text:=
+
+'LABELS=العناوين'+NewLine+
+'DATASET=قاعدة البيانات'+NewLine+
+'ALL RIGHTS RESERVED.=جميع الحقوق محفوظة.'+NewLine+
+'APPLY=نفذ'+NewLine+
+'CLOSE=اغلاق'+NewLine+
+'OK=موافق'+NewLine+
+'OPTIONS=اختيارات'+NewLine+
+'FORMAT=تنسيق'+NewLine+
+'TEXT=نَص'+NewLine+
+'GRADIENT=تدرج الالوان'+NewLine+
+'SHADOW=ظل'+NewLine+
+'POSITION=موقع'+NewLine+
+'LEFT=شمال'+NewLine+
+'TOP=اعلى'+NewLine+
+'CUSTOM=مخصصة'+NewLine+
+'PEN=القلم'+NewLine+
+'PATTERN=نقش'+NewLine+
+'SIZE=حجم'+NewLine+
+'BEVEL=Marco'+NewLine+
+'INVERTED=معكوس'+NewLine+
+'BORDER=اطار'+NewLine+
+'ORIGIN=الاصل'+NewLine+
+'USE ORIGIN=استخدام الاصل'+NewLine+
+'AREA LINES=خط مساحة'+NewLine+
+'AREA=مساحة'+NewLine+
+'COLOR=اللون'+NewLine+
+'SERIES=سلسلم'+NewLine+
+'SUM=مجموع'+NewLine+
+'DAY=اليوم'+NewLine+
+'QUARTER=ربع سنة'+NewLine+
+'(MAX)=(العظمى)'+NewLine+
+'(MIN)=(الصغرى)'+NewLine+
+'VISIBLE=ظاهر'+NewLine+
+'CURSOR=Cursor'+NewLine+
+'GLOBAL=عام'+NewLine+
+'X=X'+NewLine+
+'Y=Y'+NewLine+
+'Z=Z'+NewLine+
+'3D=3D'+NewLine+
+'HORIZ. LINE=خط افقى'+NewLine+
+'LABEL AND PERCENT=عنوان y النسبة'+NewLine+
+'LABEL AND VALUE=عنوان y القيمة'+NewLine+
+'LABEL AND PERCENT TOTAL=عنوان y النسبة الاجمالية'+NewLine+
+'PERCENT TOTAL=اجمالى النسبة'+NewLine+
+'MSEC.=اخرى'+NewLine+
+'SUBTRACT=طرح'+NewLine+
+'MULTIPLY=ضرب'+NewLine+
+'DIVIDE=قسمة'+NewLine+
+'STAIRS=سلمى'+NewLine+
+'MOMENTUM=كمية التحرك'+NewLine+
+'AVERAGE=المتوسط'+NewLine+
+'XML=XML'+NewLine+
+'HTML TABLE=جدول HTML'+NewLine+
+'EXCEL=Excel'+NewLine+
+'NONE=فارغ'+NewLine+
+'(NONE)= فارغ'+NewLine+
+'WIDTH=العرض'+NewLine+
+'HEIGHT=الطول'+NewLine+
+'COLOR EACH=اللون لكل'+NewLine+
+'STACK=متراص'+NewLine+
+'STACKED=متراص'+NewLine+
+'STACKED 100%=متراص 100%'+NewLine+
+'AXIS=محور'+NewLine+
+'LENGTH=الطول'+NewLine+
+'CANCEL=الغاء'+NewLine+
+'SCROLL=تمرير'+NewLine+
+'INCREMENT=زيادة'+NewLine+
+'VALUE=القيمة'+NewLine+
+'STYLE=نمط'+NewLine+
+'JOIN=يتحد'+NewLine+
+'AXIS INCREMENT=تزايدى محور'+NewLine+
+'AXIS MAXIMUM AND MINIMUM=الحد الاعلى و الادنى للمحور'+NewLine+
+'% BAR WIDTH=عرض شريطى %'+NewLine+
+'% BAR OFFSET=مكان شريطى %'+NewLine+
+'BAR SIDE MARGINS=هوامش جانبية'+NewLine+
+'AUTO MARK POSITION=علم الموقع تلقائياً.'+NewLine+
+'DARK BAR 3D SIDES=شريطى غامق 3D'+NewLine+
+'MONOCHROME=احادى اللون'+NewLine+
+'COLORS=الالوان'+NewLine+
+'DEFAULT=افتراضى'+NewLine+
+'MEDIAN=الوسيط'+NewLine+
+'IMAGE=الصورة'+NewLine+
+'DAYS=الايام'+NewLine+
+'WEEKDAYS=ايام الاسبوع'+NewLine+
+'TODAY=اليوم'+NewLine+
+'SUNDAY=الاحد'+NewLine+
+'MONTHS=الشهور'+NewLine+
+'LINES=الخطوط'+NewLine+
+'UPPERCASE=حروف كبيرة'+NewLine+
+'STICK=Candle'+NewLine+
+'CANDLE WIDTH=عرض الشمعه'+NewLine+
+'BAR=شريطى'+NewLine+
+'OPEN CLOSE=فتح\اغلاق'+NewLine+
+'DRAW 3D=رسم 3D'+NewLine+
+'DARK 3D=غامق 3D'+NewLine+
+'SHOW OPEN=عرض مفتوح'+NewLine+
+'SHOW CLOSE=عرض مغلق'+NewLine+
+'UP CLOSE=مغلق اعلى'+NewLine+
+'DOWN CLOSE=مغلق اسفل'+NewLine+
+'CIRCLED=دائرى'+NewLine+
+'CIRCLE=دائرة'+NewLine+
+'3 DIMENSIONS=3 Dimensiones'+NewLine+
+'ROTATION=يدور'+NewLine+
+'RADIUS=قطر'+NewLine+
+'HOURS=ساعات'+NewLine+
+'HOUR=ساعة'+NewLine+
+'MINUTES=دقيقة'+NewLine+
+'SECONDS=ثانية'+NewLine+
+'FONT=بنط'+NewLine+
+'INSIDE=داخلى'+NewLine+
+'ROTATED=دائرى'+NewLine+
+'ROMAN=رومانى'+NewLine+
+'TRANSPARENCY=شفاف'+NewLine+
+'DRAW BEHIND=رسم فى الخلف'+NewLine+
+'RANGE=مدى'+NewLine+
+'PALETTE=نقش'+NewLine+
+'STEPS=خطوات'+NewLine+
+'GRID=شبكة'+NewLine+
+'GRID SIZE=حجم الشبكة'+NewLine+
+'ALLOW DRAG=مسموح بالسحب'+NewLine+
+'AUTOMATIC=تلقائى'+NewLine+
+'LEVEL=المستوى'+NewLine+
+'LEVELS POSITION=موقع المستوى'+NewLine+
+'SNAP=Ajustar'+NewLine+
+'FOLLOW MOUSE=استخدام الفأرة'+NewLine+
+'TRANSPARENT=شفاف'+NewLine+
+'ROUND FRAME=زوايا مستديرة'+NewLine+
+'FRAME=اطار'+NewLine+
+'START=ابدأ'+NewLine+
+'END=نهاية'+NewLine+
+'MIDDLE=نصف'+NewLine+
+'NO MIDDLE=بدون وسط'+NewLine+
+'DIRECTION=الاتجاه'+NewLine+
+'DATASOURCE=مصدر البيانات'+NewLine+
+'AVAILABLE=متاح'+NewLine+
+'SELECTED=مختار'+NewLine+
+'CALC=محسوب'+NewLine+
+'GROUP BY=تجميع عن طريق'+NewLine+
+'OF=من'+NewLine+
+'HOLE %=الفراغ %'+NewLine+
+'RESET POSITIONS=العودة للموقع الاصلى'+NewLine+
+'MOUSE BUTTON=الفأرة'+NewLine+
+'ENABLE DRAWING=السماح بالرسم'+NewLine+
+'ENABLE SELECT=السماح الاختيار'+NewLine+
+'ORTHOGONAL=Ortogonal'+NewLine+
+'ANGLE=زاوية'+NewLine+
+'ZOOM TEXT=مقياس النص'+NewLine+
+'PERSPECTIVE=Perspectiva'+NewLine+
+'ZOOM=مقياس'+NewLine+
+'ELEVATION=Elevaciَn'+NewLine+
+'BEHIND=خلف'+NewLine+
+'AXES=محور'+NewLine+
+'SCALES=مقياس'+NewLine+
+'TITLE=عنوان'+NewLine+
+'TICKS=Marcas'+NewLine+
+'MINOR=Menores'+NewLine+
+'CENTERED=منتصف'+NewLine+
+'CENTER=منتصف'+NewLine+
+'PATTERN COLOR EDITOR=محرر النقوش'+NewLine+
+'START VALUE=قيمة لبداية'+NewLine+
+'END VALUE=قيمة النهاية'+NewLine+
+'COLOR MODE=Modo de لون'+NewLine+
+'LINE MODE=Modo de خط'+NewLine+
+'HEIGHT 3D=الارتفاع 3D'+NewLine+
+'OUTLINE=الاطار الخارجى'+NewLine+
+'PRINT PREVIEW=معاينة الطباعة'+NewLine+
+'ANIMATED=متحرك'+NewLine+
+'ALLOW=مسموح'+NewLine+
+'DASH=متقطع'+NewLine+
+'DOT=منقط'+NewLine+
+'DASH DOT DOT=متقطع مخطط'+NewLine+
+'PALE=باهت'+NewLine+
+'STRONG=قوى'+NewLine+
+'WIDTH UNITS=وحدات العرض'+NewLine+
+'FOOT=دائرى'+NewLine+
+'SUBFOOT=ذيل فرعى'+NewLine+
+'SUBTITLE=عنوان فرعى'+NewLine+
+'leghend=مفتاح الرسم'+NewLine+
+'COLON=نقطتين '+NewLine+
+'AXIS ORIGIN=الاصل محور'+NewLine+
+'UNITS=وحدات'+NewLine+
+'PYRAMID=هرمى'+NewLine+
+'DIAMOND=Diamante'+NewLine+
+'CUBE=مكعب'+NewLine+
+'TRIANGLE=مثلث'+NewLine+
+'STAR=نجمة'+NewLine+
+'SQUARE=مربع'+NewLine+
+'DOWN TRIANGLE=مثلث مقلوب'+NewLine+
+'SMALL DOT=نقاط صغيرة'+NewLine+
+'LOAD=تحميل'+NewLine+
+'FILE=ملف'+NewLine+
+'RECTANGLE=مستطيل'+NewLine+
+'HEADER=راس'+NewLine+
+'CLEAR=فارغ'+NewLine+
+'ONE HOUR=واحدة ساعة'+NewLine+
+'ONE YEAR=واحد سنة'+NewLine+
+'ELLIPSE=Elipse'+NewLine+
+'CONE=مخروطى'+NewLine+
+'ARROW=سهم'+NewLine+
+'CYLLINDER=اسطوانى'+NewLine+
+'TIME=وقت'+NewLine+
+'BRUSH=الفرشاه'+NewLine+
+'LINE=خط'+NewLine+
+'VERTICAL LINE=خط رأسى'+NewLine+
+'AXIS ARROWS=اسهم المحور'+NewLine+
+'MARK TIPS=Sugerencias'+NewLine+
+'DASH DOT=خط متقطع'+NewLine+
+'COLOR BAND=اللوحة  لون'+NewLine+
+'COLOR LINE=الخط لون'+NewLine+
+'INVERT. TRIANGLE=مثلث مقلوب'+NewLine+
+'INVERT. PYRAMID=هرم مقلوب'+NewLine+
+'INVERTED PYRAMID=هرم مقلوب'+NewLine+
+'SERIES DATASOURCE TEXT EDITOR= محرر نصوص السلسلة'+NewLine+
+'SOLID=Sَlido'+NewLine+
+'WIREFRAME=Alambres'+NewLine+
+'DOTFRAME=اطار منقط'+NewLine+
+'SIDE BRUSH=الفرشاه الجانبية'+NewLine+
+'SIDE=الجانب'+NewLine+
+'SIDE ALL=الكل للجانب'+NewLine+
+'ANNOTATION=ايضاح'+NewLine+
+'ROTATE=دور'+NewLine+
+'SMOOTH PALETTE=نقوش متناسقة'+NewLine+
+'CHART TOOLS GALLERY=Galerيa de Herramientas'+NewLine+
+'ADD=جمع'+NewLine+
+'BORDER EDITOR=اطار المحرر'+NewLine+
+'DRAWING MODE=Modo de Dibujo'+NewLine+
+'CLOSE CIRCLE=دائرة مغلقة'+NewLine+
+'PICTURE=صورة'+NewLine+
+'NATIVE=Nativo'+NewLine+
+'DATA=بيانات'+NewLine+
+'KEEP ASPECT RATIO=المحافظة على نسب الرسم'+NewLine+
+'COPY=نسخ'+NewLine+
+'SAVE=حفظ'+NewLine+
+'SEND=ارسال'+NewLine+
+'INCLUDE SERIES DATA= سلسلة بيانات'+NewLine+
+'FILE SIZE=حجم الملفo'+NewLine+
+'INCLUDE=يتضمن'+NewLine+
+'POINT INDEX=رقم النقطة'+NewLine+
+'POINT LABELS=عنوان النقطة'+NewLine+
+'DELIMITER=فاصل'+NewLine+
+'DEPTH=عمق'+NewLine+
+'COMPRESSION LEVEL=مستوى الضغط'+NewLine+
+'COMPRESSION=ضغط'+NewLine+
+'PATTERNS=نقوش'+NewLine+
+'LABEL=عنوان'+NewLine+
+'GROUP SLICES=Agrupar porciones'+NewLine+
+'EXPLODE BIGGEST=مبعثر للاكبر'+NewLine+
+'TOTAL ANGLE=الزاوية الكلية'+NewLine+
+'HORIZ. SIZE=الحجم الافقى'+NewLine+
+'VERT. SIZE=الحجم الرأسي'+NewLine+
+'SHAPES=اشكال'+NewLine+
+'INFLATE MARGINS=مصغرة هوامش'+NewLine+
+'QUALITY=الجودة'+NewLine+
+'SPEED=السرعة'+NewLine+
+'% QUALITY=% الجودة'+NewLine+
+'GRAY SCALE=ميل الى الرمادى'+NewLine+
+'PERFORMANCE=اداء'+NewLine+
+'BROWSE=استعراض'+NewLine+
+'TILED=تجانب'+NewLine+
+'HIGH=مرتفع'+NewLine+
+'LOW=منخفض'+NewLine+
+'DATABASE CHART=قاعده بيانات الرسم البيانى '+NewLine+
+'NON DATABASE CHART=الرسم البيانى بدون قاعده بيانات'+NewLine+
+'HELP=مساعده'+NewLine+
+'NEXT >=التالى >'+NewLine+
+'< BACK=< السابق'+NewLine+
+'TEECHART WIZARD=مساعد TeeChart'+NewLine+
+'PERCENT=نسبة'+NewLine+
+'PIXELS=Pixels'+NewLine+
+'ERROR WIDTH=عرض خطأ'+NewLine+
+'ENHANCED=محسن'+NewLine+
+'VISIBLE WALLS=حوائط ظاهرة'+NewLine+
+'ACTIVE=نشط'+NewLine+
+'DELETE=حذف'+NewLine+
+'ALIGNMENT=محاذاه'+NewLine+
+'ADJUST FRAME=محاذاة الاطار'+NewLine+
+'HORIZONTAL=افقى'+NewLine+
+'VERTICAL=رأسى'+NewLine+
+'VERTICAL POSITION=موقع رأسى'+NewLine+
+'NUMBER=رقم'+NewLine+
+'LEVELS=مستويات'+NewLine+
+'OVERLAP=متداخل'+NewLine+
+'STACK 100%=متراص 100%'+NewLine+
+'MOVE=حرك'+NewLine+
+'CLICK=اضغط'+NewLine+
+'DELAY=تخير'+NewLine+
+'DRAW LINE= خط رسم '+NewLine+
+'FUNCTIONS=دالة'+NewLine+
+'SOURCE SERIES=مصدر السلسلة'+NewLine+
+'ABOVE=اعلى'+NewLine+
+'BELOW=اسفل'+NewLine+
+'Dif. Limit=Lيmite Dif.'+NewLine+
+'WITHIN=خلال'+NewLine+
+'EXTENDED=محسن'+NewLine+
+'STANDARD=قياسى'+NewLine+
+'STATS=Estadيstica'+NewLine+
+'FINANCIAL=مالى'+NewLine+
+'OTHER=اخر'+NewLine+
+'TEECHART GALLERY=Galerيa de Grلficos TeeChart'+NewLine+
+'CONNECTING LINES=توصيل الخطوط'+NewLine+
+'REDUCTION=نقص'+NewLine+
+'LIGHT=Luz'+NewLine+
+'INTENSITY=الكثافة'+NewLine+
+'FONT OUTLINES=اطار البنط'+NewLine+
+'SMOOTH SHADING=تظليل متناسق'+NewLine+
+'AMBIENT LIGHT=Luz de Ambiente'+NewLine+
+'MOUSE ACTION=حركة الفأرة'+NewLine+
+'CLOCKWISE=اتجاة عقارب الساعه'+NewLine+
+'ANGLE INCREMENT=الزيادة فى الزاوية'+NewLine+
+'RADIUS INCREMENT=الزيادة قى القطر'+NewLine+
+'PRINTER=الطابعة'+NewLine+
+'SETUP=تحميل'+NewLine+
+'ORIENTATION=الاتجاة'+NewLine+
+'PORTRAIT=رأسى'+NewLine+
+'LANDSCAPE=افقى'+NewLine+
+'MARGINS (%)=هوامش (%)'+NewLine+
+'MARGINS=هوامش'+NewLine+
+'DETAIL=تفاصيل'+NewLine+
+'MORE=اكثر'+NewLine+
+'PROPORTIONAL=نسبى'+NewLine+
+'VIEW MARGINS=عرض هوامش'+NewLine+
+'RESET MARGINS=هوامش افتراضى'+NewLine+
+'PRINT=اطبع'+NewLine+
+'TEEPREVIEW EDITOR=محرر عارض الشجرة'+NewLine+
+'ALLOW MOVE=السماح بالتحرك'+NewLine+
+'ALLOW RESIZE=السماح بتغيير الحجم'+NewLine+
+'SHOW IMAGE=اظهار الصورة'+NewLine+
+'DRAG IMAGE=اسحب الصوره'+NewLine+
+'AS BITMAP=اظهار ك BITMAP'+NewLine+
+'SIZE %=حجم %'+NewLine+
+'FIELDS=حقول'+NewLine+
+'SOURCE=مصدر'+NewLine+
+'SEPARATOR=فاصل'+NewLine+
+'NUMBER OF HEADER LINES=عدد خطوط الرأس'+NewLine+
+'COMMA=فاصلة'+NewLine+
+'EDITING=تحرير'+NewLine+
+'TAB=Tab'+NewLine+
+'SPACE=فراغ'+NewLine+
+'ROUND RECTANGLE=مستطيل مدور الجوانب'+NewLine+
+'BOTTOM=اسفل'+NewLine+
+'RIGHT=يمين'+NewLine+
+'C PEN=القلم C'+NewLine+
+'R PEN=القلم R'+NewLine+
+'C LABELS=عنوان C'+NewLine+
+'R LABELS=عنوان R'+NewLine+
+'MULTIPLE BAR=شرائط متعددة'+NewLine+
+'MULTIPLE AREAS=مساحات متعدده'+NewLine+
+'STACK GROUP=مجموعة متراصة'+NewLine+
+'BOTH=كلاهما'+NewLine+
+'BACK DIAGONAL=قطرى معكوس'+NewLine+
+'B.DIAGONAL=قطرى معكوس'+NewLine+
+'DIAG.CROSS=Cruz en Diagonal'+NewLine+
+'WHISKER=Whisker'+NewLine+
+'CROSS=Cruz'+NewLine+
+'DIAGONAL CROSS=Cruz en Diagonal'+NewLine+
+'LEFT RIGHT=شمال يمين'+NewLine+
+'RIGHT LEFT=يمين شمال'+NewLine+
+'FROM CENTER=من الوسط'+NewLine+
+'FROM TOP LEFT=من اعلى الشمال'+NewLine+
+'FROM BOTTOM LEFT=من اسفل الشمال'+NewLine+
+'SHOW WEEKDAYS=اظهار ايام الاسبوع'+NewLine+
+'SHOW MONTHS=اظهار الشهور'+NewLine+
+'TRAILING DAYS=ايام المؤخرة'+NewLine+
+'SHOW TODAY=اظهار اليوم'+NewLine+
+'TRAILING=متذيل'+NewLine+
+'LOWERED=منخفض'+NewLine+
+'RAISED=مرفع'+NewLine+
+'HORIZ. OFFSET=Desplaz. افقى'+NewLine+
+'VERT. OFFSET=Desplaz. Vert.'+NewLine+
+'INNER=داخلى'+NewLine+
+'LEN=طول'+NewLine+
+'AT LABELS ONLY=على العناوين فقط'+NewLine+
+'MAXIMUM=الح الاعلى'+NewLine+
+'MINIMUM=الحد الادنى'+NewLine+
+'CHANGE=غيير'+NewLine+
+'LOGARITHMIC=لوغاريتمى'+NewLine+
+'LOG BASE=اساس اللوغاريتم'+NewLine+
+'DESIRED INCREMENT=مقدار الزيادة'+NewLine+
+'(INCREMENT)=(تزايدى)'+NewLine+
+'MULTI-LINE=متعدد الخطوط'+NewLine+
+'MULTI LINE=متعدد الخطوط'+NewLine+
+'RESIZE CHART=تغيير حجم. الرسم البيانى'+NewLine+
+'X AND PERCENT=X y النسبة'+NewLine+
+'X AND VALUE=X y القيمة'+NewLine+
+'RIGHT PERCENT=النسبة يمين'+NewLine+
+'LEFT PERCENT=النسبة شمال'+NewLine+
+'LEFT VALUE=القيمة شمال'+NewLine+
+'RIGHT VALUE=القيمة يمين'+NewLine+
+'PLAIN=نَص'+NewLine+
+'LAST VALUES=اخر قيمة'+NewLine+
+'SERIES VALUES=قيم سلسلة'+NewLine+
+'SERIES NAMES=اسم السلسلة'+NewLine+
+'NEW=جديد'+NewLine+
+'EDIT=تحرير'+NewLine+
+'PANEL COLOR=لون الوحة'+NewLine+
+'TOP BOTTOM=اعلى اسفل'+NewLine+
+'BOTTOM TOP=اسفل اعلى'+NewLine+
+'DEFAULT ALIGNMENT=محاذاة افتراضية'+NewLine+
+'EXPONENTIAL=e المرفوعة'+NewLine+
+'LABELS FORMAT=تنسيق العنوان'+NewLine+
+'MIN. SEPARATION %=ادنى فاصل %'+NewLine+
+'YEAR=سنة'+NewLine+
+'MONTH=شهر'+NewLine+
+'WEEK=اسبوع'+NewLine+
+'WEEKDAY=يوم الاسبوع'+NewLine+
+'MARK=علامة'+NewLine+
+'ROUND FIRST=تقريب الاول'+NewLine+
+'LABEL ON AXIS=عنوان على محور'+NewLine+
+'COUNT=عدد'+NewLine+
+'POSITION %=موقع %'+NewLine+
+'START %=بداية %'+NewLine+
+'END %=نهاية %'+NewLine+
+'OTHER SIDE=الجانب الاخر'+NewLine+
+'INTER-CHAR SPACING=الفراغات بين الرسم البيانى'+NewLine+
+'VERT. SPACING= الفراغات الرأسية'+NewLine+
+'POSITION OFFSET %=يلف %'+NewLine+
+'GENERAL=عام'+NewLine+
+'MANUAL=يدوى'+NewLine+
+'PERSISTENT=Persistente'+NewLine+
+'PANEL=لوحة'+NewLine+
+'ALIAS=Alias'+NewLine+
+'2D=2D'+NewLine+
+'ADX=ADX'+NewLine+
+'BOLLINGER=Bollinger'+NewLine+
+'TEEOPENGL EDITOR=محرر OpenGL'+NewLine+
+'FONT 3D DEPTH=عمق  بنط &3D'+NewLine+
+'NORMAL=طبيعى'+NewLine+
+'TEEFONT EDITOR=محرر ال بنط'+NewLine+
+'CLIP POINTS=Ocultar'+NewLine+
+'CLIPPED=Oculta'+NewLine+
+'3D %=3D %'+NewLine+
+'QUANTIZE=Cuantifica'+NewLine+
+'QUANTIZE 256=Cuantifica 256'+NewLine+
+'DITHER=خفض'+NewLine+
+'VERTICAL SMALL=رأسى صغير'+NewLine+
+'HORIZ. SMALL=افقى صغير'+NewLine+
+'DIAG. SMALL=قطرى صغير'+NewLine+
+'BACK DIAG. SMALL=قطرى صغير معكوس'+NewLine+
+'DIAG. CROSS SMALL=Cruz Diagonal Peq.'+NewLine+
+'MINIMUM PIXELS=Mيnimos pixels'+NewLine+
+'ALLOW SCROLL=السماح  بشريط التمرير'+NewLine+
+'SWAP=تبديل'+NewLine+
+'GRADIENT EDITOR=محرر الالوان المتدرجة'+NewLine+
+'TEXT STYLE=نمط النص'+NewLine+
+'DIVIDING LINES=خطوط مقيمة'+NewLine+
+'SYMBOLS=الرموز'+NewLine+
+'CHECK BOXES=خانة اختيار'+NewLine+
+'FONT SERIES COLOR=لون بنط السلسلة'+NewLine+
+'legend STYLE=اسلوب مفتاح الرسم'+NewLine+
+'POINTS PER PAGE=عدد النقاط للصفحة'+NewLine+
+'SCALE LAST PAGE=نسبة اخر صفحة'+NewLine+
+'CURRENT PAGE Legend=مفتاح الرسم للصفحة الحالية'+NewLine+
+'BACKGROUND=الخلفية'+NewLine+
+'BACK IMAGE=صورة الخلفيه'+NewLine+
+'STRETCH=يمد'+NewLine+
+'TILE=تجانب'+NewLine+
+'BORDERS=اطارات'+NewLine+
+'CALCULATE EVERY=حساب كل'+NewLine+
+'NUMBER OF POINTS=عدد النقاط'+NewLine+
+'RANGE OF VALUES=مدى ال قيم'+NewLine+
+'FIRST=الاول'+NewLine+
+'LAST=الاخير'+NewLine+
+'ALL POINTS=كل النقاط'+NewLine+
+'DATA SOURCE=مصدر البيانات'+NewLine+
+'WALLS=حوائط'+NewLine+
+'PAGING=ترتيب الصفحات'+NewLine+
+'CLONE=نسخ'+NewLine+
+'TITLES=عنوان'+NewLine+
+'TOOLS=ادوات'+NewLine+
+'EXPORT=تصدير'+NewLine+
+'CHART=الرسم البيانى'+NewLine+
+'BACK=الخلف'+NewLine+
+'LEFT AND RIGHT=شمال و يمين'+NewLine+
+'SELECT A CHART STYLE=اختار نمط  الرسم البيانى'+NewLine+
+'SELECT A DATABASE TABLE=اختارملف واحد '+NewLine+
+'TABLE=جدول'+NewLine+
+'SELECT THE DESIRED FIELDS TO CHART=اختار حقول الرسم'+NewLine+
+'SELECT A TEXT LABELS FIELD=اختار عناوين الحقول'+NewLine+
+'CHOOSE THE DESIRED CHART TYPE=اختار نوع الرسم البيانى'+NewLine+
+'CHART PREVIEW=معينة الرسم'+NewLine+
+'SHOW legend=اظهار مفتاح الرسم'+NewLine+
+'SHOW MARKS=اظهار العلامات'+NewLine+
+'FINISH=انهاء'+NewLine+
+'RANDOM=عشوائى'+NewLine+
+'DRAW EVERY=رسم لكل'+NewLine+
+'ARROWS=اسهم'+NewLine+
+'ASCENDING=تصاعدى'+NewLine+
+'DESCENDING=تنازلى'+NewLine+
+'VERTICAL AXIS=محور رأسى'+NewLine+
+'DATETIME=يوم\وقت'+NewLine+
+'TOP AND BOTTOM=اعلى و ادنى'+NewLine+
+'HORIZONTAL AXIS=محور افقى'+NewLine
+
+{$IFDEF LCL}
+;  TeeArabicLanguage.Text:=TeeArabicLanguage.Text
+{$ENDIF}
+
++
+'PERCENTS=نسبة'+NewLine+
+'VALUES=القيم'+NewLine+
+'FORMATS=تنسيق'+NewLine+
+'SHOW IN Legend=اظهار فى مفتاح الرسم'+NewLine+
+'SORT=رتب'+NewLine+
+'MARKS=علامات'+NewLine+
+'BEVEL INNER=Marco interior'+NewLine+
+'BEVEL OUTER=Marco exterior'+NewLine+
+'PANEL EDITOR=محرر الوحة'+NewLine+
+'CONTINUOUS=متصل'+NewLine+
+'HORIZ. ALIGNMENT=محاذاه افقية'+NewLine+
+'EXPORT CHART=صدير الرسم البيانى'+NewLine+
+'BELOW %=ادنى من a %'+NewLine+
+'BELOW VALUE=ادنى من قيمة'+NewLine+
+'NEAREST POINT=اقرب نقطة'+NewLine+
+'DRAG MARKS=اسحب العلامات'+NewLine+
+'TEECHART PRINT PREVIEW=معاينة طباعه الرسم'+NewLine+
+'X VALUE=القيمة X'+NewLine+
+'X AND Y VALUES=القيمة X وY'+NewLine+
+'SHININESS=اللمعان'+NewLine+
+'ALL SERIES VISIBLE=كل السلاسل تظهر'+NewLine+
+'MARGIN=هوامش'+NewLine+
+'DIAGONAL=محورى'+NewLine+
+'LEFT TOP=شمال اعلى'+NewLine+
+'LEFT BOTTOM=شمال اسفل'+NewLine+
+'RIGHT TOP=يمين اعلى'+NewLine+
+'RIGHT BOTTOM=يمين اسفل'+NewLine+
+'EXACT DATE TIME=التاريخ بالضبط'+NewLine+
+'RECT. GRADIENT=تدرج الالوان'+NewLine+
+'CROSS SMALL=Cruz pequeٌa'+NewLine+
+'AVG=متوسط'+NewLine+
+'FUNCTION=دالة'+NewLine+
+'AUTO=تلقائياً'+NewLine+
+'ONE MILLISECOND=اجزاء الثانية'+NewLine+
+'ONE SECOND=ثانية واحدة'+NewLine+
+'FIVE SECONDS=خمس ثوانى'+NewLine+
+'TEN SECONDS=عشر ثوانى'+NewLine+
+'FIFTEEN SECONDS=خمسة عشر ثوانى'+NewLine+
+'THIRTY SECONDS=ثلاثين ثوانى'+NewLine+
+'ONE MINUTE=دقيقة واحدة'+NewLine+
+'FIVE MINUTES=خمسة دقائق'+NewLine+
+'TEN MINUTES=عشرة دقائق'+NewLine+
+'FIFTEEN MINUTES=خمسة عشر دقائق'+NewLine+
+'THIRTY MINUTES=ثلاثين دقائق'+NewLine+
+'TWO HOURS=ساعتين'+NewLine+
+'SIX HOURS=ستة ساعات'+NewLine+
+'TWELVE HOURS=اثنى عشر ساعات'+NewLine+
+'ONE DAY=واحد يوم'+NewLine+
+'TWO DAYS=اثنين ايام'+NewLine+
+'THREE DAYS=ثلاثة ايام'+NewLine+
+'ONE WEEK=واحد اسبوع'+NewLine+
+'HALF MONTH=نصف شهر'+NewLine+
+'ONE MONTH=واحد شهر'+NewLine+
+'TWO MONTHS=اثنين شهور'+NewLine+
+'THREE MONTHS=ثلاثة شهور'+NewLine+
+'FOUR MONTHS=اربعة شهور'+NewLine+
+'SIX MONTHS=ستة شهور'+NewLine+
+'IRREGULAR=غير منتظم'+NewLine+
+'CLICKABLE=قابل للظغط'+NewLine+
+'ROUND=يقرب'+NewLine+
+'FLAT=مسطح'+NewLine+
+'PIE=دائرى'+NewLine+
+'HORIZ. BAR=شريطى افقى'+NewLine+
+'BUBBLE=فقاعى'+NewLine+
+'SHAPE=شكل'+NewLine+
+'POINT=نقطة'+NewLine+
+'FAST LINE=خط سريع'+NewLine+
+'CANDLE=شمعه'+NewLine+
+'VOLUME=حجم'+NewLine+
+'HORIZ LINE=خط افقى'+NewLine+
+'SURFACE=سطح'+NewLine+
+'LEFT AXIS=محور شمال'+NewLine+
+'RIGHT AXIS=محور يمين'+NewLine+
+'TOP AXIS=محور اعلى'+NewLine+
+'BOTTOM AXIS=محور ادنى'+NewLine+
+'CHANGE SERIES TITLE=تغيير عنوان سلسلة'+NewLine+
+'NEW SERIES TITLE:= عنوان جديد:'+NewLine+
+'DELETE %S ?=حذف %s ?'+NewLine+
+'DESIRED %S INCREMENT=الزيادة %s المطلوبة'+NewLine+
+'INCORRECT VALUE. REASON: %S=قيمة غير صحيحة بسبب: %s'+NewLine+
+'FillSampleValues NumValues must be > 0=القيم المدخلة يجب ان تكون> 0.'+NewLine+
+'VISIT OUR WEB SITE !=قم بزيارة موقعنا  !'+NewLine+
+'SHOW PAGE NUMBER=اظهار رقم الصفحة'+NewLine+
+'PAGE NUMBER=رقم الصفحةa'+NewLine+
+'PAGE %D OF %D=صفحة %d من %d'+NewLine+
+'TEECHART LANGUAGE SELECTOR=اختار لغة TeeChart'+NewLine+
+'CHOOSE A LANGUAGE=اختار لغة'+NewLine+
+'SELECT ALL=اختار الكل'+NewLine+
+'MOVE UP=حركة الى اعلى'+NewLine+
+'MOVE DOWN=حركة للاسفل'+NewLine;
+  end;
+end;
+
+Procedure TeeSetArabic;
+begin
+  TeeCreateArabic;
+  TeeLanguage:=TeeArabicLanguage;
+  TeeArabicConstants;
+  TeeLanguageHotKeyAtEnd:=False;
+  TeeLanguageCanUpper:=True;
+end;
+
+initialization
+finalization
+  FreeAndNil(TeeArabicLanguage);
+end.

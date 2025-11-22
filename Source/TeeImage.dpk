@@ -1,0 +1,61 @@
+﻿package TeeImage;
+
+{$R *.res}
+{$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{ DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{ LOCALSYMBOLS OFF}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS ON}
+{$RANGECHECKS ON}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES ON}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $43200000}
+{$DEFINE DEBUG}
+{$ENDIF IMPLICITBUILDING}
+{$DESCRIPTION 'TeeChart Pro 2021 Graphic Formats'}
+{$RUNONLY}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl,
+  vclimg,
+  Tee,
+  TeeUI,
+  TeePro;
+
+contains
+  TeeJPEG in 'TeeJPEG.pas',
+  TeeGIF in 'TeeGIF.pas',
+  TeePNG in 'TeePNG.pas' {TeePNGOptions},
+  Teepcx in 'Teepcx.pas' {PCXOptions},
+  TeeVMLCanvas in 'TeeVMLCanvas.pas',
+  pcx in 'pcx.pas',
+  TeePDFCanvas in 'TeePDFCanvas.pas',
+  TeePDFOptions in 'TeePDFOptions.pas' {PDFOptions},
+  TeeSVGCanvas in 'TeeSVGCanvas.pas',
+  TeeSVGCanvasEditor in 'TeeSVGCanvasEditor.pas',
+  TeePSCanvas in 'TeePSCanvas.pas',
+  TeeXAMLCanvas in 'TeeXAMLCanvas.pas',
+  TeeXAMLCanvasEditor in 'TeeXAMLCanvasEditor.pas',
+  TeeFlexCanvas in 'TeeFlexCanvas.pas',
+  TeeDosCommand in 'TeeDosCommand.pas',
+  TeeVRML3D in 'TeeVRML3D.pas',
+  TeeHTML5Canvas in 'TeeHTML5Canvas.pas',
+  TeeJavascript in 'TeeJavascript.pas',
+  TeeJavaScriptEditor in 'TeeJavaScriptEditor.pas';
+
+end.

@@ -1,0 +1,164 @@
+object ErrorPoint3DSeriesEditor: TErrorPoint3DSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'ErrorPoint3D Series Editor'
+  ClientHeight = 400
+  ClientWidth = 600
+  Visible = False
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 600.000000000000000000
+    Height = 400.000000000000000000
+    TabOrder = 1
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    OnChange = TabControl1Change
+    object TabOptions: TTabItem
+      Width = 58.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 0
+      Index = 0
+      Text = 'Options'
+      WordWrap = False
+      object CBColorEach: TCheckBox
+        Position.Point = '(20,79)'
+        Width = 120.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 0
+        Text = 'Color Each'
+        OnChange = CBColorEachChange
+      end
+      object Label1: TLabel
+        Position.Point = '(22,20)'
+        Width = 81.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 1
+        Text = 'Error Width:'
+      end
+      object UDBarWidth: TTrackBar
+        Position.Point = '(19,44)'
+        Width = 105.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 2
+        Max = 100.000000000000000000
+        Orientation = orHorizontal
+        OnChange = UDBarWidthChange
+      end
+      object LErrorWidth: TLabel
+        Position.Point = '(131,45)'
+        Width = 120.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 3
+        Text = '0'
+      end
+      object Label3: TLabel
+        Position.Point = '(177,20)'
+        Width = 89.000000000000000000
+        Height = 15.000000000000000000
+        TabOrder = 4
+        Text = 'Width Units:'
+      end
+      object CBWidthUnits: TComboBox
+        Position.Point = '(177,42)'
+        Width = 100.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 5
+        ItemIndex = 0
+        OnChange = CBWidthUnitsChange
+        object percent: TListBoxItem
+          Position.Point = '(5000,5000)'
+          Width = 19.000000000000000000
+          Height = 19.000000000000000000
+          HitTest = False
+          TabOrder = 0
+          IsSelected = True
+          Text = 'Percent'
+        end
+        object pixels: TListBoxItem
+          Position.Point = '(5000,5000)'
+          Width = 19.000000000000000000
+          Height = 19.000000000000000000
+          HitTest = False
+          TabOrder = 1
+          Text = 'Pixels'
+        end
+      end
+    end
+    object TabBorder: TTabItem
+      Position.Point = '(58,0)'
+      Width = 53.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 1
+      Index = 1
+      Text = 'Border'
+      WordWrap = False
+      object LBBorders: TListBox
+        Align = alLeft
+        Width = 145.000000000000000000
+        Height = 380.000000000000000000
+        TabOrder = 0
+        OnChange = LBBordersClick
+        object LBLeft: TListBoxItem
+          Width = 143.000000000000000000
+          Height = 19.000000000000000000
+          HitTest = False
+          TabOrder = 0
+          Text = 'Left'
+        end
+        object LBTop: TListBoxItem
+          Position.Point = '(0,19)'
+          Width = 143.000000000000000000
+          Height = 19.000000000000000000
+          HitTest = False
+          TabOrder = 1
+          Text = 'Top'
+        end
+        object LBRight: TListBoxItem
+          Position.Point = '(0,38)'
+          Width = 143.000000000000000000
+          Height = 19.000000000000000000
+          HitTest = False
+          TabOrder = 2
+          Text = 'Right'
+        end
+        object LBBottom: TListBoxItem
+          Position.Point = '(0,57)'
+          Width = 143.000000000000000000
+          Height = 19.000000000000000000
+          HitTest = False
+          TabOrder = 3
+          Text = 'Bottom'
+        end
+        object LBFront: TListBoxItem
+          Position.Point = '(0,76)'
+          Width = 143.000000000000000000
+          Height = 19.000000000000000000
+          HitTest = False
+          TabOrder = 4
+          Text = 'Front'
+        end
+        object LBBack: TListBoxItem
+          Position.Point = '(0,95)'
+          Width = 143.000000000000000000
+          Height = 19.000000000000000000
+          HitTest = False
+          TabOrder = 5
+          Text = 'Back'
+        end
+      end
+    end
+    object TabPointer: TTabItem
+      Position.Point = '(111,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 2
+      Index = 2
+      Text = 'Pointer'
+      WordWrap = False
+    end
+  end
+end

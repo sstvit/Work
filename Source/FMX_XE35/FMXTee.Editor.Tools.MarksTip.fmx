@@ -1,0 +1,112 @@
+inherited MarksTipToolEdit: TMarksTipToolEdit
+  Caption = 'MarkTips'
+  ClientHeight = 321
+  OnCreate = FormCreate
+  DesignerMobile = False
+  DesignerWidth = 0
+  DesignerHeight = 0
+  DesignerDeviceName = ''
+  DesignerOrientation = 0
+  object TabMarksTip: TTabControl
+    Align = alClient
+    Height = 288.000000000000000000
+    TabIndex = 0
+    TabOrder = 1
+    Width = 247.000000000000000000
+    OnChange = TabMarksTipChange
+    object TabOptions: TTabItem
+      WordWrap = False
+      Height = 23.000000000000000000
+      IsSelected = True
+      Position.X = 1.000000000000000000
+      TabOrder = 0
+      Text = 'Options'
+      Width = 58.000000000000000000
+      object Label2: TLabel
+        Height = 17.000000000000000000
+        Position.X = 8.000000000000000000
+        Position.Y = 8.000000000000000000
+        Text = 'Style:'
+        Width = 120.000000000000000000
+      end
+      object CBStyle: TComboBox
+        DisableFocusEffect = False
+        Height = 22.000000000000000000
+        Position.X = 8.000000000000000000
+        Position.Y = 27.000000000000000000
+        TabOrder = 1
+        Width = 161.000000000000000000
+        OnChange = CBStyleChange
+      end
+      object Label3: TLabel
+        Height = 17.000000000000000000
+        Position.X = 8.000000000000000000
+        Position.Y = 56.000000000000000000
+        Text = 'Mouse Action:'
+        Width = 120.000000000000000000
+      end
+      object CBMouse: TComboBox
+        DisableFocusEffect = False
+        Height = 22.000000000000000000
+        Position.X = 8.000000000000000000
+        Position.Y = 75.000000000000000000
+        TabOrder = 3
+        Width = 113.000000000000000000
+        OnChange = CBMouseChange
+        object LIMouseMove: TListBoxItem
+          Height = 19.000000000000000000
+          Text = 'Move'
+          Width = 19.000000000000000000
+        end
+        object LIMouseClick: TListBoxItem
+          Height = 19.000000000000000000
+          Text = 'Click'
+          Width = 19.000000000000000000
+        end
+      end
+      object SBDelay: TSpinBox
+        TabOrder = 4
+        Cursor = crIBeam
+        Max = 10000.000000000000000000
+        Position.X = 8.000000000000000000
+        Position.Y = 123.000000000000000000
+        Width = 100.000000000000000000
+        Height = 22.000000000000000000
+        OnChangeTracking = SBDelayChangeTracking
+      end
+      object Label4: TLabel
+        Height = 17.000000000000000000
+        Position.X = 8.000000000000000000
+        Position.Y = 104.000000000000000000
+        Text = 'Delay:'
+        Width = 120.000000000000000000
+      end
+      object Label5: TLabel
+        Height = 17.000000000000000000
+        Position.X = 8.000000000000000000
+        Position.Y = 152.000000000000000000
+        Text = 'Hide Delay:'
+        Width = 120.000000000000000000
+      end
+      object SBHide: TSpinBox
+        TabOrder = 7
+        Cursor = crIBeam
+        Max = 10000.000000000000000000
+        Position.X = 8.000000000000000000
+        Position.Y = 171.000000000000000000
+        Width = 100.000000000000000000
+        Height = 22.000000000000000000
+        OnChangeTracking = SBHideChangeTracking
+      end
+    end
+    object TabFormat: TTabItem
+      WordWrap = False
+      Height = 23.000000000000000000
+      IsSelected = False
+      Position.X = 59.000000000000000000
+      TabOrder = 1
+      Text = 'Format'
+      Width = 54.000000000000000000
+    end
+  end
+end

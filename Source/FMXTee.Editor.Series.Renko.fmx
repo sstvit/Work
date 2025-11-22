@@ -1,0 +1,128 @@
+object RenkoSeriesEditor: TRenkoSeriesEditor
+  Left = 0
+  Top = 0
+  ClientHeight = 400
+  ClientWidth = 600
+  Visible = False
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 600.000000000000000000
+    Height = 400.000000000000000000
+    TabOrder = 0
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    OnChange = TabControl1Change
+    object TabOptions: TTabItem
+      Width = 58.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 0
+      Index = 0
+      Text = 'Options'
+      WordWrap = False
+      object CBColorUp: TComboColorBox
+        Position.Point = '(56,72)'
+        Width = 81.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 0
+        Color = claWhite
+      end
+      object CBDraw3D: TCheckBox
+        Position.Point = '(16,31)'
+        Width = 120.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 1
+        Text = 'Draw 3D'
+        OnChange = CBDraw3DChange
+      end
+      object Label1: TLabel
+        Position.Point = '(142,12)'
+        Width = 81.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 2
+        Text = 'Box size:'
+      end
+      object TBBoxSize: TTrackBar
+        Position.Point = '(139,31)'
+        Width = 105.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 3
+        Max = 100.000000000000000000
+        Orientation = orHorizontal
+        OnChange = TBBoxSizeChange
+      end
+      object LSize: TLabel
+        Position.Point = '(251,32)'
+        Width = 120.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 4
+        Text = '0'
+      end
+      object Label2: TLabel
+        Position.Point = '(16,136)'
+        Width = 120.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 5
+        Text = 'Transparency:'
+      end
+      object TBTransp: TTrackBar
+        Position.Point = '(16,152)'
+        Width = 105.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 6
+        Max = 100.000000000000000000
+        Orientation = orHorizontal
+        OnChange = TBTranspChange
+      end
+      object LTransp: TLabel
+        Position.Point = '(128,152)'
+        Width = 120.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 7
+        Text = '0'
+      end
+      object Label3: TLabel
+        Position.Point = '(-8,78)'
+        Width = 56.000000000000000000
+        Height = 15.000000000000000000
+        TabOrder = 8
+        TextAlign = taTrailing
+        Text = 'Up:'
+      end
+      object Label4: TLabel
+        Position.Point = '(8,104)'
+        Width = 40.000000000000000000
+        Height = 15.000000000000000000
+        TabOrder = 9
+        TextAlign = taTrailing
+        Text = 'Down:'
+      end
+      object CBColorDown: TComboColorBox
+        Position.Point = '(56,99)'
+        Width = 81.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 10
+        Color = claWhite
+      end
+    end
+    object TabBorder: TTabItem
+      Position.Point = '(58,0)'
+      Width = 53.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 1
+      Index = 1
+      Text = 'Border'
+      WordWrap = False
+    end
+    object TabPattern: TTabItem
+      Position.Point = '(111,0)'
+      Width = 55.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 2
+      Index = 2
+      Text = 'Pattern'
+      WordWrap = False
+    end
+  end
+end

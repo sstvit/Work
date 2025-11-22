@@ -1,0 +1,147 @@
+object HighLowSeriesEditor: THighLowSeriesEditor
+  Left = 0
+  Top = 0
+  Caption = 'HighLow Series Editor'
+  ClientHeight = 400
+  ClientWidth = 600
+  Visible = False
+  OnActivate = FormActivate
+  StyleLookup = 'backgroundstyle'
+  object TabControl1: TTabControl
+    Align = alClient
+    Width = 600.000000000000000000
+    Height = 400.000000000000000000
+    TabOrder = 1
+    TabIndex = 0
+    TabHeight = 20.000000000000000000
+    OnChange = TabControl1Change
+    object TabOptions: TTabItem
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 1
+      Index = 0
+      Text = 'Options'
+      WordWrap = False
+      object BColor: TComboColorBox
+        Position.Point = '(24,16)'
+        Width = 100.000000000000000000
+        Height = 22.000000000000000000
+        TabOrder = 0
+        Color = claWhite
+      end
+      object CBColorEach: TCheckBox
+        Position.Point = '(24,47)'
+        Width = 105.000000000000000000
+        Height = 17.000000000000000000
+        TabOrder = 1
+        Text = 'Color Each '
+        OnChange = CBColorEachChange
+        Left = 10
+        Top = 63
+      end
+      object UDTransp: TSpinBox
+        Position.Point = '(111,80)'
+        Width = 83.000000000000000000
+        Height = 21.000000000000000000
+        TabOrder = 2
+        KeyboardType = vktDefault
+        OnChange = UDTranspChange
+        Max = 100.000000000000000000
+        Increment = 1.000000000000000000
+        Left = 50
+        Top = 179
+      end
+      object Label1: TLabel
+        Position.Point = '(27,82)'
+        Width = 75.000000000000000000
+        Height = 19.000000000000000000
+        TabOrder = 3
+        AutoSize = True
+        TextAlign = taCenter
+        Text = 'Transparency:'
+        WordWrap = False
+        Left = 11
+        Top = 162
+      end
+    end
+    object TabHigh: TTabItem
+      Position.Point = '(80,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 2
+      Index = 1
+      Text = 'High'
+      WordWrap = False
+      object PageHigh: TTabControl
+        Align = alClient
+        Width = 600.000000000000000000
+        Height = 380.000000000000000000
+        TabOrder = 0
+        TabIndex = 0
+        TabHeight = 20.000000000000000000
+        OnChange = PageHighChange
+        object TabHighBorder: TTabItem
+          Width = 80.000000000000000000
+          Height = 20.000000000000000000
+          TabOrder = 1
+          Index = 0
+          Text = 'Border'
+          WordWrap = False
+        end
+        object TabHighPattern: TTabItem
+          Position.Point = '(80,0)'
+          Width = 80.000000000000000000
+          Height = 20.000000000000000000
+          TabOrder = 2
+          Index = 1
+          Text = 'Pattern'
+          WordWrap = False
+        end
+      end
+    end
+    object TabLow: TTabItem
+      Position.Point = '(160,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 3
+      Index = 2
+      Text = 'Low'
+      WordWrap = False
+      object PageLow: TTabControl
+        Align = alClient
+        Width = 600.000000000000000000
+        Height = 380.000000000000000000
+        TabOrder = 0
+        TabIndex = 0
+        TabHeight = 20.000000000000000000
+        OnChange = PageLowChange
+        object TabLowBorder: TTabItem
+          Width = 80.000000000000000000
+          Height = 20.000000000000000000
+          TabOrder = 0
+          Index = 0
+          Text = 'Border'
+          WordWrap = False
+        end
+        object TabLowPattern: TTabItem
+          Position.Point = '(80,0)'
+          Width = 80.000000000000000000
+          Height = 20.000000000000000000
+          TabOrder = 1
+          Index = 1
+          Text = 'Pattern'
+          WordWrap = False
+        end
+      end
+    end
+    object TabLines: TTabItem
+      Position.Point = '(240,0)'
+      Width = 80.000000000000000000
+      Height = 20.000000000000000000
+      TabOrder = 4
+      Index = 3
+      Text = 'Lines'
+      WordWrap = False
+    end
+  end
+end
